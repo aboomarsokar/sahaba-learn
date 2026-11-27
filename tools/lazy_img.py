@@ -2,13 +2,36 @@
 
 الاستعمال:   python3 tools/lazy_img.py            (يطبّق)       python3 tools/lazy_img.py --dry
 آمن للتكرار. يُستدعى من make_pcb_apps.py وmake_pack8.py بعد التوليد. لا يمسّ index.html الجذر (فيه لافتاته بقياساتها).
+
+علامات الاقتباس تُنسخ من السمة التالية: داخل نصّ JavaScript تكون السمات `alt=\\"…\\"`، فإن أُدرج
+`loading="lazy"` بعلامتين عاديتين انقطع النصّ وسقط السكربت كلّه (حدث في قاموس EN_DICT للفيزياء والكيمياء والأحياء).
+لذلك لا يُمسّ وسمٌ لا سمةَ بعده، ويُصلَح ما أُدرج سابقاً بعلاماتٍ خاطئة.
 """
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RX = re.compile(r"<img\b(?![^>]*\bloading=)", re.I)
+# وسم <img> بلا loading، تليه سمةٌ نعرف منها نوع الاقتباس: " أو ' أو \" أو \'
+RX = re.compile(r"""<img\b(?![^>]*\bloading=)(?=\s+[\w:-]+=(\\?["']))""", re.I)
+# ما أدرجته النسخة السابقة بعلامتين عاديتين قبل سمةٍ مُهرَّبة
+BAD = re.compile(r"""<img loading="lazy" decoding="async"(?=\s+[\w:-]+=(\\["']))""")
+
+
+def fix(s: str) -> tuple[str, int]:
+    n = 0
+
+    def ins(m: re.Match) -> str:
+        nonlocal n
+        n += 1
+        q = m.group(1)
+        return f"<img loading={q}lazy{q} decoding={q}async{q}"
+
+    s = BAD.sub(ins, s)
+    s = RX.sub(ins, s)
+    return s, n
+
+
 SKIP = {".git", "_site", "node_modules", "content8"}
 
 
@@ -27,14 +50,18 @@ def main() -> None:
     for p in files():
         if not p.exists():
             continue
-        s = p.read_text(encoding="utf-8", errors="ignore")
-        c = len(RX.findall(s))
+        try:
+            s = p.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            print("تُرك (ليس UTF-8):", p.relative_to(ROOT))
+            continue
+        out, c = fix(s)
         if not c:
             continue
         n += 1
         tot += c
         if not dry:
-            p.write_text(RX.sub('<img loading="lazy" decoding="async"', s), encoding="utf-8")
+            p.write_text(out, encoding="utf-8")
     print(("سيُعدَّل " if dry else "عُدِّل ") + f"{n} ملفّاً، {tot} وسماً")
 
 
