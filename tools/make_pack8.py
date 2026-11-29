@@ -242,7 +242,9 @@ def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
-    data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]]}
+    imgdir = ROOT / "tools" / "content5" / "img"
+    imgs = sorted(f.stem for f in imgdir.glob("*.webp")) if sid == "science5" and imgdir.is_dir() else []
+    data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
@@ -250,15 +252,19 @@ def build(sid: str) -> None:
     assert html.count("/*DATA*/") == 1
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
     (out / "index.html").write_text(html, encoding="utf-8")
+    if imgs:
+        (out / "images").mkdir()
+        for n in imgs:
+            shutil.copy(imgdir / f"{n}.webp", out / "images" / f"{n}.webp")
     (out / "manifest.webmanifest").write_text(json.dumps({
         "name": f"{c['name']} — {c.get('gradeName', 'الصف الثامن')}", "short_name": c["short"], "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone",
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "v5"' if imgs else 'P + "v4"'), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
-             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"]
+             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in imgs]
     (out / "precache.json").write_text(json.dumps({"files": files}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     n = sum(len(u["lessons"]) for u in units)
     print(f"▶ {c['name']} ({c.get('grade', 8)}): {len(units)} وحدات، {n} دروس، {(out / 'index.html').stat().st_size // 1024} ك.ب")
