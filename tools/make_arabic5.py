@@ -35,6 +35,8 @@ def main() -> None:
     # لا تكرار: يُسقَط أيّ سؤالين بنصٍّ واحد (بعد حذف التشكيل) من مجموعة الاختبارات
     s = rep(s, "    return vocabQs(sem).concat(g);\n  }\n  function lessonQs",
             "    var seenQ = {};\n    return vocabQs(sem).concat(g).filter(function (x) { var k = String(x.q).replace(/[\\u064B-\\u065F\\u0670\\u0640]/g, \"\").replace(/\\s+/g, \" \").trim(); if (seenQ[k]) return false; seenQ[k] = 1; return true; });\n  }\n  function lessonQs")
+    # لا تُعرَض تبويبات الدروس الفارغة (البلاغة والعروض لا درس لهما في الخامس)
+    s = rep(s, '    groups.push(["qs", "اختبار الوحدة", []]);', '    groups.push(["qs", "اختبار الوحدة", []]);\n    groups = groups.filter(function (g) { return g[0] === "qs" || g[2].length; });')
     (dst / "index.html").write_text(s, encoding="utf-8")
     content, quiz, dic = {}, {1: [], 2: []}, {1: [], 2: []}
     sems = {1: [], 2: []}
