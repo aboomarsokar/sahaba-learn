@@ -104,13 +104,6 @@
     "em": "👨‍🌾",
     "ex": "The farmer saw the shoe.",
     "exAr": "رأى المزارع الحذاء."
-   },
-   {
-    "en": "clever",
-    "ar": "ذكي",
-    "em": "🧠",
-    "ex": "The clever wolf wanted the goat.",
-    "exAr": "أراد الذئب الذكي أن يأخذ الماعز."
    }
   ],
   "reading": {
@@ -255,7 +248,7 @@
       ]
      },
      {
-      "q": "Choose the correct sentence.",
+      "q": "Choose the correct sentence (Unit 9: The wolf's shoes).",
       "o": [
        "He didn't went home.",
        "He not go home.",
@@ -530,7 +523,7 @@
     "lv": "hard"
    },
    {
-    "q": "Which sentence is correct?",
+    "q": "Which sentence is correct (Unit 9: The wolf's shoes)?",
     "o": [
      "The wolf didn't took the goat.",
      "The wolf didn't take the goat.",

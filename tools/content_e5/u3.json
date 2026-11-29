@@ -22,13 +22,6 @@
     "exAr": "يركض بن سباق ١٠٠ متر في دقيقة واحدة."
    },
    {
-    "en": "race",
-    "ar": "سباق",
-    "em": "🏃",
-    "ex": "Rania and her friends are in the egg and spoon race.",
-    "exAr": "رانيا وصديقاتها في سباق البيضة والملعقة."
-   },
-   {
     "en": "slow",
     "ar": "بطيء",
     "em": "🐢",
@@ -502,7 +495,7 @@
     "lv": "hard"
    },
    {
-    "q": "Choose the correct sentence.",
+    "q": "Choose the correct sentence (Unit 3: Mini-Olympics).",
     "o": [
      "Reem is runing very fast.",
      "Reem is running very fast.",

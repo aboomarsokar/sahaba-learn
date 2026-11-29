@@ -90,13 +90,6 @@
     "em": "🤲",
     "ex": "Ben, can you give me the water, please?",
     "exAr": "يا بن، هل تعطيني الماء من فضلك؟"
-   },
-   {
-    "en": "newspaper",
-    "ar": "جريدة",
-    "em": "📰",
-    "ex": "You can see the weather in the newspaper or on the internet.",
-    "exAr": "يمكنك أن ترى حالة الطقس في الجريدة أو على الإنترنت."
    }
   ],
   "reading": {
@@ -517,7 +510,7 @@
     "lv": "medium"
    },
    {
-    "q": "Choose the correct sentence.",
+    "q": "Choose the correct sentence (Unit 7: What I like doing and why).",
     "o": [
      "Watching films is the most interesting.",
      "Watching films is the interestingest.",

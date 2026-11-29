@@ -83,20 +83,6 @@
     "em": "🌱",
     "ex": "Scientists will grow new plants.",
     "exAr": "سيزرع العلماء نباتات جديدة."
-   },
-   {
-    "en": "cheap",
-    "ar": "رخيص",
-    "em": "💰",
-    "ex": "Everyone will have a light and cheap computer.",
-    "exAr": "سيملك الجميع حاسوباً خفيفاً ورخيصاً."
-   },
-   {
-    "en": "light",
-    "ar": "خفيف",
-    "em": "🪶",
-    "ex": "The computers will be lighter.",
-    "exAr": "ستكون الحواسيب أخفّ."
    }
   ],
   "reading": {
@@ -549,7 +535,7 @@
     "lv": "hard"
    },
    {
-    "q": "Choose the correct question.",
+    "q": "Choose the correct question (Unit 14: What will happen?).",
     "o": [
      "Where people will live?",
      "Where will people live?",
@@ -559,7 +545,7 @@
     "lv": "hard"
    },
    {
-    "q": "Choose the correct sentence.",
+    "q": "Choose the correct sentence (Unit 14: What will happen?).",
     "o": [
      "The computers will lighter.",
      "The computers will be lightly.",

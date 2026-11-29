@@ -37,8 +37,8 @@
      "ar": "يسأل عمر: كيف حال ساقك؟ بن: أفضل، شكراً. وأخبر بن عمر عن هوايته. إنه يستمتع بالتقاط الصور. التقط هذه الصورة للبحر والقمر."
     },
     {
-     "en": "Ben: Look at the moon on the water. The sea looked like a mirror that day! Amy and Rania looked at the blog, too. Wow! It's beautiful!",
-     "ar": "بن: انظروا إلى القمر على الماء. بدا البحر مثل مرآة في ذلك اليوم! ونظرت إيمي ورانيا إلى المدوّنة أيضاً. يا سلام! إنها جميلة!"
+     "en": "Look at the moon on the water. The sea looked like a mirror that day! Amy and Rania looked at the blog, too. Wow! It's beautiful!",
+     "ar": "انظروا إلى القمر على الماء. بدا البحر مثل مرآة في ذلك اليوم! ونظرت إيمي ورانيا إلى المدوّنة أيضاً. يا سلام! إنها جميلة!"
     },
     {
      "en": "Look at this photo. Our families were in a restaurant. It was a nice place. We ate rice and chicken. We went to the park after the restaurant. We had a great time.",
@@ -113,7 +113,7 @@
    {"type": "order", "q": "رتّب الكلمات لتكوّن جملة صحيحة", "words": ["Our", "families", "were", "in", "a", "nice", "restaurant."], "lv": "hard"},
    {"q": "Which sentence tells about yesterday?", "o": ["Omar looks at the photos.", "Omar looked at the photos.", "Omar will look at the photos."], "a": 1, "lv": "hard"},
    {"q": "Why did Ben's dad take him to the hospital?", "o": ["Because Ben was hungry.", "Because Ben took a photo.", "Because Ben broke his leg."], "a": 2, "lv": "hard"},
-   {"q": "Rania said: 'Amy wants to come, too. Let's ask ___.'", "o": ["him", "her", "them"], "a": 1, "lv": "hard"}
+   {"q": "Amy wants to come, too. Let's ask ___.", "o": ["him", "her", "them"], "a": 1, "lv": "hard"}
   ]
  },
  "rulecards": {
@@ -215,7 +215,7 @@
      {"q": "A ___ is on the internet. You write your ideas and put photos in it.", "o": ["mirror", "blog", "hospital"], "a": 1},
      {"q": "You can see your face in a ___.", "o": ["mirror", "moon", "place"], "a": 0},
      {"q": "When you break your leg, you go to the ___.", "o": ["restaurant", "blog", "hospital"], "a": 2},
-     {"q": "There were lots of people at the hospital. It was very ___.", "o": ["busy", "nice", "after"], "a": 0},
+     {"q": "There were lots of people at the hospital. It was very ___.", "o": ["busy", "moon", "after"], "a": 0},
      {"type": "type", "q": "Let's play football ___ we finish school.", "a": ["after"]},
      {"type": "type", "q": "I like rice, and my sister likes rice, ___.", "a": ["too"]}
     ]
