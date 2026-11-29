@@ -1,6 +1,6 @@
 /* عامل خدمة اللغة العربية (السادس): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (ara6-). */
 const P = "ara6-";
-const V = P + "v2";
+const V = P + "v3";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });

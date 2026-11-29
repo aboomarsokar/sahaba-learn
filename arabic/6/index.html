@@ -502,7 +502,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
   function openMenu() {
     sheet("اللغة العربية", [
       h("div", { cls: "dg", t: "التطبيق" }), mi("gear", "الإعدادات", go("settings")), mi("dl", "تنزيل التطبيق", function () { closeMenu(); installApp(); }), mi("share", "مشاركة التطبيق", function () { closeMenu(); shareApp(); }),
-      h("div", { cls: "dg", t: "دراستي" }), mi("quiz", "الاختبارات", go("quizzes")), mi("dict", "القاموس المعجمي", go("dict")), mi("star", "المحفوظات", go("mem")), mi("book", "الكتب المدرسية", go("books")), mi("doc", "الرزمة التعليمية", go("pack")),
+      h("div", { cls: "dg", t: "دراستي" }), mi("quiz", "الاختبارات", go("quizzes")), mi("dict", "القاموس المعجمي", go("dict")), mi("star", "المحفوظات", go("mem")), (ARA.links.book1 || ARA.links.book2) ? mi("book", "الكتب المدرسية", go("books")) : null, ARA.links.pack ? mi("doc", "الرزمة التعليمية", go("pack")) : null,
       h("div", { cls: "dg", t: "المزيد" }), mi("star", "متجر دُرّة", function () { closeMenu(); Durra.store(); }), mi("bulb", "حكمة اليوم", function () { var w = wisdomToday(); sheet("حكمة اليوم", [h("div", { cls: "hikma" }, [D.createTextNode(w[0]), h("small", { t: "— " + w[1] })])]); }),
       mi("pen", "تعديل الاسم والشعبة", function () { closeMenu(); stepName(true); }), mi("bulb", "أعد جولة كينيكس", replayTour)
     ]);
@@ -541,7 +541,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
     var stats = h("section", { cls: "hstats" }, [h("div", { cls: "hbar" }, [h("i", { style: "width:" + pct + "%" })]), h("div", { cls: "hrow" }, [stat(pct + "٪", "التقدّم الكلي"), stat(seen + "/" + all.length, "وحدات فتحتها"), stat(memd + "/" + items.length, "محفوظات"), stat(String(streak), streak === 1 ? "يوم متتالٍ" : "أيام متتالية")])]);
     /* أدواتي */
     var tool = function (icn, t, hash) { return h("button", { cls: "htl", on: { click: function () { location.hash = hash; } } }, [ic(icn), h("span", { t: t })]); };
-    var tools = h("section", null, [h("div", { cls: "hh", t: "أدواتي" }), h("div", { cls: "htools" }, [tool("quiz", "الاختبارات", "quizzes"), tool("dict", "القاموس", "dict"), tool("star", "المحفوظات", "mem"), tool("book", "الكتب المدرسية", "books"), tool("doc", "الرزمة التعليمية", "pack"), tool("gear", "الإعدادات", "settings")])]);
+    var tools = h("section", null, [h("div", { cls: "hh", t: "أدواتي" }), h("div", { cls: "htools" }, [tool("quiz", "الاختبارات", "quizzes"), tool("dict", "القاموس", "dict"), tool("star", "المحفوظات", "mem"), (ARA.links.book1 || ARA.links.book2) ? tool("book", "الكتب المدرسية", "books") : null, ARA.links.pack ? tool("doc", "الرزمة التعليمية", "pack") : null, tool("gear", "الإعدادات", "settings")].filter(Boolean))]);
     /* حكمة اليوم */
     var wd = wisdomToday(), wis = h("section", { cls: "hwis" }, [h("small", { t: "💡 حكمة اليوم" }), h("p", { t: wd[0] }), h("small", { t: "— " + wd[1] })]);
     var semBox = h("div", { cls: "semrow" }, sems);
@@ -551,7 +551,8 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
   function semPage(id, tab) {
     var sem = ARA.semesters.filter(function (s) { return s.id === +id; })[0]; if (!sem) return home();
     tab = tab || "units";
-    var tabs = h("div", { cls: "tabs" }, [["units", "الوحدات"], ["book", "الكتاب المدرسي"], ["pack", "الرزمة التعليمية"]].map(function (g) { return h("button", { t: g[1], cls: g[0] === tab ? "on" : "", on: { click: function () { semPage(id, g[0]); } } }); }));
+    var tabList = [["units", "الوحدات"], ["book", "الكتاب المدرسي"], ["pack", "الرزمة التعليمية"]].filter(function (g) { return g[0] === "units" || (g[0] === "book" ? ARA.links[sem.book] : ARA.links.pack); });
+    var tabs = tabList.length < 2 ? h("div") : h("div", { cls: "tabs" }, tabList.map(function (g) { return h("button", { t: g[1], cls: g[0] === tab ? "on" : "", on: { click: function () { semPage(id, g[0]); } } }); }));
     var body;
     if (tab === "units") body = !sem.units.length ? [h("div", { cls: "card", t: "ستُضاف وحدات هذا الفصل قريباً بإذن الله." })] : sem.units.map(function (u, i) { return h("button", { cls: "unit rope", on: { click: function () { location.hash = "unit/" + u.id; } } }, [h("div", { cls: "n", t: String(i + 1) }), h("b", { t: u.n }), h("span", { t: "‹" })]); });
     else body = [h("div", { cls: "card lnk" }, [h("div", null, [h("b", { t: tab === "book" ? "كتاب اللغة العربية — " + sem.name : "الرزمة التعليمية — " + sem.name }), h("small", { t: tab === "book" ? "الصف السادس" : "الفصلان الأول والثاني" })]), h("button", { cls: "gl", t: "افتح على Drive", on: { click: function () { openLink(tab === "book" ? ARA.links[sem.book] : ARA.links.pack); } } })])];
@@ -725,7 +726,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
     groups.push(["qs", "اختبار الوحدة", []]);
     groups = groups.filter(function (g) { return g[0] === "qs" || g[2].length; });
     var cur = groups.filter(function (g) { return g[0] === tab; })[0] || groups[0], cards = [];
-    function bookBtn() { return h("button", { cls: "btn alt", t: "📖 افتح الكتاب على Drive", on: { click: function () { openLink(ARA.links[sem.book]); } } }); }
+    function bookBtn() { if (!ARA.links[sem.book]) return h("div"); return h("button", { cls: "btn alt", t: "📖 افتح الكتاب على Drive", on: { click: function () { openLink(ARA.links[sem.book]); } } }); }
     if (cur[0] === "qs") {
       var uqn = unitPool(u).length, best = S.q["uq" + u.id];
       if (uqn < 5) cards.push(h("div", { cls: "empty", t: "ستُضاف أسئلة اختبار هذه الوحدة قريباً." }), bookBtn());
@@ -886,7 +887,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
       { t: "أهلاً بك، أنا كينيكس", x: "أهلاً بك يا {name}! أنا مرشدك في بوابة الصحابة التعليمية، وهذا تطبيق اللغة العربية للصف السادس. سأعرّفك عليه في دقيقة.", s: null, i: 1 },
       { t: "🖼️ صورتك الشخصية", x: "اضغط على صورتك لتغييرها بصورة من جهازك.", s: ".av" },
       { t: "📚 الفصلان والوحدات", x: "اختر الفصل الأول أو الثاني ثم الوحدة، وفي كل وحدة المطالعة والقصيدة والقواعد والإملاء والخط والتعبير، وفي آخرها اختبار الوحدة.", s: ".sem" },
-      { t: "✍️ الاختبارات", x: "من هنا تدخل اختبارات الفصلين، وكتاب كل فصل والرزمة التعليمية تجدها داخل صفحة الفصل.", s: ".pents" },
+      { t: "✍️ الاختبارات", x: "من هنا تدخل اختبارات الفصلين، وقاموس كلمات الكتاب، والمحفوظات.", s: ".pents" },
       { t: "✍️ الاختبارات", x: "اختبارات من 20 سؤالاً لكل فصل، بأنواع مختلفة: اختر وأكمل الفراغ.", s: "#nav .ni:nth-child(2)" },
       { t: "📖 القاموس", x: "كلمات الكتاب ومعانيها، مع بحث سريع.", s: "#nav .ni:nth-child(3)" },
       { t: "⚙️ الإعدادات", x: "غيّر الوضع بين الفاتح والداكن، ولون الخلفية، وحجم الخط.", s: "#nav .ni:nth-child(5)" },
