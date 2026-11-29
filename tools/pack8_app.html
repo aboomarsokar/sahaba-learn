@@ -535,7 +535,8 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
   (function f(ts){var t=(ts-t0)/4000,all=1;bars.forEach(function(b,i){var w=Math.min(100,t*100*M[i][1]);b.style.width=w+"%";if(w<100)all=0});if(!all&&t<1.6)requestAnimationFrame(f);else{run=0;ms.textContent="✅ النحاس أسرع نقلاً للحرارة، والخشب والبلاستيك عازلان بطيئان";wBurst(box);mi.lastChild.textContent="الموصلات تنقل الحرارة بسرعة، والعوازل تبطئها";done()}})(t0)};box.appendChild(go)};
 
 /* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
-var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"]];
+/*W3MORE*/
+var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
 function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
 function W3(box,H,build,pick,oy){oy=oy||0;
  var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -569,7 +570,7 @@ function w3Box(x0,x1,y0,y1,z0,z1,c,a,st,id,bias){var v=[[x0,y0,z0],[x1,y0,z0],[x
 function w3Info(box,h,t){var e=wEl("div","w3i",'<b>'+h+'</b><span>'+t+'</span>');box.appendChild(e);return function(a,b){e.innerHTML='<b>'+a+'</b><span>'+b+'</span>'}}
 function w3Pic(box){var f=wEl("figure","w3f"),im=document.createElement("img"),cp=wEl("figcaption");im.loading="lazy";im.decoding="async";f.style.display="none";f.appendChild(im);f.appendChild(cp);box.appendChild(f);
  f.onclick=function(){var z=wEl("div","w3z"),i2=document.createElement("img");i2.src=im.src;i2.alt=im.alt;z.appendChild(i2);z.onclick=function(){z.remove()};document.body.appendChild(z)};
- return function(key,cap){var ok=window.SCI.imgs&&window.SCI.imgs.indexOf(key)>=0;f.style.display=ok?"":"none";if(ok){im.src="images/"+key+".webp";im.alt=cap||"";cp.textContent=cap||""}}}
+ return function(key,cap){var fn=window.SCI.imgs&&window.SCI.imgs[key];f.style.display=fn?"":"none";if(fn){im.src="images/"+fn+".webp";im.alt=cap||"";cp.textContent=cap||""}}}
 function w3Parts(box,list,cb){var r=wEl("div","w3p");var bs={};list.forEach(function(p){var b=wEl("button",null,p[1]);b.dataset.id=p[0];b.onclick=function(){cb(p[0])};r.appendChild(b);bs[p[0]]=b});box.appendChild(r);return function(id,seen){for(var k in bs){bs[k].classList.toggle("on",k==id);bs[k].classList.toggle("dn",!!seen[k]&&k!=id)}}}
 /* ١) الخلية: حيوانية ونباتية وبكتيرية */
 WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
@@ -586,10 +587,10 @@ WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
   return o},function(id){pick(id)});
  var info=w3Info(box,KIND[K][0],KIND[K][1]),pic=w3Pic(box),mi=wMission(box,""),hk=wEl("div"),hp=wEl("div");box.appendChild(hk);box.appendChild(hp);
  function cnt(){return KIND[K][2].filter(function(p){return seen[K+p]}).length}
- function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);pic((K=="bact"?"bact-":"cell-")+id,T[id][0]);render(1)}
+ function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);pic(K+"-"+id,T[id][0]);render(1)}
  function render(keep){hk.innerHTML="";var r=wEl("div","wgc");[["animal","حيوانية","#d81b60"],["plant","نباتية","#2e7d32"],["bact","بكتيرية","#ef6c00"]].forEach(function(k){var b=wEl("button",k[0]==K?"on":"",k[1]);b.style.setProperty("--c",k[2]);b.onclick=function(){K=k[0];sel=null;cv.sel(null);cv.view(.6,-.3);render()};r.appendChild(b)});hk.appendChild(r);
   hp.innerHTML="";w3Parts(hp,KIND[K][2].map(function(p){return [p,T[p][0]]}),pick)(sel,Object.keys(seen).reduce(function(o,k){if(k.indexOf(K)==0)o[k.slice(K.length)]=1;return o},{}));
-  if(!keep){info(KIND[K][0],KIND[K][1]);pic(K=="bact"?"bact-cell":"cell-"+K,KIND[K][0])}var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
+  if(!keep){info(KIND[K][0],KIND[K][1]);pic(K+"-all",KIND[K][0])}var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
   if(c==n&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ اكتشفت كلّ أجزاء الخلية!";done()}}
  render()};
 /* ٢) الجهاز الهيكلي: أنواع المفاصل */
