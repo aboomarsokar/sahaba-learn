@@ -1,0 +1,1072 @@
+{
+ "n": 14,
+ "title": "ماذا سيحدث؟",
+ "titleEn": "What will happen?",
+ "lesson": {
+  "id": "14-1",
+  "title": "What will happen?",
+  "titleAr": "ماذا سيحدث؟",
+  "vocab": [
+   {
+    "en": "robot",
+    "ar": "روبوت (إنسان آلي)",
+    "em": "🤖",
+    "ex": "There will be robots.",
+    "exAr": "ستوجد روبوتات."
+   },
+   {
+    "en": "rescue",
+    "ar": "ينقذ",
+    "em": "🛟",
+    "ex": "They will help to rescue us.",
+    "exAr": "سيساعدون في إنقاذنا."
+   },
+   {
+    "en": "future",
+    "ar": "المستقبل",
+    "em": "🔮",
+    "ex": "What will happen in the future?",
+    "exAr": "ماذا سيحدث في المستقبل؟"
+   },
+   {
+    "en": "everyone",
+    "ar": "كلّ الناس",
+    "em": "👥",
+    "ex": "Everyone will wear spacesuits.",
+    "exAr": "سيرتدي الجميع بدلات الفضاء."
+   },
+   {
+    "en": "spacesuit",
+    "ar": "بدلة فضاء",
+    "em": "🧑‍🚀",
+    "ex": "You wear a spacesuit in outer space.",
+    "exAr": "ترتدي بدلة الفضاء في الفضاء الخارجي."
+   },
+   {
+    "en": "planet",
+    "ar": "كوكب",
+    "em": "🪐",
+    "ex": "People will travel to other planets.",
+    "exAr": "سيسافر الناس إلى كواكب أخرى."
+   },
+   {
+    "en": "spaceship",
+    "ar": "سفينة فضاء",
+    "em": "🚀",
+    "ex": "People will travel in spaceships.",
+    "exAr": "سيسافر الناس في سفن الفضاء."
+   },
+   {
+    "en": "scientist",
+    "ar": "عالِم",
+    "em": "🧑‍🔬",
+    "ex": "Scientists will work in space labs.",
+    "exAr": "سيعمل العلماء في مختبرات الفضاء."
+   },
+   {
+    "en": "science lab",
+    "ar": "مختبر علوم",
+    "em": "🧪",
+    "ex": "Scientists will grow new plants in science labs.",
+    "exAr": "سيزرع العلماء نباتات جديدة في مختبرات العلوم."
+   },
+   {
+    "en": "outer space",
+    "ar": "الفضاء الخارجي",
+    "em": "🌌",
+    "ex": "Spaceships will travel to outer space.",
+    "exAr": "ستسافر سفن الفضاء إلى الفضاء الخارجي."
+   },
+   {
+    "en": "grow",
+    "ar": "يزرع / ينمّي",
+    "em": "🌱",
+    "ex": "Scientists will grow new plants.",
+    "exAr": "سيزرع العلماء نباتات جديدة."
+   },
+   {
+    "en": "cheap",
+    "ar": "رخيص",
+    "em": "💰",
+    "ex": "Everyone will have a light and cheap computer.",
+    "exAr": "سيملك الجميع حاسوباً خفيفاً ورخيصاً."
+   },
+   {
+    "en": "light",
+    "ar": "خفيف",
+    "em": "🪶",
+    "ex": "The computers will be lighter.",
+    "exAr": "ستكون الحواسيب أخفّ."
+   }
+  ],
+  "reading": {
+   "title": "What will happen?",
+   "paras": [
+    {
+     "en": "What will happen in the future? There will be robots. They will look like police officers. They will help to rescue us.",
+     "ar": "ماذا سيحدث في المستقبل؟ ستوجد روبوتات. ستبدو مثل رجال الشرطة. وسوف تساعد في إنقاذنا."
+    },
+    {
+     "en": "People will live on the moon. Everyone will wear spacesuits. It will be very cold on the moon.",
+     "ar": "سيعيش الناس على القمر. وسيرتدي الجميع بدلات الفضاء. وسيكون الجوّ بارداً جدّاً على القمر."
+    },
+    {
+     "en": "Everyone will use computers. They will be smaller and cheaper than the computers today. They will be lighter.",
+     "ar": "سيستعمل الجميع الحواسيب. وستكون أصغر وأرخص من حواسيب اليوم. وستكون أخفّ."
+    },
+    {
+     "en": "People will travel in spaceships to other planets in outer space. Scientists will grow new plants in science labs.",
+     "ar": "سيسافر الناس في سفن الفضاء إلى كواكب أخرى في الفضاء الخارجي. وسيزرع العلماء نباتات جديدة في مختبرات العلوم."
+    },
+    {
+     "en": "Children won't go to school. They will learn at home with computers. Robots will do all the work. Children will play all day! – That sounds so cool! – That's amazing!",
+     "ar": "لن يذهب الأطفال إلى المدرسة. سيتعلّمون في البيت بالحواسيب. وستقوم الروبوتات بكلّ العمل. وسيلعب الأطفال طوال اليوم! – هذا يبدو رائعاً جدّاً! – هذا مدهش!"
+    },
+    {
+     "en": "The children are thinking about one hundred years from now. Rania thinks children won't work. Omar thinks scientists will live and work in space labs. Amy thinks people will live on the moon and wear spacesuits. Ben thinks children won't go to school.",
+     "ar": "يفكّر الأطفال فيما بعد مئة سنة من الآن. ترى رانيا أنّ الأطفال لن يعملوا. ويرى عمر أنّ العلماء سيعيشون ويعملون في مختبرات الفضاء. وترى إيمي أنّ الناس سيعيشون على القمر ويرتدون بدلات الفضاء. ويرى بن أنّ الأطفال لن يذهبوا إلى المدرسة."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What will robots look like?",
+     "o": [
+      "Police officers",
+      "Teachers",
+      "Cars"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What will everyone wear on the moon?",
+     "o": [
+      "T-shirts",
+      "Spacesuits",
+      "Pyjamas"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How will new computers be different from computers today?",
+     "o": [
+      "Bigger and heavier",
+      "Older and slower",
+      "Smaller, cheaper and lighter"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where will children learn?",
+     "o": [
+      "At home",
+      "On the moon",
+      "In science labs"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who will grow new plants in science labs?",
+     "o": [
+      "Police officers",
+      "Scientists",
+      "Children"
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Robots will do all the work."
+    },
+    {
+     "tf": false,
+     "q": "People will live on the sun."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Future simple: will / won't",
+    "titleAr": "المستقبل البسيط: will / won't",
+    "explain": "نستعمل <b>will</b> للكلام عن <b>المستقبل</b> وما سيحدث بعد وقت. بعد will يأتي <b>الفعل الأصلي</b> (People will live on the moon). وللنفي نقول <b>won't</b> (= will not): Children won't go to school. وهي بالصيغة نفسها مع كلّ الفاعلين: I / you / he / she / it / we / they. وللوجود نقول <b>There will be</b> (There will be robots).",
+    "form": "Subject + will / won't + verb",
+    "examples": [
+     {
+      "en": "There **will** be robots.",
+      "ar": "ستوجد روبوتات."
+     },
+     {
+      "en": "People **will** live on the moon.",
+      "ar": "سيعيش الناس على القمر."
+     },
+     {
+      "en": "Everyone **will** wear spacesuits.",
+      "ar": "سيرتدي الجميع بدلات الفضاء."
+     },
+     {
+      "en": "Children **won't** go to school.",
+      "ar": "لن يذهب الأطفال إلى المدرسة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Everyone ___ use computers.",
+      "o": [
+       "does",
+       "will",
+       "are"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Children ___ go to school. They will learn at home.",
+      "a": [
+       "won't",
+       "will not"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "People",
+       "will",
+       "live",
+       "on",
+       "the",
+       "moon."
+      ]
+     },
+     {
+      "q": "Choose the correct negative sentence.",
+      "o": [
+       "Children will not goes to school.",
+       "Children won't go to school.",
+       "Children don't will go to school."
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "We use the same form 'will + verb' with I, you, he, she and they."
+     }
+    ]
+   },
+   {
+    "title": "Questions with will",
+    "titleAr": "الأسئلة بـ will",
+    "explain": "للسؤال عن المستقبل نضع <b>will</b> قبل الفاعل: <b>Will + الفاعل + الفعل؟</b> (Will robots help us؟). ولأسئلة المعلومات نبدأ بكلمة السؤال: <b>What / Where / Who / How</b> ثم will: Where <b>will</b> people live؟ وجواب سؤال Will الاختصار: <b>Yes, they will. / No, they won't.</b>",
+    "form": "Wh-word + will + subject + verb?",
+    "examples": [
+     {
+      "en": "What **will** happen in the future?",
+      "ar": "ماذا سيحدث في المستقبل؟"
+     },
+     {
+      "en": "Where **will** people live?",
+      "ar": "أين سيعيش الناس؟"
+     },
+     {
+      "en": "How **will** people travel to outer space?",
+      "ar": "كيف سيسافر الناس إلى الفضاء الخارجي؟"
+     },
+     {
+      "en": "**Will** everyone have a light and cheap computer?",
+      "ar": "هل سيملك الجميع حاسوباً خفيفاً ورخيصاً؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ will children learn? – At home.",
+      "o": [
+       "Where",
+       "Who",
+       "What"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "How",
+       "will",
+       "people",
+       "travel",
+       "to",
+       "outer",
+       "space?"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "What ___ people wear on the moon?",
+      "a": [
+       "will"
+      ]
+     },
+     {
+      "q": "Will robots help us? – ___",
+      "o": [
+       "Yes, they do.",
+       "Yes, they will.",
+       "Yes, they are."
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ will do the work? – Robots.",
+      "o": [
+       "Who",
+       "Where",
+       "How"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "Comparatives: smaller, cheaper, lighter",
+    "titleAr": "صيغة المقارنة بـ -er than",
+    "explain": "لنقارن بين شيئين نضيف <b>-er</b> إلى الصفة القصيرة ثم نقول <b>than</b> (من): small ← <b>smaller than</b>، cheap ← <b>cheaper than</b>، light ← <b>lighter than</b>. وإذا انتهت الصفة بحرف e نضيف r فقط.",
+    "form": "adjective + er + than",
+    "examples": [
+     {
+      "en": "They will be **smaller** and **cheaper** than the computers today.",
+      "ar": "ستكون أصغر وأرخص من حواسيب اليوم."
+     },
+     {
+      "en": "They will be **lighter**.",
+      "ar": "ستكون أخفّ."
+     },
+     {
+      "en": "A laptop is **lighter** than a computer.",
+      "ar": "الحاسوب المحمول أخفّ من الحاسوب المكتبي."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The new computers will be ___ than the computers today.",
+      "o": [
+       "cheap",
+       "cheaper",
+       "cheapest"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "A laptop is ___ than a big computer. (light)",
+      "a": [
+       "lighter"
+      ]
+     },
+     {
+      "q": "Which word do we put after 'smaller'?",
+      "o": [
+       "then",
+       "than",
+       "that"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "A",
+       "spaceship",
+       "will",
+       "be",
+       "faster",
+       "than",
+       "a",
+       "plane."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We add -er to short adjectives like small, cheap and light."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"rescue\" means:",
+    "o": [
+     "ينقذ",
+     "يزرع",
+     "يسافر"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"planet\" means:",
+    "o": [
+     "عالِم",
+     "كوكب",
+     "روبوت"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "People will travel in spaceships to other planets.",
+    "lv": "easy"
+   },
+   {
+    "q": "\"spacesuit\" means:",
+    "o": [
+     "مختبر علوم",
+     "المستقبل",
+     "بدلة فضاء"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Robots will look like teachers.",
+    "why": "They will look like police officers.",
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "robot",
+      "روبوت"
+     ],
+     [
+      "scientist",
+      "عالِم"
+     ],
+     [
+      "grow",
+      "يزرع"
+     ],
+     [
+      "outer space",
+      "الفضاء الخارجي"
+     ],
+     [
+      "science lab",
+      "مختبر علوم"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "There ___ robots in the future.",
+    "o": [
+     "will is",
+     "will be",
+     "is will"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "Ben thinks children ___ go to school.",
+    "o": [
+     "will",
+     "are",
+     "won't"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Scientists ___ grow new plants in science labs.",
+    "a": [
+     "will"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "How do you say \"مستقبل\" in English?",
+    "o": [
+     "planet",
+     "future",
+     "grow"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Robots ___ do all the work. People will relax.",
+    "a": [
+     "will"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "They",
+     "will",
+     "be",
+     "smaller",
+     "and",
+     "cheaper",
+     "than",
+     "the",
+     "computers",
+     "today."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Scientists",
+     "will",
+     "grow",
+     "new",
+     "plants",
+     "in",
+     "science",
+     "labs."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What does Ben think?",
+    "o": [
+     "Children won't go to school.",
+     "People will live on the moon.",
+     "Children won't work."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "q": "Choose the correct question.",
+    "o": [
+     "Where people will live?",
+     "Where will people live?",
+     "Where will live people?"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "o": [
+     "The computers will lighter.",
+     "The computers will be lightly.",
+     "The computers will be lighter."
+    ],
+    "a": 2,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "14-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|will} to talk about the {t|future}: things that will happen later.",
+    "useAr": "نستعمل {t|will} للكلام عن {t|المستقبل}: أمورٍ ستحدث فيما بعد.",
+    "signals": [
+     "in the future",
+     "one hundred years from now",
+     "will",
+     "won't",
+     "tomorrow"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|will} + {v|verb}",
+    "examples": [
+     {
+      "en": "People {t|will} {v|live} on the moon.",
+      "ar": "سيعيش الناس على القمر."
+     },
+     {
+      "en": "Everyone {t|will} {v|wear} spacesuits.",
+      "ar": "سيرتدي الجميع بدلات الفضاء."
+     }
+    ],
+    "tip": "will بعدها فعل أصلي، ولا نضيف s حتى مع he / she."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|won't} + {v|verb}",
+    "examples": [
+     {
+      "en": "Children {n|won't} {v|go} to school.",
+      "ar": "لن يذهب الأطفال إلى المدرسة."
+     },
+     {
+      "en": "People {n|won't} {v|do} the cleaning. Robots will help them.",
+      "ar": "لن يقوم الناس بالتنظيف. ستساعدهم الروبوتات."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Will} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Will} {s|everyone} {v|have} a light and cheap computer?",
+      "ar": "هل سيملك الجميع حاسوباً خفيفاً ورخيصاً؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "There will be",
+    "labelAr": "ستوجد",
+    "body": "للكلام عن وجود شيء في المستقبل نقول There will be + اسم.",
+    "examples": [
+     {
+      "en": "There will be robots.",
+      "ar": "ستوجد روبوتات."
+     },
+     {
+      "en": "There will be cheap and light computers.",
+      "ar": "ستوجد حواسيب رخيصة وخفيفة."
+     }
+    ]
+   }
+  ],
+  "14-1#1": [
+   {
+    "k": "intro",
+    "useEn": "To ask about the future we use {t|Wh- + will} or {t|Will + subject}.",
+    "useAr": "لنسأل عن المستقبل نستعمل {t|كلمة سؤال + will} أو {t|Will + الفاعل}.",
+    "signals": [
+     "What will",
+     "Where will",
+     "How will",
+     "Who will",
+     "Will …?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Wh- questions",
+    "labelAr": "أسئلة المعلومات",
+    "formula": "{t|Wh-word} + {t|will} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Where} {t|will} {s|people} {v|live}?",
+      "ar": "أين سيعيش الناس؟"
+     },
+     {
+      "en": "{t|How} {t|will} {s|people} {v|travel} to outer space?",
+      "ar": "كيف سيسافر الناس إلى الفضاء الخارجي؟"
+     }
+    ],
+    "tip": "What للأشياء، Where للمكان، Who للشخص، How للطريقة."
+   },
+   {
+    "k": "q",
+    "label": "Yes / No question",
+    "labelAr": "سؤال نعم / لا",
+    "formula": "{t|Will} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Will} {s|robots} {v|do} all the work?",
+      "ar": "هل ستقوم الروبوتات بكلّ العمل؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Short answers",
+    "labelAr": "الأجوبة المختصرة",
+    "body": "نجيب عن سؤال Will بـ Yes, … will. أو No, … won't.",
+    "examples": [
+     {
+      "en": "Will robots help us? – Yes, they will.",
+      "ar": "هل ستساعدنا الروبوتات؟ – نعم، ستفعل."
+     },
+     {
+      "en": "Will children go to school? – No, they won't.",
+      "ar": "هل سيذهب الأطفال إلى المدرسة؟ – لا، لن يذهبوا."
+     }
+    ]
+   }
+  ],
+  "14-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We add {t|-er} + {t|than} to a short adjective to {t|compare} two things.",
+    "useAr": "نضيف {t|-er} ثم {t|than} إلى الصفة القصيرة {t|لنقارن} بين شيئين.",
+    "signals": [
+     "smaller than",
+     "cheaper than",
+     "lighter than",
+     "faster than"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Comparing",
+    "labelAr": "المقارنة",
+    "formula": "{s|Thing} + {t|be} + {v|adjective-er} + {t|than} + {s|thing}",
+    "examples": [
+     {
+      "en": "They will be {v|smaller} and {v|cheaper} {t|than} the computers today.",
+      "ar": "ستكون أصغر وأرخص من حواسيب اليوم."
+     },
+     {
+      "en": "A laptop is {v|lighter} {t|than} a computer.",
+      "ar": "الحاسوب المحمول أخفّ من الحاسوب المكتبي."
+     }
+    ],
+    "tip": "small ← smaller، cheap ← cheaper، light ← lighter."
+   },
+   {
+    "k": "note",
+    "label": "Without than",
+    "labelAr": "بلا than",
+    "body": "عندما يكون المقارَن معروفاً من الكلام السابق نستغني عن than.",
+    "examples": [
+     {
+      "en": "They will be lighter.",
+      "ar": "ستكون أخفّ."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 14,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Scientists work in a ___.",
+      "o": [
+       "spacesuit",
+       "science lab",
+       "planet"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A ___ takes people to other planets.",
+      "o": [
+       "spaceship",
+       "scientist",
+       "robot"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The farmer will ___ tomatoes in his garden.",
+      "a": [
+       "grow"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Police officers and robots will ___ people.",
+      "a": [
+       "rescue"
+      ]
+     },
+     {
+      "q": "The Earth is a ___ in outer space.",
+      "o": [
+       "robot",
+       "planet",
+       "lab"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A thing that does not cost much money is ___.",
+      "o": [
+       "cheap",
+       "future",
+       "everyone"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I will ___ basketball next weekend.",
+      "o": [
+       "played",
+       "plays",
+       "play"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What ___ you do in the future?",
+      "o": [
+       "do",
+       "does",
+       "will"
+      ],
+      "a": 2
+     },
+     {
+      "q": "People will ___ to the moon.",
+      "o": [
+       "travels",
+       "travel",
+       "traveling"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "It ___ be very cold on the moon. (will)",
+      "a": [
+       "will"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Robots",
+       "will",
+       "help",
+       "us",
+       "in",
+       "the",
+       "future."
+      ]
+     },
+     {
+      "q": "This computer is ___ than that one.",
+      "o": [
+       "more light",
+       "lighter",
+       "lightest"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "My phone is small, but your phone is ___ than mine. (small)",
+      "a": [
+       "smaller"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where will scientists grow new plants?",
+      "o": [
+       "In science labs",
+       "In the sea",
+       "In schools"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "Rania thinks children will play all day."
+     },
+     {
+      "q": "Who thinks people will live on the moon?",
+      "o": [
+       "Omar",
+       "Ben",
+       "Amy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Where does Ben think children will learn?",
+      "o": [
+       "In big schools",
+       "At home with computers",
+       "In space labs"
+      ],
+      "a": 1
+     },
+     {
+      "tf": false,
+      "q": "Ben thinks children will go to school every day."
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "ماذا سيحدث؟",
+  "titleEn": "What will happen?",
+  "intro": "يتعلّم الطالب كيف يتحدّث عن المستقبل بـ will وwon't وأسئلتها، وكيف يقارن بين شيئين بـ -er than، ومفردات الفضاء والروبوتات والعلماء والحياة بعد مئة سنة.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What words do we use for travelling in space?",
+    "qAr": "ما الكلمات التي نستعملها للسفر في الفضاء؟",
+    "a": "People will travel in a **spaceship** to other **planets** in **outer space**. They will wear a **spacesuit**.",
+    "aAr": "سيسافر الناس في **سفينة فضاء** (spaceship) إلى **كواكب** (planets) أخرى في **الفضاء الخارجي** (outer space)، وسيرتدون **بدلة فضاء** (spacesuit).",
+    "ex": [
+     [
+      "People will travel in spaceships.",
+      "سيسافر الناس في سفن الفضاء."
+     ],
+     [
+      "Everyone will wear spacesuits.",
+      "سيرتدي الجميع بدلات الفضاء."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "Who works in a science lab?",
+    "qAr": "من يعمل في مختبر العلوم؟",
+    "a": "A **scientist** works in a **science lab**. Scientists will **grow** new plants there.",
+    "aAr": "**العالِم** (scientist) يعمل في **مختبر العلوم** (science lab). وسيَزرع العلماء (**grow**) نباتات جديدة هناك.",
+    "ex": [
+     [
+      "Scientists will grow new plants in science labs.",
+      "سيزرع العلماء نباتات جديدة في مختبرات العلوم."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What will robots do?",
+    "qAr": "ماذا ستفعل الروبوتات؟",
+    "a": "**Robots** will look like police officers and help to **rescue** people. Robots will do all the work.",
+    "aAr": "ستبدو **الروبوتات** مثل رجال الشرطة وستساعد في **إنقاذ** (rescue) الناس، وستقوم بكلّ العمل.",
+    "ex": [
+     [
+      "They will help to rescue us.",
+      "سيساعدون في إنقاذنا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we talk about the future?",
+    "qAr": "كيف نتكلّم عن المستقبل؟",
+    "a": "We use **will** + the base verb. We use the same form for all subjects.",
+    "aAr": "نستعمل **will** + الفعل الأصلي، وبالصيغة نفسها مع كلّ الفاعلين.",
+    "ex": [
+     [
+      "People will live on the moon.",
+      "سيعيش الناس على القمر."
+     ],
+     [
+      "It will be very cold on the moon.",
+      "سيكون الجوّ بارداً جدّاً على القمر."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make a negative future sentence?",
+    "qAr": "كيف نصنع جملة مستقبلية منفية؟",
+    "a": "We use **won't** (will not) + the base verb.",
+    "aAr": "نستعمل **won't** (will not) + الفعل الأصلي.",
+    "ex": [
+     [
+      "Children won't go to school.",
+      "لن يذهب الأطفال إلى المدرسة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask questions about the future?",
+    "qAr": "كيف نسأل عن المستقبل؟",
+    "a": "We put **will** before the subject: **Will** + subject + verb? For information questions we start with **What, Where, Who** or **How**.",
+    "aAr": "نضع **will** قبل الفاعل: **Will** + الفاعل + الفعل؟ ولأسئلة المعلومات نبدأ بـ **What** أو **Where** أو **Who** أو **How**.",
+    "ex": [
+     [
+      "Where will people live?",
+      "أين سيعيش الناس؟"
+     ],
+     [
+      "How will people travel to outer space?",
+      "كيف سيسافر الناس إلى الفضاء الخارجي؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare two things?",
+    "qAr": "كيف نقارن بين شيئين؟",
+    "a": "We add **-er** to short adjectives and use **than**: **smaller than**, **cheaper than**, **lighter than**.",
+    "aAr": "نضيف **-er** إلى الصفات القصيرة ونستعمل **than**: **smaller than** و**cheaper than** و**lighter than**.",
+    "ex": [
+     [
+      "They will be smaller and cheaper than the computers today.",
+      "ستكون أصغر وأرخص من حواسيب اليوم."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What will computers be like in the future?",
+    "qAr": "كيف ستكون الحواسيب في المستقبل؟",
+    "a": "Everyone will use computers. They will be **smaller**, **cheaper** and **lighter**.",
+    "aAr": "سيستعمل الجميع الحواسيب، وستكون **أصغر** و**أرخص** و**أخفّ**.",
+    "ex": [
+     [
+      "Children will learn at home with computers.",
+      "سيتعلّم الأطفال في البيت بالحواسيب."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can we write about life in the future?",
+    "qAr": "كيف نكتب عن الحياة في المستقبل؟",
+    "a": "Write short sentences with **will** or **won't**: say where people will live, how they will travel and what they will wear.",
+    "aAr": "نكتب جملاً قصيرة بـ **will** أو **won't**: أين سيعيش الناس وكيف سيسافرون وماذا سيرتدون.",
+    "ex": [
+     [
+      "People will travel by spaceship.",
+      "سيسافر الناس بسفينة الفضاء."
+     ],
+     [
+      "People will not work in shops.",
+      "لن يعمل الناس في المحلّات."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask a friend about the future?",
+    "qAr": "كيف تسأل صديقك عن المستقبل؟",
+    "a": "Ask **What will happen in the future?** and answer with **will**. You can say **That's amazing!** or **That sounds so cool!**",
+    "aAr": "اسأل **What will happen in the future?** وأجب بـ **will**. ويمكنك أن تقول **That's amazing!** أو **That sounds so cool!**",
+    "ex": [
+     [
+      "What will happen in the future? – There will be robots.",
+      "ماذا سيحدث في المستقبل؟ – ستوجد روبوتات."
+     ]
+    ]
+   }
+  ]
+ }
+}

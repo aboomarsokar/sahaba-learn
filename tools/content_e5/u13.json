@@ -1,0 +1,932 @@
+{
+ "n": 13,
+ "title": "هل أستطيع استعماله؟",
+ "titleEn": "Can I use it?",
+ "lesson": {
+  "id": "13-1",
+  "title": "Can I use it?",
+  "titleAr": "هل أستطيع استعماله؟",
+  "vocab": [
+   {
+    "en": "laptop",
+    "ar": "حاسوب محمول",
+    "em": "💻",
+    "ex": "That's a nice laptop. Can I use it?",
+    "exAr": "هذا حاسوب محمول جميل. هل أستطيع استعماله؟"
+   },
+   {
+    "en": "keyboard",
+    "ar": "لوحة المفاتيح",
+    "em": "⌨️",
+    "ex": "You use a keyboard to write.",
+    "exAr": "تستعمل لوحة المفاتيح للكتابة."
+   },
+   {
+    "en": "mouse",
+    "ar": "فأرة الحاسوب",
+    "em": "🖲️",
+    "ex": "You choose things on the screen with the mouse.",
+    "exAr": "تختار الأشياء على الشاشة بالفأرة."
+   },
+   {
+    "en": "screen",
+    "ar": "شاشة",
+    "em": "🖥️",
+    "ex": "Look at the screen to read the email.",
+    "exAr": "انظر إلى الشاشة لتقرأ الرسالة."
+   },
+   {
+    "en": "turn on",
+    "ar": "يُشغّل",
+    "em": "🔛",
+    "ex": "Omar turns on the computer.",
+    "exAr": "يُشغّل عمر الحاسوب."
+   },
+   {
+    "en": "click",
+    "ar": "ينقر",
+    "em": "👉",
+    "ex": "He clicks the picture on the screen.",
+    "exAr": "ينقر الصورة على الشاشة."
+   },
+   {
+    "en": "choose",
+    "ar": "يختار",
+    "em": "☑️",
+    "ex": "You can choose a game and play it.",
+    "exAr": "تستطيع أن تختار لعبة وتلعبها."
+   },
+   {
+    "en": "borrow",
+    "ar": "يستعير",
+    "em": "🤝",
+    "ex": "Amy borrows Rania's new mobile phone.",
+    "exAr": "تستعير إيمي هاتف رانيا المحمول الجديد."
+   },
+   {
+    "en": "press",
+    "ar": "يضغط",
+    "em": "👇",
+    "ex": "You press the blue button.",
+    "exAr": "تضغط الزرّ الأزرق."
+   },
+   {
+    "en": "button",
+    "ar": "زرّ",
+    "em": "🔘",
+    "ex": "Next you press the green button.",
+    "exAr": "بعد ذلك تضغط الزرّ الأخضر."
+   },
+   {
+    "en": "try",
+    "ar": "يجرّب",
+    "em": "🙋",
+    "ex": "Can I try your mobile phone please?",
+    "exAr": "هل أستطيع أن أجرّب هاتفك المحمول من فضلك؟"
+   },
+   {
+    "en": "remote control",
+    "ar": "جهاز التحكّم عن بُعد",
+    "em": "📺",
+    "ex": "Omar has the remote control.",
+    "exAr": "جهاز التحكّم عن بُعد مع عمر."
+   },
+   {
+    "en": "mobile phone",
+    "ar": "هاتف محمول",
+    "em": "📱",
+    "ex": "Rania has a new mobile phone.",
+    "exAr": "لدى رانيا هاتف محمول جديد."
+   }
+  ],
+  "reading": {
+   "title": "Can I use it?",
+   "paras": [
+    {
+     "en": "Laptop – it's easy to take this computer with you. It's very light. Mouse – you choose things on the screen with it. Keyboard – you use it to write. Screen – you can read blogs on it. When you turn it on, it looks like a TV.",
+     "ar": "الحاسوب المحمول: من السهل أن تأخذ هذا الحاسوب معك، فهو خفيف جدّاً. الفأرة: تختار بها الأشياء على الشاشة. لوحة المفاتيح: تستعملها للكتابة. الشاشة: تستطيع أن تقرأ عليها المدوّنات. وعندما تُشغّلها تبدو كالتلفاز."
+    },
+    {
+     "en": "Ben and Omar are using the computer. Omar turns on the computer. He uses the mouse and clicks the picture on the screen. Omar: That's a nice laptop. Can I use it? Ben: Sure! Click on the mouse. Look at these games. You can choose a game and play it. Omar: OK! Can I play this game? Ben: Sure!",
+     "ar": "بن وعمر يستعملان الحاسوب. يُشغّل عمر الحاسوب، ويستعمل الفأرة وينقر الصورة على الشاشة. عمر: هذا حاسوب محمول جميل. هل أستطيع استعماله؟ بن: طبعاً! انقر بالفأرة. انظر إلى هذه الألعاب. تستطيع أن تختار لعبة وتلعبها. عمر: حسناً! هل أستطيع أن ألعب هذه اللعبة؟ بن: طبعاً!"
+    },
+    {
+     "en": "Amy borrows Rania's new mobile phone. Amy: Can I try your mobile phone please? Rania: Sure! Rania tells her, 'You press the blue button to turn on the mobile phone. You press the telephone numbers. Next you press the green button.'",
+     "ar": "تستعير إيمي هاتف رانيا المحمول الجديد. إيمي: هل أستطيع أن أجرّب هاتفك المحمول من فضلك؟ رانيا: طبعاً! وتقول لها رانيا: «تضغطين الزرّ الأزرق لتُشغّلي الهاتف المحمول. ثم تضغطين أرقام الهاتف. وبعد ذلك تضغطين الزرّ الأخضر.»"
+    },
+    {
+     "en": "Omar's family are in the living room. Omar has the remote control. Dad: Omar, give me the remote control please. It's time for the news. Omar: Sure! Here you are. Omar: Dad, can we watch the cartoons? Dad: OK, after the news programme.",
+     "ar": "عائلة عمر في غرفة الجلوس، وجهاز التحكّم عن بُعد مع عمر. الأب: يا عمر، أعطني جهاز التحكّم من فضلك. حان وقت الأخبار. عمر: طبعاً! تفضّل. عمر: يا أبي، هل نستطيع أن نشاهد الرسوم المتحرّكة؟ الأب: حسناً، بعد نشرة الأخبار."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are Ben and Omar using?",
+     "o": [
+      "A computer",
+      "A remote control",
+      "A mobile phone"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Omar click on the screen?",
+     "o": [
+      "A telephone number",
+      "A picture",
+      "A TV programme"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which button does Rania say to press to turn on the mobile phone?",
+     "o": [
+      "The green button",
+      "The red button",
+      "The blue button"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Amy want to try?",
+     "o": [
+      "Rania's mobile phone",
+      "Omar's laptop",
+      "The remote control"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is a laptop easy to take with you?",
+     "o": [
+      "It is very old.",
+      "It is very light.",
+      "It is very big."
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Omar's dad wants the remote control because it is time for the news."
+    },
+    {
+     "tf": false,
+     "q": "Dad says Omar can never watch the cartoons."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Can for permission",
+    "titleAr": "can لطلب الإذن",
+    "explain": "نستعمل <b>Can I …?</b> أو <b>Can we …?</b> عندما نريد أن <b>نطلب الإذن</b> لنفعل شيئاً أو لنستعير شيئاً. بعد can يأتي <b>الفعل الأصلي</b> بلا تغيير (Can I use it؟). ونضيف <b>please</b> لنكون مهذّبين. والجواب المهذّب: <b>Sure! / OK. / Here you are.</b>",
+    "form": "Can + I / we + verb + (please)?",
+    "examples": [
+     {
+      "en": "**Can** I use it?",
+      "ar": "هل أستطيع استعماله؟"
+     },
+     {
+      "en": "**Can** I try your mobile phone please?",
+      "ar": "هل أستطيع أن أجرّب هاتفك المحمول من فضلك؟"
+     },
+     {
+      "en": "**Can** I play this game?",
+      "ar": "هل أستطيع أن ألعب هذه اللعبة؟"
+     },
+     {
+      "en": "Dad, **can** we watch the cartoons?",
+      "ar": "يا أبي، هل نستطيع أن نشاهد الرسوم المتحرّكة؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ I try your mobile phone, please?",
+      "o": [
+       "Do",
+       "Can",
+       "Is"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Dad, ___ we watch the cartoons?",
+      "a": [
+       "can",
+       "Can"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Can",
+       "I",
+       "play",
+       "this",
+       "game?"
+      ]
+     },
+     {
+      "q": "Which is the correct question?",
+      "o": [
+       "Can I borrowing your pen?",
+       "Can I borrow your pen?",
+       "Can I borrows your pen?"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "We say 'Can I use it?' when we ask for permission."
+     }
+    ]
+   },
+   {
+    "title": "Telling someone what to do",
+    "titleAr": "إعطاء التعليمات",
+    "explain": "عندما نشرح كيف نستعمل جهازاً نقول <b>You + فعل</b> (You press the blue button) أو نبدأ بالفعل مباشرةً: <b>Click on the mouse.</b> ونستعمل <b>You need to + فعل</b> لنقول ما يجب فعله. وكلمات الترتيب مثل <b>first / next</b> تُظهر الخطوات.",
+    "form": "(You) + verb  ·  You need to + verb",
+    "examples": [
+     {
+      "en": "You **press** the blue button to turn on the mobile phone.",
+      "ar": "تضغط الزرّ الأزرق لتُشغّل الهاتف المحمول."
+     },
+     {
+      "en": "Next you **press** the green button.",
+      "ar": "بعد ذلك تضغط الزرّ الأخضر."
+     },
+     {
+      "en": "**Click** on the mouse.",
+      "ar": "انقر بالفأرة."
+     },
+     {
+      "en": "You **need to** press this button.",
+      "ar": "عليك أن تضغط هذا الزرّ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "You need to ___ the mouse to choose the game.",
+      "o": [
+       "clicks",
+       "click",
+       "clicking"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "First, ___ on the computer. Then use the mouse.",
+      "a": [
+       "turn"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "need",
+       "to",
+       "press",
+       "this",
+       "button."
+      ]
+     },
+     {
+      "q": "Which sentence gives an instruction?",
+      "o": [
+       "The button is green.",
+       "Omar pressed buttons yesterday.",
+       "Press the green button."
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "In 'Next you press the green button', the word 'next' tells us the order of the steps."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"borrow\" means:",
+    "o": [
+     "يستعير",
+     "يُشغّل",
+     "يضغط"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"remote control\" means:",
+    "o": [
+     "لوحة المفاتيح",
+     "جهاز التحكّم عن بُعد",
+     "شاشة"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "A laptop is light and easy to take with you.",
+    "lv": "easy"
+   },
+   {
+    "q": "You use a keyboard to ___.",
+    "o": [
+     "watch the news",
+     "call mum",
+     "write"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Amy borrows Omar's mobile phone.",
+    "why": "She borrows Rania's mobile phone.",
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "screen",
+      "شاشة"
+     ],
+     [
+      "button",
+      "زرّ"
+     ],
+     [
+      "mouse",
+      "فأرة الحاسوب"
+     ],
+     [
+      "mobile phone",
+      "هاتف محمول"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "___ I use your laptop, please?",
+    "o": [
+     "Can",
+     "Is",
+     "Do"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Rania says: '___ the blue button to turn on the mobile phone.'",
+    "o": [
+     "Choose",
+     "Borrow",
+     "Press"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "You ___ on the mouse to choose a game.",
+    "a": [
+     "click"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "How do you say \"يُشغّل\" in English?",
+    "o": [
+     "click",
+     "turn on",
+     "try"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Rania, ___ I borrow your mobile phone again, please?",
+    "a": [
+     "can",
+     "Can"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Can",
+     "I",
+     "borrow",
+     "your",
+     "bike,",
+     "please?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Look",
+     "at",
+     "these",
+     "games",
+     "on",
+     "the",
+     "screen."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Why does Omar's dad want the remote control?",
+    "o": [
+     "It is time for the news.",
+     "He wants to play a game.",
+     "He wants to call Rania."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "q": "Which sentence asks for permission correctly?",
+    "o": [
+     "Can I using your phone?",
+     "Can I use your phone, please?",
+     "I can use your phone, please?"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "q": "What does Omar click to choose a game?",
+    "o": [
+     "The keyboard",
+     "The mouse",
+     "The remote control"
+    ],
+    "a": 1,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "13-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Can I …?} to ask for {t|permission} or to borrow something.",
+    "useAr": "نستعمل {t|Can I …؟} لنطلب {t|الإذن} أو لنستعير شيئاً.",
+    "signals": [
+     "Can I",
+     "Can we",
+     "please",
+     "Sure!",
+     "Here you are"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Asking",
+    "labelAr": "طلب الإذن",
+    "formula": "{t|Can} + {s|I / we} + {v|verb} + please?",
+    "examples": [
+     {
+      "en": "{t|Can} {s|I} {v|try} your mobile phone please?",
+      "ar": "هل أستطيع أن أجرّب هاتفك المحمول من فضلك؟"
+     },
+     {
+      "en": "{t|Can} {s|we} {v|watch} the cartoons?",
+      "ar": "هل نستطيع أن نشاهد الرسوم المتحرّكة؟"
+     }
+    ],
+    "tip": "بعد can نكتب الفعل الأصلي دون s أو ing أو ed."
+   },
+   {
+    "k": "q",
+    "label": "With 'borrow'",
+    "labelAr": "الاستعارة",
+    "formula": "{t|Can} {s|I} {v|borrow} + {t|something} + please?",
+    "examples": [
+     {
+      "en": "{t|Can} {s|I} {v|borrow} your bike, please?",
+      "ar": "هل أستطيع أن أستعير دراجتك من فضلك؟"
+     },
+     {
+      "en": "Rania, {t|can} {s|I} {v|borrow} your mobile phone again, please?",
+      "ar": "يا رانيا، هل أستطيع أن أستعير هاتفك المحمول مرّة أخرى من فضلك؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Answering",
+    "labelAr": "الجواب",
+    "body": "نجيب بكلمات مهذّبة: Sure! أو OK. وعندما نُعطي الشيء نقول Here you are (تفضّل).",
+    "examples": [
+     {
+      "en": "Can I play this game? – Sure!",
+      "ar": "هل أستطيع أن ألعب هذه اللعبة؟ – طبعاً!"
+     },
+     {
+      "en": "Omar, give me the remote control please. – Sure! Here you are.",
+      "ar": "يا عمر، أعطني جهاز التحكّم من فضلك. – طبعاً! تفضّل."
+     }
+    ]
+   }
+  ],
+  "13-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|You + verb} or {t|You need to + verb} to explain what to do with a machine.",
+    "useAr": "نستعمل {t|You + فعل} أو {t|You need to + فعل} لنشرح ما يجب فعله بجهاز.",
+    "signals": [
+     "first",
+     "next",
+     "then",
+     "You need to",
+     "press",
+     "click"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Steps",
+    "labelAr": "الخطوات",
+    "formula": "{s|You} + {v|verb} + {t|the button / the mouse}",
+    "examples": [
+     {
+      "en": "{s|You} {v|press} the blue button to turn on the mobile phone.",
+      "ar": "تضغط الزرّ الأزرق لتُشغّل الهاتف المحمول."
+     },
+     {
+      "en": "{t|Next} {s|you} {v|press} the green button.",
+      "ar": "بعد ذلك تضغط الزرّ الأخضر."
+     }
+    ],
+    "tip": "كلمة Next تعني «بعد ذلك»، وFirst تعني «أوّلاً»."
+   },
+   {
+    "k": "pos",
+    "label": "Need to",
+    "labelAr": "عليك أن",
+    "formula": "{s|You} + {t|need to} + {v|verb}",
+    "examples": [
+     {
+      "en": "{s|You} {t|need to} {v|press} this button.",
+      "ar": "عليك أن تضغط هذا الزرّ."
+     },
+     {
+      "en": "{s|You} {t|need to} {v|click} the mouse to choose the game.",
+      "ar": "عليك أن تنقر بالفأرة لتختار اللعبة."
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Short commands",
+    "labelAr": "الأمر المباشر",
+    "body": "يمكن أن نبدأ بالفعل مباشرةً بلا You، وتُضاف please للأدب.",
+    "examples": [
+     {
+      "en": "Click on the mouse.",
+      "ar": "انقر بالفأرة."
+     },
+     {
+      "en": "Please turn on the light.",
+      "ar": "من فضلك أشعل الضوء."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 13,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "You look at the ___ to read blogs.",
+      "o": [
+       "button",
+       "screen",
+       "keyboard"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Please give me the ___. It's time for the cartoons.",
+      "o": [
+       "remote control",
+       "keyboard",
+       "button"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Rania has a new ___. Amy wants to borrow it.",
+      "o": [
+       "screen",
+       "mouse",
+       "mobile phone"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Next you need to ___ the green button.",
+      "a": [
+       "press"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Omar can ___ a game and play it.",
+      "a": [
+       "choose"
+      ]
+     },
+     {
+      "q": "We write on a computer with the ___.",
+      "o": [
+       "keyboard",
+       "laptop",
+       "screen"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "___ I open the window, please?",
+      "o": [
+       "Are",
+       "Does",
+       "Can"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A friend asks, 'Can I try your phone?' What is a polite answer?",
+      "o": [
+       "No way!",
+       "Sure! Here you are.",
+       "Give it to me!"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Can I ___ your laptop, please?",
+      "a": [
+       "use",
+       "borrow",
+       "try"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Can",
+       "we",
+       "play",
+       "a",
+       "game",
+       "please?"
+      ]
+     },
+     {
+      "q": "Please ___ on the light.",
+      "o": [
+       "turn",
+       "turns",
+       "turned"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Omar ___ the computer and clicks the picture.",
+      "o": [
+       "turns on",
+       "turn on",
+       "turning on"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does the mouse do?",
+      "o": [
+       "You choose things on the screen with it.",
+       "You write words with it.",
+       "You watch the news with it."
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "Amy borrows Rania's new mobile phone."
+     },
+     {
+      "q": "Where is Omar's family?",
+      "o": [
+       "In the park",
+       "In the garden",
+       "In the living room"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When can the family watch the cartoons?",
+      "o": [
+       "Before the news",
+       "After the news programme",
+       "Tomorrow morning"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "You press the ___ button to turn on the mobile phone.",
+      "a": [
+       "blue"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "هل أستطيع استعماله؟",
+  "titleEn": "Can I use it?",
+  "intro": "يتعلّم الطالب في هذه الوحدة أسماء الأجهزة التي نستعملها (الحاسوب المحمول والفأرة ولوحة المفاتيح والشاشة والهاتف وجهاز التحكّم)، وكيف يطلب الإذن بـ Can I …؟ وكيف يشرح خطوات استعمال جهاز.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What do we use with a computer?",
+    "qAr": "ماذا نستعمل مع الحاسوب؟",
+    "a": "A **laptop** is a light computer. You use a **keyboard** to write, a **mouse** to choose things and a **screen** to see pictures and writing.",
+    "aAr": "**الحاسوب المحمول** (laptop) خفيف. نستعمل **لوحة المفاتيح** (keyboard) للكتابة، و**الفأرة** (mouse) لاختيار الأشياء، و**الشاشة** (screen) لرؤية الصور والكتابة.",
+    "ex": [
+     [
+      "You use a keyboard to write.",
+      "تستعمل لوحة المفاتيح للكتابة."
+     ],
+     [
+      "You can read blogs on the screen.",
+      "تستطيع أن تقرأ المدوّنات على الشاشة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do we do to start a phone or a TV?",
+    "qAr": "ماذا نفعل لنُشغّل هاتفاً أو تلفازاً؟",
+    "a": "We **press** a **button** to **turn on** a phone, a computer or a TV. We use a **remote control** to choose TV programmes.",
+    "aAr": "نضغط (**press**) **زرّاً** (button) لنُشغّل (**turn on**) هاتفاً أو حاسوباً أو تلفازاً. ونستعمل **جهاز التحكّم عن بُعد** (remote control) لنختار برامج التلفاز.",
+    "ex": [
+     [
+      "Press the blue button to turn on the mobile phone.",
+      "اضغط الزرّ الأزرق لتُشغّل الهاتف المحمول."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do 'borrow' and 'try' mean?",
+    "qAr": "ما معنى borrow وtry؟",
+    "a": "**borrow** means to take something from a friend for a short time. **try** means to use something to see how it works.",
+    "aAr": "**borrow** تعني أن تأخذ شيئاً من صديق لوقتٍ قصير. و**try** تعني أن تستعمل شيئاً لترى كيف يعمل.",
+    "ex": [
+     [
+      "Amy borrows Rania's mobile phone.",
+      "تستعير إيمي هاتف رانيا المحمول."
+     ],
+     [
+      "Can I try your mobile phone please?",
+      "هل أستطيع أن أجرّب هاتفك المحمول من فضلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask for permission?",
+    "qAr": "كيف نطلب الإذن؟",
+    "a": "We say **Can I** + verb + please? We say **Can we** when more than one person asks. The verb after **can** does not change.",
+    "aAr": "نقول **Can I** + فعل + please؟ ونقول **Can we** إذا كان الطالب أكثر من شخص. والفعل بعد **can** لا يتغيّر.",
+    "ex": [
+     [
+      "Can I play this game?",
+      "هل أستطيع أن ألعب هذه اللعبة؟"
+     ],
+     [
+      "Dad, can we watch the cartoons?",
+      "يا أبي، هل نستطيع أن نشاهد الرسوم المتحرّكة؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we answer a permission question?",
+    "qAr": "كيف نجيب عن سؤال الإذن؟",
+    "a": "We say **Sure!** or **OK.** When we give the thing, we say **Here you are.**",
+    "aAr": "نقول **Sure!** (طبعاً) أو **OK.** (حسناً). وعندما نُعطي الشيء نقول **Here you are.** (تفضّل).",
+    "ex": [
+     [
+      "Omar, give me the remote control please. – Sure! Here you are.",
+      "يا عمر، أعطني جهاز التحكّم من فضلك. – طبعاً! تفضّل."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we explain what to do with a machine?",
+    "qAr": "كيف نشرح ما نفعله بجهاز؟",
+    "a": "We use verbs like **press**, **click** and **turn on**. We say **You press …** or **You need to …**. Words like **first** and **next** show the order.",
+    "aAr": "نستعمل أفعالاً مثل **press** و**click** و**turn on**، ونقول **You press …** أو **You need to …**. وكلمات مثل **first** و**next** تُبيّن الترتيب.",
+    "ex": [
+     [
+      "Next you press the green button.",
+      "بعد ذلك تضغط الزرّ الأخضر."
+     ],
+     [
+      "You need to press this button.",
+      "عليك أن تضغط هذا الزرّ."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What are Ben and Omar doing?",
+    "qAr": "ماذا يفعل بن وعمر؟",
+    "a": "They are **using the computer**. Omar **turns on** the computer, uses the **mouse** and clicks the picture on the screen.",
+    "aAr": "إنهما **يستعملان الحاسوب**. يُشغّل عمر الحاسوب ويستعمل **الفأرة** وينقر الصورة على الشاشة.",
+    "ex": [
+     [
+      "Omar turns on the computer.",
+      "يُشغّل عمر الحاسوب."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How does Amy use Rania's mobile phone?",
+    "qAr": "كيف تستعمل إيمي هاتف رانيا؟",
+    "a": "Rania tells her to **press** the blue button to turn it on, then to press the telephone numbers, and next the green button.",
+    "aAr": "تقول لها رانيا أن **تضغط** الزرّ الأزرق لتُشغّل الهاتف، ثم تضغط أرقام الهاتف، وبعد ذلك الزرّ الأخضر.",
+    "ex": [
+     [
+      "You press the telephone numbers.",
+      "تضغط أرقام الهاتف."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write a polite question to borrow something?",
+    "qAr": "كيف نكتب سؤالاً مهذّباً لنستعير شيئاً؟",
+    "a": "Start with a capital letter, use **Can I** + verb, add **please** and finish with a question mark.",
+    "aAr": "نبدأ بحرفٍ كبير، ونستعمل **Can I** + فعل، ونضيف **please**، وننهي بعلامة استفهام.",
+    "ex": [
+     [
+      "Can I borrow your bike, please?",
+      "هل أستطيع أن أستعير دراجتك من فضلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you say to borrow a friend's book?",
+    "qAr": "ماذا تقول لتستعير كتاب صديقك؟",
+    "a": "Say **Can I borrow your book, please?** Your friend can answer **Sure! Here you are.**",
+    "aAr": "قل **Can I borrow your book, please?** ويستطيع صديقك أن يجيب **Sure! Here you are.**",
+    "ex": [
+     [
+      "Can I borrow your book, please? – Sure!",
+      "هل أستطيع أن أستعير كتابك من فضلك؟ – طبعاً!"
+     ]
+    ]
+   }
+  ]
+ }
+}

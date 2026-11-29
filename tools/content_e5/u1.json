@@ -1,0 +1,1183 @@
+{
+ "n": 1,
+ "title": "أصدقاء جدد",
+ "titleEn": "New friends",
+ "lesson": {
+  "id": "1-1",
+  "title": "New friends",
+  "titleAr": "أصدقاء جدد",
+  "vocab": [
+   {
+    "en": "class",
+    "ar": "صفّ",
+    "em": "🏫",
+    "ex": "Ben is a new pupil in Omar's class.",
+    "exAr": "بن تلميذ جديد في صفّ عمر."
+   },
+   {
+    "en": "parent",
+    "ar": "والد / والدة (parents: الوالدان)",
+    "em": "👨‍👩‍👧",
+    "ex": "Omar looks at his parents and his sister.",
+    "exAr": "ينظر عمر إلى والديه وأخته."
+   },
+   {
+    "en": "twin",
+    "ar": "توأم",
+    "em": "👯",
+    "ex": "Omar and Rania are twins.",
+    "exAr": "عمر ورانيا توأمان."
+   },
+   {
+    "en": "race",
+    "ar": "سباق",
+    "em": "🏃",
+    "ex": "Ben's dad is in a walking race.",
+    "exAr": "والد بن في سباق مشي."
+   },
+   {
+    "en": "work",
+    "ar": "يعمل / عمل",
+    "em": "💼",
+    "ex": "My dad works in Ramallah.",
+    "exAr": "أبي يعمل في رام الله."
+   },
+   {
+    "en": "art",
+    "ar": "فنّ (مادة التربية الفنية)",
+    "em": "🎨",
+    "ex": "I like drawing pictures. I'm good at art.",
+    "exAr": "أحبّ رسم الصور. أنا ماهر في الفنّ."
+   },
+   {
+    "en": "email",
+    "ar": "بريد إلكتروني",
+    "em": "📧",
+    "ex": "Ben likes writing emails.",
+    "exAr": "يحبّ بن كتابة رسائل البريد الإلكتروني."
+   },
+   {
+    "en": "film",
+    "ar": "فيلم",
+    "em": "🎬",
+    "ex": "Omar and Ben like watching films.",
+    "exAr": "يحبّ عمر وبن مشاهدة الأفلام."
+   },
+   {
+    "en": "cinema",
+    "ar": "سينما",
+    "em": "🍿",
+    "ex": "I like watching films at the cinema.",
+    "exAr": "أحبّ مشاهدة الأفلام في السينما."
+   },
+   {
+    "en": "internet",
+    "ar": "الإنترنت",
+    "em": "🌐",
+    "ex": "Rania likes looking at cats on the internet.",
+    "exAr": "تحبّ رانيا النظر إلى القطط على الإنترنت."
+   },
+   {
+    "en": "pupil",
+    "ar": "تلميذ",
+    "em": "🧒",
+    "ex": "Today we have a new pupil in our class.",
+    "exAr": "عندنا اليوم تلميذ جديد في صفّنا."
+   },
+   {
+    "en": "engineer",
+    "ar": "مهندس",
+    "em": "👷",
+    "ex": "My dad's an engineer.",
+    "exAr": "أبي مهندس."
+   },
+   {
+    "en": "picture",
+    "ar": "صورة / رسمة",
+    "em": "🖼️",
+    "ex": "Ben shows Omar a picture of his family.",
+    "exAr": "يُري بن عمر صورة لعائلته."
+   },
+   {
+    "en": "favourite",
+    "ar": "مفضّل",
+    "em": "⭐",
+    "ex": "My favourite subject is maths.",
+    "exAr": "مادّتي المفضّلة هي الرياضيات."
+   },
+   {
+    "en": "subject",
+    "ar": "مادّة دراسية",
+    "em": "📚",
+    "ex": "What's your favourite subject?",
+    "exAr": "ما مادّتك المفضّلة؟"
+   },
+   {
+    "en": "homework",
+    "ar": "واجب بيتي",
+    "em": "📝",
+    "ex": "I help my brother do his homework.",
+    "exAr": "أساعد أخي في أداء واجبه البيتي."
+   }
+  ],
+  "reading": {
+   "title": "New friends",
+   "paras": [
+    {
+     "en": "Ben is in the classroom in his new school in Palestine. He sits next to Omar. Omar's twin sister Rania sits behind him. Teacher: Good morning. Today we have a new pupil in our class. Welcome him to our class, Omar.",
+     "ar": "بن في الغرفة الصفّية في مدرسته الجديدة في فلسطين. يجلس بجانب عمر، وتجلس أخت عمر التوأم رانيا خلفه. المعلّمة: صباح الخير. عندنا اليوم تلميذ جديد في صفّنا. رحِّب به في صفّنا يا عمر."
+    },
+    {
+     "en": "Omar: Hi, I'm Omar. This is my sister Rania. We're twins. We're 11 years old. What's your name? Ben: Hi, I'm Ben. These are my parents and this is my sister Amy. I like drawing pictures.",
+     "ar": "عمر: مرحباً، أنا عمر. هذه أختي رانيا. نحن توأمان. عمرنا ١١ سنة. ما اسمك؟ بن: مرحباً، أنا بن. هذان والداي وهذه أختي إيمي. أحبّ رسم الصور."
+    },
+    {
+     "en": "Ben shows Omar a picture of his family. Omar looks at his parents and his sister. Omar looks at a picture of Ben's dad. He's in a walking race. His mum helps his dad. She has a bottle of water in her hand.",
+     "ar": "يُري بن عمر صورة لعائلته. ينظر عمر إلى والديه وأخته. وينظر إلى صورة والد بن. هو في سباق مشي. وتساعده أمّ بن، ففي يدها زجاجة ماء."
+    },
+    {
+     "en": "Omar: Welcome to Palestine! I like drawing pictures too! I'm good at art. Where are you from? Ben: I'm from Britain. I'm British. My dad's an engineer. He works in Ramallah. He likes walking races. My mum helps him.",
+     "ar": "عمر: أهلاً بك في فلسطين! أنا أيضاً أحبّ رسم الصور! أنا ماهر في الفنّ. من أين أنت؟ بن: أنا من بريطانيا، أنا بريطاني. أبي مهندس. يعمل في رام الله. يحبّ سباقات المشي، وأمّي تساعده."
+    },
+    {
+     "en": "Omar: What do you like doing, Ben? Ben: I like writing emails. I like watching films at the cinema. What do you like doing, Rania? Rania: I like watching films at the cinema, too. I like looking at cats on the internet.",
+     "ar": "عمر: ماذا تحبّ أن تفعل يا بن؟ بن: أحبّ كتابة رسائل البريد الإلكتروني، وأحبّ مشاهدة الأفلام في السينما. وأنتِ يا رانيا، ماذا تحبّين أن تفعلي؟ رانيا: أنا أيضاً أحبّ مشاهدة الأفلام في السينما. وأحبّ النظر إلى القطط على الإنترنت."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Ben's new school?",
+     "o": [
+      "In Britain",
+      "In Palestine",
+      "In London"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is Ben's dad?",
+     "o": [
+      "An engineer",
+      "A teacher",
+      "A doctor"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does Ben's dad work?",
+     "o": [
+      "In Jericho",
+      "In London",
+      "In Ramallah"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Ben like writing?",
+     "o": [
+      "Emails",
+      "Stories",
+      "Books"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is Ben's dad doing in the picture?",
+     "o": [
+      "He is writing an email.",
+      "He is in a walking race.",
+      "He is watching a film."
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Omar and Rania are twins."
+    },
+    {
+     "tf": false,
+     "q": "Ben is from Palestine.",
+     "why": "Ben is from Britain."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present simple",
+    "titleAr": "المضارع البسيط",
+    "explain": "نستعمل <b>المضارع البسيط</b> للحقائق والأشياء التي نفعلها دائماً. مع <b>I / you / we / they</b> نستعمل الفعل كما هو (I <b>live</b>). ومع <b>he / she / it</b> نضيف <b>s</b> (He <b>works</b>). وفي النفي نستعمل <b>do not</b> أو <b>does not</b> ثم الفعل بلا s.",
+    "form": "I / You / We / They + V   ·   He / She / It + V(s)",
+    "examples": [
+     {
+      "en": "I **live** in Ramallah.",
+      "ar": "أنا أسكن في رام الله."
+     },
+     {
+      "en": "My dad **works** in Ramallah.",
+      "ar": "أبي يعمل في رام الله."
+     },
+     {
+      "en": "Nadia **comes** from Palestine.",
+      "ar": "تأتي ناديا من فلسطين."
+     },
+     {
+      "en": "She **does not have** brothers.",
+      "ar": "ليس لها إخوة (أولاد)."
+     }
+    ],
+    "questions": [
+     {
+      "q": "I ___ in Ramallah.",
+      "o": [
+       "live",
+       "lives",
+       "living"
+      ],
+      "a": 0,
+      "why": "مع I نستعمل الفعل كما هو"
+     },
+     {
+      "q": "Nadia ___ from Palestine.",
+      "o": [
+       "come",
+       "comes",
+       "coming"
+      ],
+      "a": 1,
+      "why": "مع she نضيف s"
+     },
+     {
+      "q": "They ___ writing emails.",
+      "o": [
+       "likes",
+       "liking",
+       "like"
+      ],
+      "a": 2,
+      "why": "مع they نستعمل like"
+     },
+     {
+      "q": "She ___ not have brothers.",
+      "o": [
+       "do",
+       "does",
+       "is"
+      ],
+      "a": 1,
+      "why": "مع she نستعمل does في النفي"
+     },
+     {
+      "type": "type",
+      "q": "My mum ___ in a shop. (work)",
+      "a": [
+       "works"
+      ],
+      "why": "مع she/he نضيف s"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة نفي",
+      "words": [
+       "She",
+       "does",
+       "not",
+       "have",
+       "brothers."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "am / is / are",
+    "titleAr": "الفعل (يكون): am / is / are",
+    "explain": "نستعمل <b>am</b> مع <b>I</b>، و<b>is</b> مع المفرد (he / she / it / اسم واحد)، و<b>are</b> مع الجمع (we / you / they / اسمين فأكثر). نستعملها للعمر والجنسية والأسماء والصفات.",
+    "form": "I am  ·  He / She / It is  ·  We / You / They are",
+    "examples": [
+     {
+      "en": "I **am** eleven years old.",
+      "ar": "عمري إحدى عشرة سنة."
+     },
+     {
+      "en": "We **are** twins.",
+      "ar": "نحن توأمان."
+     },
+     {
+      "en": "Her favourite subject **is** English.",
+      "ar": "مادّتها المفضّلة هي الإنجليزية."
+     },
+     {
+      "en": "He **is** eleven years old.",
+      "ar": "عمره إحدى عشرة سنة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "He ___ eleven years old.",
+      "o": [
+       "am",
+       "is",
+       "are"
+      ],
+      "a": 1,
+      "why": "مع he نستعمل is"
+     },
+     {
+      "q": "I ___ from Palestine.",
+      "o": [
+       "am",
+       "is",
+       "are"
+      ],
+      "a": 0,
+      "why": "مع I نستعمل am"
+     },
+     {
+      "q": "Omar and Rania ___ twins.",
+      "o": [
+       "is",
+       "am",
+       "are"
+      ],
+      "a": 2,
+      "why": "الجمع: are"
+     },
+     {
+      "type": "type",
+      "q": "Ben ___ a new pupil. (be)",
+      "a": [
+       "is"
+      ],
+      "why": "مع Ben نستعمل is"
+     },
+     {
+      "q": "My favourite subject ___ maths.",
+      "o": [
+       "are",
+       "is",
+       "am"
+      ],
+      "a": 1,
+      "why": "subject مفرد فنستعمل is"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً",
+      "words": [
+       "How",
+       "old",
+       "are",
+       "you?"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "like + V-ing",
+    "titleAr": "التعبير عن الهوايات: like + فعل-ing",
+    "explain": "نقول ماذا نحبّ أن نفعل بـ <b>like</b> (مع I / you / we / they) أو <b>likes</b> (مع he / she) ثم الفعل مع <b>-ing</b>: I like <b>drawing</b> pictures. ونسأل: <b>What do you like doing?</b>",
+    "form": "like / likes + V-ing",
+    "examples": [
+     {
+      "en": "I like **drawing** pictures.",
+      "ar": "أحبّ رسم الصور."
+     },
+     {
+      "en": "Ben likes **writing** emails.",
+      "ar": "يحبّ بن كتابة رسائل البريد."
+     },
+     {
+      "en": "Omar and Ben like **watching** films.",
+      "ar": "يحبّ عمر وبن مشاهدة الأفلام."
+     },
+     {
+      "en": "Rania likes **looking** at cats.",
+      "ar": "تحبّ رانيا النظر إلى القطط."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ben likes ___ emails.",
+      "o": [
+       "writing",
+       "write",
+       "writes"
+      ],
+      "a": 0,
+      "why": "بعد like نضيف -ing"
+     },
+     {
+      "type": "type",
+      "q": "I like ___ pictures. (draw)",
+      "a": [
+       "drawing"
+      ],
+      "why": "like + V-ing"
+     },
+     {
+      "q": "What do you like ___?",
+      "o": [
+       "do",
+       "does",
+       "doing"
+      ],
+      "a": 2,
+      "why": "What do you like doing?"
+     },
+     {
+      "q": "My sister ___ looking at cats.",
+      "o": [
+       "like",
+       "likes",
+       "liking"
+      ],
+      "a": 1,
+      "why": "مع she نستعمل likes"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "like",
+       "watching",
+       "films",
+       "at",
+       "the",
+       "cinema."
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"twin\" means:",
+    "o": [
+     "توأم",
+     "جار",
+     "زميل"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"pupil\" means:",
+    "o": [
+     "مدرّس",
+     "تلميذ",
+     "مدير"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Ben's dad is an engineer.",
+    "lv": "easy"
+   },
+   {
+    "q": "\"cinema\" means:",
+    "o": [
+     "مكتبة",
+     "سينما",
+     "ملعب"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Ben's dad works in London.",
+    "why": "He works in Ramallah.",
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "parent",
+      "والد / والدة"
+     ],
+     [
+      "race",
+      "سباق"
+     ],
+     [
+      "email",
+      "بريد إلكتروني"
+     ],
+     [
+      "internet",
+      "الإنترنت"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Rania likes ___ at cats on the internet.",
+    "o": [
+     "looking",
+     "look",
+     "looks"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «مادّة دراسية»؟",
+    "o": [
+     "picture",
+     "homework",
+     "subject"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "q": "My favourite ___ is maths.",
+    "o": [
+     "subject",
+     "pupil",
+     "twin"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "She ___ five sisters. (have)",
+    "a": [
+     "has"
+    ],
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Ben",
+     "likes",
+     "writing",
+     "emails."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "My",
+     "favourite",
+     "subject",
+     "is",
+     "English."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Where do you ___? (live)",
+    "a": [
+     "live"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Choose the correct sentence.",
+    "o": [
+     "She do not have brothers.",
+     "She does not have brothers.",
+     "She does not has brothers."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "q": "Why does Omar say 'Welcome to Palestine!'?",
+    "o": [
+     "Ben is a new pupil from Britain.",
+     "Ben is his brother.",
+     "It is his birthday."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "q": "Who helps Ben's dad in the walking race?",
+    "o": [
+     "His mum",
+     "Omar",
+     "Amy"
+    ],
+    "a": 0,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "1-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present simple} for facts and for things we do often.",
+    "useAr": "نستعمل {t|المضارع البسيط} للحقائق وللأشياء التي نفعلها دائماً.",
+    "signals": [
+     "live",
+     "work",
+     "come from",
+     "every day"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "I / You / We / They",
+    "labelAr": "مع I / you / we / they",
+    "formula": "{s|I / You / We / They} + {v|V}",
+    "examples": [
+     {
+      "en": "{s|I} {v|live} in Ramallah.",
+      "ar": "أنا أسكن في رام الله."
+     },
+     {
+      "en": "{s|They} {v|like} writing emails.",
+      "ar": "هم يحبّون كتابة الرسائل."
+     }
+    ],
+    "tip": "الفعل يبقى كما هو بلا s."
+   },
+   {
+    "k": "pos",
+    "label": "He / She / It",
+    "labelAr": "مع he / she / it",
+    "formula": "{s|He / She / It} + {v|V + s}",
+    "examples": [
+     {
+      "en": "{s|My dad} {v|works} in Ramallah.",
+      "ar": "أبي يعمل في رام الله."
+     },
+     {
+      "en": "{s|Nadia} {v|comes} from Palestine.",
+      "ar": "ناديا تأتي من فلسطين."
+     }
+    ],
+    "tip": "نضيف s للفعل مع المفرد الغائب."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|He / She} + {n|does not} + {v|V}",
+    "examples": [
+     {
+      "en": "{s|She} {n|does not} {v|have} brothers.",
+      "ar": "ليس لها إخوة."
+     },
+     {
+      "en": "{s|I} {n|do not} {v|have} a sister.",
+      "ar": "ليس عندي أخت."
+     }
+    ],
+    "tip": "بعد does not يعود الفعل بلا s."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Where do} + {s|you} + {v|V}?",
+    "examples": [
+     {
+      "en": "{t|Where do} {s|you} {v|live}?",
+      "ar": "أين تسكن؟"
+     },
+     {
+      "en": "{t|What} {t|do} {s|you} {v|like}?",
+      "ar": "ماذا تحبّ؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Note",
+    "labelAr": "ملاحظة",
+    "body": "الفعل have يصبح <b>has</b> مع he / she / it.",
+    "examples": [
+     {
+      "en": "She **has** five sisters.",
+      "ar": "عندها خمس أخوات."
+     }
+    ]
+   }
+  ],
+  "1-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|am / is / are} to say our name, age and where we are from.",
+    "useAr": "نستعمل {t|am / is / are} لنذكر اسمنا وعمرنا ومن أين نحن.",
+    "signals": [
+     "I'm",
+     "years old",
+     "from",
+     "favourite"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|I} {t|am}  ·  {s|He / She / It} {t|is}  ·  {s|We / You / They} {t|are}",
+    "examples": [
+     {
+      "en": "{s|I} {t|am} eleven years old.",
+      "ar": "عمري إحدى عشرة سنة."
+     },
+     {
+      "en": "{s|We} {t|are} twins.",
+      "ar": "نحن توأمان."
+     },
+     {
+      "en": "{s|Her favourite subject} {t|is} English.",
+      "ar": "مادّتها المفضّلة الإنجليزية."
+     }
+    ],
+    "tip": "am مع I فقط، وis للمفرد، وare للجمع."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|am / is / are} + {n|not}",
+    "examples": [
+     {
+      "en": "{s|Ben} {t|is} {n|not} from Palestine.",
+      "ar": "بن ليس من فلسطين."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|How old} + {t|are} + {s|you}?",
+    "examples": [
+     {
+      "en": "{t|How old} {t|are} {s|you}?",
+      "ar": "كم عمرك؟"
+     },
+     {
+      "en": "{t|Where} {t|are} {s|you} from?",
+      "ar": "من أين أنت؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Short forms",
+    "labelAr": "الصيغ المختصرة",
+    "body": "نختصر: I am = <b>I'm</b>، he is = <b>he's</b>، we are = <b>we're</b>.",
+    "examples": [
+     {
+      "en": "**I'm** from Britain.",
+      "ar": "أنا من بريطانيا."
+     },
+     {
+      "en": "**We're** 11 years old.",
+      "ar": "عمرنا ١١ سنة."
+     }
+    ]
+   }
+  ],
+  "1-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|like + V-ing} to talk about the things we enjoy doing.",
+    "useAr": "نستعمل {t|like + فعل-ing} للحديث عمّا نستمتع بفعله.",
+    "signals": [
+     "like",
+     "likes",
+     "What do you like doing?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|like / likes} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "{s|I} {t|like} {v|drawing} pictures.",
+      "ar": "أحبّ رسم الصور."
+     },
+     {
+      "en": "{s|Ben} {t|likes} {v|writing} emails.",
+      "ar": "يحبّ بن كتابة الرسائل."
+     },
+     {
+      "en": "{s|Omar and Ben} {t|like} {v|watching} films.",
+      "ar": "يحبّ عمر وبن مشاهدة الأفلام."
+     }
+    ],
+    "tip": "likes مع he / she، وlike مع الباقي."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What do} + {s|you} + {t|like} + {v|doing}?",
+    "examples": [
+     {
+      "en": "{t|What do} {s|you} {t|like} {v|doing}, Ben?",
+      "ar": "ماذا تحبّ أن تفعل يا بن؟"
+     },
+     {
+      "en": "{t|What do} {s|you} {t|like} {v|doing}, Rania?",
+      "ar": "ماذا تحبّين أن تفعلي يا رانيا؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "الهجاء",
+    "body": "نضيف <b>-ing</b> للفعل: draw ← drawing، write ← <b>writing</b> (نحذف e)، watch ← watching.",
+    "examples": [
+     {
+      "en": "I like **writing** emails.",
+      "ar": "أحبّ كتابة الرسائل."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 1,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "You can watch a film at the ___.",
+      "o": [
+       "internet",
+       "cinema",
+       "email"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Your mum and dad are your ___.",
+      "o": [
+       "twins",
+       "parents",
+       "pupils"
+      ],
+      "a": 1
+     },
+     {
+      "q": "You write an ___ on the computer.",
+      "o": [
+       "internet",
+       "art",
+       "email"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "A person who builds roads and bridges is an ___.",
+      "a": [
+       "engineer"
+      ]
+     },
+     {
+      "q": "You can have walking, swimming or running ___.",
+      "o": [
+       "races",
+       "pictures",
+       "emails"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Today we have a new ___ in our class.",
+      "a": [
+       "pupil"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "My mum ___ in a school.",
+      "o": [
+       "work",
+       "works",
+       "working"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We ___ eleven years old.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ben and Amy ___ not live in Ramallah.",
+      "o": [
+       "do",
+       "does",
+       "is"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Omar ___ drawing pictures. (like)",
+      "a": [
+       "likes"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً",
+      "words": [
+       "How",
+       "many",
+       "brothers",
+       "and",
+       "sisters",
+       "do",
+       "you",
+       "have?"
+      ]
+     },
+     {
+      "q": "Which sentence is written correctly?",
+      "o": [
+       "omar lives in palestine.",
+       "Rania lives in Ramallah.",
+       "ben likes films"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who does Ben show a picture of his family to?",
+      "o": [
+       "Rania",
+       "Omar",
+       "Amy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What does Ben's mum have in her hand?",
+      "o": [
+       "A book",
+       "A camera",
+       "A bottle of water"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "Omar likes drawing pictures."
+     },
+     {
+      "q": "Where do Omar and Ben like watching films?",
+      "o": [
+       "At home",
+       "At school",
+       "At the cinema"
+      ],
+      "a": 2
+     },
+     {
+      "tf": false,
+      "q": "Rania likes writing emails.",
+      "why": "Ben likes writing emails; Rania likes looking at cats on the internet."
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أصدقاء جدد",
+  "titleEn": "New friends",
+  "intro": "يتعرّف الطالب في هذه الوحدة على صديقٍ جديد في المدرسة: كيف يعرّف نفسه وعائلته، ويتحدّث عمّا يحبّ فعله. يتعلّم المضارع البسيط والفعل am / is / are والتعبير عن الهوايات بـ like + V-ing، ومفردات الصفّ والعائلة ووقت الفراغ.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What words do we use for school and family?",
+    "qAr": "ما الكلمات التي نستعملها للمدرسة والعائلة؟",
+    "a": "A new **pupil** sits in my **class**. My mum and dad are my **parents**. **Twins** are two children from the same family who are the same age.",
+    "aAr": "يجلس **تلميذ** جديد في **صفّي**. أمّي وأبي هما **والداي**، و**التوأمان** طفلان من العائلة نفسها بالعمر نفسه.",
+    "ex": [
+     [
+      "Ben is a new pupil in our class.",
+      "بن تلميذ جديد في صفّنا."
+     ],
+     [
+      "Omar and Rania are twins.",
+      "عمر ورانيا توأمان."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What words do we use for free time?",
+    "qAr": "ما الكلمات التي نستعملها لوقت الفراغ؟",
+    "a": "We watch a **film** at the **cinema**. We write an **email** and look at things on the **internet**. We draw pictures in **art** and we have a **race**.",
+    "aAr": "نشاهد **فيلماً** في **السينما**، ونكتب **بريداً إلكترونياً** ونتصفّح **الإنترنت**، ونرسم في حصّة **الفنّ**، ويكون لنا **سباق**.",
+    "ex": [
+     [
+      "I like watching films at the cinema.",
+      "أحبّ مشاهدة الأفلام في السينما."
+     ],
+     [
+      "Ben's dad is in a walking race.",
+      "والد بن في سباق مشي."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "How do we talk about our favourite lesson?",
+    "qAr": "كيف نتحدّث عن حصّتنا المفضّلة؟",
+    "a": "We say: My **favourite subject** is …",
+    "aAr": "نقول: مادّتي **المفضّلة** هي …",
+    "ex": [
+     [
+      "My favourite subject is maths.",
+      "مادّتي المفضّلة هي الرياضيات."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we use the present simple?",
+    "qAr": "كيف نستعمل المضارع البسيط؟",
+    "a": "We use the verb as it is with I / you / we / they. With he / she / it we add **s**. In the negative we use **do not** or **does not** + the verb.",
+    "aAr": "نستعمل الفعل كما هو مع I / you / we / they، ونضيف **s** مع he / she / it. وفي النفي نستعمل **do not** أو **does not** ثم الفعل.",
+    "ex": [
+     [
+      "I live in Ramallah.",
+      "أسكن في رام الله."
+     ],
+     [
+      "My dad works in Ramallah.",
+      "أبي يعمل في رام الله."
+     ],
+     [
+      "She does not have brothers.",
+      "ليس لها إخوة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use am, is and are?",
+    "qAr": "متى نستعمل am وis وare؟",
+    "a": "We use **am** with I, **is** with one person or thing and **are** with more than one.",
+    "aAr": "نستعمل **am** مع I، و**is** مع المفرد، و**are** مع الجمع.",
+    "ex": [
+     [
+      "I am eleven years old.",
+      "عمري إحدى عشرة سنة."
+     ],
+     [
+      "We are twins.",
+      "نحن توأمان."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what we like doing?",
+    "qAr": "كيف نقول ما نحبّ فعله؟",
+    "a": "We use **like / likes + V-ing**.",
+    "aAr": "نستعمل **like / likes + فعل-ing**.",
+    "ex": [
+     [
+      "Ben likes writing emails.",
+      "يحبّ بن كتابة الرسائل."
+     ],
+     [
+      "I like drawing pictures.",
+      "أحبّ رسم الصور."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who is Ben and where is he from?",
+    "qAr": "من هو بن ومن أين هو؟",
+    "a": "Ben is a new **pupil** in Omar's class. He is **British**. His dad is an engineer and works in Ramallah.",
+    "aAr": "بن **تلميذ** جديد في صفّ عمر، وهو **بريطاني**. أبوه مهندس ويعمل في رام الله.",
+    "ex": [
+     [
+      "I'm from Britain. I'm British.",
+      "أنا من بريطانيا. أنا بريطاني."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What do Omar, Ben and Rania like doing?",
+    "qAr": "ماذا يحبّ عمر وبن ورانيا أن يفعلوا؟",
+    "a": "Omar and Ben like **watching films** at the cinema. Ben also likes **writing emails**. Rania likes **looking at cats** on the internet.",
+    "aAr": "يحبّ عمر وبن **مشاهدة الأفلام** في السينما، ويحبّ بن أيضاً **كتابة الرسائل**، وتحبّ رانيا **النظر إلى القطط** على الإنترنت.",
+    "ex": [
+     [
+      "Rania likes looking at cats on the internet.",
+      "تحبّ رانيا النظر إلى القطط على الإنترنت."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we start and end sentences and questions?",
+    "qAr": "كيف نبدأ الجمل والأسئلة وننهيها؟",
+    "a": "We start with a **capital letter**. We end a sentence with a **full stop** and a question with a **question mark**.",
+    "aAr": "نبدأ بـ**حرف كبير**. وننهي الجملة بـ**نقطة** والسؤال بـ**علامة استفهام**.",
+    "ex": [
+     [
+      "Omar lives in Palestine.",
+      "عمر يسكن في فلسطين."
+     ],
+     [
+      "How old are you?",
+      "كم عمرك؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can I introduce myself to a new friend?",
+    "qAr": "كيف أعرّف بنفسي لصديق جديد؟",
+    "a": "We say our **name**, where we are **from**, where we **live** and what we **like doing**.",
+    "aAr": "نقول **اسمنا** و**من أين** نحن وأين **نسكن** وماذا **نحبّ أن نفعل**.",
+    "ex": [
+     [
+      "Hi, I'm Omar. I live in Ramallah.",
+      "مرحباً، أنا عمر. أسكن في رام الله."
+     ],
+     [
+      "What do you like doing?",
+      "ماذا تحبّ أن تفعل؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

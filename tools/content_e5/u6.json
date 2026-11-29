@@ -1,0 +1,1069 @@
+{
+ "n": 6,
+ "title": "أشياء من حولنا",
+ "titleEn": "Things around us",
+ "lesson": {
+  "id": "6-1",
+  "title": "Things around us",
+  "titleAr": "أشياء من حولنا",
+  "vocab": [
+   {
+    "en": "TV programme",
+    "ar": "برنامج تلفزيوني",
+    "em": "📺",
+    "ex": "These sports TV programmes are for Saturday.",
+    "exAr": "برامج التلفاز الرياضية هذه ليوم السبت."
+   },
+   {
+    "en": "news",
+    "ar": "أخبار",
+    "em": "📰",
+    "ex": "I want to watch the football and the sports news.",
+    "exAr": "أريد أن أشاهد مباراة كرة القدم والأخبار الرياضية."
+   },
+   {
+    "en": "expensive",
+    "ar": "غالٍ",
+    "em": "💎",
+    "ex": "It's very expensive.",
+    "exAr": "إنه غالٍ جدّاً."
+   },
+   {
+    "en": "cheap",
+    "ar": "رخيص",
+    "em": "🏷️",
+    "ex": "Oh look! I like that house. It's not cheap!",
+    "exAr": "انظر! يعجبني ذلك البيت. إنه ليس رخيصاً!"
+   },
+   {
+    "en": "beautiful",
+    "ar": "جميل",
+    "em": "🌸",
+    "ex": "What a beautiful bird!",
+    "exAr": "يا له من طائر جميل!"
+   },
+   {
+    "en": "warm",
+    "ar": "دافئ",
+    "em": "☀️",
+    "ex": "It likes warm weather.",
+    "exAr": "إنه يحبّ الطقس الدافئ."
+   },
+   {
+    "en": "cool",
+    "ar": "بارد قليلاً / معتدل البرودة",
+    "em": "❄️",
+    "ex": "It's very cool in England.",
+    "exAr": "الجوّ بارد جدّاً في إنجلترا."
+   },
+   {
+    "en": "dirty",
+    "ar": "وسخ",
+    "em": "🧺",
+    "ex": "It's difficult to clean big dirty cars.",
+    "exAr": "من الصعب تنظيف السيّارات الكبيرة الوسخة."
+   },
+   {
+    "en": "clean",
+    "ar": "نظيف",
+    "em": "🧼",
+    "ex": "My hands are clean now.",
+    "exAr": "يداي نظيفتان الآن."
+   },
+   {
+    "en": "newspaper",
+    "ar": "صحيفة / جريدة",
+    "em": "🗞️",
+    "ex": "You can look at cars to buy in this newspaper.",
+    "exAr": "يمكنك أن تنظر إلى السيّارات المعروضة للبيع في هذه الصحيفة."
+   },
+   {
+    "en": "earlier",
+    "ar": "أبكر / أسبق",
+    "em": "⏰",
+    "ex": "The volleyball is earlier than the football.",
+    "exAr": "الكرة الطائرة أبكر من كرة القدم."
+   },
+   {
+    "en": "internet",
+    "ar": "الإنترنت",
+    "em": "🌐",
+    "ex": "You can find how much a house is on the internet.",
+    "exAr": "يمكنك أن تعرف سعر البيت على الإنترنت."
+   },
+   {
+    "en": "which",
+    "ar": "أيّ (للسؤال عن الاختيار)",
+    "em": "❓",
+    "ex": "We need a new car. Which car do you like?",
+    "exAr": "نحتاج إلى سيّارة جديدة. أيّ سيّارة تعجبك؟"
+   }
+  ],
+  "reading": {
+   "title": "Things around us",
+   "paras": [
+    {
+     "en": "These sports TV programmes are for Saturday. Omar: I want to watch the football and the sports news. Rania: OK, I want to watch the volleyball, it's earlier than the football.",
+     "ar": "برامج التلفاز الرياضية هذه ليوم السبت. عمر: أريد أن أشاهد مباراة كرة القدم والأخبار الرياضية. رانيا: حسناً، أنا أريد أن أشاهد الكرة الطائرة، فهي أبكر من كرة القدم."
+    },
+    {
+     "en": "This book is about birds of Palestine. The green bee-eater is very beautiful. – What a beautiful bird! It's more beautiful than the birds in London. – Do we have this bird in England? – No, this bird doesn't live in England. It likes warm weather. It's very cool in England.",
+     "ar": "هذا الكتاب عن طيور فلسطين. الوروار الأخضر (آكل النحل الأخضر) جميل جدّاً. – يا له من طائر جميل! إنه أجمل من طيور لندن. – هل عندنا هذا الطائر في إنجلترا؟ – لا، هذا الطائر لا يعيش في إنجلترا. إنه يحبّ الطقس الدافئ. والجوّ بارد جدّاً في إنجلترا."
+    },
+    {
+     "en": "You can find how much a house is on the internet. – Oh look! I like that house. It's not cheap! – It's very expensive. That's the most expensive house in that street.",
+     "ar": "يمكنك أن تعرف سعر البيت على الإنترنت. – انظر! يعجبني ذلك البيت. إنه ليس رخيصاً! – إنه غالٍ جدّاً. هذا أغلى بيت في ذلك الشارع."
+    },
+    {
+     "en": "You can look at cars to buy in this newspaper. There are cheap and expensive cars. – We need a new car. Which car do you like? – I like this one. It's not too expensive. It's not too big. It's difficult to clean big dirty cars.",
+     "ar": "يمكنك أن تنظر إلى السيّارات المعروضة للبيع في هذه الصحيفة. فيها سيّارات رخيصة وسيّارات غالية. – نحتاج إلى سيّارة جديدة. أيّ سيّارة تعجبك؟ – تعجبني هذه. ليست غالية جدّاً وليست كبيرة جدّاً. فمن الصعب تنظيف السيّارات الكبيرة الوسخة."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which TV programme does Rania want to watch?",
+     "o": [
+      "The football",
+      "The volleyball",
+      "The news"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why does Rania choose the volleyball?",
+     "o": [
+      "It is earlier than the football.",
+      "It is more expensive.",
+      "It is a cartoon."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What weather does the green bee-eater like?",
+     "o": [
+      "Cool weather",
+      "Cold weather",
+      "Warm weather"
+     ],
+     "a": 2
+    },
+    {
+     "tf": false,
+     "q": "The green bee-eater lives in England.",
+     "why": "الطائر لا يعيش في إنجلترا لأن الجوّ بارد هناك."
+    },
+    {
+     "q": "Where can you find how much a house is?",
+     "o": [
+      "In a book about birds",
+      "On the internet",
+      "On the sports programmes"
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "The house in the picture is the most expensive house in that street."
+    },
+    {
+     "q": "Why is it difficult to clean some cars?",
+     "o": [
+      "Because they are big and dirty.",
+      "Because they are cheap.",
+      "Because they are warm."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "more ... than",
+    "titleAr": "المقارنة بـ more + than",
+    "explain": "مع الصفات الطويلة (حرفان صوتيان فأكثر مثل <b>beautiful</b> و<b>expensive</b>) لا نضيف er، بل نضع <b>more</b> قبل الصفة ثم <b>than</b>: <b>more beautiful than</b> = أجمل من. أمّا الصفات القصيرة فنضيف إليها er كما تعلّمنا: <b>cheaper</b> و<b>cooler</b> و<b>warmer</b>.",
+    "form": "Subject + is + more + long adjective + than + ...",
+    "examples": [
+     {
+      "en": "It's **more beautiful** than the birds in London.",
+      "ar": "إنه أجمل من طيور لندن."
+     },
+     {
+      "en": "A car is **more expensive** than a bike.",
+      "ar": "السيّارة أغلى من الدرّاجة."
+     },
+     {
+      "en": "Volleyball is **more exciting** than basketball.",
+      "ar": "الكرة الطائرة أكثر إثارة من كرة السلة."
+     },
+     {
+      "en": "England is **cooler** than Palestine.",
+      "ar": "إنجلترا أبرد من فلسطين."
+     }
+    ],
+    "questions": [
+     {
+      "q": "A TV is ___ expensive than a telephone.",
+      "o": [
+       "more",
+       "most",
+       "much"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A bus is ___ than a bike.",
+      "o": [
+       "cheap",
+       "more cheap",
+       "cheaper"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "A butterfly is more ___ than a bee. (beautiful)",
+      "a": [
+       "beautiful"
+      ]
+     },
+     {
+      "q": "Football is ___ exciting than swimming.",
+      "o": [
+       "most",
+       "more",
+       "the"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Birds",
+       "are",
+       "more",
+       "beautiful",
+       "than",
+       "bees."
+      ]
+     },
+     {
+      "q": "Palestine is ___ than England.",
+      "o": [
+       "more warm",
+       "warm",
+       "warmer"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Superlatives",
+    "titleAr": "صيغة التفضيل (the -est / the most)",
+    "explain": "لنقول إنّ شيئاً هو <b>الأكثر</b> بين ثلاثة أشياء أو أكثر نستعمل <b>the</b> مع الصفة القصيرة + <b>-est</b>: <b>the cheapest</b> = الأرخص، ومع الصفة الطويلة نقول <b>the most</b> + الصفة: <b>the most expensive</b> = الأغلى. انتبه: <b>big → biggest</b> و<b>hot → hottest</b> و<b>dirty → dirtiest</b>.",
+    "form": "Subject + is + the adjective-est   |   the most + long adjective",
+    "examples": [
+     {
+      "en": "That's the **most expensive** house in that street.",
+      "ar": "هذا أغلى بيت في ذلك الشارع."
+     },
+     {
+      "en": "December is the **coolest** month.",
+      "ar": "كانون الأول أبرد الشهور."
+     },
+     {
+      "en": "August is the **hottest** month.",
+      "ar": "آب أشدّ الشهور حرّاً."
+     },
+     {
+      "en": "Cats are the **most beautiful**.",
+      "ar": "القطط هي الأجمل."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Winter is the ___ season of the year.",
+      "o": [
+       "cooler",
+       "coolest",
+       "most cool"
+      ],
+      "a": 1
+     },
+     {
+      "q": "This is the ___ expensive car in the street.",
+      "o": [
+       "more",
+       "most",
+       "much"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The giraffe is the ___ beautiful animal.",
+      "a": [
+       "most"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "The can is the ___. (small)",
+      "a": [
+       "smallest"
+      ]
+     },
+     {
+      "q": "The chair is big. The sofa is the ___.",
+      "o": [
+       "bigger",
+       "most big",
+       "biggest"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "The",
+       "yellow",
+       "car",
+       "is",
+       "the",
+       "cheapest."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Which question",
+    "titleAr": "السؤال بـ Which",
+    "explain": "نستعمل <b>Which</b> (أيّ) لنسأل عن الاختيار بين أشياء معيّنة: <b>Which car do you like?</b> = أيّ سيّارة تعجبك؟ ونجيب بذكر الشيء: <b>I like this one.</b> بعد Which نضع الاسم ثم do أو does.",
+    "form": "Which + noun + do/does + subject + verb?",
+    "examples": [
+     {
+      "en": "**Which** car do you like?",
+      "ar": "أيّ سيّارة تعجبك؟"
+     },
+     {
+      "en": "**Which** house does Ben's mum like?",
+      "ar": "أيّ بيت تحبّه أمّ بن؟"
+     },
+     {
+      "en": "**Which** animal do you think is the most beautiful?",
+      "ar": "أيّ حيوان تظنّه الأجمل؟"
+     },
+     {
+      "en": "**Which** cars are the most expensive?",
+      "ar": "أيّ السيّارات هي الأغلى؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ car do you like?",
+      "o": [
+       "Who",
+       "Which",
+       "When"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which house ___ Ben's mum like?",
+      "o": [
+       "do",
+       "is",
+       "does"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Which",
+       "animal",
+       "do",
+       "you",
+       "like?"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Tell me ___ colour you like.",
+      "a": [
+       "which"
+      ]
+     },
+     {
+      "q": "Choose the correct question.",
+      "o": [
+       "Which colour you like?",
+       "Which colour do you like?",
+       "Which colour does you like?"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "TV programme",
+      "برنامج تلفزيوني"
+     ],
+     [
+      "news",
+      "أخبار"
+     ],
+     [
+      "newspaper",
+      "صحيفة"
+     ],
+     [
+      "internet",
+      "الإنترنت"
+     ],
+     [
+      "cheap",
+      "رخيص"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة expensive؟",
+    "o": [
+     "غالٍ",
+     "رخيص",
+     "نظيف"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "اختر الكلمة التي تعني «نظيف»:",
+    "o": [
+     "dirty",
+     "warm",
+     "clean"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "A newspaper has news in it.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Beautiful means ugly.",
+    "why": "beautiful تعني جميل، وعكسها ugly (قبيح).",
+    "lv": "easy"
+   },
+   {
+    "q": "كيف نقول «أجمل من» بالإنجليزية؟",
+    "o": [
+     "beautifuler than",
+     "more beautiful than",
+     "most beautiful than"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "The red car is the ___ car. (big)",
+    "a": [
+     "biggest"
+    ],
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "That's",
+     "the",
+     "most",
+     "expensive",
+     "house",
+     "in",
+     "that",
+     "street."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "January is ___ than July in Palestine.",
+    "o": [
+     "cooler",
+     "coolest",
+     "more cool"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "tf": false,
+    "q": "Volleyball is later than football on TV.",
+    "why": "الكرة الطائرة الساعة ١٣:٣٠ وكرة القدم الساعة ١٤:٣٠، فالكرة الطائرة أبكر (earlier).",
+    "lv": "medium"
+   },
+   {
+    "q": "What does Omar want to watch?",
+    "o": [
+     "Cartoons and a film",
+     "Swimming",
+     "The football and the sports news"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "q": "اختر الجملة الصحيحة:",
+    "o": [
+     "Cats are the more beautiful.",
+     "Cats are the most beautiful.",
+     "Cats are most the beautiful."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Small cars are ___ than big cars. (cheap)",
+    "a": [
+     "cheaper"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Butterflies",
+     "are",
+     "more",
+     "beautiful",
+     "than",
+     "bees."
+    ],
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "It is easy to clean big dirty cars.",
+    "why": "النصّ يقول: It's difficult to clean big dirty cars.",
+    "lv": "hard"
+   },
+   {
+    "q": "The yellow car costs 5,000 JD, the red car 8,000 JD and the blue car 10,000 JD. Which car is the most expensive?",
+    "o": [
+     "The red car",
+     "The yellow car",
+     "The blue car"
+    ],
+    "a": 2,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "6-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|more} + a long adjective + {t|than} to compare two things.",
+    "useAr": "نستعمل {t|more} + صفة طويلة + {t|than} للمقارنة بين شيئين.",
+    "signals": [
+     "more",
+     "than",
+     "beautiful",
+     "expensive"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + is + {t|more} + {v|adjective} + {t|than} + ...",
+    "examples": [
+     {
+      "en": "It's {t|more} {v|beautiful} {t|than} the birds in London.",
+      "ar": "إنه أجمل من طيور لندن."
+     },
+     {
+      "en": "A car is {t|more} {v|expensive} {t|than} a bike.",
+      "ar": "السيّارة أغلى من الدرّاجة."
+     }
+    ],
+    "tip": "لا نقول more beautifuler؛ إمّا more أو er وليس الاثنين معاً."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + is {n|not} + {t|more} + {v|adjective} + {t|than} + ...",
+    "examples": [
+     {
+      "en": "A bike is {n|not} {t|more} {v|expensive} {t|than} a car.",
+      "ar": "الدرّاجة ليست أغلى من السيّارة."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Is} + {s|Subject} + {t|more} + {v|adjective} + {t|than} + ...?",
+    "examples": [
+     {
+      "en": "{t|Is} a car {t|more} {v|expensive} {t|than} a bike?",
+      "ar": "هل السيّارة أغلى من الدرّاجة؟"
+     }
+    ],
+    "tip": "الجواب: Yes, it is."
+   },
+   {
+    "k": "note",
+    "label": "Short adjectives",
+    "labelAr": "الصفات القصيرة",
+    "body": "الصفات القصيرة مثل cheap وcool وwarm نضيف إليها er فقط: cheaper وcooler وwarmer، ولا نستعمل more معها.",
+    "examples": [
+     {
+      "en": "England is cooler than Palestine.",
+      "ar": "إنجلترا أبرد من فلسطين."
+     },
+     {
+      "en": "Volleyball is earlier than football.",
+      "ar": "الكرة الطائرة أبكر من كرة القدم."
+     }
+    ]
+   }
+  ],
+  "6-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|the + adjective-est} or {t|the most + adjective} to say that something is number one among three or more.",
+    "useAr": "نستعمل {t|the + الصفة مع est} أو {t|the most + الصفة} لنقول إنّ شيئاً هو الأول بين ثلاثة أشياء أو أكثر.",
+    "signals": [
+     "the most",
+     "the -est",
+     "in the street"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + is + {t|the} + {v|adjective-est}  /  {t|the most} + {v|adjective}",
+    "examples": [
+     {
+      "en": "The yellow car is {t|the} {v|cheapest}.",
+      "ar": "السيّارة الصفراء هي الأرخص."
+     },
+     {
+      "en": "That's {t|the most} {v|expensive} house in that street.",
+      "ar": "هذا أغلى بيت في ذلك الشارع."
+     }
+    ],
+    "tip": "لا ننسى the قبل صيغة التفضيل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + is {n|not} + {t|the most} + {v|adjective}",
+    "examples": [
+     {
+      "en": "This house is {n|not} {t|the most} {v|expensive}.",
+      "ar": "هذا البيت ليس الأغلى."
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "الإملاء",
+    "body": "big ← the biggest، hot ← the hottest (نكرّر الحرف الأخير)، dirty ← the dirtiest (y تصبح iest)، وcool ← the coolest.",
+    "examples": [
+     {
+      "en": "August is the hottest month.",
+      "ar": "آب أشدّ الشهور حرّاً."
+     },
+     {
+      "en": "Big cars are the dirtiest.",
+      "ar": "السيّارات الكبيرة هي الأوسخ."
+     }
+    ]
+   }
+  ],
+  "6-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Which} + noun to ask about a choice between things.",
+    "useAr": "نستعمل {t|Which} + اسم للسؤال عن الاختيار بين أشياء.",
+    "signals": [
+     "Which",
+     "this one",
+     "that one"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Answer",
+    "labelAr": "الجواب",
+    "formula": "{s|I} + {v|like} + this one / that one.",
+    "examples": [
+     {
+      "en": "{s|I} {v|like} this one.",
+      "ar": "تعجبني هذه."
+     },
+     {
+      "en": "{s|I} {v|like} the red one.",
+      "ar": "تعجبني الحمراء."
+     }
+    ],
+    "tip": "نستعمل one لنتجنّب تكرار الاسم."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Which} + noun + {t|do / does} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Which} car {t|do} you {v|like}?",
+      "ar": "أيّ سيّارة تعجبك؟"
+     },
+     {
+      "en": "{t|Which} house {t|does} Ben's mum {v|like}?",
+      "ar": "أيّ بيت تحبّه أمّ بن؟"
+     }
+    ],
+    "tip": "مع he / she / الاسم المفرد نستعمل does."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 6,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "The opposite of «cheap» is ___.",
+      "o": [
+       "clean",
+       "expensive",
+       "warm"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The opposite of «dirty» is ___.",
+      "o": [
+       "clean",
+       "cool",
+       "cheap"
+      ],
+      "a": 0
+     },
+     {
+      "q": "You can read the news in a ___.",
+      "o": [
+       "bird",
+       "newspaper",
+       "car"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The opposite of «cool» is ___.",
+      "a": [
+       "warm"
+      ]
+     },
+     {
+      "q": "What does «which» mean in Arabic?",
+      "o": [
+       "أيّ",
+       "متى",
+       "مَن"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Volleyball is on TV at 13:30 and football at 14:30. Volleyball is ___ than football.",
+      "a": [
+       "earlier"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Shoes A are ___ than shoes B.",
+      "o": [
+       "more dirty",
+       "dirtier",
+       "dirtyer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Tigers are the ___ beautiful animals.",
+      "o": [
+       "more",
+       "most",
+       "much"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "August is the ___ month. (hot)",
+      "a": [
+       "hottest"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "The",
+       "blue",
+       "car",
+       "is",
+       "the",
+       "most",
+       "beautiful."
+      ]
+     },
+     {
+      "q": "___ animal do you like?",
+      "o": [
+       "Who",
+       "Where",
+       "Which"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "A lion is ___ than a cat. (big)",
+      "a": [
+       "bigger"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "tf": true,
+      "q": "The green bee-eater doesn't live in England."
+     },
+     {
+      "q": "The TV programmes in the picture are for ___.",
+      "o": [
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "It's very ___ in England.",
+      "a": [
+       "cool"
+      ]
+     },
+     {
+      "tf": false,
+      "q": "The speakers like the house because it is cheap."
+     },
+     {
+      "q": "You can look at cars to buy in the ___.",
+      "o": [
+       "newspaper",
+       "museum",
+       "volleyball"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أشياء من حولنا",
+  "titleEn": "Things around us",
+  "intro": "في هذه الوحدة تقرأ عن برامج التلفاز والطيور والبيوت والسيّارات، وتتعلّم كلمات تصف الأشياء (غالٍ، رخيص، جميل، نظيف، وسخ)، وتقارن بـ more ... than، وتقول الأفضل والأغلى بـ the -est وthe most، وتسأل عن الاختيار بـ Which.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What are the opposites of «cheap» and «dirty»?",
+    "qAr": "ما ضدّا cheap وdirty؟",
+    "a": "The opposites are **expensive** and **clean**.",
+    "aAr": "الضدّان هما expensive وclean.",
+    "ex": [
+     [
+      "It's not cheap! It's very expensive.",
+      "إنه ليس رخيصاً! إنه غالٍ جدّاً."
+     ],
+     [
+      "My hands are dirty. I need to wash them.",
+      "يداي وسختان. عليّ أن أغسلهما."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "Where can you see the news?",
+    "qAr": "أين يمكنك أن ترى الأخبار؟",
+    "a": "You can see the **news** in the newspaper, on TV and on the internet.",
+    "aAr": "يمكنك أن ترى الأخبار في الصحيفة وعلى التلفاز وعلى الإنترنت.",
+    "ex": [
+     [
+      "I want to watch the sports news.",
+      "أريد أن أشاهد الأخبار الرياضية."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare two things with long adjectives?",
+    "qAr": "كيف نقارن بين شيئين بصفة طويلة؟",
+    "a": "We use **more** + adjective + **than**.",
+    "aAr": "نستعمل more + الصفة + than.",
+    "ex": [
+     [
+      "It's more beautiful than the birds in London.",
+      "إنه أجمل من طيور لندن."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare two things with short adjectives?",
+    "qAr": "كيف نقارن بين شيئين بصفة قصيرة؟",
+    "a": "We add **-er** and use **than**.",
+    "aAr": "نضيف er ونستعمل than.",
+    "ex": [
+     [
+      "England is cooler than Palestine.",
+      "إنجلترا أبرد من فلسطين."
+     ],
+     [
+      "Volleyball is earlier than football.",
+      "الكرة الطائرة أبكر من كرة القدم."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say that something is number one among three or more?",
+    "qAr": "كيف نقول إنّ شيئاً هو الأول بين ثلاثة أشياء أو أكثر؟",
+    "a": "We use **the** + adjective-**est** or **the most** + adjective.",
+    "aAr": "نستعمل the + الصفة مع est أو the most + الصفة.",
+    "ex": [
+     [
+      "The yellow car is the cheapest.",
+      "السيّارة الصفراء هي الأرخص."
+     ],
+     [
+      "That's the most expensive house in that street.",
+      "هذا أغلى بيت في ذلك الشارع."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we spell «big», «hot» and «dirty» with -est?",
+    "qAr": "كيف نكتب big وhot وdirty مع est؟",
+    "a": "They become **biggest**, **hottest** and **dirtiest**.",
+    "aAr": "تصبح biggest وhottest وdirtiest.",
+    "ex": [
+     [
+      "August is the hottest month.",
+      "آب أشدّ الشهور حرّاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «Which»?",
+    "qAr": "متى نستعمل Which؟",
+    "a": "We use **Which** + noun to ask about a choice.",
+    "aAr": "نستعمل Which + اسم للسؤال عن الاختيار.",
+    "ex": [
+     [
+      "Which car do you like?",
+      "أيّ سيّارة تعجبك؟"
+     ],
+     [
+      "I like this one.",
+      "تعجبني هذه."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why doesn't the green bee-eater live in England?",
+    "qAr": "لماذا لا يعيش الطائر الأخضر في إنجلترا؟",
+    "a": "It likes **warm** weather, but it is very **cool** in England.",
+    "aAr": "لأنه يحبّ الطقس الدافئ، والجوّ بارد جدّاً في إنجلترا.",
+    "ex": [
+     [
+      "It likes warm weather.",
+      "إنه يحبّ الطقس الدافئ."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can you write about two things you compare?",
+    "qAr": "كيف تكتب عن شيئين تقارن بينهما؟",
+    "a": "Write: The thing is **more** + adjective **than** the other thing.",
+    "aAr": "اكتب: الشيء أكثر (صفة) من الشيء الآخر باستعمال more وthan.",
+    "ex": [
+     [
+      "The Gate of Damascus has a bigger door than my house.",
+      "لباب العامود باب أكبر من باب بيتي."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask your friend about a choice?",
+    "qAr": "كيف تسأل صديقك عن اختياره؟",
+    "a": "Ask: **Which** one do you like? Then answer: I like **this one**.",
+    "aAr": "اسأل: أيّ واحد تحبّ؟ ثم أجب: أحبّ هذا.",
+    "ex": [
+     [
+      "Which car do you like?",
+      "أيّ سيّارة تعجبك؟"
+     ],
+     [
+      "I like the cheapest one.",
+      "أحبّ الأرخص."
+     ]
+    ]
+   }
+  ]
+ }
+}
