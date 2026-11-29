@@ -43,6 +43,10 @@ SUBJ = {
                  "theme": "sci", "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: الكائنات الحية، والذرة والتفاعلات، والحركة وقوانين نيوتن، والكثافة والضغط والمحاليل، وأجهزة الجسم والحرارة. اضغط وحدة لترى دروسها."},
+    "math5": {"dir": "math/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math",
+              "key": "math5:st", "wid": "math", "kxid": "math5", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math5"), "pre": "math5-",
+              "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math5_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math5_b2")]],
+              "unitsHint": "ست وحدات من رزمة الرياضيات: العوامل والمضاعفات، وضرب الكسور العادية وقسمتها، وضرب الكسور العشرية وقسمتها، والمثلثات والمساحة، والأشكال الرباعية والحجم والقياس، والإحصاء. اضغط وحدة لترى دروسها."},
     "math9": {"dir": "math/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math",
               "key": "math9:st", "wid": "math", "kxid": "math9", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math9"), "pre": "math9-",
               "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math9_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math9_b2")]],
@@ -149,6 +153,30 @@ def science5_units() -> tuple:
     return units, []
 
 
+MATH5_TOC = [("العوامل والمضاعفات", "alg", ["العدد الأولي", "التحليل إلى العوامل الأولية", "العامل المشترك الأكبر", "المضاعف المشترك الأصغر"]),
+             ("ضرب الكسور العادية وقسمتها", "frac", ["ضرب الكسور العادية", "قسمة الكسور العادية", "ضرب الكسور والأعداد الكسرية", "قسمة الأعداد الكسرية"]),
+             ("ضرب الكسور العشرية وقسمتها", "eq", ["ضرب الكسور العشرية", "قسمة الكسور العشرية", "ضرب الأعداد العشرية", "قسمة الأعداد العشرية"]),
+             ("المثلثات والمساحة", "tri", ["أنواع المثلثات", "وحدات المساحة", "مساحة المستطيل والمربع"]),
+             ("الأشكال الرباعية والحجم والقياس", "cyl", ["الأشكال الرباعية", "المستطيل والمربع", "المعين", "حجم متوازي المستطيلات والمكعب", "وحدات القياس"]),
+             ("الإحصاء", "stat", ["الجداول التكرارية", "تمثيل البيانات بالأعمدة والخطوط"])]
+
+
+def math5_units() -> list:
+    """وحدات رياضيات الخامس من tools/content5/math5-<1..6>.json (ملفٌّ لكل وحدة)؛ ما لم يصل يظهر «قريباً»."""
+    C5 = ROOT / "tools" / "content5"
+    units = []
+    for i, (title, ic, toc) in enumerate(MATH5_TOC):
+        fp = C5 / f"math5-{i + 1}.json"
+        if not fp.exists():
+            units.append({"title": title, "ic": ic, "color": "#cfe2b0", "uq": [],
+                          "lessons": [{"t": l, "e": ["# قريباً", "سيُضاف شرح هذا الدرس وأنشطته بإذن الله."], "q": [], "quiz": [], "hints": {}} for l in toc]})
+            continue
+        u = json.load(open(fp, encoding="utf-8"))["units"][0]
+        units.append({"title": u["title"], "ic": ic, "color": "#cfe2b0", "uq": u["unit_quiz"],
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]})
+    return units
+
+
 def math9_units() -> list:
     """وحدات رياضيات التاسع من tools/content9/math-<1a|1b|2a|2b|3a|3b|4a|4b>.json: كلّ وحدةٍ ملفّان يُدمجان، وتُبنى أسئلة الوحدة من «unit_quiz_pool» لكلٍّ منهما."""
     C9 = ROOT / "tools" / "content9"
@@ -212,7 +240,7 @@ self.addEventListener("message", e => { if (e.data && e.data.type === "precache"
 
 def build(sid: str) -> None:
     c = SUBJ[sid]
-    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math_units()
+    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]]}
     out = ROOT / c["dir"]
