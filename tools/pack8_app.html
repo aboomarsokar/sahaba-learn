@@ -106,6 +106,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wgs{margin:8px 0}.wgs label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:2px}.wgs input{width:100%;height:30px}
 .wgm{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#7c4dff,#e040fb);color:#fff;border-radius:16px;padding:10px 12px;margin:10px 0;font-weight:700}
 .wgn{display:block;width:100%;border:0;border-radius:14px;padding:11px;margin-top:8px;font:800 1rem inherit;color:#fff;background:linear-gradient(135deg,#ff6d00,#ffab00);box-shadow:0 4px 0 #c43e00;cursor:pointer}.wgn.g{background:linear-gradient(135deg,#00c853,#64dd17);box-shadow:0 4px 0 #008a39}
+.w3c{display:block;width:100%;border-radius:18px;background:radial-gradient(circle at 50% 35%,#fffdf5,#e8f5e9 70%);box-shadow:inset 0 0 0 2px #e9dfc8;touch-action:none;cursor:grab}.w3c:active{cursor:grabbing}
+.w3i{margin:8px 0;padding:10px 12px;border-radius:14px;background:#fff8e1;box-shadow:inset 0 0 0 2px #ffe082;color:#4e2a00;display:grid;gap:2px}.w3i b{color:#0a5230}.w3i span{font-size:.95rem;line-height:1.7}
+.w3p{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.w3p button{border:0;border-radius:12px;padding:8px 12px;font:700 .92rem inherit;background:#fff;color:#0a5230;box-shadow:inset 0 0 0 2px #e9dfc8;cursor:pointer}.w3p button.dn{box-shadow:inset 0 0 0 2px #00a152;background:#e8f5e9}.w3p button.on{background:#ffc107;color:#3e2b00;box-shadow:none}
 .wgrow{display:flex;gap:8px}.wgrow .wgn{flex:1}
 .wgok{background:#00c853;color:#fff;border-radius:14px;padding:8px;text-align:center;font-weight:800;margin-top:8px;animation:wgpop .4s}
 .wgb{text-align:center;font-size:2.2rem;animation:wgpop .5s}
@@ -389,7 +392,7 @@ function openCalc(){var d=document.createElement("div");d.id="calc";var keys=[["
  [].forEach.call(d.querySelectorAll(".ck button"),function(b){b.onclick=function(){var k=b.dataset.k;if(k=="C")ex="";else if(k=="⌫")ex=ex.slice(0,-1);else if(k=="x²")ex+="^2";else if(k=="="){var r=calcEval(ex);ce.textContent=ex+" =";if(isNaN(r)||!isFinite(r)){cv.textContent="خطأ";ex=""}else{var v=String(+r.toPrecision(12));cv.textContent=v;ex=v}return}else ex+=k;show()}})}
 /* ---------- محاكاة صغيرة «جرّب بنفسك» (العلوم العامة) ---------- */
 var WGK=[[/التسارع الثابت|القانون الثاني/,"newton"],[/^الكثافة$/,"dens"],[/أرخميدس/,"arch"],[/الضغط في السوائل/,"press"],[/تركيز المحاليل/,"conc"],[/تركيب الذر/,"build"],[/^الحرارة$|الموصلة/,"heat"],[/المجاهر/,"micro"],[/طاقة الحركة/,"ke"],[/طاقة الوضع/,"pe"],[/حفظ الطاقة/,"cons"],[/التوزيع الإلكتروني|العناصر والجدول/,"atom"],[/خصائص الأمواج|أمواج الصوت/,"wave"],[/تصنيف الكائنات|ممالك|المملكة/,"class"]];
-function wgKey(t){if(!CFG.widgets)return null;for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
+function wgKey(t){if(!CFG.widgets)return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
 function wdone(key,el){var k="w|"+key;if(S.chk[k])return;S.chk[k]=1;S.xp+=5;save();if(el){var b=document.createElement("div");b.className="wgok";b.textContent="🌟 أحسنت! +٥ نقاط";el.appendChild(b);setTimeout(function(){b.remove()},2600)}}
 function wEl(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
 function wSlider(box,label,min,max,step,val,unit,col,cb){var r=wEl("div","wgs"),l=wEl("label",null,'<span>'+label+'</span><b style="color:'+col+'"></b>'),i=wEl("input");i.type="range";i.min=min;i.max=max;i.step=step;i.value=val;i.style.accentColor=col;var o=l.querySelector("b");
@@ -529,6 +532,144 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
  M.forEach(function(m,i){var r=wEl("div","wgrod",'<span>'+m[0]+'</span><div><i style="--c:'+m[2]+'"></i></div><small>'+m[3]+'</small>');rd.appendChild(r)});
  var go=wEl("button","wgn","🔥 ابدأ التسخين");go.onclick=function(){if(run)return;run=1;var bars=[].slice.call(rd.querySelectorAll("i")),t0=performance.now();bars.forEach(function(b){b.style.width="0%"});
   (function f(ts){var t=(ts-t0)/4000,all=1;bars.forEach(function(b,i){var w=Math.min(100,t*100*M[i][1]);b.style.width=w+"%";if(w<100)all=0});if(!all&&t<1.6)requestAnimationFrame(f);else{run=0;ms.textContent="✅ النحاس أسرع نقلاً للحرارة، والخشب والبلاستيك عازلان بطيئان";wBurst(box);mi.lastChild.textContent="الموصلات تنقل الحرارة بسرعة، والعوازل تبطئها";done()}})(t0)};box.appendChild(go)};
+
+/* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
+var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"]];
+function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
+function W3(box,H,build,pick,oy){oy=oy||0;
+ var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
+ box.appendChild(cv);cv.style.height=H+"px";
+ function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth||320;cv.width=W*d;cv.height=H*d;ctx=cv.getContext("2d");ctx.setTransform(d,0,0,d,0,0);S=Math.min(W/270,H/240)}
+ size();
+ function pr(x,y,z){y-=oy;var cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),x1=x*cy-z*sy,z1=x*sy+z*cy,y1=y*cx-z1*sx,z2=y*sx+z1*cx,k=420/(420+z2);return {x:W/2+x1*S*k,y:H/2-y1*S*k,z:z2,k:k*S}}
+ function paint(d){var m=d.m,a=m.al==null?1:m.al,hi=m.id&&m.id==sel;ctx.globalAlpha=a;
+  if(m.k=="s"){var r=m.r*d.k,g=ctx.createRadialGradient(d.x-r*.35,d.y-r*.35,r*.08,d.x,d.y,r);g.addColorStop(0,w3lite(m.c));g.addColorStop(1,m.c);ctx.fillStyle=g;ctx.beginPath();ctx.arc(d.x,d.y,r,0,7);ctx.fill();if(m.st||hi){ctx.strokeStyle=hi?"#ffc107":m.st;ctx.lineWidth=hi?3.5:1.4;ctx.stroke()}}
+  else if(m.k=="c"){var w=m.r*(d.a.k+d.b.k);ctx.lineCap="round";ctx.beginPath();ctx.moveTo(d.a.x,d.a.y);ctx.lineTo(d.b.x,d.b.y);ctx.strokeStyle=hi?"#ffc107":m.c;ctx.lineWidth=w+(hi?5:0);ctx.stroke();if(hi){ctx.beginPath();ctx.moveTo(d.a.x,d.a.y);ctx.lineTo(d.b.x,d.b.y);ctx.strokeStyle=m.c;ctx.lineWidth=w;ctx.stroke()}
+   ctx.globalAlpha=a*.55;ctx.beginPath();ctx.moveTo(d.a.x-w*.18,d.a.y-w*.18);ctx.lineTo(d.b.x-w*.18,d.b.y-w*.18);ctx.strokeStyle=w3lite(m.c);ctx.lineWidth=w*.35;ctx.stroke()}
+  else if(m.k=="p"){ctx.beginPath();d.ps.forEach(function(q,i){i?ctx.lineTo(q.x,q.y):ctx.moveTo(q.x,q.y)});ctx.closePath();ctx.fillStyle=m.c;ctx.fill();if(m.st||hi){ctx.strokeStyle=hi?"#ffc107":m.st;ctx.lineWidth=hi?3:1.2;ctx.stroke()}}
+  else if(m.k=="t"){ctx.font="800 13px 'IBM Plex Sans Arabic',Tahoma,sans-serif";ctx.textAlign="center";var tw=ctx.measureText(m.s).width+12;ctx.fillStyle="rgba(255,255,255,.88)";ctx.beginPath();ctx.roundRect?ctx.roundRect(d.x-tw/2,d.y-12,tw,22,8):ctx.rect(d.x-tw/2,d.y-12,tw,22);ctx.fill();ctx.fillStyle=m.c||"#0a5230";ctx.fillText(m.s,d.x,d.y+4)}
+  ctx.globalAlpha=1}
+ function draw(){ctx.clearRect(0,0,W,H);var it=build(),o=[],d;
+  it.forEach(function(m){if(m.k=="s"||m.k=="t"){d=pr(m.x,m.y,m.z);d.m=m;if(m.k=="t")d.z-=999;o.push(d)}
+   else if(m.k=="c"){var a=pr(m.a[0],m.a[1],m.a[2]),b=pr(m.b[0],m.b[1],m.b[2]);o.push({m:m,a:a,b:b,z:(a.z+b.z)/2,k:(a.k+b.k)/2})}
+   else{var ps=m.p.map(function(q){return pr(q[0],q[1],q[2])});o.push({m:m,ps:ps,z:ps.reduce(function(s,q){return s+q.z},0)/ps.length+(m.bias||0)})}});
+  o.sort(function(a,b){return b.z-a.z});o.forEach(paint);sc=o}
+ function hit(px,py){for(var i=sc.length-1;i>=0;i--){var d=sc[i],m=d.m;if(!m.id)continue;
+   if(m.k=="s"&&Math.hypot(px-d.x,py-d.y)<=m.r*d.k+5)return m.id;
+   if(m.k=="c"){var ax=d.a.x,ay=d.a.y,bx=d.b.x,by=d.b.y,L=(bx-ax)*(bx-ax)+(by-ay)*(by-ay),t=L?Math.max(0,Math.min(1,((px-ax)*(bx-ax)+(py-ay)*(by-ay))/L)):0;if(Math.hypot(px-ax-t*(bx-ax),py-ay-t*(by-ay))<=m.r*d.k+5)return m.id}
+   if(m.k=="p"){var ins=false,P=d.ps;for(var a=0,b=P.length-1;a<P.length;b=a++)if((P[a].y>py)!=(P[b].y>py)&&px<(P[b].x-P[a].x)*(py-P[a].y)/(P[b].y-P[a].y)+P[a].x)ins=!ins;if(ins)return m.id}}return null}
+ cv.addEventListener("pointerdown",function(e){drag={x:e.clientX,y:e.clientY};moved=0;try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+ cv.addEventListener("pointermove",function(e){if(!drag)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag={x:e.clientX,y:e.clientY};moved+=Math.abs(dx)+Math.abs(dy);ry+=dx*.012;rx=Math.max(-1.35,Math.min(1.35,rx+dy*.01));if(still)draw()});
+ cv.addEventListener("pointerup",function(e){var was=drag;drag=null;if(was&&moved<7){var r=cv.getBoundingClientRect(),id=hit(e.clientX-r.left,e.clientY-r.top);if(id&&pick)pick(id)}});
+ cv.addEventListener("pointercancel",function(){drag=null});
+ (function go(){var f=function(){if(!cv.isConnected)return;if(!drag&&!still)ry+=.005;draw();requestAnimationFrame(f)};requestAnimationFrame(f)})();
+ return {sel:function(v){sel=v;if(still)draw()},view:function(a,b){ry=a;rx=b},draw:draw}}
+function w3Box(x0,x1,y0,y1,z0,z1,c,a,st,id,bias){var v=[[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],F=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[3,2,6,7],[0,3,7,4],[1,2,6,5]];return F.map(function(f){return {k:"p",p:f.map(function(i){return v[i]}),c:c,al:a,st:st,id:id,bias:bias||0}})}
+function w3Info(box,h,t){var e=wEl("div","w3i",'<b>'+h+'</b><span>'+t+'</span>');box.appendChild(e);return function(a,b){e.innerHTML='<b>'+a+'</b><span>'+b+'</span>'}}
+function w3Parts(box,list,cb){var r=wEl("div","w3p");var bs={};list.forEach(function(p){var b=wEl("button",null,p[1]);b.dataset.id=p[0];b.onclick=function(){cb(p[0])};r.appendChild(b);bs[p[0]]=b});box.appendChild(r);return function(id,seen){for(var k in bs){bs[k].classList.toggle("on",k==id);bs[k].classList.toggle("dn",!!seen[k]&&k!=id)}}}
+/* ١) الخلية: حيوانية ونباتية وبكتيرية */
+WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
+ var T={mem:["الغشاء الخلوي","يحمي مكوّنات الخلية ويسمح بتبادل المواد من الخلية وإليها."],cyt:["السيتوبلازم","سائل هلامي يملأ فراغ الخلية، توجد فيه النواة وجسيمات الخلية (العضيات)."],nuc:["النواة","تحيط بها غلاف نووي وتحوي المادة الوراثية، وتتحكّم بأنشطة الخلية."],env:["الغلاف النووي","غشاء يحيط بالمادة الوراثية؛ وجوده يجعل الخلية «حقيقية النواة»."],gen:["المادة الوراثية","معلومات تحدّد صفات الكائن الحي وتنقلها من الآباء إلى الأبناء."],wall:["الجدار الخلوي","يعطي الخلية الدعامة والشكل الثابت ويحيط بالغشاء الخلوي."],chl:["البلاستيدات الخضراء","تكسب الخلية النباتية اللون الأخضر وتصنع الغذاء."]};
+ var KIND={animal:["خلية حيوانية","حقيقية النواة: المادة الوراثية محاطة بغلاف نووي.",["mem","cyt","env","nuc","gen"]],plant:["خلية نباتية","حقيقية النواة: لها جدار خلوي وبلاستيدات خضراء.",["wall","mem","cyt","env","nuc","gen","chl"]],bact:["خلية بكتيرية","بدائية النواة: المادة الوراثية غير محاطة بغلاف نووي.",["wall","mem","cyt","gen"]]};
+ var cv=W3(box,250,function(){var o=[];
+  if(K=="animal"){o.push({k:"s",x:0,y:0,z:0,r:96,c:"#f48fb1",al:.3,st:"#ad1457",id:"mem"},{k:"s",x:0,y:0,z:0,r:90,c:"#fce4ec",al:.3,id:"cyt"},{k:"s",x:-12,y:6,z:8,r:40,c:"#b39ddb",al:.45,st:"#5e35b1",id:"env"},{k:"s",x:-12,y:6,z:8,r:30,c:"#7e57c2",id:"nuc"},{k:"s",x:-12,y:6,z:8,r:9,c:"#ffd54f",id:"gen"},{k:"s",x:-2,y:-4,z:14,r:7,c:"#ffd54f",id:"gen"});
+   [[48,-30,30],[-55,-35,10],[30,45,-40],[-30,-52,-30],[60,20,-25]].forEach(function(p){o.push({k:"s",x:p[0],y:p[1],z:p[2],r:9,c:"#ffab91"})})}
+  if(K=="plant"){o=o.concat(w3Box(-92,92,-62,62,-74,74,"#a5d6a7",.3,"#2e7d32","wall"),w3Box(-84,84,-54,54,-66,66,"#fff8e1",.25,"#8d6e63","mem"),w3Box(-78,78,-48,48,-60,60,"#fffde7",.18,null,"cyt"));
+   o.push({k:"s",x:-10,y:8,z:6,r:34,c:"#b39ddb",al:.45,st:"#5e35b1",id:"env"},{k:"s",x:-10,y:8,z:6,r:25,c:"#7e57c2",id:"nuc"},{k:"s",x:-10,y:8,z:6,r:8,c:"#ffd54f",id:"gen"},{k:"s",x:-2,y:0,z:12,r:6,c:"#ffd54f",id:"gen"});
+   [[45,-25,30],[-50,-30,25],[40,30,-35],[-35,-10,-40],[55,5,-5],[10,-35,-30]].forEach(function(p){o.push({k:"c",a:[p[0]-9,p[1],p[2]],b:[p[0]+9,p[1],p[2]],r:8,c:"#2e9e4f",id:"chl"})})}
+  if(K=="bact"){o.push({k:"c",a:[-62,0,0],b:[62,0,0],r:48,c:"#a5d6a7",al:.35,id:"wall"},{k:"c",a:[-62,0,0],b:[62,0,0],r:42,c:"#ffe0b2",al:.35,id:"mem"},{k:"c",a:[-62,0,0],b:[62,0,0],r:37,c:"#fff9c4",al:.5,id:"cyt"});
+   for(var i=0;i<14;i++){var t=i/13*6.28;o.push({k:"s",x:-30+Math.sin(t*1.5)*22+i*3,y:Math.cos(t)*14,z:Math.sin(t)*12,r:4.5,c:"#ff7043",id:"gen"})}}
+  return o},function(id){pick(id)});
+ var info=w3Info(box,KIND[K][0],KIND[K][1]),mi=wMission(box,""),hk=wEl("div"),hp=wEl("div");box.appendChild(hk);box.appendChild(hp);
+ function cnt(){return KIND[K][2].filter(function(p){return seen[K+p]}).length}
+ function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);render(1)}
+ function render(keep){hk.innerHTML="";var r=wEl("div","wgc");[["animal","حيوانية","#d81b60"],["plant","نباتية","#2e7d32"],["bact","بكتيرية","#ef6c00"]].forEach(function(k){var b=wEl("button",k[0]==K?"on":"",k[1]);b.style.setProperty("--c",k[2]);b.onclick=function(){K=k[0];sel=null;cv.sel(null);cv.view(.6,-.3);render()};r.appendChild(b)});hk.appendChild(r);
+  hp.innerHTML="";w3Parts(hp,KIND[K][2].map(function(p){return [p,T[p][0]]}),pick)(sel,Object.keys(seen).reduce(function(o,k){if(k.indexOf(K)==0)o[k.slice(K.length)]=1;return o},{}));
+  if(!keep)info(KIND[K][0],KIND[K][1]);var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
+  if(c==n&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ اكتشفت كلّ أجزاء الخلية!";done()}}
+ render()};
+/* ٢) الجهاز الهيكلي: أنواع المفاصل */
+WG.joint3d=function(box,done){var K="movable",th=0,yaw=0,pit=0,tried={},fin=0;
+ var KIND={fixed:["مفصل ثابت","لا يتحرك، مثل الدرزات المسنّنة بين عظام الجمجمة.","#8d6e63"],movable:["مفصل متحرّك","يتحرك في اتجاه واحد أو اتجاهين، مثل مفصل المرفق والركبة.","#ef6c00"],wide:["مفصل واسع الحركة","يتحرك في الاتجاهات جميعها، مثل مفصل الكتف والحوض.","#1565c0"]};
+ var cv=W3(box,240,function(){var o=[];
+  if(K=="fixed"){var L=[],R=[];for(var y=-50;y<=50;y+=12.5){var x=(Math.round((y+50)/12.5)%2)?10:-10;L.push([x,y]);R.push([x,y])}
+   [8,-8].forEach(function(z){o.push({k:"p",p:[[-100,-50,z]].concat(L.map(function(q){return [q[0],q[1],z]}),[[-100,50,z]]),c:"#efebe9",st:"#6d4c41",id:"j",bias:z});o.push({k:"p",p:R.slice().reverse().map(function(q){return [q[0],q[1],z]}).concat([[100,50,z],[100,-50,z]]),c:"#d7ccc8",st:"#6d4c41",id:"j",bias:z})});
+   o.push({k:"t",x:0,y:68,z:0,s:"الدرزات المسنّنة"})}
+  if(K=="movable"){var a=th*Math.PI/180;o.push({k:"c",a:[-100,0,0],b:[0,0,0],r:11,c:"#eceff1",id:"b"},{k:"c",a:[0,0,0],b:[95*Math.cos(a),-95*Math.sin(a),0],r:10,c:"#eceff1",id:"b"},{k:"s",x:0,y:0,z:0,r:16,c:"#ffb74d",st:"#e65100",id:"j"},{k:"t",x:0,y:42,z:0,s:"مفصل المرفق"})}
+  if(K=="wide"){var A=yaw*Math.PI/180,B=pit*Math.PI/180;o.push({k:"c",a:[0,70,0],b:[0,-70,0],r:20,c:"#b0bec5",al:.35,id:"b"},{k:"c",a:[0,0,0],b:[100*Math.sin(A)*Math.cos(B),-100*Math.cos(A)*Math.cos(B),100*Math.sin(B)],r:10,c:"#eceff1",id:"b"},{k:"s",x:0,y:0,z:0,r:17,c:"#64b5f6",st:"#0d47a1",id:"j"},{k:"t",x:0,y:50,z:0,s:"مفصل الكتف"})}
+  return o},function(){say()});
+ var info=w3Info(box,KIND[K][0],KIND[K][1]),mi=wMission(box,""),hk=wEl("div"),sl=wEl("div");box.appendChild(hk);box.appendChild(sl);
+ function say(){info(KIND[K][0],KIND[K][1])}
+ function prog(){var c=Object.keys(tried).length;mi.lastChild.textContent="جرّب حركة كلّ نوع من المفاصل: "+ar(c)+" / "+ar(3);if(c==3&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ عرفت أنواع المفاصل الثلاثة!";done()}}
+ function render(){hk.innerHTML="";var r=wEl("div","wgc");Object.keys(KIND).forEach(function(k){var b=wEl("button",k==K?"on":"",KIND[k][0]);b.style.setProperty("--c",KIND[k][2]);b.onclick=function(){K=k;th=yaw=pit=0;cv.view(.4,-.2);say();render()};r.appendChild(b)});hk.appendChild(r);
+  sl.innerHTML="";if(K=="fixed")wSlider(sl,"حاول تحريك العظمتين",0,100,1,0,"٪","#8d6e63",function(v){if(v>5){tried.fixed=1;info("لا يتحرك!","المفصل الثابت يربط العظام بإحكام فلا يسمح بأيّ حركة.");prog()}});
+  if(K=="movable")wSlider(sl,"ثني الساعد",0,140,1,0,"°","#ef6c00",function(v){th=v;if(v>40){tried.movable=1;prog()}});
+  if(K=="wide"){wSlider(sl,"تحريك الذراع جانباً",-30,150,1,0,"°","#1565c0",function(v){yaw=v;if(Math.abs(v)>40){tried.wide=1;prog()}});wSlider(sl,"تحريك الذراع للأمام والخلف",-60,60,1,0,"°","#00897b",function(v){pit=v})}
+  prog()}
+ render()};
+/* ٣) الجهاز العضلي: عضلتان متقابلتان */
+WG.muscle3d=function(box,done){var th=0,bent=0,ext=0,fin=0;
+ var T={bi:["العضلة ذات الرأسين","عند ثني الذراع تنقبض فتقصر وتزداد سماكة وتشدّ العظم."],tri:["العضلة ثلاثية الرؤوس","عند ثني الذراع تنبسط (ترتخي)، وعند فردها تنقبض."]};
+ var cv=W3(box,240,function(){var a=th*Math.PI/180,c=th/140,S=[-35,75,0],E=[-35,-5,0],F=[E[0]+95*Math.sin(a),E[1]-95*Math.cos(a),0];
+  return [{k:"c",a:S,b:E,r:11,c:"#eceff1"},{k:"c",a:E,b:F,r:9,c:"#eceff1"},{k:"s",x:E[0],y:E[1],z:0,r:13,c:"#cfd8dc"},
+   {k:"c",a:[S[0]+10,S[1]-6,16],b:[E[0]+12,E[1]+22+c*10,14],r:11+c*9,c:"#e57373",id:"bi",st:null},
+   {k:"c",a:[S[0]+10,S[1]-6,-16],b:[E[0]+12,E[1]+14,-14],r:15-c*8,c:"#ef9a9a",id:"tri"}]},function(id){pick(id)},-8);
+ var info=w3Info(box,"عضلات الذراع","اسحب شريط الثني وراقب العضلتين: إحداهما تنقبض والأخرى تنبسط."),mi=wMission(box,"ثنِّ الذراع تماماً ثم افردها لتكتشف عمل العضلتين المتقابلتين");
+ function pick(id){cv.sel(id);info(T[id][0],T[id][1])}
+ w3Parts(box,[["bi","العضلة ذات الرأسين"],["tri","العضلة ثلاثية الرؤوس"]],pick);
+ wSlider(box,"ثني الذراع",0,140,1,0,"°","#e53935",function(v){th=v;if(v>=120)bent=1;if(bent&&v<=15)ext=1;if(v>=120&&!ext)info("الذراع مثنيّة","ذات الرأسين منقبضة (قصيرة وسميكة) وثلاثية الرؤوس منبسطة.");if(bent&&v<=15)info("الذراع مفرودة","ثلاثية الرؤوس منقبضة وذات الرأسين منبسطة. العضلات تعمل في أزواج متقابلة.");if(bent&&ext&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ فهمت: العضلات تعمل في أزواج متقابلة!";done()}})};
+/* ٤) الجلد: طبقاته وما فيه */
+WG.skin3d=function(box,done){var seen={},sel=null,fin=0;
+ var P=[["epi","البشرة"],["der","الأدمة"],["hyp","الطبقة الدهنية"],["hair","الشعرة"],["sweat","الغدة العرقية"],["blood","الأوعية الدموية"],["nerve","نهاية عصبية"]];
+ var T={epi:["البشرة","الطبقة الخارجية الرقيقة؛ تحمي الجسم من الجراثيم وفقدان الماء وأشعة الشمس."],der:["الأدمة","طبقة أسمك تحت البشرة، فيها الأوعية الدموية والأعصاب والغدد العرقية وجريبات الشعر."],hyp:["الطبقة الدهنية","تحت الأدمة، تخزّن الدهون وتعزل الجسم وتحميه من الصدمات."],hair:["الشعرة","تنمو من جريب في الأدمة وتساعد في حماية الجلد."],sweat:["الغدة العرقية","تُفرز العرق عبر مسام إلى سطح الجلد فيبرد الجسم."],blood:["الأوعية الدموية","تغذّي الجلد وتساعد على تنظيم حرارة الجسم."],nerve:["النهاية العصبية","تستشعر اللمس والألم والحرارة وتنقلها إلى الدماغ."]};
+ var cv=W3(box,250,function(){var o=[];
+  o=o.concat(w3Box(-85,85,-60,-5,-55,55,"#fff59d",.92,"#f9a825","hyp"),w3Box(-85,85,-5,40,-55,55,"#ef9a9a",.92,"#c62828","der"),w3Box(-85,85,40,52,-55,55,"#ffcc80",.95,"#ef6c00","epi"));
+  o.push({k:"c",a:[30,-2,5],b:[30,75,5],r:2.6,c:"#4e342e",id:"hair"},{k:"s",x:30,y:-2,z:5,r:7,c:"#8d6e63",id:"hair"});
+  for(var i=0;i<10;i++){var t=i/9*12;o.push({k:"s",x:-38+Math.sin(t)*6,y:5+i*2.2,z:12+Math.cos(t)*6,r:4.2,c:"#4db6ac",id:"sweat"})}
+  o.push({k:"c",a:[-38,26,12],b:[-38,52,12],r:1.8,c:"#26a69a",id:"sweat"});
+  o.push({k:"c",a:[-70,16,-10],b:[70,16,-10],r:3.2,c:"#d32f2f",id:"blood"},{k:"c",a:[-70,10,-18],b:[70,10,-18],r:3.2,c:"#1e88e5",id:"blood"});
+  o.push({k:"c",a:[0,6,-20],b:[0,45,-20],r:1.8,c:"#fdd835",id:"nerve"},{k:"s",x:0,y:45,z:-20,r:5,c:"#ffeb3b",st:"#f9a825",id:"nerve"});
+  return o},function(id){pick(id)});
+ var info=w3Info(box,"الجلد","اسحب لتدوير قطعة الجلد، والمس أيّ جزء أو اختره من الأزرار."),mi=wMission(box,""),hp=wEl("div");box.appendChild(hp);
+ function pick(id){sel=id;cv.sel(id);seen[id]=1;info(T[id][0],T[id][1]);render()}
+ function render(){hp.innerHTML="";w3Parts(hp,P,pick)(sel,seen);var c=Object.keys(seen).length;mi.lastChild.textContent="تعرّف على أجزاء الجلد: "+ar(c)+" / "+ar(P.length);if(c==P.length&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ تعرّفت على كلّ مكوّنات الجلد!";done()}}
+ render()};
+/* ٥) التكهرب: دلك البالون بالشعر */
+WG.charge3d=function(box,done){var rub=0,dist=90,fin=0;
+ var cv=W3(box,250,function(){var q=rub/8,near=Math.max(0,1-dist/90),lift=Math.max(0,q*1.15-dist/110)*80,o=[],by=-5+dist*.55;
+  o=o.concat(w3Box(-90,90,-70,-62,-45,45,"#bcaaa4",1,"#6d4c41"));
+  for(var i=0;i<7;i++){var px=-60+i*20,pz=(i%3-1)*18,y=-60+Math.min(70,lift*(.6+(i%3)*.2));o.push({k:"p",p:[[px-6,y,pz-6],[px+6,y,pz-6],[px+6,y,pz+6],[px-6,y,pz+6]],c:["#ffe082","#a5d6a7","#90caf9"][i%3],st:"#795548"})}
+  o.push({k:"s",x:-20,y:by+20,z:0,r:36,c:"#ef5350",st:"#b71c1c"},{k:"c",a:[-20,by-14,0],b:[-20,by-40,0],r:1,c:"#9e9e9e"});
+  for(var e=0;e<rub;e++){var t=e/8*6.28;o.push({k:"s",x:-20+Math.cos(t)*38,y:by+20+Math.sin(t*2)*18,z:Math.sin(t)*38,r:5,c:"#1e88e5",st:"#0d47a1"})}
+  o=o.concat(w3Box(65,115,by+5,by+55,-20,20,"#d7a86e",1,"#8d6e43"));
+  for(var h=0;h<8-rub;h++)o.push({k:"s",x:90+((h%3)-1)*12,y:by+30+Math.floor(h/3)*8-6,z:((h*7)%5-2)*5,r:4,c:"#ffee58",st:"#f9a825"});
+  for(var p=0;p<rub;p++)o.push({k:"s",x:90+((p%3)-1)*12,y:by+30+Math.floor(p/3)*8-6,z:((p*5)%5-2)*5,r:4,c:"#ef5350",st:"#b71c1c"});
+  o.push({k:"t",x:-20,y:by+68,z:0,s:"بالون"},{k:"t",x:90,y:by+66,z:0,s:"شعر"});return o},null,28);
+ var inf=wEl("div","w3i"),mi=wMission(box,"ادلك البالون عدّة مرات ثم قرّبه من القصاصات حتى تقفز نحوه");box.appendChild(inf);
+ function say(){var q=rub/8;inf.innerHTML=rub?'<b>شحنة البالون: سالبة ('+ar(rub)+' إلكترونات انتقلت)</b><span>انتقلت الإلكترونات (السالبة) من الشعر إلى البالون، فصار الشعر موجب الشحنة.</span>':'<b>البالون متعادل</b><span>اضغط «دلك البالون» لتنتقل الإلكترونات من الشعر إلى البالون.</span>';
+  if(q*1.15-dist/110>.3&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ البالون المشحون يجذب القصاصات الخفيفة!";done()}}
+ var b=wEl("button","wgn","🎈 دلك البالون بالشعر");b.onclick=function(){if(rub<8){rub++;say()}};box.appendChild(b);
+ wSlider(box,"المسافة بين البالون والقصاصات",5,90,1,90,"سم","#7c4dff",function(v){dist=v;say()});
+ var r=wEl("button","wgn g","🔄 إعادة");r.onclick=function(){rub=0;dist=90;say()};box.appendChild(r);say()};
+/* ٦) الكشاف الكهربائي */
+WG.elec3d=function(box,done){var q=-1,d=100,st=0,f1=0,f2=0,fin=0;
+ function lc(){return st+q*Math.max(0,1-d/90)*.55}
+ function ang(){return Math.round(6+54*Math.min(1,Math.abs(lc())))}
+ var cv=W3(box,280,function(){var a=ang()*Math.PI/180,L=44,o=[],s=lc()>0?1:-1,col=function(v){return v>0?"#ef5350":"#42a5f5"},tip=-14-d*1.1;
+  o=o.concat(w3Box(-48,48,-22,72,-48,48,"#b3e5fc",.14,"#4fc3f7"),w3Box(-60,60,-30,-22,-60,60,"#78909c",1,"#37474f"));
+  o.push({k:"c",a:[0,5,0],b:[0,80,0],r:3,c:"#b0bec5"},{k:"s",x:0,y:90,z:0,r:12,c:"#cfd8dc",st:"#546e7a",id:"knob"},{k:"c",a:[0,5,0],b:[-L*Math.sin(a),5-L*Math.cos(a),0],r:2.4,c:"#ffd54f",id:"leaf"},{k:"c",a:[0,5,0],b:[L*Math.sin(a),5-L*Math.cos(a),0],r:2.4,c:"#ffd54f",id:"leaf"});
+  var lcv=lc();if(Math.abs(lcv)>.03){[-1,1].forEach(function(sd){o.push({k:"s",x:sd*L*.8*Math.sin(a),y:5-L*.8*Math.cos(a),z:6,r:4.5,c:col(s),st:"#263238"})});o.push({k:"s",x:0,y:90,z:12,r:4.5,c:col(st?s:-q),st:"#263238"})}
+  o.push({k:"c",a:[tip,90,0],b:[tip-90,90,0],r:7,c:q>0?"#ef9a9a":"#90caf9",st:null,id:"rod"});for(var i=0;i<3;i++)o.push({k:"s",x:tip-12-i*22,y:90,z:8,r:4.5,c:col(q),st:"#263238"});
+  o.push({k:"t",x:0,y:112,z:0,s:"قرص معدني"},{k:"t",x:0,y:-46,z:0,s:"ورقتان رقيقتان"});return o},function(id){if(id=="knob")inf("القرص المعدني","هنا تُقرَّب الساق المشحونة أو تُلمَس.");if(id=="leaf")inf("الورقتان الرقيقتان","عند وجود شحنة متشابهة عليهما تتنافران فتنفرجان.")},35);
+ var inf=w3Info(box,"الكشاف الكهربائي","اختر نوع شحنة الساق ثم قرّبها من القرص."),mi=wMission(box,"١) قرّب الساق دون لمس لتنفرج الورقتان  ٢) المس القرص ثم أبعد الساق لتبقيا منفرجتين");
+ var r=wEl("div","wgc");[[-1,"ساق سالبة","#1e88e5"],[1,"ساق موجبة","#e53935"]].forEach(function(k){var b=wEl("button",k[0]==q?"on":"",k[1]);b.style.setProperty("--c",k[2]);b.onclick=function(){q=k[0];[].forEach.call(r.querySelectorAll("button"),function(x){x.classList.remove("on")});b.classList.add("on");up()};r.appendChild(b)});box.appendChild(r);
+ var sv=wSlider(box,"المسافة بين الساق والقرص",0,100,1,100,"سم","#7c4dff",function(v){d=v;up()});
+ var row=wEl("div","wgrow"),t=wEl("button","wgn","✋ المس القرص بالساق"),x=wEl("button","wgn g","🧹 تفريغ الكشاف");row.appendChild(t);row.appendChild(x);box.appendChild(row);
+ t.onclick=function(){if(d>8){inf("قرّب الساق أكثر","اسحب شريط المسافة إلى الصفر حتى تلمس الساق القرص.");return}st=Math.max(-1,Math.min(1,st+q*.8));inf("انتقلت الشحنة","لمست الساق القرص فانتقل جزء من شحنتها إلى الكشاف: صار مشحوناً بشحنة من نوع شحنة الساق.");sv.set(100)};
+ x.onclick=function(){st=0;sv.set(100);inf("الكشاف متعادل","تُلامس الأرض فتزول الشحنة وتنطبق الورقتان.")};
+ function up(){var a=ang();if(st==0&&d<90&&a>25)f1=1;if(st!=0&&d>=90&&a>25)f2=1;if(d>=90&&st==0)inf("الورقتان منطبقتان","لا شحنة على الكشاف، فلا تنافر بين الورقتين.");else if(d<90&&st==0)inf("تنافر بالتأثير","الساق القريبة تدفع شحنةً من نوعها إلى الورقتين فتتنافران وتنفرجان بزاوية "+ar(a)+"°.");else if(d>=90&&st!=0)inf("ما زالتا منفرجتين","الكشاف مشحون؛ الشحنة المتشابهة على الورقتين تتنافر حتى بعد إبعاد الساق (الزاوية "+ar(a)+"°).");
+  mi.lastChild.textContent=(f1?"✔ ":"")+"١) قرّب الساق دون لمس لتنفرج الورقتان  "+(f2?"✔ ":"")+"٢) المس القرص ثم أبعد الساق لتبقيا منفرجتين";if(f1&&f2&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ فهمت الكشاف: التأثير والمسّ!";done()}}
+ up()};
 
 /* ---------- المسارات ---------- */
 function route(){var h=(location.hash||"#home").slice(1).split("/"),a=h[0];window.scrollTo(0,0);
