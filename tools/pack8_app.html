@@ -536,7 +536,7 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
 
 /* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
 /*W3MORE*/
-var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
+var WGK5=[[/^الخلية وأنواعها$/,"celllab"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
 function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
 function W3(box,H,build,pick,oy){oy=oy||0;
  var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -573,26 +573,6 @@ function w3Pic(box){var f=wEl("figure","w3f"),im=document.createElement("img"),c
  return function(key,cap){var fn=window.SCI.imgs&&window.SCI.imgs[key];f.style.display=fn?"":"none";if(fn){im.src="images/"+fn+".webp";im.alt=cap||"";cp.textContent=cap||""}}}
 function w3Parts(box,list,cb){var r=wEl("div","w3p");var bs={};list.forEach(function(p){var b=wEl("button",null,p[1]);b.dataset.id=p[0];b.onclick=function(){cb(p[0])};r.appendChild(b);bs[p[0]]=b});box.appendChild(r);return function(id,seen){for(var k in bs){bs[k].classList.toggle("on",k==id);bs[k].classList.toggle("dn",!!seen[k]&&k!=id)}}}
 /* ١) الخلية: حيوانية ونباتية وبكتيرية */
-WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
- var T={mem:["الغشاء الخلوي","يحمي مكوّنات الخلية ويسمح بتبادل المواد من الخلية وإليها."],cyt:["السيتوبلازم","سائل هلامي يملأ فراغ الخلية، توجد فيه النواة وجسيمات الخلية (العضيات)."],nuc:["النواة","تحيط بها غلاف نووي وتحوي المادة الوراثية، وتتحكّم بأنشطة الخلية."],env:["الغلاف النووي","غشاء يحيط بالمادة الوراثية؛ وجوده يجعل الخلية «حقيقية النواة»."],gen:["المادة الوراثية","معلومات تحدّد صفات الكائن الحي وتنقلها من الآباء إلى الأبناء."],wall:["الجدار الخلوي","يعطي الخلية الدعامة والشكل الثابت ويحيط بالغشاء الخلوي."],chl:["البلاستيدات الخضراء","تكسب الخلية النباتية اللون الأخضر وتصنع الغذاء."]};
- var KIND={animal:["خلية حيوانية","حقيقية النواة: المادة الوراثية محاطة بغلاف نووي.",["mem","cyt","env","nuc","gen"]],plant:["خلية نباتية","حقيقية النواة: لها جدار خلوي وبلاستيدات خضراء.",["wall","mem","cyt","env","nuc","gen","chl"]],bact:["خلية بكتيرية","بدائية النواة: المادة الوراثية غير محاطة بغلاف نووي.",["wall","mem","cyt","gen"]]};
- var cv=W3(box,250,function(){var o=[];
-  if(K=="animal"){o.push({k:"s",x:0,y:0,z:0,r:96,c:"#f48fb1",al:.3,st:"#ad1457",id:"mem"},{k:"s",x:0,y:0,z:0,r:90,c:"#fce4ec",al:.3,id:"cyt"},{k:"s",x:-12,y:6,z:8,r:40,c:"#b39ddb",al:.45,st:"#5e35b1",id:"env"},{k:"s",x:-12,y:6,z:8,r:30,c:"#7e57c2",id:"nuc"},{k:"s",x:-12,y:6,z:8,r:9,c:"#ffd54f",id:"gen"},{k:"s",x:-2,y:-4,z:14,r:7,c:"#ffd54f",id:"gen"});
-   [[48,-30,30],[-55,-35,10],[30,45,-40],[-30,-52,-30],[60,20,-25]].forEach(function(p){o.push({k:"s",x:p[0],y:p[1],z:p[2],r:9,c:"#ffab91"})})}
-  if(K=="plant"){o=o.concat(w3Box(-92,92,-62,62,-74,74,"#a5d6a7",.3,"#2e7d32","wall"),w3Box(-84,84,-54,54,-66,66,"#fff8e1",.25,"#8d6e63","mem"),w3Box(-78,78,-48,48,-60,60,"#fffde7",.18,null,"cyt"));
-   o.push({k:"s",x:-10,y:8,z:6,r:34,c:"#b39ddb",al:.45,st:"#5e35b1",id:"env"},{k:"s",x:-10,y:8,z:6,r:25,c:"#7e57c2",id:"nuc"},{k:"s",x:-10,y:8,z:6,r:8,c:"#ffd54f",id:"gen"},{k:"s",x:-2,y:0,z:12,r:6,c:"#ffd54f",id:"gen"});
-   [[45,-25,30],[-50,-30,25],[40,30,-35],[-35,-10,-40],[55,5,-5],[10,-35,-30]].forEach(function(p){o.push({k:"c",a:[p[0]-9,p[1],p[2]],b:[p[0]+9,p[1],p[2]],r:8,c:"#2e9e4f",id:"chl"})})}
-  if(K=="bact"){o.push({k:"c",a:[-62,0,0],b:[62,0,0],r:48,c:"#a5d6a7",al:.35,id:"wall"},{k:"c",a:[-62,0,0],b:[62,0,0],r:42,c:"#ffe0b2",al:.35,id:"mem"},{k:"c",a:[-62,0,0],b:[62,0,0],r:37,c:"#fff9c4",al:.5,id:"cyt"});
-   for(var i=0;i<14;i++){var t=i/13*6.28;o.push({k:"s",x:-30+Math.sin(t*1.5)*22+i*3,y:Math.cos(t)*14,z:Math.sin(t)*12,r:4.5,c:"#ff7043",id:"gen"})}}
-  return o},function(id){pick(id)});
- var info=w3Info(box,KIND[K][0],KIND[K][1]),pic=w3Pic(box),mi=wMission(box,""),hk=wEl("div"),hp=wEl("div");box.appendChild(hk);box.appendChild(hp);
- function cnt(){return KIND[K][2].filter(function(p){return seen[K+p]}).length}
- function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);pic(K+"-"+id,T[id][0]);render(1)}
- function render(keep){hk.innerHTML="";var r=wEl("div","wgc");[["animal","حيوانية","#d81b60"],["plant","نباتية","#2e7d32"],["bact","بكتيرية","#ef6c00"]].forEach(function(k){var b=wEl("button",k[0]==K?"on":"",k[1]);b.style.setProperty("--c",k[2]);b.onclick=function(){K=k[0];sel=null;cv.sel(null);cv.view(.6,-.3);render()};r.appendChild(b)});hk.appendChild(r);
-  hp.innerHTML="";w3Parts(hp,KIND[K][2].map(function(p){return [p,T[p][0]]}),pick)(sel,Object.keys(seen).reduce(function(o,k){if(k.indexOf(K)==0)o[k.slice(K.length)]=1;return o},{}));
-  if(!keep){info(KIND[K][0],KIND[K][1]);pic(K+"-all",KIND[K][0])}var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
-  if(c==n&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ اكتشفت كلّ أجزاء الخلية!";done()}}
- render()};
 /* ٢) الجهاز الهيكلي: أنواع المفاصل */
 WG.joint3d=function(box,done){var K="movable",th=0,yaw=0,pit=0,tried={},fin=0;
  var KIND={fixed:["مفصل ثابت","لا يتحرك، مثل الدرزات المسنّنة بين عظام الجمجمة.","#8d6e63"],movable:["مفصل متحرّك","يتحرك في اتجاه واحد أو اتجاهين، مثل مفصل المرفق والركبة.","#ef6c00"],wide:["مفصل واسع الحركة","يتحرك في الاتجاهات جميعها، مثل مفصل الكتف والحوض.","#1565c0"]};

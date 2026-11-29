@@ -250,7 +250,7 @@ def build(sid: str) -> None:
     out.mkdir(parents=True)
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
-    html = html.replace("/*W3MORE*/", (ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") if sid == "science5" else "")
+    html = html.replace("/*W3MORE*/", ((ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") + "\n" + (ROOT / "tools" / "cell_lab.js").read_text(encoding="utf-8")) if sid == "science5" else "")
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
     (out / "index.html").write_text(html, encoding="utf-8")
     if imgs:
