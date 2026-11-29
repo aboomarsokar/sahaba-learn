@@ -691,7 +691,7 @@
      },
      {
       "en": "He {v|brushes} his teeth.",
-      "ar": "يفرّش أسنانه."
+      "ar": "ينظّف أسنانه بالفرشاة."
      },
      {
       "en": "He {v|goes} to the mosque.",
@@ -887,7 +887,7 @@
       ]
      },
      {
-      "q": "Amy's birthday is ___ January.",
+      "q": "My birthday is ___ August.",
       "o": [
        "on",
        "in",
@@ -907,10 +907,10 @@
       "q": "رتّب الكلمات لتكوّن جملة صحيحة",
       "words": [
        "Amy",
-       "likes",
-       "spring",
        "and",
-       "summer."
+       "Rania",
+       "like",
+       "spring."
       ]
      },
      {
@@ -957,8 +957,8 @@
      {
       "q": "What can Omar and Rania do at Aunt Amina's farm?",
       "o": [
+       "Go to the beach",
        "Fly kites",
-       "Collect olives",
        "Ride the horses"
       ],
       "a": 2
@@ -1058,7 +1058,7 @@
      ],
      [
       "He brushes his teeth.",
-      "يفرّش أسنانه."
+      "ينظّف أسنانه بالفرشاة."
      ]
     ]
    },
@@ -1106,7 +1106,7 @@
     "q": "How do we talk about our favourite season?",
     "qAr": "كيف نتحدّث عن فصلنا المفضّل؟",
     "a": "We say: I like **spring**. It is in March, April and May. When it is rainy, I play **indoors**.",
-    "aAr": "نقول: I like **spring**. أحبّ الربيع، فهو في آذار ونيسان وأيار.",
+    "aAr": "نقول: I like **spring**. أحبّ الربيع، فهو في آذار ونيسان وأيار. وحين يكون الجوّ ماطراً ألعب **داخل البيت** (indoors).",
     "ex": [
      [
       "I like spring.",

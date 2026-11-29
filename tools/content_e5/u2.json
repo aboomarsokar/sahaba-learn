@@ -88,8 +88,8 @@
     "en": "wheel",
     "ar": "عجلة",
     "em": "🛞",
-    "ex": "The wheels on the bus go round and round.",
-    "exAr": "عجلات الحافلة تدور وتدور."
+    "ex": "The duck bus has wheels.",
+    "exAr": "للحافلة البطّة عجلات."
    },
    {
     "en": "mountain",
@@ -111,7 +111,7 @@
    "paras": [
     {
      "en": "Ben, Omar, Amy and Rania are drinking lemonade in the kitchen. They are looking at photos.",
-     "ar": "بن وعمر وإيمي ورانيا يشربون العصير (الليمونادة) في المطبخ. إنهم ينظرون إلى صور."
+     "ar": "بن وعمر وإيمي ورانيا يشربون عصير الليمون (الليمونادة) في المطبخ. إنهم ينظرون إلى صور."
     },
     {
      "en": "Ben is showing Omar a photo of the Olympic Stadium in London. Omar: What's that? It's a very big building! And who's this? Ben: This is the Olympic Stadium. It's a new building. It's for the Olympic Games. This is my father. He's an engineer.",
@@ -127,14 +127,14 @@
     },
     {
      "en": "Amy is holding a photo of a boat. It is in the river. Amy is in the boat. Someone asks: What's that? Is it a boat? Is it a bus? It has wheels! Amy: It's a duck bus! It can go in the water and on the street.",
-     "ar": "تحمل إيمي صورة لقارب. وهو في النهر، وإيمي في القارب. يسأل أحدهم: ما هذا؟ هل هو قارب؟ هل هو حافلة؟ له عجلات! إيمي: إنها حافلة بَطّة (duck bus)! تستطيع السير في الماء وعلى الشارع."
+     "ar": "تحمل إيمي صورة لقارب. وهو في النهر، وإيمي في القارب. يسأل أحدهم: ما هذا؟ هل هو قارب؟ هل هي حافلة؟ لها عجلات! إيمي: إنها حافلة بَطّة (duck bus)! تستطيع السير في الماء وعلى الشارع."
     }
    ],
    "questions": [
     {
      "q": "What are Ben, Omar, Amy and Rania drinking?",
      "o": [
-      "Juice",
+      "Tea",
       "Lemonade",
       "Milk"
      ],
@@ -196,7 +196,7 @@
     "examples": [
      {
       "en": "Ben and Amy **are drinking** lemonade.",
-      "ar": "بن وإيمي يشربان العصير."
+      "ar": "بن وإيمي يشربان عصير الليمون."
      },
      {
       "en": "Ben **is showing** Omar a photo.",
@@ -386,7 +386,7 @@
      {
       "q": "___ this? This is my father.",
       "o": [
-       "What's",
+       "Where's",
        "Who's",
        "How's"
       ],
@@ -617,7 +617,7 @@
     "examples": [
      {
       "en": "{s|Ben and Amy} {t|are} {v|drinking} lemonade.",
-      "ar": "بن وإيمي يشربان العصير."
+      "ar": "بن وإيمي يشربان عصير الليمون."
      },
      {
       "en": "{s|Ben} {t|is} {v|showing} Omar a photo.",
@@ -811,7 +811,7 @@
      },
      {
       "en": "{t|Is} {s|it} {v|a bus}?",
-      "ar": "هل هو حافلة؟"
+      "ar": "هل هي حافلة؟"
      }
     ]
    }
@@ -868,7 +868,7 @@
      },
      {
       "type": "type",
-      "q": "Many ___ visit the Dome of the Rock.",
+      "q": "These ___ are my mother and father.",
       "a": [
        "people"
       ]
@@ -1092,7 +1092,7 @@
     "q": "What are the children doing?",
     "qAr": "ماذا يفعل الأطفال؟",
     "a": "They are **drinking lemonade** in the kitchen and **looking at photos**.",
-    "aAr": "إنهم **يشربون العصير** في المطبخ و**ينظرون إلى الصور**.",
+    "aAr": "إنهم **يشربون عصير الليمون** في المطبخ و**ينظرون إلى الصور**.",
     "ex": [
      [
       "They are looking at photos.",

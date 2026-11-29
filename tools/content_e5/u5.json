@@ -11,8 +11,8 @@
     "en": "fat",
     "ar": "سمين",
     "em": "🐷",
-    "ex": "He's fat and has a cat.",
-    "exAr": "هو سمين ولديه قطّة."
+    "ex": "Ben is shorter and fatter in the photo.",
+    "exAr": "بن أقصر وأسمن في الصورة."
    },
    {
     "en": "thin",
@@ -282,7 +282,7 @@
      },
      {
       "en": "Boys and girls like **playing** games.",
-      "ar": "الأولاد والبنات يحبّون اللعب (الألعاب)."
+      "ar": "يحبّ الأولاد والبنات ممارسة الألعاب."
      },
      {
       "en": "She likes **watching** TV.",

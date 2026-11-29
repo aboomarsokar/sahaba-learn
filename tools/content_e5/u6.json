@@ -173,7 +173,7 @@
    {
     "title": "more ... than",
     "titleAr": "المقارنة بـ more + than",
-    "explain": "مع الصفات الطويلة (حرفان صوتيان فأكثر مثل <b>beautiful</b> و<b>expensive</b>) لا نضيف er، بل نضع <b>more</b> قبل الصفة ثم <b>than</b>: <b>more beautiful than</b> = أجمل من. أمّا الصفات القصيرة فنضيف إليها er كما تعلّمنا: <b>cheaper</b> و<b>cooler</b> و<b>warmer</b>.",
+    "explain": "مع الصفات الطويلة (مقطعان صوتيان فأكثر مثل <b>beautiful</b> و<b>expensive</b>) لا نضيف er، بل نضع <b>more</b> قبل الصفة ثم <b>than</b>: <b>more beautiful than</b> = أجمل من. أمّا الصفات القصيرة فنضيف إليها er كما تعلّمنا: <b>cheaper</b> و<b>cooler</b> و<b>warmer</b>.",
     "form": "Subject + is + more + long adjective + than + ...",
     "examples": [
      {
@@ -204,7 +204,7 @@
       "a": 0
      },
      {
-      "q": "A bus is ___ than a bike.",
+      "q": "A pencil is ___ than a car.",
       "o": [
        "cheap",
        "more cheap",
@@ -302,13 +302,13 @@
      },
      {
       "type": "type",
-      "q": "The can is the ___. (small)",
+      "q": "The can is smaller than the carton. The can is the ___. (small)",
       "a": [
        "smallest"
       ]
      },
      {
-      "q": "The chair is big. The sofa is the ___.",
+      "q": "The chair is big. The table is bigger than the chair. The sofa is the ___.",
       "o": [
        "bigger",
        "most big",
@@ -333,7 +333,7 @@
    {
     "title": "Which question",
     "titleAr": "السؤال بـ Which",
-    "explain": "نستعمل <b>Which</b> (أيّ) لنسأل عن الاختيار بين أشياء معيّنة: <b>Which car do you like?</b> = أيّ سيّارة تعجبك؟ ونجيب بذكر الشيء: <b>I like this one.</b> بعد Which نضع الاسم ثم do أو does.",
+    "explain": "نستعمل <b>Which</b> (أيّ) لنسأل عن الاختيار بين أشياء معيّنة: <b>Which car do you like?</b> = أيّ سيّارة تعجبك؟ ونجيب بذكر الشيء: <b>I like this one.</b> بعد Which نضع الاسم ثم do أو does، وقد يأتي بعد الاسم الفعل مباشرةً: <b>Which cars are the most expensive?</b>",
     "form": "Which + noun + do/does + subject + verb?",
     "examples": [
      {
@@ -385,7 +385,7 @@
      },
      {
       "type": "type",
-      "q": "Tell me ___ colour you like.",
+      "q": "Tell me ___ car you like. (أيّ)",
       "a": [
        "which"
       ]
@@ -420,8 +420,8 @@
       "صحيفة"
      ],
      [
-      "internet",
-      "الإنترنت"
+      "earlier",
+      "أبكر"
      ],
      [
       "cheap",
@@ -880,7 +880,7 @@
      },
      {
       "type": "type",
-      "q": "It's very ___ in England.",
+      "q": "It's very ___ in England. (بارد: c _ _ l)",
       "a": [
        "cool"
       ]
@@ -1035,8 +1035,8 @@
     "aAr": "اكتب: الشيء أكثر (صفة) من الشيء الآخر باستعمال more وthan.",
     "ex": [
      [
-      "The Gate of Damascus has a bigger door than my house.",
-      "لباب العامود باب أكبر من باب بيتي."
+      "The giraffe is more beautiful than the elephant.",
+      "الزرافة أجمل من الفيل."
      ]
     ]
    },

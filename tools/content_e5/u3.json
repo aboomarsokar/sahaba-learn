@@ -18,8 +18,8 @@
     "en": "minute",
     "ar": "دقيقة",
     "em": "⏱️",
-    "ex": "Ben runs the 100 metre race in one minute.",
-    "exAr": "يركض بن سباق ١٠٠ متر في دقيقة واحدة."
+    "ex": "I can run 100 metres in one minute.",
+    "exAr": "أستطيع أن أركض ١٠٠ متر في دقيقة واحدة."
    },
    {
     "en": "slow",
@@ -117,8 +117,8 @@
    "title": "Mini-Olympics",
    "paras": [
     {
-     "en": "Ben, Omar, Anas and Jamal are getting ready to run the 100 metre race. Ben wants to come first. His friend says: \"Run fast Ben! I want you to come first!\"",
-     "ar": "بن وعمر وأنس وجمال يستعدّون لركض سباق ١٠٠ متر. بن يريد أن يأتي الأوّل. يقول له صديقه: «اركض بسرعة يا بن! أريدك أن تأتي الأوّل!»"
+     "en": "Ben, Omar, Anas and Jamal are getting ready to run the 100 metre race. Ben wants to come first. \"Run fast Ben! I want you to come first!\"",
+     "ar": "بن وعمر وأنس وجمال يستعدّون لركض سباق ١٠٠ متر. بن يريد أن يأتي الأوّل. «اركض بسرعة يا بن! أريدك أن تأتي الأوّل!»"
     },
     {
      "en": "Rania and her friends are walking fast for the egg and spoon race. It is a 50 metre race. Rania is second. Her friend Reem is first. \"Walk fast Rania! You're coming second. Fatima is third!\" \"Reem is very fast! She's first! Well done Reem!\"",
@@ -198,7 +198,7 @@
    {
     "title": "Ordinal numbers",
     "titleAr": "الأعداد الترتيبية",
-    "explain": "نستعمل <b>الأعداد الترتيبية</b> لنقول <b>المركز</b> أو الترتيب: first (الأوّل)، second (الثاني)، third (الثالث). بعد الثالث نضيف غالباً <b>th</b> إلى العدد: four<b>th</b>، six<b>th</b>، seven<b>th</b>، ten<b>th</b>. انتبه لأربعة تغييرات: five ← fi<b>f</b>th، eight ← eigh<b>th</b> (نضيف h فقط)، nine ← nin<b>th</b> (يسقط e)، twelve ← twel<b>f</b>th.",
+    "explain": "نستعمل <b>الأعداد الترتيبية</b> لنقول <b>المركز</b> أو الترتيب: first (الأوّل)، second (الثاني)، third (الثالث). بعد الثالث نضيف غالباً <b>th</b> إلى العدد: four<b>th</b>، six<b>th</b>، seven<b>th</b>، ten<b>th</b>. انتبه لأربعة تغييرات: five ← fi<b>f</b>th، eight ← eight<b>h</b> (نضيف h فقط)، nine ← nin<b>th</b> (يسقط e)، twelve ← twel<b>f</b>th.",
     "form": "Name + is + first / second / third / fourth … (+ in the race)",
     "examples": [
      {
@@ -726,7 +726,7 @@
       ]
      },
      {
-      "q": "A ___ is a sport where runners try to be the fastest.",
+      "q": "A ___ is a competition to find who is the fastest.",
       "o": [
        "race",
        "metre",
@@ -749,13 +749,13 @@
       "a": 0
      },
      {
-      "q": "Who ___ taking the photo?",
+      "q": "Look! I ___ taking a photo of Omar.",
       "o": [
        "am",
        "is",
        "are"
       ],
-      "a": 1
+      "a": 0
      },
      {
       "type": "type",
@@ -833,7 +833,7 @@
       "why": "They are running the 100 metre race."
      },
      {
-      "q": "What does the speaker say to Reem?",
+      "q": "What do people say to Reem?",
       "o": [
        "Look at the board!",
        "Come on Reem!",
@@ -848,7 +848,7 @@
  "summary": {
   "title": "الألعاب الأولمبية المصغّرة",
   "titleEn": "Mini-Olympics",
-  "intro": "يتعلّم الطالب في هذه الوحدة الأعداد الترتيبية من first إلى twelfth لوصف المراكز في السباقات، ويتعلّم المضارع المستمر (is / are + V-ing) للكلام عمّا يحدث الآن، ويقرأ عن سباقات الجري والسباحة في مدرسة رانيا وعمر.",
+  "intro": "يتعلّم الطالب في هذه الوحدة الأعداد الترتيبية من first إلى twelfth لوصف المراكز في السباقات، ويتعلّم المضارع المستمر (is / are + V-ing) للكلام عمّا يحدث الآن، ويقرأ عن سباقات الجري والسباحة في الوحدة.",
   "qa": [
    {
     "t": "vocab",
@@ -905,7 +905,7 @@
     "t": "grammar",
     "q": "How do we make ordinal numbers?",
     "qAr": "كيف نكوّن الأعداد الترتيبية؟",
-    "a": "After third we add **th**: four**th**, six**th**, ten**th**. Careful: fi**f**th, eigh**th**, nin**th**, twel**f**th.",
+    "a": "After third we add **th**: four**th**, six**th**, ten**th**. Careful: fi**f**th, eight**h**, nin**th**, twel**f**th.",
     "aAr": "بعد الثالث نضيف **th**: fourth وsixth وtenth. وانتبه: fifth وeighth وninth وtwelfth.",
     "ex": [
      [

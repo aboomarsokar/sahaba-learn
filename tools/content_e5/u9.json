@@ -1,1074 +1,1074 @@
 {
- "n": 9,
- "title": "حذاء الذئب",
- "titleEn": "The wolf's shoes",
- "lesson": {
-  "id": "9-1",
-  "title": "The wolf's shoes",
-  "titleAr": "حذاء الذئب",
-  "vocab": [
-   {
-    "en": "wolf",
-    "ar": "ذئب",
-    "em": "🐺",
-    "ex": "A wolf heard the goat.",
-    "exAr": "سمع ذئبٌ الماعز."
-   },
-   {
-    "en": "hear",
-    "ar": "يسمع",
-    "em": "👂",
-    "ex": "I didn't hear you. Please say that again.",
-    "exAr": "لم أسمعك. من فضلك أعد ما قلتَ."
-   },
-   {
-    "en": "road",
-    "ar": "طريق",
-    "em": "🛣️",
-    "ex": "The wolf put his left shoe on the road.",
-    "exAr": "وضع الذئب فردة حذائه اليسرى على الطريق."
-   },
-   {
-    "en": "hide",
-    "ar": "يختبئ",
-    "em": "🙈",
-    "ex": "He hid behind a tree.",
-    "exAr": "اختبأ خلف شجرة."
-   },
-   {
-    "en": "both",
-    "ar": "كلاهما / كلتاهما",
-    "em": "👟",
-    "ex": "Lucky for me! I want both shoes.",
-    "exAr": "يا لحظّي! أريد الفردتين معاً."
-   },
-   {
-    "en": "look for",
-    "ar": "يبحث عن",
-    "em": "🔍",
-    "ex": "He went to look for the left shoe.",
-    "exAr": "ذهب يبحث عن فردة الحذاء اليسرى."
-   },
-   {
-    "en": "with",
-    "ar": "مع",
-    "em": "🤝",
-    "ex": "Come with me!",
-    "exAr": "تعالَ معي!"
-   },
-   {
-    "en": "laugh",
-    "ar": "يضحك",
-    "em": "😂",
-    "ex": "The wolf laughed.",
-    "exAr": "ضحك الذئب."
-   },
-   {
-    "en": "end",
-    "ar": "نهاية",
-    "em": "🏁",
-    "ex": "In the end the greedy farmer got nothing!",
-    "exAr": "وفي النهاية لم يحصل المزارع الطمّاع على شيء!"
-   },
-   {
-    "en": "greedy",
-    "ar": "طمّاع",
-    "em": "🤑",
-    "ex": "The greedy farmer got nothing.",
-    "exAr": "المزارع الطمّاع لم يحصل على شيء."
-   },
-   {
-    "en": "nothing",
-    "ar": "لا شيء",
-    "em": "🚫",
-    "ex": "In the end I got nothing.",
-    "exAr": "وفي النهاية لم أحصل على شيء."
-   },
-   {
-    "en": "angry",
-    "ar": "غاضب",
-    "em": "😠",
-    "ex": "The farmer was very angry.",
-    "exAr": "كان المزارع غاضباً جدّاً."
-   },
-   {
-    "en": "goat",
-    "ar": "ماعز",
-    "em": "🐐",
-    "ex": "A farmer bought a big goat at the market.",
-    "exAr": "اشترى مزارعٌ ماعزاً كبيراً من السوق."
-   },
-   {
-    "en": "farmer",
-    "ar": "مزارع",
-    "em": "👨‍🌾",
-    "ex": "The farmer saw the shoe.",
-    "exAr": "رأى المزارع الحذاء."
-   }
-  ],
-  "reading": {
-   "title": "The wolf's shoes",
-   "paras": [
-    {
-     "en": "Once upon a time, a farmer bought a big goat at the market. The farmer and the goat walked home. A wolf heard the goat. The clever wolf wanted the goat.",
-     "ar": "في قديم الزمان اشترى مزارعٌ ماعزاً كبيراً من السوق. ومشى المزارع والماعز إلى البيت. سمع ذئبٌ الماعز. وأراد الذئب الذكي أن يأخذ الماعز."
-    },
-    {
-     "en": "The wolf put his left shoe on the road. He hid behind a tree. The farmer saw the shoe. “That's a good shoe but I don't want one shoe,” he said. He wanted two shoes. The wolf took his left shoe. The wolf was faster than the farmer.",
-     "ar": "وضع الذئب فردة حذائه اليسرى على الطريق واختبأ خلف شجرة. رأى المزارع الحذاء. قال: «هذا حذاء جيّد لكنّني لا أريد فردةً واحدة». كان يريد حذاءين. فأخذ الذئب فردته اليسرى. وكان الذئب أسرع من المزارع."
-    },
-    {
-     "en": "Now the wolf put his right shoe on the road. He hid. The farmer saw the shoe. “That's the second shoe. Lucky for me! I want both shoes,” he said.",
-     "ar": "ثمّ وضع الذئب فردة حذائه اليمنى على الطريق واختبأ. رأى المزارع الحذاء. قال: «هذه هي الفردة الثانية. يا لحظّي! أريد الفردتين معاً»."
-    },
-    {
-     "en": "The farmer put the right shoe next to his goat. He went to look for the left shoe.",
-     "ar": "وضع المزارع فردة الحذاء اليمنى بجانب ماعزه. وذهب يبحث عن فردة الحذاء اليسرى."
-    },
-    {
-     "en": "The wolf laughed. He took his right shoe and he took the goat.",
-     "ar": "ضحك الذئب. أخذ فردته اليمنى وأخذ الماعز أيضاً."
-    },
-    {
-     "en": "In the end the greedy farmer got nothing! The farmer was very angry.",
-     "ar": "وفي النهاية لم يحصل المزارع الطمّاع على شيء! وكان المزارع غاضباً جدّاً."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What did the farmer buy at the market?",
-     "o": [
-      "A big goat",
-      "A wolf",
-      "Two shoes"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Where did the wolf hide?",
-     "o": [
-      "Behind a house",
-      "Behind a tree",
-      "Behind the goat"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Why did the farmer not take the first shoe?",
-     "o": [
-      "He was angry",
-      "He did not see it",
-      "He did not want just one shoe"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Where did the farmer put the right shoe?",
-     "o": [
-      "Next to his goat",
-      "On the road",
-      "Behind a tree"
-     ],
-     "a": 0
-    },
-    {
-     "q": "How did the farmer feel at the end?",
-     "o": [
-      "Happy",
-      "Very angry",
-      "Clever"
-     ],
-     "a": 1
-    },
-    {
-     "tf": true,
-     "q": "The wolf was faster than the farmer."
-    },
-    {
-     "tf": false,
-     "q": "In the end the farmer got two shoes and the goat."
-    }
-   ]
-  },
-  "rules": [
-   {
-    "title": "Past simple: negative (didn't)",
-    "titleAr": "الماضي البسيط: النفي (didn't)",
-    "explain": "للنفي في الماضي نستعمل <b>did not</b> وتُختصر <b>didn't</b> قبل الفعل، ويرجع الفعل إلى <b>صورته الأصلية</b> (بلا -ed وبلا صيغة الماضي). نقول: I didn't <b>take</b> it، ولا نقول: I didn't took it.",
-    "form": "Subject + didn't (did not) + V (base form)",
-    "examples": [
-     {
-      "en": "I **didn't** take it.",
-      "ar": "لم آخذه."
-     },
-     {
-      "en": "I **didn't** hear you.",
-      "ar": "لم أسمعك."
-     },
-     {
-      "en": "The wolf **didn't** buy a goat.",
-      "ar": "لم يشترِ الذئب ماعزاً."
-     }
-    ],
-    "questions": [
-     {
-      "q": "The wolf ___ hide in the house.",
-      "o": [
-       "didn't",
-       "doesn't",
-       "not"
-      ],
-      "a": 0
-     },
-     {
-      "q": "She didn't ___ the shoe.",
-      "o": [
-       "took",
-       "take",
-       "taking"
-      ],
-      "a": 1
-     },
-     {
-      "type": "type",
-      "q": "I ___ see the wolf. (negative past)",
-      "a": [
-       "didn't",
-       "did not"
-      ]
-     },
-     {
-      "type": "order",
-      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-      "words": [
-       "The",
-       "farmer",
-       "didn't",
-       "laugh."
-      ]
-     },
-     {
-      "q": "Choose the correct sentence (Unit 9: The wolf's shoes).",
-      "o": [
-       "He didn't went home.",
-       "He not go home.",
-       "He didn't go home."
-      ],
-      "a": 2
-     }
-    ]
-   },
-   {
-    "title": "Past simple: questions (Did …?)",
-    "titleAr": "الماضي البسيط: الأسئلة (Did …?)",
-    "explain": "نسأل عن الماضي بـ<b>Did</b> في أوّل الجملة، ثمّ الفاعل، ثمّ الفعل <b>بصورته الأصلية</b>. ونجيب باختصار: <b>Yes, I did.</b> أو <b>No, I didn't.</b> ومع أسئلة المعلومات نضع كلمة السؤال أوّلاً (Where / What) ثمّ did.",
-    "form": "Did + subject + V (base form)?",
-    "examples": [
-     {
-      "en": "**Did** the wolf take the goat?",
-      "ar": "هل أخذ الذئب الماعز؟"
-     },
-     {
-      "en": "**Did** you see your friend yesterday?",
-      "ar": "هل رأيتَ صديقك أمس؟"
-     },
-     {
-      "en": "Where **did** you go yesterday?",
-      "ar": "إلى أين ذهبتَ أمس؟"
-     },
-     {
-      "en": "What **did** the farmer buy?",
-      "ar": "ماذا اشترى المزارع؟"
-     }
-    ],
-    "questions": [
-     {
-      "q": "___ the wolf laugh?",
-      "o": [
-       "Does",
-       "Was",
-       "Did"
-      ],
-      "a": 2
-     },
-     {
-      "q": "Did you hide? Yes, I ___.",
-      "o": [
-       "do",
-       "did",
-       "hid"
-      ],
-      "a": 1
-     },
-     {
-      "type": "type",
-      "q": "What ___ you buy last week?",
-      "a": [
-       "did"
-      ]
-     },
-     {
-      "type": "order",
-      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-      "words": [
-       "What",
-       "did",
-       "the",
-       "farmer",
-       "buy?"
-      ]
-     },
-     {
-      "q": "Did he ___ the goat?",
-      "o": [
-       "took",
-       "takes",
-       "take"
-      ],
-      "a": 2
-     }
-    ]
-   },
-   {
-    "title": "Was and were",
-    "titleAr": "كان وكانوا (was / were)",
-    "explain": "فعل الكينونة <b>am / is</b> يصير في الماضي <b>was</b>، و<b>are</b> يصير <b>were</b>. نستعمل <b>was</b> مع I وhe وshe وit والمفرد، و<b>were</b> مع you وwe وthey والجمع.",
-    "form": "I / he / she / it + was ... ، you / we / they + were ...",
-    "examples": [
-     {
-      "en": "The wolf **was** clever.",
-      "ar": "كان الذئب ذكيّاً."
-     },
-     {
-      "en": "The farmer **was** greedy.",
-      "ar": "كان المزارع طمّاعاً."
-     },
-     {
-      "en": "Both shoes **were** on the road.",
-      "ar": "كانت الفردتان كلتاهما على الطريق."
-     }
-    ],
-    "questions": [
-     {
-      "q": "The farmer ___ very angry.",
-      "o": [
-       "were",
-       "was",
-       "am"
-      ],
-      "a": 1
-     },
-     {
-      "q": "They ___ at the market yesterday.",
-      "o": [
-       "was",
-       "is",
-       "were"
-      ],
-      "a": 2
-     },
-     {
-      "type": "type",
-      "q": "We ___ happy yesterday.",
-      "a": [
-       "were"
-      ]
-     },
-     {
-      "type": "order",
-      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-      "words": [
-       "I",
-       "was",
-       "at",
-       "home",
-       "yesterday."
-      ]
-     },
-     {
-      "q": "Both goats ___ on the road.",
-      "o": [
-       "was",
-       "were",
-       "is"
-      ],
-      "a": 1
-     }
-    ]
-   }
-  ],
-  "mastery": [
-   {
-    "q": "ما معنى كلمة angry؟",
-    "o": [
-     "حزين",
-     "غاضب",
-     "جائع"
-    ],
-    "a": 1,
-    "lv": "easy"
-   },
-   {
-    "q": "كيف نقول «يضحك» بالإنجليزية؟",
-    "o": [
-     "hear",
-     "hide",
-     "laugh"
-    ],
-    "a": 2,
-    "lv": "easy"
-   },
-   {
-    "type": "match",
-    "q": "صِل كلّ كلمة بمعناها",
-    "pairs": [
-     [
-      "road",
-      "طريق"
-     ],
-     [
-      "hide",
-      "يختبئ"
-     ],
-     [
-      "nothing",
-      "لا شيء"
-     ],
-     [
-      "both",
-      "كلاهما"
-     ]
-    ],
-    "lv": "easy"
-   },
-   {
-    "tf": true,
-    "q": "The farmer bought a goat at the market.",
-    "lv": "easy"
-   },
-   {
-    "type": "type",
-    "q": "Come ___ me!",
-    "a": [
-     "with"
-    ],
-    "lv": "easy"
-   },
-   {
-    "q": "The farmer ___ the goat at the market.",
-    "o": [
-     "buy",
-     "buys",
-     "bought"
-    ],
-    "a": 2,
-    "lv": "medium"
-   },
-   {
-    "type": "order",
-    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-    "words": [
-     "The",
-     "wolf",
-     "hid",
-     "behind",
-     "a",
-     "tree."
-    ],
-    "lv": "medium"
-   },
-   {
-    "q": "Why did the wolf put the shoes on the road?",
-    "o": [
-     "To take the goat",
-     "To sell them",
-     "To play"
-    ],
-    "a": 0,
-    "lv": "medium"
-   },
-   {
-    "tf": false,
-    "q": "The farmer laughed at the wolf in the end.",
-    "why": "الذئب هو الذي ضحك، أمّا المزارع فغضب.",
-    "lv": "medium"
-   },
-   {
-    "q": "ما معنى «look for»؟",
-    "o": [
-     "ينظر إلى",
-     "يبتعد عن",
-     "يبحث عن"
-    ],
-    "a": 2,
-    "lv": "medium"
-   },
-   {
-    "q": "The farmer was ___ because he lost his goat.",
-    "o": [
-     "angry",
-     "happy",
-     "clever"
-    ],
-    "a": 0,
-    "lv": "medium"
-   },
-   {
-    "type": "type",
-    "q": "Did the wolf take the goat? No, he ___.",
-    "a": [
-     "didn't",
-     "did not"
-    ],
-    "lv": "hard"
-   },
-   {
-    "q": "Which sentence is correct (Unit 9: The wolf's shoes)?",
-    "o": [
-     "The wolf didn't took the goat.",
-     "The wolf didn't take the goat.",
-     "The wolf not take the goat."
-    ],
-    "a": 1,
-    "lv": "hard"
-   },
-   {
-    "type": "order",
-    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-    "words": [
-     "Did",
-     "the",
-     "farmer",
-     "get",
-     "the",
-     "goat?"
-    ],
-    "lv": "hard"
-   },
-   {
-    "tf": false,
-    "q": "We say: He didn't hid behind the tree.",
-    "why": "بعد didn't نستعمل الفعل الأصلي: He didn't hide.",
-    "lv": "hard"
-   },
-   {
-    "type": "type",
-    "q": "In the ___, the greedy farmer got nothing.",
-    "a": [
-     "end"
-    ],
-    "lv": "hard"
-   }
-  ]
- },
- "rulecards": {
-  "9-1#0": [
-   {
-    "k": "intro",
-    "useEn": "We use {t|didn't} + {v|base verb} to say something did not happen in the past.",
-    "useAr": "نستعمل {t|didn't} + {v|الفعل الأصلي} لنقول إنّ شيئاً لم يحدث في الماضي.",
-    "signals": [
-     "yesterday",
-     "last week",
-     "didn't"
-    ]
-   },
-   {
-    "k": "pos",
-    "label": "Positive",
-    "labelAr": "المثبت",
-    "formula": "{s|Subject} + {v|V2 (past form)}",
-    "examples": [
-     {
-      "en": "The wolf {v|took} the goat.",
-      "ar": "أخذ الذئب الماعز."
-     },
-     {
-      "en": "He {v|hid} behind a tree.",
-      "ar": "اختبأ خلف شجرة."
-     }
-    ],
-    "tip": "في المثبت نستعمل صيغة الماضي: took وhid وsaw."
-   },
-   {
-    "k": "neg",
-    "label": "Negative",
-    "labelAr": "المنفي",
-    "formula": "{s|Subject} + {n|didn't} + {v|V (base)}",
-    "examples": [
-     {
-      "en": "I {n|didn't} {v|take} it.",
-      "ar": "لم آخذه."
-     },
-     {
-      "en": "The farmer {n|didn't} {v|laugh}.",
-      "ar": "لم يضحك المزارع."
-     }
-    ],
-    "tip": "بعد didn't يرجع الفعل إلى أصله: didn't take لا didn't took."
-   },
-   {
-    "k": "q",
-    "label": "Question",
-    "labelAr": "السؤال",
-    "formula": "{t|Did} + {s|subject} + {v|V (base)}?",
-    "examples": [
-     {
-      "en": "{t|Did} the wolf {v|take} the goat?",
-      "ar": "هل أخذ الذئب الماعز؟"
-     }
-    ],
-    "tip": "الجواب المختصر: No, he didn't."
-   },
-   {
-    "k": "note",
-    "label": "Note",
-    "labelAr": "ملاحظة",
-    "body": "did وdidn't يحملان معنى الماضي وحدهما، فلا نضيف -ed ولا نستعمل V2 معهما.",
-    "examples": [
-     {
-      "en": "He didn't see the goat.",
-      "ar": "لم يرَ الماعز."
-     }
-    ]
-   }
-  ],
-  "9-1#1": [
-   {
-    "k": "intro",
-    "useEn": "We use {t|Did} to ask about the past. The answer is {v|Yes, I did} or {n|No, I didn't}.",
-    "useAr": "نستعمل {t|Did} لنسأل عن الماضي. والجواب {v|Yes, I did} أو {n|No, I didn't}.",
-    "signals": [
-     "yesterday",
-     "last week",
-     "Did"
-    ]
-   },
-   {
-    "k": "pos",
-    "label": "Yes / No questions",
-    "labelAr": "أسئلة نعم/لا",
-    "formula": "{t|Did} + {s|subject} + {v|V (base)}?",
-    "examples": [
-     {
-      "en": "{t|Did} you {v|see} your friend yesterday?",
-      "ar": "هل رأيتَ صديقك أمس؟"
-     },
-     {
-      "en": "{t|Did} the wolf {v|laugh}?",
-      "ar": "هل ضحك الذئب؟"
-     }
-    ],
-    "tip": "الجواب: Yes, he did. / No, he didn't."
-   },
-   {
-    "k": "q",
-    "label": "Wh- questions",
-    "labelAr": "أسئلة المعلومات",
-    "formula": "{t|Wh-word} + did + {s|subject} + {v|V (base)}?",
-    "examples": [
-     {
-      "en": "Where {t|did} you {v|go} yesterday?",
-      "ar": "إلى أين ذهبتَ أمس؟"
-     },
-     {
-      "en": "What {t|did} you {v|buy} last week?",
-      "ar": "ماذا اشتريتَ الأسبوع الماضي؟"
-     }
-    ],
-    "tip": "الجواب بجملة كاملة: I went to the market."
-   },
-   {
-    "k": "note",
-    "label": "Note",
-    "labelAr": "ملاحظة",
-    "body": "بعد Did يأتي الفعل بصورته الأصلية دائماً: Did he take؟ لا Did he took؟",
-    "examples": [
-     {
-      "en": "Did the farmer get the goat?",
-      "ar": "هل حصل المزارع على الماعز؟"
-     }
-    ]
-   }
-  ],
-  "9-1#2": [
-   {
-    "k": "intro",
-    "useEn": "We use {t|was} and {t|were} for the past of {v|am / is / are}.",
-    "useAr": "نستعمل {t|was} و{t|were} للماضي من {v|am / is / are}.",
-    "signals": [
-     "yesterday",
-     "last Monday",
-     "was / were"
-    ]
-   },
-   {
-    "k": "pos",
-    "label": "Positive",
-    "labelAr": "المثبت",
-    "formula": "{s|I / he / she / it} + {v|was}  ·  {s|you / we / they} + {v|were}",
-    "examples": [
-     {
-      "en": "The wolf {v|was} clever.",
-      "ar": "كان الذئب ذكيّاً."
-     },
-     {
-      "en": "Both shoes {v|were} on the road.",
-      "ar": "كانت الفردتان على الطريق."
-     }
-    ],
-    "tip": "المفرد مع was، والجمع مع were."
-   },
-   {
-    "k": "neg",
-    "label": "Negative",
-    "labelAr": "المنفي",
-    "formula": "{s|Subject} + {v|was / were} + {n|not}",
-    "examples": [
-     {
-      "en": "The farmer {v|was} {n|not} happy.",
-      "ar": "لم يكن المزارع سعيداً."
-     },
-     {
-      "en": "They {v|were} {n|not} at home.",
-      "ar": "لم يكونوا في البيت."
-     }
-    ],
-    "tip": "الاختصار: wasn't وweren't."
-   },
-   {
-    "k": "q",
-    "label": "Question",
-    "labelAr": "السؤال",
-    "formula": "{v|Was / Were} + {s|subject} + ...?",
-    "examples": [
-     {
-      "en": "{v|Was} the wolf clever?",
-      "ar": "هل كان الذئب ذكيّاً؟"
-     },
-     {
-      "en": "{v|Were} they at the market?",
-      "ar": "هل كانوا في السوق؟"
-     }
-    ],
-    "tip": "الجواب: Yes, he was. / No, they weren't."
-   }
-  ]
- },
- "worksheet": {
-  "readingFrom": 9,
-  "sections": [
-   {
-    "k": "vocab",
-    "questions": [
-     {
-      "q": "Which word means «طمّاع»؟",
-      "o": [
-       "clever",
-       "greedy",
-       "both"
-      ],
-      "a": 1
-     },
-     {
-      "q": "He went to ___ the left shoe.",
-      "o": [
-       "look at",
-       "look like",
-       "look for"
-      ],
-      "a": 2
-     },
-     {
-      "type": "type",
-      "q": "I can't ___ you. Please speak louder.",
-      "a": [
-       "hear"
-      ]
-     },
-     {
-      "q": "A wolf is a kind of ___.",
-      "o": [
-       "animal",
-       "fruit",
-       "shoe"
-      ],
-      "a": 0
-     },
-     {
-      "type": "type",
-      "q": "___ of my shoes were under the bed.",
-      "a": [
-       "Both",
-       "both"
-      ]
-     },
-     {
-      "q": "The opposite of «start» is ___.",
-      "o": [
-       "goat",
-       "end",
-       "with"
-      ],
-      "a": 1
-     }
-    ]
-   },
-   {
-    "k": "grammar",
-    "questions": [
-     {
-      "q": "He ___ to the market yesterday.",
-      "o": [
-       "go",
-       "going",
-       "went"
-      ],
-      "a": 2
-     },
-     {
-      "q": "The wolf ___ very clever.",
-      "o": [
-       "am",
-       "was",
-       "were"
-      ],
-      "a": 1
-     },
-     {
-      "q": "Nour is ___ to music now.",
-      "o": [
-       "listening",
-       "listen",
-       "listened"
-      ],
-      "a": 0
-     },
-     {
-      "q": "My parents ___ in the zoo last Monday.",
-      "o": [
-       "are",
-       "were",
-       "was"
-      ],
-      "a": 1
-     },
-     {
-      "type": "type",
-      "q": "What did you buy last week? I ___ a dress.",
-      "a": [
-       "bought"
-      ]
-     },
-     {
-      "type": "order",
-      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
-      "words": [
-       "Did",
-       "the",
-       "wolf",
-       "hear",
-       "the",
-       "goat?"
-      ]
-     }
-    ]
-   },
-   {
-    "k": "reading",
-    "questions": [
-     {
-      "q": "Who wanted the goat?",
-      "o": [
-       "The farmer",
-       "The clever wolf",
-       "The market"
-      ],
-      "a": 1
-     },
-     {
-      "tf": true,
-      "q": "The farmer saw the left shoe first."
-     },
-     {
-      "tf": false,
-      "q": "The wolf got nothing in the end."
-     },
-     {
-      "q": "How did the farmer go home from the market?",
-      "o": [
-       "He drove",
-       "He walked",
-       "He ran"
-      ],
-      "a": 1
-     },
-     {
-      "type": "type",
-      "q": "The wolf hid ___ a tree.",
-      "a": [
-       "behind"
-      ]
-     }
-    ]
-   }
-  ]
- },
- "summary": {
+  "n": 9,
   "title": "حذاء الذئب",
   "titleEn": "The wolf's shoes",
-  "intro": "في هذه الوحدة تقرأ قصّة طريفة عن ذئبٍ ذكي ومزارعٍ طمّاع، وتتعلّم كلمات جديدة مثل wolf وhide وgreedy. وتتدرّب على الحديث عن الماضي: النفي بـ didn't، والأسئلة بـ Did، واستعمال was وwere.",
-  "qa": [
-   {
-    "t": "vocab",
-    "q": "What does 'greedy' mean?",
-    "qAr": "ما معنى greedy؟",
-    "a": "A **greedy** person wants too much.",
-    "aAr": "الطمّاع يريد أكثر ممّا يحتاج.",
-    "ex": [
-     [
-      "The greedy farmer got nothing.",
-      "المزارع الطمّاع لم يحصل على شيء."
-     ]
+  "lesson": {
+    "id": "9-1",
+    "title": "The wolf's shoes",
+    "titleAr": "حذاء الذئب",
+    "vocab": [
+      {
+        "en": "wolf",
+        "ar": "ذئب",
+        "em": "🐺",
+        "ex": "A wolf heard the goat.",
+        "exAr": "سمع ذئبٌ الماعز."
+      },
+      {
+        "en": "hear",
+        "ar": "يسمع",
+        "em": "👂",
+        "ex": "I didn't hear you. Please say that again.",
+        "exAr": "لم أسمعك. من فضلك أعد ما قلتَ."
+      },
+      {
+        "en": "road",
+        "ar": "طريق",
+        "em": "🛣️",
+        "ex": "The wolf put his left shoe on the road.",
+        "exAr": "وضع الذئب فردة حذائه اليسرى على الطريق."
+      },
+      {
+        "en": "hide",
+        "ar": "يختبئ",
+        "em": "🙈",
+        "ex": "He hid behind a tree.",
+        "exAr": "اختبأ خلف شجرة."
+      },
+      {
+        "en": "both",
+        "ar": "كلاهما / كلتاهما",
+        "em": "👟",
+        "ex": "Lucky for me! I want both shoes.",
+        "exAr": "يا لحظّي! أريد الفردتين معاً."
+      },
+      {
+        "en": "look for",
+        "ar": "يبحث عن",
+        "em": "🔍",
+        "ex": "He went to look for the left shoe.",
+        "exAr": "ذهب يبحث عن فردة الحذاء اليسرى."
+      },
+      {
+        "en": "with",
+        "ar": "مع",
+        "em": "🤝",
+        "ex": "Come with me!",
+        "exAr": "تعالَ معي!"
+      },
+      {
+        "en": "laugh",
+        "ar": "يضحك",
+        "em": "😂",
+        "ex": "The wolf laughed.",
+        "exAr": "ضحك الذئب."
+      },
+      {
+        "en": "end",
+        "ar": "نهاية",
+        "em": "🏁",
+        "ex": "In the end the greedy farmer got nothing!",
+        "exAr": "وفي النهاية لم يحصل المزارع الطمّاع على شيء!"
+      },
+      {
+        "en": "greedy",
+        "ar": "طمّاع",
+        "em": "🤑",
+        "ex": "The greedy farmer got nothing.",
+        "exAr": "المزارع الطمّاع لم يحصل على شيء."
+      },
+      {
+        "en": "nothing",
+        "ar": "لا شيء",
+        "em": "🚫",
+        "ex": "In the end I got nothing.",
+        "exAr": "وفي النهاية لم أحصل على شيء."
+      },
+      {
+        "en": "angry",
+        "ar": "غاضب",
+        "em": "😠",
+        "ex": "The farmer was very angry.",
+        "exAr": "كان المزارع غاضباً جدّاً."
+      },
+      {
+        "en": "goat",
+        "ar": "ماعز",
+        "em": "🐐",
+        "ex": "A farmer bought a big goat at the market.",
+        "exAr": "اشترى مزارعٌ ماعزاً كبيراً من السوق."
+      },
+      {
+        "en": "farmer",
+        "ar": "مزارع",
+        "em": "👨‍🌾",
+        "ex": "The farmer saw the shoe.",
+        "exAr": "رأى المزارع الحذاء."
+      }
+    ],
+    "reading": {
+      "title": "The wolf's shoes",
+      "paras": [
+        {
+          "en": "Once upon a time, a farmer bought a big goat at the market. The farmer and the goat walked home. A wolf heard the goat. The clever wolf wanted the goat.",
+          "ar": "في قديم الزمان اشترى مزارعٌ ماعزاً كبيراً من السوق. ومشى المزارع والماعز إلى البيت. سمع ذئبٌ الماعز. وأراد الذئب الذكي أن يأخذ الماعز."
+        },
+        {
+          "en": "The wolf put his left shoe on the road. He hid behind a tree. The farmer saw the shoe. “That's a good shoe but I don't want one shoe,” he said. He wanted two shoes. The wolf took his left shoe. The wolf was faster than the farmer.",
+          "ar": "وضع الذئب فردة حذائه اليسرى على الطريق واختبأ خلف شجرة. رأى المزارع الحذاء. قال: «هذا حذاء جيّد لكنّني لا أريد فردةً واحدة». كان يريد حذاءين. فأخذ الذئب فردته اليسرى. وكان الذئب أسرع من المزارع."
+        },
+        {
+          "en": "Now the wolf put his right shoe on the road. He hid. The farmer saw the shoe. “That's the second shoe. Lucky for me! I want both shoes,” he said.",
+          "ar": "ثمّ وضع الذئب فردة حذائه اليمنى على الطريق واختبأ. رأى المزارع الحذاء. قال: «هذه هي الفردة الثانية. يا لحظّي! أريد الفردتين معاً»."
+        },
+        {
+          "en": "The farmer put the right shoe next to his goat. He went to look for the left shoe.",
+          "ar": "وضع المزارع فردة الحذاء اليمنى بجانب ماعزه. وذهب يبحث عن فردة الحذاء اليسرى."
+        },
+        {
+          "en": "The wolf laughed. He took his right shoe and he took the goat.",
+          "ar": "ضحك الذئب. أخذ فردته اليمنى وأخذ الماعز."
+        },
+        {
+          "en": "In the end the greedy farmer got nothing! The farmer was very angry.",
+          "ar": "وفي النهاية لم يحصل المزارع الطمّاع على شيء! وكان المزارع غاضباً جدّاً."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did the farmer buy at the market?",
+          "o": [
+            "A big goat",
+            "A wolf",
+            "Two shoes"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where did the wolf hide?",
+          "o": [
+            "Behind a house",
+            "Behind a tree",
+            "Behind the goat"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Why did the farmer not take the first shoe?",
+          "o": [
+            "He was angry",
+            "He did not see it",
+            "He did not want just one shoe"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where did the farmer put the right shoe?",
+          "o": [
+            "Next to his goat",
+            "On the road",
+            "Behind a tree"
+          ],
+          "a": 0
+        },
+        {
+          "q": "How did the farmer feel at the end?",
+          "o": [
+            "Happy",
+            "Very angry",
+            "Clever"
+          ],
+          "a": 1
+        },
+        {
+          "tf": true,
+          "q": "The wolf was faster than the farmer."
+        },
+        {
+          "tf": false,
+          "q": "In the end the farmer got two shoes and the goat."
+        }
+      ]
+    },
+    "rules": [
+      {
+        "title": "Past simple: negative (didn't)",
+        "titleAr": "الماضي البسيط: النفي (didn't)",
+        "explain": "للنفي في الماضي نستعمل <b>did not</b> وتُختصر <b>didn't</b> قبل الفعل، ويرجع الفعل إلى <b>صورته الأصلية</b> (بلا -ed وبلا صيغة الماضي). نقول: I didn't <b>take</b> it، ولا نقول: I didn't took it.",
+        "form": "Subject + didn't (did not) + V (base form)",
+        "examples": [
+          {
+            "en": "I **didn't** take it.",
+            "ar": "لم آخذه."
+          },
+          {
+            "en": "I **didn't** hear you.",
+            "ar": "لم أسمعك."
+          },
+          {
+            "en": "The wolf **didn't** buy a goat.",
+            "ar": "لم يشترِ الذئب ماعزاً."
+          }
+        ],
+        "questions": [
+          {
+            "q": "The wolf ___ hide in the house.",
+            "o": [
+              "didn't",
+              "doesn't",
+              "not"
+            ],
+            "a": 0
+          },
+          {
+            "q": "She didn't ___ the shoe.",
+            "o": [
+              "took",
+              "take",
+              "taking"
+            ],
+            "a": 1
+          },
+          {
+            "type": "type",
+            "q": "I ___ see the wolf. (negative past)",
+            "a": [
+              "didn't",
+              "did not"
+            ]
+          },
+          {
+            "type": "order",
+            "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+            "words": [
+              "The",
+              "farmer",
+              "didn't",
+              "laugh."
+            ]
+          },
+          {
+            "q": "Choose the correct sentence (Unit 9: The wolf's shoes).",
+            "o": [
+              "He didn't went home.",
+              "He not go home.",
+              "He didn't go home."
+            ],
+            "a": 2
+          }
+        ]
+      },
+      {
+        "title": "Past simple: questions (Did …?)",
+        "titleAr": "الماضي البسيط: الأسئلة (Did …?)",
+        "explain": "نسأل عن الماضي بـ<b>Did</b> في أوّل الجملة، ثمّ الفاعل، ثمّ الفعل <b>بصورته الأصلية</b>. ونجيب باختصار: <b>Yes, I did.</b> أو <b>No, I didn't.</b> ومع أسئلة المعلومات نضع كلمة السؤال أوّلاً (Where / What) ثمّ did.",
+        "form": "Did + subject + V (base form)?",
+        "examples": [
+          {
+            "en": "**Did** the wolf take the goat?",
+            "ar": "هل أخذ الذئب الماعز؟"
+          },
+          {
+            "en": "**Did** you see your friend yesterday?",
+            "ar": "هل رأيتَ صديقك أمس؟"
+          },
+          {
+            "en": "Where **did** you go yesterday?",
+            "ar": "إلى أين ذهبتَ أمس؟"
+          },
+          {
+            "en": "What **did** the farmer buy?",
+            "ar": "ماذا اشترى المزارع؟"
+          }
+        ],
+        "questions": [
+          {
+            "q": "___ the wolf laugh yesterday?",
+            "o": [
+              "Does",
+              "Was",
+              "Did"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Did you hide? Yes, I ___.",
+            "o": [
+              "do",
+              "did",
+              "hid"
+            ],
+            "a": 1
+          },
+          {
+            "type": "type",
+            "q": "What ___ you buy last week?",
+            "a": [
+              "did"
+            ]
+          },
+          {
+            "type": "order",
+            "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+            "words": [
+              "What",
+              "did",
+              "the",
+              "farmer",
+              "buy?"
+            ]
+          },
+          {
+            "q": "Did he ___ the goat?",
+            "o": [
+              "took",
+              "takes",
+              "take"
+            ],
+            "a": 2
+          }
+        ]
+      },
+      {
+        "title": "Was and were",
+        "titleAr": "كان وكانوا (was / were)",
+        "explain": "فعل الكينونة <b>am / is</b> يصير في الماضي <b>was</b>، و<b>are</b> يصير <b>were</b>. نستعمل <b>was</b> مع I وhe وshe وit والمفرد، و<b>were</b> مع you وwe وthey والجمع.",
+        "form": "I / he / she / it + was ... ، you / we / they + were ...",
+        "examples": [
+          {
+            "en": "The wolf **was** clever.",
+            "ar": "كان الذئب ذكيّاً."
+          },
+          {
+            "en": "The farmer **was** greedy.",
+            "ar": "كان المزارع طمّاعاً."
+          },
+          {
+            "en": "Both shoes **were** on the road.",
+            "ar": "كانت الفردتان كلتاهما على الطريق."
+          }
+        ],
+        "questions": [
+          {
+            "q": "The farmer ___ very angry.",
+            "o": [
+              "were",
+              "was",
+              "am"
+            ],
+            "a": 1
+          },
+          {
+            "q": "They ___ at the market yesterday.",
+            "o": [
+              "was",
+              "is",
+              "were"
+            ],
+            "a": 2
+          },
+          {
+            "type": "type",
+            "q": "We ___ happy yesterday.",
+            "a": [
+              "were"
+            ]
+          },
+          {
+            "type": "order",
+            "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+            "words": [
+              "I",
+              "was",
+              "at",
+              "home",
+              "yesterday."
+            ]
+          },
+          {
+            "q": "Both shoes ___ on the road.",
+            "o": [
+              "was",
+              "were",
+              "is"
+            ],
+            "a": 1
+          }
+        ]
+      }
+    ],
+    "mastery": [
+      {
+        "q": "ما معنى كلمة angry؟",
+        "o": [
+          "حزين",
+          "غاضب",
+          "جائع"
+        ],
+        "a": 1,
+        "lv": "easy"
+      },
+      {
+        "q": "كيف نقول «يضحك» بالإنجليزية؟",
+        "o": [
+          "hear",
+          "hide",
+          "laugh"
+        ],
+        "a": 2,
+        "lv": "easy"
+      },
+      {
+        "type": "match",
+        "q": "صِل كلّ كلمة بمعناها",
+        "pairs": [
+          [
+            "road",
+            "طريق"
+          ],
+          [
+            "hide",
+            "يختبئ"
+          ],
+          [
+            "nothing",
+            "لا شيء"
+          ],
+          [
+            "both",
+            "كلاهما"
+          ]
+        ],
+        "lv": "easy"
+      },
+      {
+        "tf": true,
+        "q": "The farmer bought a goat at the market.",
+        "lv": "easy"
+      },
+      {
+        "type": "type",
+        "q": "Come ___ me!",
+        "a": [
+          "with"
+        ],
+        "lv": "easy"
+      },
+      {
+        "q": "The farmer ___ the goat at the market.",
+        "o": [
+          "buy",
+          "buys",
+          "bought"
+        ],
+        "a": 2,
+        "lv": "medium"
+      },
+      {
+        "type": "order",
+        "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+        "words": [
+          "The",
+          "wolf",
+          "hid",
+          "behind",
+          "a",
+          "tree."
+        ],
+        "lv": "medium"
+      },
+      {
+        "q": "Why did the wolf put the shoes on the road?",
+        "o": [
+          "To take the goat",
+          "To sell them",
+          "To play"
+        ],
+        "a": 0,
+        "lv": "medium"
+      },
+      {
+        "tf": false,
+        "q": "The farmer laughed at the wolf in the end.",
+        "why": "الذئب هو الذي ضحك، أمّا المزارع فغضب.",
+        "lv": "medium"
+      },
+      {
+        "q": "ما معنى «look for»؟",
+        "o": [
+          "ينظر إلى",
+          "يبتعد عن",
+          "يبحث عن"
+        ],
+        "a": 2,
+        "lv": "medium"
+      },
+      {
+        "q": "The farmer was ___ because he lost his goat.",
+        "o": [
+          "angry",
+          "happy",
+          "clever"
+        ],
+        "a": 0,
+        "lv": "medium"
+      },
+      {
+        "type": "type",
+        "q": "Did the farmer take the left shoe? No, he ___.",
+        "a": [
+          "didn't",
+          "did not"
+        ],
+        "lv": "hard"
+      },
+      {
+        "q": "Which sentence is correct (Unit 9: The wolf's shoes)?",
+        "o": [
+          "The wolf didn't took the goat.",
+          "The wolf didn't take the goat.",
+          "The wolf not take the goat."
+        ],
+        "a": 1,
+        "lv": "hard"
+      },
+      {
+        "type": "order",
+        "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+        "words": [
+          "Did",
+          "the",
+          "farmer",
+          "get",
+          "the",
+          "goat?"
+        ],
+        "lv": "hard"
+      },
+      {
+        "tf": false,
+        "q": "We say: He didn't hid behind the tree.",
+        "why": "بعد didn't نستعمل الفعل الأصلي: He didn't hide.",
+        "lv": "hard"
+      },
+      {
+        "type": "type",
+        "q": "In the ___, the greedy farmer got nothing.",
+        "a": [
+          "end"
+        ],
+        "lv": "hard"
+      }
     ]
-   },
-   {
-    "t": "vocab",
-    "q": "What does 'both' mean?",
-    "qAr": "ما معنى both؟",
-    "a": "**Both** means the two things together.",
-    "aAr": "both تعني الاثنين معاً.",
-    "ex": [
-     [
-      "I want both shoes.",
-      "أريد الفردتين معاً."
-     ]
+  },
+  "rulecards": {
+    "9-1#0": [
+      {
+        "k": "intro",
+        "useEn": "We use {t|didn't} + {v|base verb} to say something did not happen in the past.",
+        "useAr": "نستعمل {t|didn't} + {v|الفعل الأصلي} لنقول إنّ شيئاً لم يحدث في الماضي.",
+        "signals": [
+          "yesterday",
+          "last week",
+          "didn't"
+        ]
+      },
+      {
+        "k": "pos",
+        "label": "Positive",
+        "labelAr": "المثبت",
+        "formula": "{s|Subject} + {v|V2 (past form)}",
+        "examples": [
+          {
+            "en": "The wolf {v|took} the goat.",
+            "ar": "أخذ الذئب الماعز."
+          },
+          {
+            "en": "He {v|hid} behind a tree.",
+            "ar": "اختبأ خلف شجرة."
+          }
+        ],
+        "tip": "في المثبت نستعمل صيغة الماضي: took وhid وsaw."
+      },
+      {
+        "k": "neg",
+        "label": "Negative",
+        "labelAr": "المنفي",
+        "formula": "{s|Subject} + {n|didn't} + {v|V (base)}",
+        "examples": [
+          {
+            "en": "I {n|didn't} {v|take} it.",
+            "ar": "لم آخذه."
+          },
+          {
+            "en": "The farmer {n|didn't} {v|laugh}.",
+            "ar": "لم يضحك المزارع."
+          }
+        ],
+        "tip": "بعد didn't يرجع الفعل إلى أصله: didn't take لا didn't took."
+      },
+      {
+        "k": "q",
+        "label": "Question",
+        "labelAr": "السؤال",
+        "formula": "{t|Did} + {s|subject} + {v|V (base)}?",
+        "examples": [
+          {
+            "en": "{t|Did} the wolf {v|take} the goat?",
+            "ar": "هل أخذ الذئب الماعز؟"
+          }
+        ],
+        "tip": "الجواب المختصر: No, he didn't."
+      },
+      {
+        "k": "note",
+        "label": "Note",
+        "labelAr": "ملاحظة",
+        "body": "did وdidn't يحملان معنى الماضي وحدهما، فلا نضيف -ed ولا نستعمل V2 معهما.",
+        "examples": [
+          {
+            "en": "He didn't see the goat.",
+            "ar": "لم يرَ الماعز."
+          }
+        ]
+      }
+    ],
+    "9-1#1": [
+      {
+        "k": "intro",
+        "useEn": "We use {t|Did} to ask about the past. The answer is {v|Yes, I did} or {n|No, I didn't}.",
+        "useAr": "نستعمل {t|Did} لنسأل عن الماضي. والجواب {v|Yes, I did} أو {n|No, I didn't}.",
+        "signals": [
+          "yesterday",
+          "last week",
+          "Did"
+        ]
+      },
+      {
+        "k": "pos",
+        "label": "Yes / No questions",
+        "labelAr": "أسئلة نعم/لا",
+        "formula": "{t|Did} + {s|subject} + {v|V (base)}?",
+        "examples": [
+          {
+            "en": "{t|Did} you {v|see} your friend yesterday?",
+            "ar": "هل رأيتَ صديقك أمس؟"
+          },
+          {
+            "en": "{t|Did} the wolf {v|laugh}?",
+            "ar": "هل ضحك الذئب؟"
+          }
+        ],
+        "tip": "الجواب: Yes, he did. / No, he didn't."
+      },
+      {
+        "k": "q",
+        "label": "Wh- questions",
+        "labelAr": "أسئلة المعلومات",
+        "formula": "{t|Wh-word} + did + {s|subject} + {v|V (base)}?",
+        "examples": [
+          {
+            "en": "Where {t|did} you {v|go} yesterday?",
+            "ar": "إلى أين ذهبتَ أمس؟"
+          },
+          {
+            "en": "What {t|did} you {v|buy} last week?",
+            "ar": "ماذا اشتريتَ الأسبوع الماضي؟"
+          }
+        ],
+        "tip": "الجواب بجملة كاملة: I went to the market."
+      },
+      {
+        "k": "note",
+        "label": "Note",
+        "labelAr": "ملاحظة",
+        "body": "بعد Did يأتي الفعل بصورته الأصلية دائماً: Did he take? لا Did he took?",
+        "examples": [
+          {
+            "en": "Did the farmer get the goat?",
+            "ar": "هل حصل المزارع على الماعز؟"
+          }
+        ]
+      }
+    ],
+    "9-1#2": [
+      {
+        "k": "intro",
+        "useEn": "We use {t|was} and {t|were} for the past of {v|am / is / are}.",
+        "useAr": "نستعمل {t|was} و{t|were} للماضي من {v|am / is / are}.",
+        "signals": [
+          "yesterday",
+          "last Monday",
+          "was / were"
+        ]
+      },
+      {
+        "k": "pos",
+        "label": "Positive",
+        "labelAr": "المثبت",
+        "formula": "{s|I / he / she / it} + {v|was}  ·  {s|you / we / they} + {v|were}",
+        "examples": [
+          {
+            "en": "The wolf {v|was} clever.",
+            "ar": "كان الذئب ذكيّاً."
+          },
+          {
+            "en": "Both shoes {v|were} on the road.",
+            "ar": "كانت الفردتان على الطريق."
+          }
+        ],
+        "tip": "المفرد مع was، والجمع مع were."
+      },
+      {
+        "k": "neg",
+        "label": "Negative",
+        "labelAr": "المنفي",
+        "formula": "{s|Subject} + {v|was / were} + {n|not}",
+        "examples": [
+          {
+            "en": "The farmer {v|was} {n|not} happy.",
+            "ar": "لم يكن المزارع سعيداً."
+          },
+          {
+            "en": "They {v|were} {n|not} at home.",
+            "ar": "لم يكونوا في البيت."
+          }
+        ],
+        "tip": "الاختصار: wasn't وweren't."
+      },
+      {
+        "k": "q",
+        "label": "Question",
+        "labelAr": "السؤال",
+        "formula": "{v|Was / Were} + {s|subject} + ...?",
+        "examples": [
+          {
+            "en": "{v|Was} the wolf clever?",
+            "ar": "هل كان الذئب ذكيّاً؟"
+          },
+          {
+            "en": "{v|Were} they at the market?",
+            "ar": "هل كانوا في السوق؟"
+          }
+        ],
+        "tip": "الجواب: Yes, he was. / No, they weren't."
+      }
     ]
-   },
-   {
-    "t": "vocab",
-    "q": "What does 'look for' mean?",
-    "qAr": "ما معنى look for؟",
-    "a": "We **look for** something when we want to find it.",
-    "aAr": "نبحث عن (look for) شيءٍ حين نريد أن نجده.",
-    "ex": [
-     [
-      "He went to look for the left shoe.",
-      "ذهب يبحث عن فردة الحذاء اليسرى."
-     ]
+  },
+  "worksheet": {
+    "readingFrom": 9,
+    "sections": [
+      {
+        "k": "vocab",
+        "questions": [
+          {
+            "q": "Which word means «طمّاع»؟",
+            "o": [
+              "clever",
+              "greedy",
+              "both"
+            ],
+            "a": 1
+          },
+          {
+            "q": "He went to ___ the left shoe.",
+            "o": [
+              "look at",
+              "look like",
+              "look for"
+            ],
+            "a": 2
+          },
+          {
+            "type": "type",
+            "q": "I can't ___ you. Please speak louder.",
+            "a": [
+              "hear"
+            ]
+          },
+          {
+            "q": "A wolf is a kind of ___.",
+            "o": [
+              "animal",
+              "fruit",
+              "shoe"
+            ],
+            "a": 0
+          },
+          {
+            "type": "type",
+            "q": "___ of my shoes were under the bed.",
+            "a": [
+              "Both",
+              "both"
+            ]
+          },
+          {
+            "q": "The opposite of «start» is ___.",
+            "o": [
+              "goat",
+              "end",
+              "with"
+            ],
+            "a": 1
+          }
+        ]
+      },
+      {
+        "k": "grammar",
+        "questions": [
+          {
+            "q": "He ___ to the market yesterday.",
+            "o": [
+              "go",
+              "going",
+              "went"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The wolf ___ very clever.",
+            "o": [
+              "am",
+              "was",
+              "were"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Nour is ___ to music now.",
+            "o": [
+              "listening",
+              "listen",
+              "listened"
+            ],
+            "a": 0
+          },
+          {
+            "q": "My parents ___ in the zoo last Monday.",
+            "o": [
+              "are",
+              "were",
+              "was"
+            ],
+            "a": 1
+          },
+          {
+            "type": "type",
+            "q": "What did you buy last week? I ___ a dress.",
+            "a": [
+              "bought"
+            ]
+          },
+          {
+            "type": "order",
+            "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+            "words": [
+              "Did",
+              "the",
+              "wolf",
+              "hear",
+              "the",
+              "goat?"
+            ]
+          }
+        ]
+      },
+      {
+        "k": "reading",
+        "questions": [
+          {
+            "q": "Who wanted the goat?",
+            "o": [
+              "The farmer",
+              "The clever wolf",
+              "The market"
+            ],
+            "a": 1
+          },
+          {
+            "tf": true,
+            "q": "The farmer saw the left shoe first."
+          },
+          {
+            "tf": false,
+            "q": "The wolf got nothing in the end."
+          },
+          {
+            "q": "How did the farmer go home from the market?",
+            "o": [
+              "He drove",
+              "He walked",
+              "He ran"
+            ],
+            "a": 1
+          },
+          {
+            "type": "type",
+            "q": "The wolf hid ___ a tree.",
+            "a": [
+              "behind"
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "t": "grammar",
-    "q": "How do we make a negative in the past simple?",
-    "qAr": "كيف نصنع النفي في الماضي البسيط؟",
-    "a": "We use **didn't** + the base verb.",
-    "aAr": "نستعمل didn't + الفعل الأصلي.",
-    "ex": [
-     [
-      "I didn't take it.",
-      "لم آخذه."
-     ],
-     [
-      "He didn't laugh.",
-      "لم يضحك."
-     ]
+  },
+  "summary": {
+    "title": "حذاء الذئب",
+    "titleEn": "The wolf's shoes",
+    "intro": "في هذه الوحدة تقرأ قصّة طريفة عن ذئبٍ ذكي ومزارعٍ طمّاع، وتتعلّم كلمات جديدة مثل wolf وhide وgreedy. وتتدرّب على الحديث عن الماضي: النفي بـ didn't، والأسئلة بـ Did، واستعمال was وwere.",
+    "qa": [
+      {
+        "t": "vocab",
+        "q": "What does 'greedy' mean?",
+        "qAr": "ما معنى greedy؟",
+        "a": "A **greedy** person wants too much.",
+        "aAr": "الطمّاع يريد أكثر ممّا يحتاج.",
+        "ex": [
+          [
+            "The greedy farmer got nothing.",
+            "المزارع الطمّاع لم يحصل على شيء."
+          ]
+        ]
+      },
+      {
+        "t": "vocab",
+        "q": "What does 'both' mean?",
+        "qAr": "ما معنى both؟",
+        "a": "**Both** means the two things together.",
+        "aAr": "both تعني الاثنين معاً.",
+        "ex": [
+          [
+            "I want both shoes.",
+            "أريد الفردتين معاً."
+          ]
+        ]
+      },
+      {
+        "t": "vocab",
+        "q": "What does 'look for' mean?",
+        "qAr": "ما معنى look for؟",
+        "a": "We **look for** something when we want to find it.",
+        "aAr": "نبحث عن (look for) شيءٍ حين نريد أن نجده.",
+        "ex": [
+          [
+            "He went to look for the left shoe.",
+            "ذهب يبحث عن فردة الحذاء اليسرى."
+          ]
+        ]
+      },
+      {
+        "t": "grammar",
+        "q": "How do we make a negative in the past simple?",
+        "qAr": "كيف نصنع النفي في الماضي البسيط؟",
+        "a": "We use **didn't** + the base verb.",
+        "aAr": "نستعمل didn't + الفعل الأصلي.",
+        "ex": [
+          [
+            "I didn't take it.",
+            "لم آخذه."
+          ],
+          [
+            "He didn't laugh.",
+            "لم يضحك."
+          ]
+        ]
+      },
+      {
+        "t": "grammar",
+        "q": "How do we ask a question in the past simple?",
+        "qAr": "كيف نسأل في الماضي البسيط؟",
+        "a": "We use **Did** + subject + base verb.",
+        "aAr": "نستعمل Did + الفاعل + الفعل الأصلي.",
+        "ex": [
+          [
+            "Did you see your friend?",
+            "هل رأيتَ صديقك؟"
+          ],
+          [
+            "Where did you go?",
+            "إلى أين ذهبتَ؟"
+          ]
+        ]
+      },
+      {
+        "t": "grammar",
+        "q": "When do we use was and were?",
+        "qAr": "متى نستعمل was وwere؟",
+        "a": "We use **was** with I, he, she, it. We use **were** with you, we, they.",
+        "aAr": "نستعمل was مع I وhe وshe وit، وwere مع you وwe وthey.",
+        "ex": [
+          [
+            "The wolf was clever.",
+            "كان الذئب ذكيّاً."
+          ],
+          [
+            "Both shoes were on the road.",
+            "كانت الفردتان على الطريق."
+          ]
+        ]
+      },
+      {
+        "t": "reading",
+        "q": "How did the wolf trick the farmer?",
+        "qAr": "كيف خدع الذئب المزارع؟",
+        "a": "He put one **shoe** on the road, then the other shoe.",
+        "aAr": "وضع فردةً على الطريق ثمّ الفردة الأخرى.",
+        "ex": [
+          [
+            "The farmer went to look for the left shoe.",
+            "ذهب المزارع يبحث عن الفردة اليسرى."
+          ],
+          [
+            "The wolf took the goat.",
+            "أخذ الذئب الماعز."
+          ]
+        ]
+      },
+      {
+        "t": "reading",
+        "q": "What happened to the farmer in the end?",
+        "qAr": "ماذا حدث للمزارع في النهاية؟",
+        "a": "He got **nothing** and he was very angry.",
+        "aAr": "لم يحصل على شيء وكان غاضباً جداً.",
+        "ex": [
+          [
+            "In the end the greedy farmer got nothing!",
+            "وفي النهاية لم يحصل المزارع الطمّاع على شيء!"
+          ]
+        ]
+      },
+      {
+        "t": "writing",
+        "q": "How do we write a correct sentence?",
+        "qAr": "كيف نكتب جملة صحيحة؟",
+        "a": "Start with a **capital letter** and end with a full stop.",
+        "aAr": "نبدأ بحرفٍ كبير وننهي بنقطة.",
+        "ex": [
+          [
+            "The farmer bought a goat.",
+            "اشترى المزارع ماعزاً."
+          ]
+        ]
+      },
+      {
+        "t": "speaking",
+        "q": "How can we start a story?",
+        "qAr": "كيف نبدأ حكاية؟",
+        "a": "We say **Once upon a time** ...",
+        "aAr": "نقول Once upon a time (في قديم الزمان) ...",
+        "ex": [
+          [
+            "Once upon a time, a farmer bought a goat.",
+            "في قديم الزمان اشترى مزارعٌ ماعزاً."
+          ],
+          [
+            "Lucky for me!",
+            "يا لحظّي!"
+          ]
+        ]
+      }
     ]
-   },
-   {
-    "t": "grammar",
-    "q": "How do we ask a question in the past simple?",
-    "qAr": "كيف نسأل في الماضي البسيط؟",
-    "a": "We use **Did** + subject + base verb.",
-    "aAr": "نستعمل Did + الفاعل + الفعل الأصلي.",
-    "ex": [
-     [
-      "Did you see your friend?",
-      "هل رأيتَ صديقك؟"
-     ],
-     [
-      "Where did you go?",
-      "إلى أين ذهبتَ؟"
-     ]
-    ]
-   },
-   {
-    "t": "grammar",
-    "q": "When do we use was and were?",
-    "qAr": "متى نستعمل was وwere؟",
-    "a": "We use **was** with I, he, she, it. We use **were** with you, we, they.",
-    "aAr": "نستعمل was مع I وhe وshe وit، وwere مع you وwe وthey.",
-    "ex": [
-     [
-      "The wolf was clever.",
-      "كان الذئب ذكيّاً."
-     ],
-     [
-      "Both shoes were on the road.",
-      "كانت الفردتان على الطريق."
-     ]
-    ]
-   },
-   {
-    "t": "reading",
-    "q": "How did the wolf trick the farmer?",
-    "qAr": "كيف خدع الذئب المزارع؟",
-    "a": "He put one **shoe** on the road, then the other shoe.",
-    "aAr": "وضع فردةً على الطريق ثمّ الفردة الأخرى.",
-    "ex": [
-     [
-      "The farmer went to look for the left shoe.",
-      "ذهب المزارع يبحث عن الفردة اليسرى."
-     ],
-     [
-      "The wolf took the goat.",
-      "أخذ الذئب الماعز."
-     ]
-    ]
-   },
-   {
-    "t": "reading",
-    "q": "What happened to the farmer in the end?",
-    "qAr": "ماذا حدث للمزارع في النهاية؟",
-    "a": "He got **nothing** and he was very angry.",
-    "aAr": "لم يحصل على شيء وكان غاضباً جداً.",
-    "ex": [
-     [
-      "In the end the greedy farmer got nothing!",
-      "وفي النهاية لم يحصل المزارع الطمّاع على شيء!"
-     ]
-    ]
-   },
-   {
-    "t": "writing",
-    "q": "How do we write a correct sentence?",
-    "qAr": "كيف نكتب جملة صحيحة؟",
-    "a": "Start with a **capital letter** and end with a full stop.",
-    "aAr": "نبدأ بحرفٍ كبير وننهي بنقطة.",
-    "ex": [
-     [
-      "The farmer bought a goat.",
-      "اشترى المزارع ماعزاً."
-     ]
-    ]
-   },
-   {
-    "t": "speaking",
-    "q": "How can we start a story?",
-    "qAr": "كيف نبدأ حكاية؟",
-    "a": "We say **Once upon a time** ...",
-    "aAr": "نقول Once upon a time (في قديم الزمان) ...",
-    "ex": [
-     [
-      "Once upon a time, a farmer bought a goat.",
-      "في قديم الزمان اشترى مزارعٌ ماعزاً."
-     ],
-     [
-      "Lucky for me!",
-      "يا لحظّي!"
-     ]
-    ]
-   }
-  ]
- }
+  }
 }

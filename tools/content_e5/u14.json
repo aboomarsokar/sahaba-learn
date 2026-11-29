@@ -30,7 +30,7 @@
    },
    {
     "en": "everyone",
-    "ar": "كلّ الناس",
+    "ar": "الجميع",
     "em": "👥",
     "ex": "Everyone will wear spacesuits.",
     "exAr": "سيرتدي الجميع بدلات الفضاء."
@@ -110,7 +110,7 @@
     },
     {
      "en": "The children are thinking about one hundred years from now. Rania thinks children won't work. Omar thinks scientists will live and work in space labs. Amy thinks people will live on the moon and wear spacesuits. Ben thinks children won't go to school.",
-     "ar": "يفكّر الأطفال فيما بعد مئة سنة من الآن. ترى رانيا أنّ الأطفال لن يعملوا. ويرى عمر أنّ العلماء سيعيشون ويعملون في مختبرات الفضاء. وترى إيمي أنّ الناس سيعيشون على القمر ويرتدون بدلات الفضاء. ويرى بن أنّ الأطفال لن يذهبوا إلى المدرسة."
+     "ar": "يفكّر الأطفال فيما سيكون بعد مئة سنة من الآن. ترى رانيا أنّ الأطفال لن يعملوا. ويرى عمر أنّ العلماء سيعيشون ويعملون في مختبرات الفضاء. وترى إيمي أنّ الناس سيعيشون على القمر ويرتدون بدلات الفضاء. ويرى بن أنّ الأطفال لن يذهبوا إلى المدرسة."
     }
    ],
    "questions": [
@@ -241,7 +241,7 @@
    {
     "title": "Questions with will",
     "titleAr": "الأسئلة بـ will",
-    "explain": "للسؤال عن المستقبل نضع <b>will</b> قبل الفاعل: <b>Will + الفاعل + الفعل؟</b> (Will robots help us؟). ولأسئلة المعلومات نبدأ بكلمة السؤال: <b>What / Where / Who / How</b> ثم will: Where <b>will</b> people live؟ وجواب سؤال Will الاختصار: <b>Yes, they will. / No, they won't.</b>",
+    "explain": "للسؤال عن المستقبل نضع <b>will</b> قبل الفاعل: <b>Will + الفاعل + الفعل؟</b> (Will robots help us؟). ولأسئلة المعلومات نبدأ بكلمة السؤال: <b>What / Where / Who / How</b> ثم will: Where <b>will</b> people live؟ وجواب سؤال Will مختصر: <b>Yes, they will. / No, they won't.</b>",
     "form": "Wh-word + will + subject + verb?",
     "examples": [
      {
@@ -286,7 +286,7 @@
      },
      {
       "type": "type",
-      "q": "What ___ people wear on the moon?",
+      "q": "What ___ people wear on the moon? (will)",
       "a": [
        "will"
       ]
@@ -457,7 +457,7 @@
     "lv": "medium"
    },
    {
-    "q": "Ben thinks children ___ go to school.",
+    "q": "Ben thinks children ___ go to school. They will learn at home.",
     "o": [
      "will",
      "are",
@@ -468,7 +468,7 @@
    },
    {
     "type": "type",
-    "q": "Scientists ___ grow new plants in science labs.",
+    "q": "Scientists ___ grow new plants in science labs. (will)",
     "a": [
      "will"
     ],
@@ -486,7 +486,7 @@
    },
    {
     "type": "type",
-    "q": "Robots ___ do all the work. People will relax.",
+    "q": "Robots ___ do all the work. Children will play all day. (will)",
     "a": [
      "will"
     ],
@@ -762,14 +762,16 @@
       "type": "type",
       "q": "The farmer will ___ tomatoes in his garden.",
       "a": [
-       "grow"
+       "grow",
+       "plant"
       ]
      },
      {
       "type": "type",
-      "q": "Police officers and robots will ___ people.",
+      "q": "Police officers and robots will ___ people. (ينقذ)",
       "a": [
-       "rescue"
+       "rescue",
+       "save"
       ]
      },
      {
@@ -807,8 +809,8 @@
      {
       "q": "What ___ you do in the future?",
       "o": [
-       "do",
-       "does",
+       "are",
+       "have",
        "will"
       ],
       "a": 2
