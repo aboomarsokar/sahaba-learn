@@ -26,7 +26,7 @@
     "ar": "يسأل",
     "em": "🙋",
     "ex": "We can ask questions and have answers.",
-    "exAr": "يمكننا أن نطرح الأسئلة ونسمع الأجوبة."
+    "exAr": "يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
    },
    {
     "en": "answer",
@@ -100,12 +100,12 @@
      "ar": "يمكنك أن ترى حيوانات كثيرة في حديقة الحيوان في قلقيلية. تأتي هذه الحيوانات من أفريقيا والهند. رانيا: حيواني المفضّل هو النمر. إنه أكثر إثارة للاهتمام من الأسد. وهو أكثر الحيوانات إثارة."
     },
     {
-     "en": "Palestine has many interesting places to visit for children. You can go by car or bus. Amy's mum: I have a great idea! Let's go to Gaza. We can go by car. We can do lots of walking and swimming. It's good and healthy.",
-     "ar": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال. يمكنك الذهاب بالسيّارة أو بالحافلة. والدة إيمي: عندي فكرة رائعة! لنذهب إلى غزة. يمكننا الذهاب بالسيّارة. ويمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة."
+     "en": "Palestine has many interesting places to visit for children. You can go by car or bus. Amy's mum: I have a great idea! Let's go to Gaza. We can go by car. We can do lots of walking and swimming. It's good and healthy. That's the best idea, Mum!",
+     "ar": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال. يمكنك الذهاب بالسيّارة أو بالحافلة. والدة إيمي: عندي فكرة رائعة! لنذهب إلى غزة. يمكننا الذهاب بالسيّارة. ويمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة. هذه أفضل فكرة يا أمّي!"
     },
     {
      "en": "Fatima: Let's go to the zoo and have a picnic! We can ask questions and have answers.",
-     "ar": "فاطمة: لنذهب إلى حديقة الحيوان ونقيم نزهة (بيكنيك)! يمكننا أن نطرح الأسئلة ونسمع الأجوبة."
+     "ar": "فاطمة: لنذهب إلى حديقة الحيوان ونقيم نزهة (بيكنيك)! يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
     },
     {
      "en": "Omar and Bilal: Oh no! Look, the weather is going to get worse this afternoon. It's the worst weather to play football. Omar: I've a better idea, let's watch the football on the TV! You can see the weather in the newspaper or on the internet.",
@@ -113,7 +113,7 @@
     },
     {
      "en": "Ben likes to help his dad clean the dirty car. Dad: Ben, can you give me the water, please? Ben, answer me please! Ben: Oh, sorry, Dad. Which do you want, the water or this? Oh, here's the water.",
-     "ar": "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة. الأب: يا بن، هل تعطيني الماء من فضلك؟ يا بن، أجبني من فضلك! بن: آسف يا أبي. أيّهما تريد، الماء أم هذا؟ آه، هذا هو الماء."
+     "ar": "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة. الأب: يا بن، هل تعطيني الماء من فضلك؟ يا بن، أجبني من فضلك! بن: آسف يا أبي. أيّهما تريد، الماء أم هذا؟ آه، تفضّل الماء."
     }
    ],
    "questions": [
@@ -299,7 +299,7 @@
      {
       "q": "A: Is the soup good? B: Yes, but the cake is ___.",
       "o": [
-       "best",
+       "goodest",
        "more good",
        "better"
       ],
@@ -465,8 +465,8 @@
       "أسوأ"
      ],
      [
-      "newspaper",
-      "جريدة"
+      "best",
+      "الأفضل"
      ]
     ],
     "lv": "medium"
@@ -791,9 +791,9 @@
      },
      {
       "type": "type",
-      "q": "You can read the news and the weather in a ___.",
+      "q": "Good, better, best. Bad, worse, ___.",
       "a": [
-       "newspaper"
+       "worst"
       ]
      },
      {
@@ -1064,10 +1064,10 @@
    },
    {
     "t": "speaking",
-    "q": "How can I say which thing I like best?",
-    "qAr": "كيف أقول أيّ شيء أحبّه أكثر؟",
-    "a": "I say: **The best** is …, or I use **the most** with a long adjective.",
-    "aAr": "أقول: **The best** is …، أو أستعمل **the most** مع الصفة الطويلة.",
+    "q": "How can I say which thing is the top one?",
+    "qAr": "كيف أقول أيّ شيء هو الأعلى؟",
+    "a": "I use **the most** with a long adjective, or **-est** with a short one.",
+    "aAr": "أستعمل **the most** مع الصفة الطويلة، أو **-est** مع الصفة القصيرة.",
     "ex": [
      [
       "Sports are the most exciting!",
