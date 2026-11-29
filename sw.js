@@ -1,7 +1,7 @@
 /* عامل خدمة البوابة: تعمل قائمة الصفوف والمواد بلا إنترنت بعد أوّل فتح. يحذف ذاكرته وحدها (portal-).
    لا يتدخّل في صفحات التطبيقات: لكلّ تطبيقٍ عامل خدمته وذاكرته. */
 const P = "portal-";
-const V = P + "v38";
+const V = P + "v39";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة البوابة وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
 const DEAD = ["eng9-", "pcb-"];   /* ذواكر تطبيقاتٍ تغيّرت بادئتها، لا يحذفها أحدٌ غير البوابة */
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./shared/intro.js", "./shared/update-notify.js", "./shared/offline.js", "./shared/motion.js", "./shared/kinex.jpg", "./shared/covers/arabic.webp", "./shared/covers/islamic.webp", "./shared/covers/physics.webp", "./shared/covers/chemistry.webp", "./shared/covers/biology.webp", "./shared/icons/portal-192.png", "./shared/icons/portal-512.png", "./shared/icons/portal-180.png", "./subjects.json", "./shared/logo.webp", "./shared/fonts/IBMPlexSansArabic-Regular.ttf", "./shared/fonts/IBMPlexSansArabic-Bold.ttf", "./shared/fonts/aref-ruqaa-arabic-700.woff2",
