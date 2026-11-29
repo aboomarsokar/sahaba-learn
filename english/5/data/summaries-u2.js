@@ -110,7 +110,7 @@
    "q": "What are the children doing?",
    "qAr": "ماذا يفعل الأطفال؟",
    "a": "They are **drinking lemonade** in the kitchen and **looking at photos**.",
-   "aAr": "إنهم **يشربون العصير** في المطبخ و**ينظرون إلى الصور**.",
+   "aAr": "إنهم **يشربون عصير الليمون** في المطبخ و**ينظرون إلى الصور**.",
    "ex": [
     [
      "They are looking at photos.",

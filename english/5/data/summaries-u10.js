@@ -165,8 +165,8 @@
      "هل نمتَ أمس؟ نعم نمتُ."
     ],
     [
-     "Did you swim? No, I didn't.",
-     "هل سبحتَ؟ لا لم أسبح."
+     "Did you play yesterday? No, I didn't.",
+     "هل لعبتَ أمس؟ لا لم ألعب."
     ]
    ]
   }

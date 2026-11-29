@@ -138,10 +138,10 @@
   },
   {
    "t": "speaking",
-   "q": "How can I say which thing I like best?",
-   "qAr": "كيف أقول أيّ شيء أحبّه أكثر؟",
-   "a": "I say: **The best** is …, or I use **the most** with a long adjective.",
-   "aAr": "أقول: **The best** is …، أو أستعمل **the most** مع الصفة الطويلة.",
+   "q": "How can I say which thing is the top one?",
+   "qAr": "كيف أقول أيّ شيء هو الأعلى؟",
+   "a": "I use **the most** with a long adjective, or **-est** with a short one.",
+   "aAr": "أستعمل **the most** مع الصفة الطويلة، أو **-est** مع الصفة القصيرة.",
    "ex": [
     [
      "Sports are the most exciting!",

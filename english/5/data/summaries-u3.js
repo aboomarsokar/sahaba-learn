@@ -1,7 +1,7 @@
 (window.LEXORA_SUM = window.LEXORA_SUM || {})[3] = {
  "title": "الألعاب الأولمبية المصغّرة",
  "titleEn": "Mini-Olympics",
- "intro": "يتعلّم الطالب في هذه الوحدة الأعداد الترتيبية من first إلى twelfth لوصف المراكز في السباقات، ويتعلّم المضارع المستمر (is / are + V-ing) للكلام عمّا يحدث الآن، ويقرأ عن سباقات الجري والسباحة في مدرسة رانيا وعمر.",
+ "intro": "يتعلّم الطالب في هذه الوحدة الأعداد الترتيبية من first إلى twelfth لوصف المراكز في السباقات، ويتعلّم المضارع المستمر (is / are + V-ing) للكلام عمّا يحدث الآن، ويقرأ عن سباقات الجري والسباحة في الوحدة.",
  "qa": [
   {
    "t": "vocab",
@@ -58,7 +58,7 @@
    "t": "grammar",
    "q": "How do we make ordinal numbers?",
    "qAr": "كيف نكوّن الأعداد الترتيبية؟",
-   "a": "After third we add **th**: four**th**, six**th**, ten**th**. Careful: fi**f**th, eigh**th**, nin**th**, twel**f**th.",
+   "a": "After third we add **th**: four**th**, six**th**, ten**th**. Careful: fi**f**th, eight**h**, nin**th**, twel**f**th.",
    "aAr": "بعد الثالث نضيف **th**: fourth وsixth وtenth. وانتبه: fifth وeighth وninth وtwelfth.",
    "ex": [
     [

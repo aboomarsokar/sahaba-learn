@@ -37,7 +37,7 @@
    "t": "vocab",
    "q": "What do for, by and about mean in this unit?",
    "qAr": "ما معنى for وby وabout في هذه الوحدة؟",
-   "a": "**for** shows a reason, **by** shows how we travel, and **about** tells what a story is on.",
+   "a": "**for** shows a reason, **by** shows how we travel, and **about** tells the subject of a story.",
    "aAr": "**for** تُبيّن السبب، و**by** تُبيّن وسيلة السفر، و**about** تُبيّن موضوع القصّة.",
    "ex": [
     [

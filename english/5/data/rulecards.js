@@ -252,7 +252,7 @@ window.LEXORA_RULECARDS = {
    "examples": [
     {
      "en": "{s|Ben and Amy} {t|are} {v|drinking} lemonade.",
-     "ar": "بن وإيمي يشربان العصير."
+     "ar": "بن وإيمي يشربان عصير الليمون."
     },
     {
      "en": "{s|Ben} {t|is} {v|showing} Omar a photo.",
@@ -446,7 +446,7 @@ window.LEXORA_RULECARDS = {
     },
     {
      "en": "{t|Is} {s|it} {v|a bus}?",
-     "ar": "هل هو حافلة؟"
+     "ar": "هل هي حافلة؟"
     }
    ]
   }
@@ -725,7 +725,7 @@ window.LEXORA_RULECARDS = {
     },
     {
      "en": "He {v|brushes} his teeth.",
-     "ar": "يفرّش أسنانه."
+     "ar": "ينظّف أسنانه بالفرشاة."
     },
     {
      "en": "He {v|goes} to the mosque.",
@@ -1651,7 +1651,7 @@ window.LEXORA_RULECARDS = {
    "k": "note",
    "label": "Note",
    "labelAr": "ملاحظة",
-   "body": "بعد Did يأتي الفعل بصورته الأصلية دائماً: Did he take؟ لا Did he took؟",
+   "body": "بعد Did يأتي الفعل بصورته الأصلية دائماً: Did he take? لا Did he took?",
    "examples": [
     {
      "en": "Did the farmer get the goat?",
@@ -1871,8 +1871,8 @@ window.LEXORA_RULECARDS = {
    "formula": "{s|Subject} + verb + {t|some} + {v|noun}",
    "examples": [
     {
-     "en": "Can I have {t|some} grapes?",
-     "ar": "هل يمكنني بعض العنب؟"
+     "en": "Can I have {t|some} apples?",
+     "ar": "هل يمكنني بعض التفّاح؟"
     },
     {
      "en": "Eat your meat and {t|some} vegetables.",

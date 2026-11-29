@@ -83,7 +83,7 @@ window.LEXORA_PRACTICE = {
        "a": 1
       },
       {
-       "q": "Ben and Amy ___ not live in Ramallah.",
+       "q": "My friends ___ not live in London.",
        "o": [
         "do",
         "does",
@@ -217,7 +217,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "Many ___ visit the Dome of the Rock.",
+       "q": "These ___ are my mother and father.",
        "a": [
         "people"
        ]
@@ -377,7 +377,7 @@ window.LEXORA_PRACTICE = {
        ]
       },
       {
-       "q": "A ___ is a sport where runners try to be the fastest.",
+       "q": "A ___ is a competition to find who is the fastest.",
        "o": [
         "race",
         "metre",
@@ -400,13 +400,13 @@ window.LEXORA_PRACTICE = {
        "a": 0
       },
       {
-       "q": "Who ___ taking the photo?",
+       "q": "Look! I ___ taking a photo of Omar.",
        "o": [
         "am",
         "is",
         "are"
        ],
-       "a": 1
+       "a": 0
       },
       {
        "type": "type",
@@ -484,7 +484,7 @@ window.LEXORA_PRACTICE = {
        "why": "They are running the 100 metre race."
       },
       {
-       "q": "What does the speaker say to Reem?",
+       "q": "What do people say to Reem?",
        "o": [
         "Look at the board!",
         "Come on Reem!",
@@ -583,7 +583,7 @@ window.LEXORA_PRACTICE = {
        ]
       },
       {
-       "q": "Amy's birthday is ___ January.",
+       "q": "My birthday is ___ August.",
        "o": [
         "on",
         "in",
@@ -603,10 +603,10 @@ window.LEXORA_PRACTICE = {
        "q": "رتّب الكلمات لتكوّن جملة صحيحة",
        "words": [
         "Amy",
-        "likes",
-        "spring",
         "and",
-        "summer."
+        "Rania",
+        "like",
+        "spring."
        ]
       },
       {
@@ -653,8 +653,8 @@ window.LEXORA_PRACTICE = {
       {
        "q": "What can Omar and Rania do at Aunt Amina's farm?",
        "o": [
+        "Go to the beach",
         "Fly kites",
-        "Collect olives",
         "Ride the horses"
        ],
        "a": 2
@@ -954,7 +954,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "It's very ___ in England.",
+       "q": "It's very ___ in England. (بارد: c _ _ l)",
        "a": [
         "cool"
        ]
@@ -1011,9 +1011,9 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "You can read the news and the weather in a ___.",
+       "q": "Good, better, best. Bad, worse, ___.",
        "a": [
-        "newspaper"
+        "worst"
        ]
       },
       {
@@ -1490,7 +1490,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "Come with ___!",
+       "q": "Come with ___! (we)",
        "a": [
         "us"
        ]
@@ -1513,7 +1513,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "The family visited Qalqilya ___ weekend.",
+       "q": "The family visited Qalqilya ___ weekend. (past)",
        "a": [
         "last"
        ]
@@ -1524,7 +1524,7 @@ window.LEXORA_PRACTICE = {
      "k": "grammar",
      "questions": [
       {
-       "q": "Rania ___ the rabbits at the zoo.",
+       "q": "Rania ___ the rabbits at the zoo last weekend.",
        "o": [
         "likes",
         "liked",
@@ -1534,7 +1534,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "Omar and Rania ___ (see) lots of animals.",
+       "q": "Omar and Rania ___ (see) lots of animals yesterday.",
        "a": [
         "saw"
        ]
@@ -1562,9 +1562,9 @@ window.LEXORA_PRACTICE = {
       {
        "q": "I don't want these shirts. I want ___ trousers.",
        "o": [
-        "these",
+        "any",
         "those",
-        "some"
+        "a"
        ],
        "a": 1
       },
@@ -1656,7 +1656,7 @@ window.LEXORA_PRACTICE = {
        "q": "There were lots of people at the hospital. It was very ___.",
        "o": [
         "busy",
-        "nice",
+        "moon",
         "after"
        ],
        "a": 0
@@ -1935,7 +1935,7 @@ window.LEXORA_PRACTICE = {
        "q": "In which city are they going to swim in the sea?",
        "o": [
         "Gaza",
-        "Jericho",
+        "Nablus",
         "Jenin"
        ],
        "a": 0
@@ -1965,7 +1965,7 @@ window.LEXORA_PRACTICE = {
        "a": 1
       },
       {
-       "q": "Please give me the ___. It's time for the cartoons.",
+       "q": "Please give me the ___. It's time for the news.",
        "o": [
         "remote control",
         "keyboard",
@@ -2142,14 +2142,16 @@ window.LEXORA_PRACTICE = {
        "type": "type",
        "q": "The farmer will ___ tomatoes in his garden.",
        "a": [
-        "grow"
+        "grow",
+        "plant"
        ]
       },
       {
        "type": "type",
-       "q": "Police officers and robots will ___ people.",
+       "q": "Police officers and robots will ___ people. (ينقذ)",
        "a": [
-        "rescue"
+        "rescue",
+        "save"
        ]
       },
       {
@@ -2187,8 +2189,8 @@ window.LEXORA_PRACTICE = {
       {
        "q": "What ___ you do in the future?",
        "o": [
-        "do",
-        "does",
+        "are",
+        "have",
         "will"
        ],
        "a": 2
@@ -2446,7 +2448,7 @@ window.LEXORA_PRACTICE = {
        "a": 1
       },
       {
-       "q": "Amy's birthday is ___ January.",
+       "q": "My birthday is ___ August.",
        "o": [
         "on",
         "in",
@@ -2486,7 +2488,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "It's very ___ in England.",
+       "q": "It's very ___ in England. (بارد: c _ _ l)",
        "a": [
         "cool"
        ]
@@ -2525,9 +2527,9 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "You can read the news and the weather in a ___.",
+       "q": "Good, better, best. Bad, worse, ___.",
        "a": [
-        "newspaper"
+        "worst"
        ]
       },
       {
@@ -2688,7 +2690,7 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "Come with ___!",
+       "q": "Come with ___! (we)",
        "a": [
         "us"
        ]
@@ -2749,13 +2751,13 @@ window.LEXORA_PRACTICE = {
       },
       {
        "type": "type",
-       "q": "Omar and Rania ___ (see) lots of animals.",
+       "q": "Omar and Rania ___ (see) lots of animals yesterday.",
        "a": [
         "saw"
        ]
       },
       {
-       "q": "Rania ___ the rabbits at the zoo.",
+       "q": "Rania ___ the rabbits at the zoo last weekend.",
        "o": [
         "likes",
         "liked",
@@ -2840,7 +2842,7 @@ window.LEXORA_PRACTICE = {
        "q": "In which city are they going to swim in the sea?",
        "o": [
         "Gaza",
-        "Jericho",
+        "Nablus",
         "Jenin"
        ],
        "a": 0
@@ -2881,7 +2883,7 @@ window.LEXORA_PRACTICE = {
        "q": "There were lots of people at the hospital. It was very ___.",
        "o": [
         "busy",
-        "nice",
+        "moon",
         "after"
        ],
        "a": 0

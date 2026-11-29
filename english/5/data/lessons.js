@@ -719,8 +719,8 @@ window.LEXORA_DATA = {
        "en": "wheel",
        "ar": "عجلة",
        "em": "🛞",
-       "ex": "The wheels on the bus go round and round.",
-       "exAr": "عجلات الحافلة تدور وتدور."
+       "ex": "The duck bus has wheels.",
+       "exAr": "للحافلة البطّة عجلات."
       },
       {
        "en": "mountain",
@@ -742,7 +742,7 @@ window.LEXORA_DATA = {
       "paras": [
        {
         "en": "Ben, Omar, Amy and Rania are drinking lemonade in the kitchen. They are looking at photos.",
-        "ar": "بن وعمر وإيمي ورانيا يشربون العصير (الليمونادة) في المطبخ. إنهم ينظرون إلى صور."
+        "ar": "بن وعمر وإيمي ورانيا يشربون عصير الليمون (الليمونادة) في المطبخ. إنهم ينظرون إلى صور."
        },
        {
         "en": "Ben is showing Omar a photo of the Olympic Stadium in London. Omar: What's that? It's a very big building! And who's this? Ben: This is the Olympic Stadium. It's a new building. It's for the Olympic Games. This is my father. He's an engineer.",
@@ -758,14 +758,14 @@ window.LEXORA_DATA = {
        },
        {
         "en": "Amy is holding a photo of a boat. It is in the river. Amy is in the boat. Someone asks: What's that? Is it a boat? Is it a bus? It has wheels! Amy: It's a duck bus! It can go in the water and on the street.",
-        "ar": "تحمل إيمي صورة لقارب. وهو في النهر، وإيمي في القارب. يسأل أحدهم: ما هذا؟ هل هو قارب؟ هل هو حافلة؟ له عجلات! إيمي: إنها حافلة بَطّة (duck bus)! تستطيع السير في الماء وعلى الشارع."
+        "ar": "تحمل إيمي صورة لقارب. وهو في النهر، وإيمي في القارب. يسأل أحدهم: ما هذا؟ هل هو قارب؟ هل هي حافلة؟ لها عجلات! إيمي: إنها حافلة بَطّة (duck bus)! تستطيع السير في الماء وعلى الشارع."
        }
       ],
       "questions": [
        {
         "q": "What are Ben, Omar, Amy and Rania drinking?",
         "o": [
-         "Juice",
+         "Tea",
          "Lemonade",
          "Milk"
         ],
@@ -827,7 +827,7 @@ window.LEXORA_DATA = {
        "examples": [
         {
          "en": "Ben and Amy **are drinking** lemonade.",
-         "ar": "بن وإيمي يشربان العصير."
+         "ar": "بن وإيمي يشربان عصير الليمون."
         },
         {
          "en": "Ben **is showing** Omar a photo.",
@@ -1017,7 +1017,7 @@ window.LEXORA_DATA = {
         {
          "q": "___ this? This is my father.",
          "o": [
-          "What's",
+          "Where's",
           "Who's",
           "How's"
          ],
@@ -1249,8 +1249,8 @@ window.LEXORA_DATA = {
        "en": "minute",
        "ar": "دقيقة",
        "em": "⏱️",
-       "ex": "Ben runs the 100 metre race in one minute.",
-       "exAr": "يركض بن سباق ١٠٠ متر في دقيقة واحدة."
+       "ex": "I can run 100 metres in one minute.",
+       "exAr": "أستطيع أن أركض ١٠٠ متر في دقيقة واحدة."
       },
       {
        "en": "slow",
@@ -1348,8 +1348,8 @@ window.LEXORA_DATA = {
       "title": "Mini-Olympics",
       "paras": [
        {
-        "en": "Ben, Omar, Anas and Jamal are getting ready to run the 100 metre race. Ben wants to come first. His friend says: \"Run fast Ben! I want you to come first!\"",
-        "ar": "بن وعمر وأنس وجمال يستعدّون لركض سباق ١٠٠ متر. بن يريد أن يأتي الأوّل. يقول له صديقه: «اركض بسرعة يا بن! أريدك أن تأتي الأوّل!»"
+        "en": "Ben, Omar, Anas and Jamal are getting ready to run the 100 metre race. Ben wants to come first. \"Run fast Ben! I want you to come first!\"",
+        "ar": "بن وعمر وأنس وجمال يستعدّون لركض سباق ١٠٠ متر. بن يريد أن يأتي الأوّل. «اركض بسرعة يا بن! أريدك أن تأتي الأوّل!»"
        },
        {
         "en": "Rania and her friends are walking fast for the egg and spoon race. It is a 50 metre race. Rania is second. Her friend Reem is first. \"Walk fast Rania! You're coming second. Fatima is third!\" \"Reem is very fast! She's first! Well done Reem!\"",
@@ -1429,7 +1429,7 @@ window.LEXORA_DATA = {
       {
        "title": "Ordinal numbers",
        "titleAr": "الأعداد الترتيبية",
-       "explain": "نستعمل <b>الأعداد الترتيبية</b> لنقول <b>المركز</b> أو الترتيب: first (الأوّل)، second (الثاني)، third (الثالث). بعد الثالث نضيف غالباً <b>th</b> إلى العدد: four<b>th</b>، six<b>th</b>، seven<b>th</b>، ten<b>th</b>. انتبه لأربعة تغييرات: five ← fi<b>f</b>th، eight ← eigh<b>th</b> (نضيف h فقط)، nine ← nin<b>th</b> (يسقط e)، twelve ← twel<b>f</b>th.",
+       "explain": "نستعمل <b>الأعداد الترتيبية</b> لنقول <b>المركز</b> أو الترتيب: first (الأوّل)، second (الثاني)، third (الثالث). بعد الثالث نضيف غالباً <b>th</b> إلى العدد: four<b>th</b>، six<b>th</b>، seven<b>th</b>، ten<b>th</b>. انتبه لأربعة تغييرات: five ← fi<b>f</b>th، eight ← eight<b>h</b> (نضيف h فقط)، nine ← nin<b>th</b> (يسقط e)، twelve ← twel<b>f</b>th.",
        "form": "Name + is + first / second / third / fourth … (+ in the race)",
        "examples": [
         {
@@ -2342,8 +2342,8 @@ window.LEXORA_DATA = {
        "en": "fat",
        "ar": "سمين",
        "em": "🐷",
-       "ex": "He's fat and has a cat.",
-       "exAr": "هو سمين ولديه قطّة."
+       "ex": "Ben is shorter and fatter in the photo.",
+       "exAr": "بن أقصر وأسمن في الصورة."
       },
       {
        "en": "thin",
@@ -2613,7 +2613,7 @@ window.LEXORA_DATA = {
         },
         {
          "en": "Boys and girls like **playing** games.",
-         "ar": "الأولاد والبنات يحبّون اللعب (الألعاب)."
+         "ar": "يحبّ الأولاد والبنات ممارسة الألعاب."
         },
         {
          "en": "She likes **watching** TV.",
@@ -3081,7 +3081,7 @@ window.LEXORA_DATA = {
       {
        "title": "more ... than",
        "titleAr": "المقارنة بـ more + than",
-       "explain": "مع الصفات الطويلة (حرفان صوتيان فأكثر مثل <b>beautiful</b> و<b>expensive</b>) لا نضيف er، بل نضع <b>more</b> قبل الصفة ثم <b>than</b>: <b>more beautiful than</b> = أجمل من. أمّا الصفات القصيرة فنضيف إليها er كما تعلّمنا: <b>cheaper</b> و<b>cooler</b> و<b>warmer</b>.",
+       "explain": "مع الصفات الطويلة (مقطعان صوتيان فأكثر مثل <b>beautiful</b> و<b>expensive</b>) لا نضيف er، بل نضع <b>more</b> قبل الصفة ثم <b>than</b>: <b>more beautiful than</b> = أجمل من. أمّا الصفات القصيرة فنضيف إليها er كما تعلّمنا: <b>cheaper</b> و<b>cooler</b> و<b>warmer</b>.",
        "form": "Subject + is + more + long adjective + than + ...",
        "examples": [
         {
@@ -3112,7 +3112,7 @@ window.LEXORA_DATA = {
          "a": 0
         },
         {
-         "q": "A bus is ___ than a bike.",
+         "q": "A pencil is ___ than a car.",
          "o": [
           "cheap",
           "more cheap",
@@ -3210,13 +3210,13 @@ window.LEXORA_DATA = {
         },
         {
          "type": "type",
-         "q": "The can is the ___. (small)",
+         "q": "The can is smaller than the carton. The can is the ___. (small)",
          "a": [
           "smallest"
          ]
         },
         {
-         "q": "The chair is big. The sofa is the ___.",
+         "q": "The chair is big. The table is bigger than the chair. The sofa is the ___.",
          "o": [
           "bigger",
           "most big",
@@ -3241,7 +3241,7 @@ window.LEXORA_DATA = {
       {
        "title": "Which question",
        "titleAr": "السؤال بـ Which",
-       "explain": "نستعمل <b>Which</b> (أيّ) لنسأل عن الاختيار بين أشياء معيّنة: <b>Which car do you like?</b> = أيّ سيّارة تعجبك؟ ونجيب بذكر الشيء: <b>I like this one.</b> بعد Which نضع الاسم ثم do أو does.",
+       "explain": "نستعمل <b>Which</b> (أيّ) لنسأل عن الاختيار بين أشياء معيّنة: <b>Which car do you like?</b> = أيّ سيّارة تعجبك؟ ونجيب بذكر الشيء: <b>I like this one.</b> بعد Which نضع الاسم ثم do أو does، وقد يأتي بعد الاسم الفعل مباشرةً: <b>Which cars are the most expensive?</b>",
        "form": "Which + noun + do/does + subject + verb?",
        "examples": [
         {
@@ -3293,7 +3293,7 @@ window.LEXORA_DATA = {
         },
         {
          "type": "type",
-         "q": "Tell me ___ colour you like.",
+         "q": "Tell me ___ car you like. (أيّ)",
          "a": [
           "which"
          ]
@@ -3328,8 +3328,8 @@ window.LEXORA_DATA = {
          "صحيفة"
         ],
         [
-         "internet",
-         "الإنترنت"
+         "earlier",
+         "أبكر"
         ],
         [
          "cheap",
@@ -3507,7 +3507,7 @@ window.LEXORA_DATA = {
        "ar": "يسأل",
        "em": "🙋",
        "ex": "We can ask questions and have answers.",
-       "exAr": "يمكننا أن نطرح الأسئلة ونسمع الأجوبة."
+       "exAr": "يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
       },
       {
        "en": "answer",
@@ -3581,12 +3581,12 @@ window.LEXORA_DATA = {
         "ar": "يمكنك أن ترى حيوانات كثيرة في حديقة الحيوان في قلقيلية. تأتي هذه الحيوانات من أفريقيا والهند. رانيا: حيواني المفضّل هو النمر. إنه أكثر إثارة للاهتمام من الأسد. وهو أكثر الحيوانات إثارة."
        },
        {
-        "en": "Palestine has many interesting places to visit for children. You can go by car or bus. Amy's mum: I have a great idea! Let's go to Gaza. We can go by car. We can do lots of walking and swimming. It's good and healthy.",
-        "ar": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال. يمكنك الذهاب بالسيّارة أو بالحافلة. والدة إيمي: عندي فكرة رائعة! لنذهب إلى غزة. يمكننا الذهاب بالسيّارة. ويمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة."
+        "en": "Palestine has many interesting places to visit for children. You can go by car or bus. Amy's mum: I have a great idea! Let's go to Gaza. We can go by car. We can do lots of walking and swimming. It's good and healthy. That's the best idea, Mum!",
+        "ar": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال. يمكنك الذهاب بالسيّارة أو بالحافلة. والدة إيمي: عندي فكرة رائعة! لنذهب إلى غزة. يمكننا الذهاب بالسيّارة. ويمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة. هذه أفضل فكرة يا أمّي!"
        },
        {
         "en": "Fatima: Let's go to the zoo and have a picnic! We can ask questions and have answers.",
-        "ar": "فاطمة: لنذهب إلى حديقة الحيوان ونقيم نزهة (بيكنيك)! يمكننا أن نطرح الأسئلة ونسمع الأجوبة."
+        "ar": "فاطمة: لنذهب إلى حديقة الحيوان ونقيم نزهة (بيكنيك)! يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
        },
        {
         "en": "Omar and Bilal: Oh no! Look, the weather is going to get worse this afternoon. It's the worst weather to play football. Omar: I've a better idea, let's watch the football on the TV! You can see the weather in the newspaper or on the internet.",
@@ -3594,7 +3594,7 @@ window.LEXORA_DATA = {
        },
        {
         "en": "Ben likes to help his dad clean the dirty car. Dad: Ben, can you give me the water, please? Ben, answer me please! Ben: Oh, sorry, Dad. Which do you want, the water or this? Oh, here's the water.",
-        "ar": "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة. الأب: يا بن، هل تعطيني الماء من فضلك؟ يا بن، أجبني من فضلك! بن: آسف يا أبي. أيّهما تريد، الماء أم هذا؟ آه، هذا هو الماء."
+        "ar": "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة. الأب: يا بن، هل تعطيني الماء من فضلك؟ يا بن، أجبني من فضلك! بن: آسف يا أبي. أيّهما تريد، الماء أم هذا؟ آه، تفضّل الماء."
        }
       ],
       "questions": [
@@ -3780,7 +3780,7 @@ window.LEXORA_DATA = {
         {
          "q": "A: Is the soup good? B: Yes, but the cake is ___.",
          "o": [
-          "best",
+          "goodest",
           "more good",
           "better"
          ],
@@ -3946,8 +3946,8 @@ window.LEXORA_DATA = {
          "أسوأ"
         ],
         [
-         "newspaper",
-         "جريدة"
+         "best",
+         "الأفضل"
         ]
        ],
        "lv": "medium"
@@ -4545,7 +4545,7 @@ window.LEXORA_DATA = {
        "q": "It's a story ___ a princess.",
        "o": [
         "about",
-        "by",
+        "also",
         "all"
        ],
        "a": 0,
@@ -4755,7 +4755,7 @@ window.LEXORA_DATA = {
        },
        {
         "en": "The wolf laughed. He took his right shoe and he took the goat.",
-        "ar": "ضحك الذئب. أخذ فردته اليمنى وأخذ الماعز أيضاً."
+        "ar": "ضحك الذئب. أخذ فردته اليمنى وأخذ الماعز."
        },
        {
         "en": "In the end the greedy farmer got nothing! The farmer was very angry.",
@@ -4911,7 +4911,7 @@ window.LEXORA_DATA = {
        ],
        "questions": [
         {
-         "q": "___ the wolf laugh?",
+         "q": "___ the wolf laugh yesterday?",
          "o": [
           "Does",
           "Was",
@@ -5014,7 +5014,7 @@ window.LEXORA_DATA = {
          ]
         },
         {
-         "q": "Both goats ___ on the road.",
+         "q": "Both shoes ___ on the road.",
          "o": [
           "was",
           "were",
@@ -5143,7 +5143,7 @@ window.LEXORA_DATA = {
       },
       {
        "type": "type",
-       "q": "Did the wolf take the goat? No, he ___.",
+       "q": "Did the farmer take the left shoe? No, he ___.",
        "a": [
         "didn't",
         "did not"
@@ -5218,8 +5218,8 @@ window.LEXORA_DATA = {
        "en": "some",
        "ar": "بعض",
        "em": "🍇",
-       "ex": "Can I have some grapes, please?",
-       "exAr": "هل يمكنني الحصول على بعض العنب من فضلك؟"
+       "ex": "Can I have some apples, please?",
+       "exAr": "هل يمكنني الحصول على بعض التفّاح من فضلك؟"
       },
       {
        "en": "us",
@@ -5329,8 +5329,8 @@ window.LEXORA_DATA = {
         "ar": "رانيا: هذه الأرانب أجمل من الزرافة. عمر: تلك الأرانب ليست أجمل يا رانيا! انظري إلى هذه الزرافة الذكية. تستطيع أن ترفع رأسها عالياً وتنزله إلى يدي."
        },
        {
-        "en": "Then the family visited Wadi al Badan. There were lots of small pools. Omar and Rania liked to play in the water. The water was very cold. “Brrrr, I'm getting cold. Do we have any sweaters?” said Rania. “Oh, look at the children, they are blue with cold. Get out of the water! Please give them their sweaters,” said Mum.",
-        "ar": "ثمّ زارت العائلة وادي البدان. كان فيه الكثير من البرك الصغيرة. أحبّ عمر ورانيا اللعب في الماء، وكان الماء بارداً جدّاً. قالت رانيا: «برررر، أشعر بالبرد. هل معنا سترات؟» فقالت الأم: «انظروا إلى الأولاد، لقد ازرقّوا من البرد. اخرجوا من الماء! من فضلك أعطِهم سترات الصوف.»"
+        "en": "Then the family visited Wadi al Badan. There were lots of small pools. Omar and Rania liked to play in the water. The water was very cold. “Brrrr, I'm getting cold. Do we have any sweaters?” “Oh, look at the children, they are blue with cold. Get out of the water! Please give them their sweaters,” said Mum.",
+        "ar": "ثمّ زارت العائلة وادي البدان. كان فيه الكثير من البرك الصغيرة. أحبّ عمر ورانيا اللعب في الماء، وكان الماء بارداً جدّاً. «برررر، أشعر بالبرد. هل معنا سترات؟» فقالت الأم: «انظروا إلى الأولاد، لقد ازرقّوا من البرد. اخرجوا من الماء! من فضلك أعطِهم سترات الصوف.»"
        },
        {
         "en": "The family went to a restaurant for dinner. Rania and Omar liked the fruit and vegetables. The parents sat in the restaurant.",
@@ -5428,7 +5428,7 @@ window.LEXORA_DATA = {
          "a": 1
         },
         {
-         "q": "Rania ___ in the water.",
+         "q": "Rania ___ in the water last weekend.",
          "o": [
           "played",
           "plays",
@@ -5491,7 +5491,7 @@ window.LEXORA_DATA = {
        ],
        "questions": [
         {
-         "q": "We ___ lots of cars on the road.",
+         "q": "We ___ lots of cars on the road yesterday.",
          "o": [
           "seen",
           "see",
@@ -5545,8 +5545,8 @@ window.LEXORA_DATA = {
        "form": "some (+) ، any (− / ?) ، these = قريب ، those = بعيد",
        "examples": [
         {
-         "en": "Can I have **some** grapes, please?",
-         "ar": "هل يمكنني الحصول على بعض العنب من فضلك؟"
+         "en": "Can I have **some** apples, please?",
+         "ar": "هل يمكنني الحصول على بعض التفّاح من فضلك؟"
         },
         {
          "en": "Do we have **any** sweaters?",
@@ -5567,15 +5567,15 @@ window.LEXORA_DATA = {
          "o": [
           "some",
           "any",
-          "those"
+          "a"
          ],
          "a": 1
         },
         {
          "q": "Can I have ___ grapes, please?",
          "o": [
-          "any",
-          "those",
+          "a",
+          "one",
           "some"
          ],
          "a": 2
@@ -5584,8 +5584,8 @@ window.LEXORA_DATA = {
          "q": "I don't want these books. I want ___.",
          "o": [
           "those",
-          "some",
-          "any"
+          "any",
+          "a"
          ],
          "a": 0
         },
@@ -5727,9 +5727,9 @@ window.LEXORA_DATA = {
       {
        "q": "Are there ___ vegetables?",
        "o": [
-        "some",
+        "a",
         "any",
-        "these"
+        "an"
        ],
        "a": 1,
        "lv": "hard"
@@ -5891,8 +5891,8 @@ window.LEXORA_DATA = {
         "ar": "يسأل عمر: كيف حال ساقك؟ بن: أفضل، شكراً. وأخبر بن عمر عن هوايته. إنه يستمتع بالتقاط الصور. التقط هذه الصورة للبحر والقمر."
        },
        {
-        "en": "Ben: Look at the moon on the water. The sea looked like a mirror that day! Amy and Rania looked at the blog, too. Wow! It's beautiful!",
-        "ar": "بن: انظروا إلى القمر على الماء. بدا البحر مثل مرآة في ذلك اليوم! ونظرت إيمي ورانيا إلى المدوّنة أيضاً. يا سلام! إنها جميلة!"
+        "en": "Look at the moon on the water. The sea looked like a mirror that day! Amy and Rania looked at the blog, too. Wow! It's beautiful!",
+        "ar": "انظروا إلى القمر على الماء. بدا البحر مثل مرآة في ذلك اليوم! ونظرت إيمي ورانيا إلى المدوّنة أيضاً. يا سلام! إنها جميلة!"
        },
        {
         "en": "Look at this photo. Our families were in a restaurant. It was a nice place. We ate rice and chicken. We went to the park after the restaurant. We had a great time.",
@@ -6290,7 +6290,7 @@ window.LEXORA_DATA = {
        "lv": "hard"
       },
       {
-       "q": "Rania said: 'Amy wants to come, too. Let's ask ___.'",
+       "q": "Amy wants to come, too. Let's ask ___.",
        "o": [
         "him",
         "her",
@@ -6338,7 +6338,7 @@ window.LEXORA_DATA = {
        "ar": "يلتقي / يقابل",
        "em": "🤝",
        "ex": "Meet the Smith family.",
-       "exAr": "التقاء عائلة سميث."
+       "exAr": "لقاء عائلة سميث."
       },
       {
        "en": "travel",
@@ -6398,10 +6398,10 @@ window.LEXORA_DATA = {
       },
       {
        "en": "picnic",
-       "ar": "غداء في الهواء الطلق",
+       "ar": "نزهة / غداء في الهواء الطلق",
        "em": "🧺",
        "ex": "Eat a picnic lunch.",
-       "exAr": "تناول غداء نزهة."
+       "exAr": "تناول غداء في نزهة."
       },
       {
        "en": "olive",
@@ -6496,7 +6496,7 @@ window.LEXORA_DATA = {
       {
        "title": "be + going to: future plans",
        "titleAr": "be + going to: الخطط المستقبلية",
-       "explain": "نستعمل <b>am / is / are + going to + الفعل</b> للحديث عمّا <b>سنفعله في المستقبل</b> (خطّة نويناها): tomorrow, next October. بعد to يأتي الفعل بصيغته الأولى بلا تغيير: We're going to <b>visit</b> Ein Kenya. وللسؤال نقدّم am / is / are: <b>Are</b> you going to visit Ein Kenya؟",
+       "explain": "نستعمل <b>am / is / are + going to + الفعل</b> للحديث عمّا <b>سنفعله في المستقبل</b> (خطّة نويناها): tomorrow, next October. بعد to يأتي الفعل بصيغته الأولى بلا تغيير: We're going to <b>visit</b> Ein Kenya. وللسؤال نقدّم am / is / are: <b>Are</b> you going to visit Ein Kenya?",
        "form": "am / is / are + going to + V1",
        "examples": [
         {
@@ -6617,7 +6617,7 @@ window.LEXORA_DATA = {
          "o": [
           "before",
           "our",
-          "near"
+          "tomorrow"
          ],
          "a": 0,
          "why": "Bethlehem ثمّ Hebron"
@@ -6751,7 +6751,7 @@ window.LEXORA_DATA = {
        "q": "They are going to visit Jerusalem ___ Ramallah.",
        "o": [
         "before",
-        "near",
+        "tomorrow",
         "our"
        ],
        "a": 0,
@@ -7235,7 +7235,7 @@ window.LEXORA_DATA = {
        "lv": "medium"
       },
       {
-       "q": "Rania says: '___ the blue button to turn on the mobile phone.'",
+       "q": "Rania says: 'You ___ the blue button to turn on the mobile phone.'",
        "o": [
         "Choose",
         "Borrow",
@@ -7364,7 +7364,7 @@ window.LEXORA_DATA = {
       },
       {
        "en": "everyone",
-       "ar": "كلّ الناس",
+       "ar": "الجميع",
        "em": "👥",
        "ex": "Everyone will wear spacesuits.",
        "exAr": "سيرتدي الجميع بدلات الفضاء."
@@ -7444,7 +7444,7 @@ window.LEXORA_DATA = {
        },
        {
         "en": "The children are thinking about one hundred years from now. Rania thinks children won't work. Omar thinks scientists will live and work in space labs. Amy thinks people will live on the moon and wear spacesuits. Ben thinks children won't go to school.",
-        "ar": "يفكّر الأطفال فيما بعد مئة سنة من الآن. ترى رانيا أنّ الأطفال لن يعملوا. ويرى عمر أنّ العلماء سيعيشون ويعملون في مختبرات الفضاء. وترى إيمي أنّ الناس سيعيشون على القمر ويرتدون بدلات الفضاء. ويرى بن أنّ الأطفال لن يذهبوا إلى المدرسة."
+        "ar": "يفكّر الأطفال فيما سيكون بعد مئة سنة من الآن. ترى رانيا أنّ الأطفال لن يعملوا. ويرى عمر أنّ العلماء سيعيشون ويعملون في مختبرات الفضاء. وترى إيمي أنّ الناس سيعيشون على القمر ويرتدون بدلات الفضاء. ويرى بن أنّ الأطفال لن يذهبوا إلى المدرسة."
        }
       ],
       "questions": [
@@ -7575,7 +7575,7 @@ window.LEXORA_DATA = {
       {
        "title": "Questions with will",
        "titleAr": "الأسئلة بـ will",
-       "explain": "للسؤال عن المستقبل نضع <b>will</b> قبل الفاعل: <b>Will + الفاعل + الفعل؟</b> (Will robots help us؟). ولأسئلة المعلومات نبدأ بكلمة السؤال: <b>What / Where / Who / How</b> ثم will: Where <b>will</b> people live؟ وجواب سؤال Will الاختصار: <b>Yes, they will. / No, they won't.</b>",
+       "explain": "للسؤال عن المستقبل نضع <b>will</b> قبل الفاعل: <b>Will + الفاعل + الفعل؟</b> (Will robots help us؟). ولأسئلة المعلومات نبدأ بكلمة السؤال: <b>What / Where / Who / How</b> ثم will: Where <b>will</b> people live؟ وجواب سؤال Will مختصر: <b>Yes, they will. / No, they won't.</b>",
        "form": "Wh-word + will + subject + verb?",
        "examples": [
         {
@@ -7620,7 +7620,7 @@ window.LEXORA_DATA = {
         },
         {
          "type": "type",
-         "q": "What ___ people wear on the moon?",
+         "q": "What ___ people wear on the moon? (will)",
          "a": [
           "will"
          ]
@@ -7791,7 +7791,7 @@ window.LEXORA_DATA = {
        "lv": "medium"
       },
       {
-       "q": "Ben thinks children ___ go to school.",
+       "q": "Ben thinks children ___ go to school. They will learn at home.",
        "o": [
         "will",
         "are",
@@ -7802,7 +7802,7 @@ window.LEXORA_DATA = {
       },
       {
        "type": "type",
-       "q": "Scientists ___ grow new plants in science labs.",
+       "q": "Scientists ___ grow new plants in science labs. (will)",
        "a": [
         "will"
        ],
@@ -7820,7 +7820,7 @@ window.LEXORA_DATA = {
       },
       {
        "type": "type",
-       "q": "Robots ___ do all the work. People will relax.",
+       "q": "Robots ___ do all the work. Children will play all day. (will)",
        "a": [
         "will"
        ],

@@ -131,8 +131,8 @@
    "aAr": "اكتب: الشيء أكثر (صفة) من الشيء الآخر باستعمال more وthan.",
    "ex": [
     [
-     "The Gate of Damascus has a bigger door than my house.",
-     "لباب العامود باب أكبر من باب بيتي."
+     "The giraffe is more beautiful than the elephant.",
+     "الزرافة أجمل من الفيل."
     ]
    ]
   },

@@ -89,7 +89,7 @@
     ],
     [
      "He brushes his teeth.",
-     "يفرّش أسنانه."
+     "ينظّف أسنانه بالفرشاة."
     ]
    ]
   },
@@ -137,7 +137,7 @@
    "q": "How do we talk about our favourite season?",
    "qAr": "كيف نتحدّث عن فصلنا المفضّل؟",
    "a": "We say: I like **spring**. It is in March, April and May. When it is rainy, I play **indoors**.",
-   "aAr": "نقول: I like **spring**. أحبّ الربيع، فهو في آذار ونيسان وأيار.",
+   "aAr": "نقول: I like **spring**. أحبّ الربيع، فهو في آذار ونيسان وأيار. وحين يكون الجوّ ماطراً ألعب **داخل البيت** (indoors).",
    "ex": [
     [
      "I like spring.",

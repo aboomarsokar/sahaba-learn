@@ -55,7 +55,7 @@
    "q": "How do we ask for permission?",
    "qAr": "كيف نطلب الإذن؟",
    "a": "We say **Can I** + verb + please? We say **Can we** when more than one person asks. The verb after **can** does not change.",
-   "aAr": "نقول **Can I** + فعل + please؟ ونقول **Can we** إذا كان الطالب أكثر من شخص. والفعل بعد **can** لا يتغيّر.",
+   "aAr": "نقول **Can I** + فعل + please؟ ونقول **Can we** إذا طلب أكثر من شخص. والفعل بعد **can** لا يتغيّر.",
    "ex": [
     [
      "Can I play this game?",
