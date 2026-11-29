@@ -3,7 +3,7 @@ const fs = require("fs"), path = require("path");
 global.window = {};
 const dir = __dirname, S = JSON.parse(fs.readFileSync(path.join(dir, "structure.json"), "utf8"));
 const ids = {}; S.terms.forEach(t => t.units.forEach(u => u.lessons.forEach(l => ids[l.id] = u.id)));
-const files = (process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(dir).filter(f => /^u\d+\.js$/.test(f))).map(f => path.resolve(f));
+const files = process.argv.slice(2).length ? process.argv.slice(2).map(f => path.resolve(f)) : fs.readdirSync(dir).filter(f => /^u\d+\.js$/.test(f)).map(f => path.join(dir, f));
 files.forEach(f => require(f));
 const L = window.ISL_LESSONS || {}, bad = [], seen = {};
 const TASH = /[ً-ٰٟـ]/g, norm = s => String(s).replace(TASH, "").replace(/[^؀-ۿ\w\s]/g, " ").replace(/\s+/g, " ").trim();

@@ -46,6 +46,7 @@ def main() -> None:
     (dst / "data" / "curriculum.js").write_text(cur, encoding="utf-8")
     s = (dst / "index.html").read_text(encoding="utf-8")
     s = s.replace("islamic9", "islamic5").replace("isl9", "isl5").replace("islamic/9", "islamic/5").replace("التاسع", "الخامس")
+    s = re.sub(r'<script src="data/u\d+\.js"></script>\n?', "", s)   # وسوم وحدات التاسع الموروثة من القالب
     tags = "".join('<script src="data/u%d.js"></script>\n' % n for n in have)
     s = rep(s, '<script src="data/curriculum.js"></script>\n', '<script src="data/curriculum.js"></script>\n' + tags)
     (dst / "index.html").write_text(s, encoding="utf-8")
