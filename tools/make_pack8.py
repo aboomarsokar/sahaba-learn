@@ -35,6 +35,10 @@ SUBJ = {
                  "theme": "sci", "key": "sci9:st", "wid": "science", "kxid": "science9", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": False, "pack": LINKS.get("science9"), "pre": "sci9-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science9_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science9_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: أجهزة الجسم، والكهرباء، والعناصر والتفاعلات، والضوء، والنبات الزهري. اضغط وحدة لترى دروسها."},
+    "science5": {"dir": "science/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "العلوم والحياة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
+                 "theme": "sci", "key": "sci5:st", "wid": "science", "kxid": "science5", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science5"), "pre": "sci5-",
+                 "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science5_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science5_b2")]],
+                 "unitsHint": "أربع وحدات من رزمة العلوم والحياة: الخلية والمادة، والتغيّرات والطاقة، والجهاز الهيكلي والعضلي والجلد والتكهرب، والكهرباء السكونية والثروات الطبيعية. اضغط وحدة لترى دروسها."},
     "science7": {"dir": "science/7", "grade": "7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
                  "theme": "sci", "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
@@ -123,6 +127,28 @@ def science7_units() -> tuple:
     return units, bank
 
 
+SCI5_TOC = [("الخلية والمادة", "cell", ["الخلية وأنواعها", "أنواع المواد وخصائصها", "طرائق فصل المواد"]),
+            ("التغيّرات والطاقة", "bolt", ["التغيرات الفيزيائية والكيميائية", "الطاقة وأشكالها", "تحولات الطاقة", "الطاقة والبيئة"]),
+            ("الجهاز الهيكلي والعضلي والجلد والتكهرب", "cell", ["الجهاز الهيكلي", "الجهاز العضلي", "الجلد", "التكهرب"]),
+            ("الكهرباء السكونية والثروات الطبيعية", "bolt", ["الكشاف الكهربائي", "ظواهر مرتبطة بالكهرباء السكونية", "المياه في فلسطين", "النفط والغاز الطبيعي"])]
+
+
+def science5_units() -> tuple:
+    """وحدات علوم الخامس من tools/content5/sci5-<1|2|3|4>.json؛ ما لم يصل يظهر «قريباً»."""
+    C5 = ROOT / "tools" / "content5"
+    units = []
+    for i, (title, ic, toc) in enumerate(SCI5_TOC):
+        fp = C5 / f"sci5-{i + 1}.json"
+        if not fp.exists():
+            units.append({"title": title, "ic": ic, "color": "#cfe2b0", "uq": [],
+                          "lessons": [{"t": l, "e": ["# قريباً", "سيُضاف شرح هذا الدرس وأنشطته بإذن الله."], "q": [], "quiz": [], "hints": {}} for l in toc]})
+            continue
+        u = json.load(open(fp, encoding="utf-8"))["units"][0]
+        units.append({"title": u["title"], "ic": ic, "color": "#cfe2b0", "uq": u["unit_quiz"],
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]})
+    return units, []
+
+
 def math9_units() -> list:
     """وحدات رياضيات التاسع من tools/content9/math-<1a|1b|2a|2b|3a|3b|4a|4b>.json: كلّ وحدةٍ ملفّان يُدمجان، وتُبنى أسئلة الوحدة من «unit_quiz_pool» لكلٍّ منهما."""
     C9 = ROOT / "tools" / "content9"
@@ -186,7 +212,7 @@ self.addEventListener("message", e => { if (e.data && e.data.type === "precache"
 
 def build(sid: str) -> None:
     c = SUBJ[sid]
-    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math_units()
+    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]]}
     out = ROOT / c["dir"]

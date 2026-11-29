@@ -26,6 +26,7 @@ for _k in list(EXTRAS):                 # تطبيقات التاسع والثا
     if _k.endswith("/10"):
         EXTRAS[_k[:-3] + "/9"] = EXTRAS[_k]
         EXTRAS[_k[:-3] + "/8"] = EXTRAS[_k]
+        EXTRAS[_k[:-3] + "/5"] = EXTRAS[_k]
 
 
 def gen(app: str) -> None:
