@@ -698,13 +698,13 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
           reveal("أظهر المفردات والمضادات", c.vocab || []), reveal("أظهر الأساليب والصور الجمالية", c.styles || []), reveal("أظهر الاستعارات المكنية", c.mc || []), reveal("أظهر المادة المعجمية لبعض الكلمات", c.lex || [])]));
         box.push(navRow(n + 1, st === n - 1 ? "انتهيت ›" : "التالي ›"));
       } else if (st === n) {
-        box.push(stage([h("div", { cls: "card qres" }, [h("div", { cls: "big", t: "أحسنت 🎉" }), h("p", { t: "أحسنت! أنهيتَ أقسام الدرس. اضغط «التالي» لتصل إلى اختبار الوحدة كاملة." })])]));
+        box.push(stage([h("div", { cls: "card qres" }, [h("div", { cls: "big", t: "أحسنت 🎉" }), h("p", { t: "أحسنت! أنهيتَ أقسام الدرس. اضغط «التالي» لتصل إلى اختبار الوحدة كاملة." })]), i.ex && i.ex.length ? h("div", { cls: "card" }, [h("h3", { t: "أسئلة الكتاب (للتفكير والمناقشة)", style: "margin-bottom:6px" }), renderText(i.ex.map(function (e) { return "• " + e; }).join("\n"), false)]) : null]));
         box.push(navRow(n + 1));
       } else { box.push(stage([qsCard(u, i, null)])); box.push(navRow(n + 1)); }
       return box;
     }
     if (i.rule) {                                   /* قاعدة/بلاغة/تعبير: تعريف ثم شرح (مربع واحد في كل مرة) */
-      var bl = blocks(i.x), total = bl.length + 1;
+      var bl = blocks(i.x + (i.ex && i.ex.length ? "\n\n## تدريبات الكتاب\n" + i.ex.map(function (e) { return "• " + e; }).join("\n") : "")), total = bl.length + 1;
       if (st === 0) box.push(stage([h("div", { cls: "card" }, [h("div", { cls: "kind", t: KIND[i.k] }), h("h2", { t: i.rule.n }), h("div", { cls: "tx", style: "margin-top:8px" }, [h("p", { t: i.rule.d })])])]));
       else if (st <= bl.length) box.push(stage([h("div", { cls: "kind", t: "الشرح " + st + " / " + bl.length }), h("div", { cls: "qbar" }, [h("i", { style: "width:" + (st / bl.length * 100) + "%" })]), h("div", { cls: "card" }, [renderText(bl[st - 1], false)])]));
       else box.push(stage([qsCard(u, i, null)]));
