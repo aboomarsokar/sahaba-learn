@@ -1,0 +1,1084 @@
+{
+ "n": 7,
+ "title": "ما أحبّ فعله ولماذا",
+ "titleEn": "What I like doing and why",
+ "lesson": {
+  "id": "7-1",
+  "title": "What I like doing and why",
+  "titleAr": "ما أحبّ فعله ولماذا",
+  "vocab": [
+   {
+    "en": "interesting",
+    "ar": "مشوّق / ممتع",
+    "em": "🧐",
+    "ex": "Palestine has many interesting places to visit for children.",
+    "exAr": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال."
+   },
+   {
+    "en": "exciting",
+    "ar": "مثير",
+    "em": "🤩",
+    "ex": "It's the most exciting animal.",
+    "exAr": "إنه أكثر الحيوانات إثارة."
+   },
+   {
+    "en": "ask",
+    "ar": "يسأل",
+    "em": "🙋",
+    "ex": "We can ask questions and have answers.",
+    "exAr": "يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
+   },
+   {
+    "en": "answer",
+    "ar": "يُجيب / جواب",
+    "em": "💬",
+    "ex": "Ben, answer me please!",
+    "exAr": "يا بن، أجبني من فضلك!"
+   },
+   {
+    "en": "or",
+    "ar": "أو",
+    "em": "🔀",
+    "ex": "Which do you want, the water or this?",
+    "exAr": "أيّهما تريد، الماء أم هذا؟"
+   },
+   {
+    "en": "healthy",
+    "ar": "صحّي / مفيد للصحة",
+    "em": "🥗",
+    "ex": "We can do lots of walking and swimming. It's good and healthy.",
+    "exAr": "يمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة."
+   },
+   {
+    "en": "idea",
+    "ar": "فكرة",
+    "em": "💡",
+    "ex": "I have a great idea! Let's go to Gaza.",
+    "exAr": "عندي فكرة رائعة! لنذهب إلى غزة."
+   },
+   {
+    "en": "better",
+    "ar": "أفضل",
+    "em": "👍",
+    "ex": "I've a better idea, let's watch the football on the TV!",
+    "exAr": "عندي فكرة أفضل، لنشاهد مباراة كرة القدم على التلفاز!"
+   },
+   {
+    "en": "best",
+    "ar": "الأفضل",
+    "em": "🏆",
+    "ex": "That's the best idea, Mum!",
+    "exAr": "هذه أفضل فكرة يا أمّي!"
+   },
+   {
+    "en": "worse",
+    "ar": "أسوأ",
+    "em": "👎",
+    "ex": "The weather is going to get worse this afternoon.",
+    "exAr": "سيصبح الطقس أسوأ بعد الظهر."
+   },
+   {
+    "en": "worst",
+    "ar": "الأسوأ",
+    "em": "🌧️",
+    "ex": "It's the worst weather to play football.",
+    "exAr": "إنه أسوأ طقس للعب كرة القدم."
+   },
+   {
+    "en": "give",
+    "ar": "يُعطي",
+    "em": "🤲",
+    "ex": "Ben, can you give me the water, please?",
+    "exAr": "يا بن، هل تعطيني الماء من فضلك؟"
+   }
+  ],
+  "reading": {
+   "title": "What I like doing and why",
+   "paras": [
+    {
+     "en": "You can see lots of animals at the zoo in Qalqilya. These animals come from Africa and India. Rania: My favourite animal is the tiger. It's more interesting than a lion. It's the most exciting animal.",
+     "ar": "يمكنك أن ترى حيوانات كثيرة في حديقة الحيوان في قلقيلية. تأتي هذه الحيوانات من أفريقيا والهند. رانيا: حيواني المفضّل هو النمر. إنه أكثر إثارة للاهتمام من الأسد. وهو أكثر الحيوانات إثارة."
+    },
+    {
+     "en": "Palestine has many interesting places to visit for children. You can go by car or bus. Amy's mum: I have a great idea! Let's go to Gaza. We can go by car. We can do lots of walking and swimming. It's good and healthy. That's the best idea, Mum!",
+     "ar": "في فلسطين أماكن مشوّقة كثيرة يزورها الأطفال. يمكنك الذهاب بالسيّارة أو بالحافلة. والدة إيمي: عندي فكرة رائعة! لنذهب إلى غزة. يمكننا الذهاب بالسيّارة. ويمكننا المشي والسباحة كثيراً. هذا جيّد ومفيد للصحة. هذه أفضل فكرة يا أمّي!"
+    },
+    {
+     "en": "Fatima: Let's go to the zoo and have a picnic! We can ask questions and have answers.",
+     "ar": "فاطمة: لنذهب إلى حديقة الحيوان ونقيم نزهة (بيكنيك)! يمكننا أن نطرح الأسئلة ونحصل على أجوبة."
+    },
+    {
+     "en": "Omar and Bilal: Oh no! Look, the weather is going to get worse this afternoon. It's the worst weather to play football. Omar: I've a better idea, let's watch the football on the TV! You can see the weather in the newspaper or on the internet.",
+     "ar": "عمر وبلال: يا للأسف! انظروا، سيصبح الطقس أسوأ بعد الظهر. إنه أسوأ طقس للعب كرة القدم. عمر: عندي فكرة أفضل، لنشاهد مباراة كرة القدم على التلفاز! يمكنك أن ترى حالة الطقس في الجريدة أو على الإنترنت."
+    },
+    {
+     "en": "Ben likes to help his dad clean the dirty car. Dad: Ben, can you give me the water, please? Ben, answer me please! Ben: Oh, sorry, Dad. Which do you want, the water or this? Oh, here's the water.",
+     "ar": "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة. الأب: يا بن، هل تعطيني الماء من فضلك؟ يا بن، أجبني من فضلك! بن: آسف يا أبي. أيّهما تريد، الماء أم هذا؟ آه، تفضّل الماء."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which animal is Rania's favourite?",
+     "o": [
+      "The tiger",
+      "The lion",
+      "The monkey"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where do the animals at the zoo in Qalqilya come from?",
+     "o": [
+      "Africa and India",
+      "England and Scotland",
+      "Gaza and Jericho"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How can they go to Gaza, according to Amy's mum?",
+     "o": [
+      "By car",
+      "By boat",
+      "By plane"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the weather going to be like this afternoon?",
+     "o": [
+      "Better",
+      "Worse",
+      "Sunny"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is Omar's better idea?",
+     "o": [
+      "To play volleyball",
+      "To go to the zoo",
+      "To watch the football on TV"
+     ],
+     "a": 2
+    },
+    {
+     "tf": true,
+     "q": "Fatima wants to go to the zoo and have a picnic."
+    },
+    {
+     "tf": false,
+     "q": "Ben answers his dad at once.",
+     "why": "Ben can't answer his dad because he is listening to music."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Comparing: -er / -est and more / most",
+    "titleAr": "المقارنة: -er / -est و more / most",
+    "explain": "نقارن بين شيئين بـ<b>صيغة المقارنة</b> (than)، وبين أكثر من شيئين بـ<b>صيغة التفضيل</b> (the). الصفة <b>القصيرة</b> (fast, wide, thin, heavy) نضيف لها <b>-er</b> ثمّ <b>than</b>، وللتفضيل <b>the + -est</b>. أمّا الصفة <b>الطويلة</b> (exciting, interesting, expensive) فنضع قبلها <b>more</b> ثمّ <b>than</b>، وللتفضيل <b>the most</b>. انتبه للإملاء: wide ← wider، وthin ← thinner، وheavy ← heavier.",
+    "form": "short: adj + er / the adj + est  ·  long: more adj / the most adj",
+    "examples": [
+     {
+      "en": "Basketball is **faster** than tennis.",
+      "ar": "كرة السلة أسرع من التنس."
+     },
+     {
+      "en": "It's **more interesting** than a lion.",
+      "ar": "إنه أكثر إثارة للاهتمام من الأسد."
+     },
+     {
+      "en": "It's the **most exciting** animal.",
+      "ar": "إنه أكثر الحيوانات إثارة."
+     },
+     {
+      "en": "Playing sports is **more exciting** than watching sports on TV.",
+      "ar": "ممارسة الرياضة أكثر إثارة من مشاهدتها على التلفاز."
+     }
+    ],
+    "questions": [
+     {
+      "q": "This road is ___ than that road.",
+      "o": [
+       "wider",
+       "widest",
+       "more wide"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Rania is the ___ girl in our class.",
+      "o": [
+       "taller",
+       "most tall",
+       "tallest"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Cartoons are ___ than news programmes.",
+      "o": [
+       "more interesting",
+       "interestinger",
+       "most interesting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sports are the ___ programmes on TV.",
+      "o": [
+       "more exciting",
+       "most exciting",
+       "excitinger"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "A pencil is ___ than a book. (thin)",
+      "a": [
+       "thinner"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Gold is ___ than silver. (expensive)",
+      "a": [
+       "more expensive"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "A",
+       "bus",
+       "is",
+       "faster",
+       "than",
+       "a",
+       "bike."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Irregular: good / bad",
+    "titleAr": "صفتان شاذّتان: good و bad",
+    "explain": "الصفتان <b>good</b> و<b>bad</b> لا تتبعان القاعدة، فلا نقول gooder ولا more good ولا badder. نقول: <b>good ← better ← best</b>، و<b>bad ← worse ← worst</b>. نستعمل better / worse مع <b>than</b> أو مع get، ونستعمل the best / the worst للتفضيل.",
+    "form": "good → better → best  ·  bad → worse → worst",
+    "examples": [
+     {
+      "en": "I am getting **better** at English.",
+      "ar": "أنا أتحسّن في اللغة الإنجليزية."
+     },
+     {
+      "en": "Coming first is **the best**.",
+      "ar": "المركز الأول هو الأفضل."
+     },
+     {
+      "en": "The weather is going to get **worse**.",
+      "ar": "سيصبح الطقس أسوأ."
+     },
+     {
+      "en": "It's **the worst** weather to play football.",
+      "ar": "إنه أسوأ طقس للعب كرة القدم."
+     }
+    ],
+    "questions": [
+     {
+      "q": "My English is ___ than last year.",
+      "o": [
+       "better",
+       "gooder",
+       "best"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A: Is the soup good? B: Yes, but the cake is ___.",
+      "o": [
+       "goodest",
+       "more good",
+       "better"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Grade A is the ___. (good)",
+      "a": [
+       "best"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "I am ill today. I feel ___ than yesterday. (bad)",
+      "a": [
+       "worse"
+      ]
+     },
+     {
+      "tf": false,
+      "q": "The comparative of bad is «badder».",
+      "why": "الصحيح: worse."
+     }
+    ]
+   },
+   {
+    "title": "Questions with Which … or …?",
+    "titleAr": "الأسئلة بـ Which … or …؟",
+    "explain": "نستعمل <b>Which</b> لنطلب من المخاطَب أن <b>يختار بين شيئين</b>، ونضع بينهما <b>or</b> (أو). نبدأ الجملة بحرف كبير وننهيها بعلامة الاستفهام، ثمّ نجيب باختيار أحدهما.",
+    "form": "Which + is + comparative + , + A + or + B ?",
+    "examples": [
+     {
+      "en": "**Which** is more interesting, watching cartoons **or** sports?",
+      "ar": "أيّهما أكثر إثارة للاهتمام: مشاهدة الرسوم المتحرّكة أم الرياضة؟"
+     },
+     {
+      "en": "**Which** is faster, swimming **or** running?",
+      "ar": "أيّهما أسرع: السباحة أم الجري؟"
+     },
+     {
+      "en": "**Which** shoes would you like? The brown **or** the black?",
+      "ar": "أيّ حذاء تريد؟ البنّي أم الأسود؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ is faster, a car or a bike?",
+      "o": [
+       "Which",
+       "What",
+       "Who"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is worse, snowy ___ windy weather?",
+      "o": [
+       "but",
+       "or",
+       "and"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Which is more exciting, watching TV ___ films?",
+      "a": [
+       "or"
+      ]
+     },
+     {
+      "q": "Which would you like, the red ___ the blue?",
+      "o": [
+       "or",
+       "also",
+       "and"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً صحيحاً",
+      "words": [
+       "Which",
+       "is",
+       "more",
+       "expensive,",
+       "fish",
+       "or",
+       "apples?"
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"healthy\" means:",
+    "o": [
+     "صحّي / مفيد للصحة",
+     "خطير",
+     "قديم"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"give\" means:",
+    "o": [
+     "يسأل",
+     "يُعطي",
+     "يُجيب"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "q": "\"idea\" means:",
+    "o": [
+     "جريدة",
+     "طقس",
+     "فكرة"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "q": "كيف تقول «الأسوأ» بالإنجليزية؟",
+    "o": [
+     "best",
+     "worst",
+     "worse"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Rania thinks the tiger is the most exciting animal.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Ben's dad asks him to give him a book.",
+    "why": "He asks Ben to give him the water.",
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "ask",
+      "يسأل"
+     ],
+     [
+      "answer",
+      "يُجيب"
+     ],
+     [
+      "worse",
+      "أسوأ"
+     ],
+     [
+      "best",
+      "الأفضل"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Table tennis is fast, but a car is ___ than table tennis.",
+    "o": [
+     "faster",
+     "fast",
+     "fastest"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Which is better, tea ___ juice?",
+    "o": [
+     "or",
+     "but",
+     "so"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Where does Amy's mum want to go?",
+    "o": [
+     "To Gaza",
+     "To Qalqilya",
+     "To London"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Good, better, ___.",
+    "a": [
+     "best"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Choose the correct sentence (Unit 7: What I like doing and why).",
+    "o": [
+     "Watching films is the most interesting.",
+     "Watching films is the interestingest.",
+     "Watching films is more interesting the."
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Eating lots of ice-cream is ___ than eating lots of cake. (bad)",
+    "a": [
+     "worse"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "I study every day, so my marks are ___ than before. (good)",
+    "a": [
+     "better"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Swimming",
+     "is",
+     "more",
+     "exciting",
+     "than",
+     "walking."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "I",
+     "am",
+     "getting",
+     "better",
+     "at",
+     "English."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Why does Omar say \"I've a better idea\"?",
+    "o": [
+     "The weather is going to get worse, so they can't play football.",
+     "He wants to ask questions.",
+     "He is tired of the zoo."
+    ],
+    "a": 0,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "7-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|-er / -est} with short adjectives and {t|more / most} with long adjectives to compare things.",
+    "useAr": "نستعمل {t|-er / -est} مع الصفات القصيرة و{t|more / most} مع الصفات الطويلة للمقارنة بين الأشياء.",
+    "signals": [
+     "than",
+     "the fastest",
+     "more … than",
+     "the most"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Short adjectives",
+    "labelAr": "الصفات القصيرة",
+    "formula": "{s|Subject} + {t|is} + {v|adj + er} + {t|than} …",
+    "examples": [
+     {
+      "en": "Basketball {t|is} {v|faster} {t|than} tennis.",
+      "ar": "كرة السلة أسرع من التنس."
+     },
+     {
+      "en": "A bus {t|is} {v|wider} {t|than} a car.",
+      "ar": "الحافلة أعرض من السيّارة."
+     }
+    ],
+    "tip": "وللتفضيل نقول: the + adj + est (the fastest)."
+   },
+   {
+    "k": "pos",
+    "label": "Long adjectives",
+    "labelAr": "الصفات الطويلة",
+    "formula": "{s|Subject} + {t|is} + {v|more + adj} + {t|than} …",
+    "examples": [
+     {
+      "en": "The tiger {t|is} {v|more interesting} {t|than} a lion.",
+      "ar": "النمر أكثر إثارة للاهتمام من الأسد."
+     },
+     {
+      "en": "It's {t|the most} {v|exciting} animal.",
+      "ar": "إنه أكثر الحيوانات إثارة."
+     }
+    ],
+    "tip": "لا نكتب more مع -er معاً (لا نقول more faster)."
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "الإملاء",
+    "body": "wide ← wider / widest (نضيف r أو st فقط). thin ← thinner / thinnest (نُضاعف الحرف الأخير). heavy ← heavier / heaviest (نبدّل y بـ i).",
+    "examples": [
+     {
+      "en": "thin → {v|thinner} → {v|thinnest}",
+      "ar": "رفيع ← أرفع ← الأرفع"
+     },
+     {
+      "en": "heavy → {v|heavier} → {v|heaviest}",
+      "ar": "ثقيل ← أثقل ← الأثقل"
+     }
+    ]
+   }
+  ],
+  "7-1#1": [
+   {
+    "k": "intro",
+    "useEn": "{t|Good} and {t|bad} are special. They change to {t|better / best} and {t|worse / worst}.",
+    "useAr": "الصفتان {t|good} و{t|bad} خاصّتان، فتتحوّلان إلى {t|better / best} و{t|worse / worst}.",
+    "signals": [
+     "better than",
+     "the best",
+     "worse than",
+     "the worst",
+     "getting better"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Good",
+    "labelAr": "جيّد",
+    "formula": "{s|Subject} + {t|is} + {v|better} + {t|than} … / {t|the} {v|best}",
+    "examples": [
+     {
+      "en": "I am getting {v|better} at English.",
+      "ar": "أنا أتحسّن في اللغة الإنجليزية."
+     },
+     {
+      "en": "Coming first is {t|the} {v|best}.",
+      "ar": "المركز الأول هو الأفضل."
+     }
+    ],
+    "tip": "good → better → best."
+   },
+   {
+    "k": "pos",
+    "label": "Bad",
+    "labelAr": "سيّئ",
+    "formula": "{s|Subject} + {t|is} + {v|worse} + {t|than} … / {t|the} {v|worst}",
+    "examples": [
+     {
+      "en": "The weather is going to get {v|worse}.",
+      "ar": "سيصبح الطقس أسوأ."
+     },
+     {
+      "en": "It's {t|the} {v|worst} weather to play football.",
+      "ar": "إنه أسوأ طقس للعب كرة القدم."
+     }
+    ],
+    "tip": "bad → worse → worst."
+   },
+   {
+    "k": "note",
+    "label": "Don't say",
+    "labelAr": "لا تقل",
+    "body": "لا نقول gooder ولا more good ولا badder ولا more bad.",
+    "examples": [
+     {
+      "en": "✗ gooder → ✓ {v|better}",
+      "ar": "الصحيح: better"
+     },
+     {
+      "en": "✗ more bad → ✓ {v|worse}",
+      "ar": "الصحيح: worse"
+     }
+    ]
+   }
+  ],
+  "7-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Which … or …?} to ask someone to choose between two things.",
+    "useAr": "نستعمل {t|Which … or …؟} لنطلب من المخاطَب أن يختار بين شيئين.",
+    "signals": [
+     "Which",
+     "or",
+     "?"
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Which} + {t|is} + {v|comparative} + , + {s|A} + {t|or} + {s|B} + ?",
+    "examples": [
+     {
+      "en": "{t|Which} is {v|faster}, {s|swimming} {t|or} {s|running}?",
+      "ar": "أيّهما أسرع: السباحة أم الجري؟"
+     },
+     {
+      "en": "{t|Which} is {v|more interesting}, {s|cartoons} {t|or} {s|sports}?",
+      "ar": "أيّهما أكثر إثارة للاهتمام: الرسوم المتحرّكة أم الرياضة؟"
+     }
+    ],
+    "tip": "الأسئلة كلّها تنتهي بعلامة الاستفهام."
+   },
+   {
+    "k": "pos",
+    "label": "Answer",
+    "labelAr": "الجواب",
+    "formula": "{s|A / B} + {t|is} + {v|comparative} + {t|than} …",
+    "examples": [
+     {
+      "en": "{s|Running} {t|is} {v|faster} {t|than} swimming.",
+      "ar": "الجري أسرع من السباحة."
+     }
+    ],
+    "tip": "نختار أحد الشيئين ونجيب بجملة كاملة."
+   },
+   {
+    "k": "note",
+    "label": "Remember",
+    "labelAr": "تذكّر",
+    "body": "ابدأ الجملة بحرف كبير (Which) وانهِها بعلامة الاستفهام (?).",
+    "examples": [
+     {
+      "en": "{t|Which} is {v|worse}, snowy {t|or} windy weather?",
+      "ar": "أيّهما أسوأ: الطقس الثلجي أم العاصف؟"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 7,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Please ___ me a glass of water.",
+      "o": [
+       "ask",
+       "answer",
+       "give"
+      ],
+      "a": 2
+     },
+     {
+      "q": "I don't know the way, so I can ___ a policeman.",
+      "o": [
+       "ask",
+       "give",
+       "answer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Eating fruit and vegetables is ___.",
+      "o": [
+       "worst",
+       "healthy",
+       "exciting"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Good, better, best. Bad, worse, ___.",
+      "a": [
+       "worst"
+      ]
+     },
+     {
+      "q": "That's a great ___! Let's have a picnic.",
+      "o": [
+       "idea",
+       "hour",
+       "answer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word is the opposite of \"best\"?",
+      "o": [
+       "worst",
+       "better",
+       "worse"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "My brother is ___ than me.",
+      "o": [
+       "taller",
+       "tallest",
+       "more tall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "This film is the ___ of all.",
+      "o": [
+       "most interesting",
+       "more interesting",
+       "interestingest"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "A mouse is ___ than an elephant. (small)",
+      "a": [
+       "smaller"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Eating sweets every day is ___ than eating fruit. (bad)",
+      "a": [
+       "worse"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً صحيحاً",
+      "words": [
+       "Which",
+       "is",
+       "faster,",
+       "a",
+       "car",
+       "or",
+       "a",
+       "bus?"
+      ]
+     },
+     {
+      "q": "Playing football is the ___ sport in our school.",
+      "o": [
+       "better",
+       "best",
+       "goodest"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Ben give his dad?",
+      "o": [
+       "The water",
+       "A book",
+       "The newspaper"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Where can you see the weather?",
+      "o": [
+       "In the newspaper or on the internet",
+       "Only at the zoo",
+       "Only on the TV"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What do Omar and Bilal want to do at first?",
+      "o": [
+       "Go swimming",
+       "Play football",
+       "Clean the car"
+      ],
+      "a": 1
+     },
+     {
+      "tf": false,
+      "q": "Fatima wants to play volleyball.",
+      "why": "She wants to have a picnic."
+     },
+     {
+      "q": "Palestine has many ___ places to visit for children.",
+      "o": [
+       "dirty",
+       "worst",
+       "interesting"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "ما أحبّ فعله ولماذا",
+  "titleEn": "What I like doing and why",
+  "intro": "يتعلّم الطالب في هذه الوحدة المقارنة بين الأشياء: صيغة المقارنة (faster than) وصيغة التفضيل (the fastest) مع الصفات القصيرة، و more / most مع الصفات الطويلة، والصفتين الشاذّتين good وbad، وسؤال Which … or …؟ لاختيار أحد شيئين، ومفردات مثل interesting وexciting وhealthy وidea.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What words describe things we like?",
+    "qAr": "ما الكلمات التي نصف بها ما نحبّه؟",
+    "a": "We say something is **interesting**, **exciting** or **healthy**. A good plan is a great **idea**.",
+    "aAr": "نقول عن الشيء إنه **مشوّق** (interesting) أو **مثير** (exciting) أو **مفيد للصحة** (healthy)، والخطّة الجيّدة **فكرة** (idea) رائعة.",
+    "ex": [
+     [
+      "Walking and swimming are healthy.",
+      "المشي والسباحة مفيدان للصحة."
+     ],
+     [
+      "I have a great idea!",
+      "عندي فكرة رائعة!"
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is the difference between ask and answer?",
+    "qAr": "ما الفرق بين ask وanswer؟",
+    "a": "We **ask** a question, and we **answer** it.",
+    "aAr": "نحن **نسأل** (ask) السؤال، ثمّ **نجيب** (answer) عنه.",
+    "ex": [
+     [
+      "I ask a question and you answer.",
+      "أنا أسأل وأنت تجيب."
+     ],
+     [
+      "Ben, answer me please!",
+      "يا بن، أجبني من فضلك!"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare two things with a short adjective?",
+    "qAr": "كيف نقارن بين شيئين بصفة قصيرة؟",
+    "a": "We add **-er** and then **than**.",
+    "aAr": "نضيف **-er** ثمّ نستعمل **than**.",
+    "ex": [
+     [
+      "Basketball is faster than tennis.",
+      "كرة السلة أسرع من التنس."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare with a long adjective?",
+    "qAr": "كيف نقارن بصفة طويلة؟",
+    "a": "We put **more** before the adjective. For the top one, we use **the most**.",
+    "aAr": "نضع **more** قبل الصفة، وللأعلى نستعمل **the most**.",
+    "ex": [
+     [
+      "It's more interesting than a lion.",
+      "إنه أكثر إثارة للاهتمام من الأسد."
+     ],
+     [
+      "It's the most exciting animal.",
+      "إنه أكثر الحيوانات إثارة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What are the forms of good and bad?",
+    "qAr": "ما صيغ good وbad؟",
+    "a": "**good** → **better** → **best**, and **bad** → **worse** → **worst**.",
+    "aAr": "**good** ← **better** ← **best**، و**bad** ← **worse** ← **worst**.",
+    "ex": [
+     [
+      "I am getting better at English.",
+      "أنا أتحسّن في اللغة الإنجليزية."
+     ],
+     [
+      "It's the worst weather to play football.",
+      "إنه أسوأ طقس للعب كرة القدم."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask someone to choose between two things?",
+    "qAr": "كيف نطلب من أحد أن يختار بين شيئين؟",
+    "a": "We use **Which** and **or**.",
+    "aAr": "نستعمل **Which** و**or**.",
+    "ex": [
+     [
+      "Which is faster, swimming or running?",
+      "أيّهما أسرع: السباحة أم الجري؟"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why does Omar want to watch the football on TV?",
+    "qAr": "لماذا يريد عمر مشاهدة كرة القدم على التلفاز؟",
+    "a": "The weather is going to get **worse**, so they can't play football outside.",
+    "aAr": "لأنّ الطقس سيصبح **أسوأ**، فلا يستطيعون لعب كرة القدم في الخارج.",
+    "ex": [
+     [
+      "I've a better idea, let's watch the football on the TV!",
+      "عندي فكرة أفضل، لنشاهد كرة القدم على التلفاز!"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What does Ben do to help his dad?",
+    "qAr": "ماذا يفعل بن ليساعد أباه؟",
+    "a": "Ben helps his dad **clean the dirty car** and gives him the water.",
+    "aAr": "يساعد بن أباه في **تنظيف السيّارة المتّسخة** ويعطيه الماء.",
+    "ex": [
+     [
+      "Ben likes to help his dad clean the dirty car.",
+      "يحبّ بن أن يساعد أباه في تنظيف السيّارة المتّسخة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write a correct question?",
+    "qAr": "كيف نكتب سؤالاً صحيحاً؟",
+    "a": "We begin with a **capital letter** and finish with a **question mark**.",
+    "aAr": "نبدأ بـ**حرف كبير** وننهي بـ**علامة استفهام**.",
+    "ex": [
+     [
+      "Which is more exciting, watching TV or films?",
+      "أيّهما أكثر إثارة: مشاهدة التلفاز أم الأفلام؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can I say which thing is the top one?",
+    "qAr": "كيف أقول أيّ شيء هو الأعلى؟",
+    "a": "I use **the most** with a long adjective, or **-est** with a short one.",
+    "aAr": "أستعمل **the most** مع الصفة الطويلة، أو **-est** مع الصفة القصيرة.",
+    "ex": [
+     [
+      "Sports are the most exciting!",
+      "الرياضة هي الأكثر إثارة!"
+     ],
+     [
+      "Cartoons are the most interesting!",
+      "الرسوم المتحرّكة هي الأكثر إثارة للاهتمام!"
+     ]
+    ]
+   }
+  ]
+ }
+}

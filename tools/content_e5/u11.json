@@ -1,0 +1,349 @@
+{
+ "n": 11,
+ "title": "مدوّنة بن",
+ "titleEn": "Ben's blog",
+ "lesson": {
+  "id": "11-1",
+  "title": "Ben's blog",
+  "titleAr": "مدوّنة بن",
+  "vocab": [
+   {"en": "tell", "ar": "يُخبر / يقول لـ (الماضي told)", "em": "🗣️", "ex": "Ben told Omar about his hobby.", "exAr": "أخبر بن عمر عن هوايته."},
+   {"en": "blog", "ar": "مدوّنة على الإنترنت", "em": "💻", "ex": "The blog is on the internet.", "exAr": "المدوّنة موجودة على الإنترنت."},
+   {"en": "him", "ar": "له / ه (للمذكّر)", "em": "👦", "ex": "My dad took him to the hospital.", "exAr": "أخذه أبي إلى المستشفى."},
+   {"en": "break", "ar": "يكسر (الماضي broke)", "em": "🦴", "ex": "Last summer Ben broke his leg at the football game.", "exAr": "في الصيف الماضي كسر بن ساقه في مباراة كرة القدم."},
+   {"en": "hospital", "ar": "مستشفى", "em": "🏥", "ex": "Ben's dad took him to the hospital.", "exAr": "أخذ والد بن ابنه إلى المستشفى."},
+   {"en": "busy", "ar": "مزدحم / مشغول", "em": "🚦", "ex": "The hospital was very busy.", "exAr": "كان المستشفى مزدحماً جدّاً."},
+   {"en": "nice", "ar": "لطيف / جميل", "em": "😊", "ex": "It was a nice place.", "exAr": "كان مكاناً لطيفاً."},
+   {"en": "moon", "ar": "قمر", "em": "🌙", "ex": "Look at the moon on the water.", "exAr": "انظر إلى القمر على الماء."},
+   {"en": "mirror", "ar": "مرآة", "em": "🪞", "ex": "The sea looked like a mirror that day!", "exAr": "بدا البحر مثل مرآة في ذلك اليوم!"},
+   {"en": "too", "ar": "أيضاً", "em": "➕", "ex": "Amy and Rania looked at the blog, too.", "exAr": "نظرت إيمي ورانيا إلى المدوّنة أيضاً."},
+   {"en": "place", "ar": "مكان", "em": "📍", "ex": "The restaurant was a nice place.", "exAr": "كان المطعم مكاناً لطيفاً."},
+   {"en": "after", "ar": "بعد", "em": "⏭️", "ex": "We went to the park after the restaurant.", "exAr": "ذهبنا إلى الحديقة بعد المطعم."},
+   {"en": "leg", "ar": "ساق / رِجل", "em": "🦵", "ex": "How's your leg?", "exAr": "كيف حال ساقك؟"}
+  ],
+  "reading": {
+   "title": "Ben's blog",
+   "paras": [
+    {
+     "en": "Ben tells Omar about his blog. The blog is on the internet. Ben writes his ideas every day and he puts photos in the blog. Omar reads about Ben in his blog. Last summer Ben broke his leg at the football game.",
+     "ar": "يُخبر بن عمر عن مدوّنته. المدوّنة على الإنترنت. يكتب بن أفكاره كلّ يوم ويضع صوراً في المدوّنة. ويقرأ عمر عن بن في مدوّنته. في الصيف الماضي كسر بن ساقه في مباراة كرة القدم."
+    },
+    {
+     "en": "Ben: This is me at the Manchester United football game last summer. It was a very exciting game. Manchester United won. I broke my leg at the football game. I couldn't move. My dad took me to the hospital. It was very busy.",
+     "ar": "بن: هذا أنا في مباراة مانشستر يونايتد لكرة القدم في الصيف الماضي. كانت مباراة مثيرة جدّاً. وفاز مانشستر يونايتد. كسرتُ ساقي في المباراة. لم أستطع الحركة. أخذني أبي إلى المستشفى. وكان مزدحماً جدّاً."
+    },
+    {
+     "en": "Omar asks: How's your leg? Ben: Better, thanks. Ben told Omar about his hobby. He enjoys taking photos. He took this photo of the sea and the moon.",
+     "ar": "يسأل عمر: كيف حال ساقك؟ بن: أفضل، شكراً. وأخبر بن عمر عن هوايته. إنه يستمتع بالتقاط الصور. التقط هذه الصورة للبحر والقمر."
+    },
+    {
+     "en": "Look at the moon on the water. The sea looked like a mirror that day! Amy and Rania looked at the blog, too. Wow! It's beautiful!",
+     "ar": "انظروا إلى القمر على الماء. بدا البحر مثل مرآة في ذلك اليوم! ونظرت إيمي ورانيا إلى المدوّنة أيضاً. يا سلام! إنها جميلة!"
+    },
+    {
+     "en": "Look at this photo. Our families were in a restaurant. It was a nice place. We ate rice and chicken. We went to the park after the restaurant. We had a great time.",
+     "ar": "انظروا إلى هذه الصورة. كانت عائلتانا في مطعم. كان مكاناً لطيفاً. أكلنا الأرزّ والدجاج. وذهبنا إلى الحديقة بعد المطعم. قضينا وقتاً رائعاً."
+    }
+   ],
+   "questions": [
+    {"q": "What does Ben enjoy doing?", "o": ["Playing the piano", "Taking photos", "Cooking rice"], "a": 1},
+    {"q": "Where did Ben break his leg?", "o": ["At the football game", "At school", "In the park"], "a": 0},
+    {"q": "Who took Ben to the hospital?", "o": ["His mum", "His teacher", "His dad"], "a": 2},
+    {"q": "What did the sea look like in Ben's photo?", "o": ["A mirror", "A hospital", "A restaurant"], "a": 0},
+    {"q": "What did the families eat at the restaurant?", "o": ["Fish and bread", "Rice and chicken", "Pizza and chips"], "a": 1},
+    {"tf": true, "q": "The hospital was very busy."},
+    {"tf": false, "q": "Ben puts his photos in a notebook.", "why": "He puts them in his blog on the internet."}
+   ]
+  },
+  "rules": [
+   {
+    "title": "Past simple: regular and irregular verbs",
+    "titleAr": "الماضي البسيط: أفعال منتظمة وشاذّة",
+    "explain": "نستعمل <b>الماضي البسيط</b> للحديث عن أمرٍ <b>حدث وانتهى</b> (last summer, yesterday). الأفعال المنتظمة نضيف إليها <b>-ed</b> (look → looked). وبعض الأفعال <b>شاذّة</b> تتغيّر كلّياً ويجب حفظها: tell → <b>told</b>، break → <b>broke</b>، take → <b>took</b>، write → <b>wrote</b>، go → <b>went</b>، eat → <b>ate</b>، win → <b>won</b>، put → <b>put</b> (لا يتغيّر).",
+    "form": "V + ed (regular)  ·  V2 (irregular)  ·  didn't + V1 (negative)",
+    "examples": [
+     {"en": "Omar **looked** at the photos on Ben's blog.", "ar": "فعل منتظم + ed"},
+     {"en": "Ben **told** Omar about his leg.", "ar": "tell → told (شاذّ)"},
+     {"en": "Last summer Ben **broke** his leg.", "ar": "break → broke (شاذّ)"},
+     {"en": "We **went** to the park after the restaurant.", "ar": "go → went (شاذّ)"}
+    ],
+    "questions": [
+     {"q": "Ben ___ his leg last summer.", "o": ["break", "broke", "breaks"], "a": 1, "why": "last summer: ماضٍ، وbreak شاذّ"},
+     {"q": "My dad ___ me to the hospital.", "o": ["take", "takes", "took"], "a": 2, "why": "take → took"},
+     {"q": "We ___ rice and chicken at the restaurant.", "o": ["ate", "eat", "eated"], "a": 0, "why": "eat → ate"},
+     {"type": "type", "q": "Manchester United ___ the game. (win)", "a": ["won"], "why": "win → won"},
+     {"type": "type", "q": "Omar ___ at the photos on Ben's blog. (look)", "a": ["looked"], "why": "فعل منتظم: look + ed"},
+     {"type": "order", "q": "رتّب الكلمات: «كتب عن ساقه في مدوّنته»", "words": ["He", "wrote", "about", "his", "leg", "on", "his", "blog."]}
+    ]
+   },
+   {
+    "title": "Object pronouns: me, him, her, them",
+    "titleAr": "ضمائر المفعول: me، him، her، them",
+    "explain": "نستعمل <b>ضمير المفعول</b> بعد الفعل أو بعد حرف الجرّ بدل ذكر الاسم من جديد: I → <b>me</b>، he → <b>him</b>، she → <b>her</b>، we → <b>us</b>، they → <b>them</b>. فنقول: Ben's dad took <b>him</b> to the hospital (أي Ben). وللمؤنّث <b>her</b>، ولأكثر من واحد <b>them</b>.",
+    "form": "verb / preposition + me · you · him · her · it · us · them",
+    "examples": [
+     {"en": "My dad took **me** to the hospital.", "ar": "me = أنا (المتكلّم)"},
+     {"en": "Ben's dad took **him** to the hospital.", "ar": "him = Ben"},
+     {"en": "Amy is a girl. Let's ask **her** to come too.", "ar": "her = Amy"},
+     {"en": "Look at the photos. Look at **them**!", "ar": "them = الصور (جمع)"}
+    ],
+    "questions": [
+     {"q": "Ben is my friend. I like ___.", "o": ["him", "he", "his"], "a": 0, "why": "بعد الفعل نستعمل ضمير المفعول"},
+     {"q": "Rania is happy. Let's help ___.", "o": ["she", "hers", "her"], "a": 2, "why": "her = Rania"},
+     {"q": "Omar and Rania are in the zoo. Look at ___.", "o": ["they", "them", "their"], "a": 1, "why": "them = Omar and Rania"},
+     {"type": "type", "q": "Ben broke his leg. His dad helped ___. (he)", "a": ["him"], "why": "him = Ben"},
+     {"type": "order", "q": "رتّب الكلمات: «لنلتقط صورة لهم»", "words": ["Let's", "take", "a", "photo", "of", "them."]}
+    ]
+   }
+  ],
+  "mastery": [
+   {"q": "\"hospital\" means:", "o": ["مستشفى", "مرآة", "مدوّنة"], "a": 0, "lv": "easy"},
+   {"q": "\"moon\" means:", "o": ["مكان", "قمر", "بعد"], "a": 1, "lv": "easy"},
+   {"tf": true, "q": "Ben writes his ideas on his blog every day.", "lv": "easy"},
+   {"q": "\"mirror\" means:", "o": ["أيضاً", "مزدحم", "مرآة"], "a": 2, "lv": "easy"},
+   {"tf": false, "q": "Ben broke his arm at the football game.", "why": "He broke his leg.", "lv": "easy"},
+   {"q": "Ben took a photo of the sea and the ___.", "o": ["moon", "hospital", "restaurant"], "a": 0, "lv": "easy"},
+   {"type": "match", "q": "صِل كلّ كلمة بمعناها", "pairs": [["tell", "يُخبر"], ["blog", "مدوّنة"], ["busy", "مزدحم"], ["place", "مكان"]], "lv": "medium"},
+   {"q": "We went to the park ___ the restaurant.", "o": ["too", "after", "him"], "a": 1, "lv": "medium"},
+   {"q": "The past form of \"break\" is:", "o": ["breaked", "broken", "broke"], "a": 2, "lv": "medium"},
+   {"q": "Ben ___ Omar about his blog yesterday.", "o": ["told", "tell", "telled"], "a": 0, "lv": "medium"},
+   {"type": "type", "q": "Amy and Rania looked at the blog, ___. (أيضاً)", "a": ["too"], "lv": "medium"},
+   {"type": "type", "q": "Ben ___ up photos on his blog last night. (put)", "a": ["put"], "lv": "hard"},
+   {"type": "order", "q": "رتّب الكلمات لتكوّن جملة صحيحة", "words": ["Ben's", "dad", "took", "him", "to", "the", "hospital."], "lv": "hard"},
+   {"type": "order", "q": "رتّب الكلمات لتكوّن جملة صحيحة", "words": ["Our", "families", "were", "in", "a", "nice", "restaurant."], "lv": "hard"},
+   {"q": "Which sentence tells about yesterday?", "o": ["Omar looks at the photos.", "Omar looked at the photos.", "Omar will look at the photos."], "a": 1, "lv": "hard"},
+   {"q": "Why did Ben's dad take him to the hospital?", "o": ["Because Ben was hungry.", "Because Ben took a photo.", "Because Ben broke his leg."], "a": 2, "lv": "hard"},
+   {"q": "Amy wants to come, too. Let's ask ___.", "o": ["him", "her", "them"], "a": 1, "lv": "hard"}
+  ]
+ },
+ "rulecards": {
+  "11-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|past simple} to talk about things that {t|happened and finished} in the past.",
+    "useAr": "نستعمل {t|الماضي البسيط} للحديث عن أمورٍ {t|حدثت وانتهت} في الماضي.",
+    "signals": ["last summer", "yesterday", "last week", "that day"]
+   },
+   {
+    "k": "pos",
+    "label": "Regular verbs",
+    "labelAr": "الأفعال المنتظمة",
+    "formula": "{s|Subject} + {v|V + ed}",
+    "examples": [
+     {"en": "Omar {v|looked} at the photos on Ben's blog.", "ar": "نظر عمر إلى الصور في مدوّنة بن."},
+     {"en": "Amy {v|liked} the photo of the two families.", "ar": "أعجبت إيمي بصورة العائلتين."}
+    ],
+    "tip": "نضيف ed إلى آخر الفعل: look → looked."
+   },
+   {
+    "k": "pos",
+    "label": "Irregular verbs",
+    "labelAr": "الأفعال الشاذّة",
+    "formula": "{s|Subject} + {v|V2 (special form)}",
+    "examples": [
+     {"en": "Ben {v|told} Omar about his leg.", "ar": "أخبر بن عمر عن ساقه."},
+     {"en": "Ben {v|broke} his leg at the football game.", "ar": "كسر بن ساقه في مباراة كرة القدم."},
+     {"en": "We {v|ate} rice and chicken.", "ar": "أكلنا الأرزّ والدجاج."}
+    ],
+    "tip": "تُحفظ هذه الأفعال: tell/told، break/broke، take/took، write/wrote، go/went، win/won."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|didn't} + {v|V1}",
+    "examples": [
+     {"en": "Ben {n|didn't} {v|break} his arm. He broke his leg.", "ar": "لم يكسر بن ذراعه. بل كسر ساقه."}
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Did} + {s|Subject} + {v|V1}?",
+    "examples": [
+     {"en": "{t|Did} {s|Omar} {v|read} about Ben in his blog?", "ar": "هل قرأ عمر عن بن في مدوّنته؟"},
+     {"en": "What {t|did} {s|they} {v|do}?", "ar": "ماذا فعلوا؟"}
+    ]
+   }
+  ],
+  "11-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|object pronouns} after a verb or a preposition, so we don't say the same name again.",
+    "useAr": "نستعمل {t|ضمائر المفعول} بعد الفعل أو حرف الجرّ حتى لا نكرّر الاسم نفسه.",
+    "signals": ["me", "him", "her", "us", "them"]
+   },
+   {
+    "k": "pos",
+    "label": "After a verb",
+    "labelAr": "بعد الفعل",
+    "formula": "{s|Subject} + {v|verb} + {t|me / him / her / us / them}",
+    "examples": [
+     {"en": "My dad took {t|me} to the hospital.", "ar": "أخذني أبي إلى المستشفى."},
+     {"en": "Let's ask {t|her} to come too.", "ar": "لنطلب منها أن تأتي أيضاً."}
+    ],
+    "tip": "him للمذكّر، her للمؤنّث، them للجمع."
+   },
+   {
+    "k": "pos",
+    "label": "After a preposition",
+    "labelAr": "بعد حرف الجرّ",
+    "formula": "{s|Subject} + {v|verb} + {t|preposition} + {t|him / her / them}",
+    "examples": [
+     {"en": "Look {t|at} {t|them}!", "ar": "انظر إليهم!"},
+     {"en": "Please talk {t|to} {t|her}.", "ar": "تحدّث معها من فضلك."}
+    ]
+   },
+   {
+    "k": "note",
+    "label": "The pairs",
+    "labelAr": "الأزواج",
+    "body": "I → {t|me}\nhe → {t|him}\nshe → {t|her}\nwe → {t|us}\nthey → {t|them}\nyou, it → {t|you, it} (لا يتغيّران)",
+    "examples": [
+     {"en": "Ben's dad took {t|him} to the hospital.", "ar": "أخذه والد بن إلى المستشفى."}
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 11,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {"q": "A ___ is on the internet. You write your ideas and put photos in it.", "o": ["mirror", "blog", "hospital"], "a": 1},
+     {"q": "You can see your face in a ___.", "o": ["mirror", "moon", "place"], "a": 0},
+     {"q": "When you break your leg, you go to the ___.", "o": ["restaurant", "blog", "hospital"], "a": 2},
+     {"q": "There were lots of people at the hospital. It was very ___.", "o": ["busy", "moon", "after"], "a": 0},
+     {"type": "type", "q": "Let's play football ___ we finish school.", "a": ["after"]},
+     {"type": "type", "q": "I like rice, and my sister likes rice, ___.", "a": ["too"]}
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {"q": "Last summer Ben ___ a photo of the sea.", "o": ["take", "took", "takes"], "a": 1},
+     {"q": "Ben ___ his ideas on his blog every day.", "o": ["writes", "wrote", "writing"], "a": 0},
+     {"type": "type", "q": "Omar ___ about Ben's leg. (ask)", "a": ["asked"]},
+     {"type": "type", "q": "After the restaurant we ___ to the park. (go)", "a": ["went"]},
+     {"type": "order", "q": "رتّب الكلمات: «المدوّنة على الإنترنت»", "words": ["The", "blog", "is", "on", "the", "internet."]},
+     {"q": "Look at the photos. Let's show ___ to Amy.", "o": ["them", "they", "him"], "a": 0}
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {"q": "Who does Ben tell about his blog?", "o": ["Amy", "Omar's dad", "Omar"], "a": 2},
+     {"tf": true, "q": "Ben took a photo of the moon on the water."},
+     {"q": "How was the hospital that day?", "o": ["Very quiet", "Very busy", "Very small"], "a": 1},
+     {"q": "Where did the families go after the restaurant?", "o": ["To the zoo", "To the hospital", "To the park"], "a": 2},
+     {"tf": false, "q": "Manchester United lost the football game.", "why": "Manchester United won."}
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "مدوّنة بن",
+  "titleEn": "Ben's blog",
+  "intro": "يتعلّم الطالب الماضي البسيط (الأفعال المنتظمة والشاذّة مثل told وbroke وtook) وضمائر المفعول (me وhim وher وthem)، ومفردات المدوّنة والمستشفى والمطعم والأماكن اللطيفة.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a blog?",
+    "qAr": "ما هي المدوّنة (blog)؟",
+    "a": "A **blog** is a page on the internet. We write our ideas and put photos in it, and our friends can read it.",
+    "aAr": "**المدوّنة** صفحة على الإنترنت نكتب فيها أفكارنا ونضع فيها صوراً، ويستطيع أصدقاؤنا قراءتها.",
+    "ex": [["Ben writes his ideas every day.", "يكتب بن أفكاره كلّ يوم."], ["Omar reads about Ben in his blog.", "يقرأ عمر عن بن في مدوّنته."]]
+   },
+   {
+    "t": "vocab",
+    "q": "What happens when you break your leg?",
+    "qAr": "ماذا يحدث حين تكسر ساقك؟",
+    "a": "You **break** your leg and you go to the **hospital**. The hospital can be very **busy**.",
+    "aAr": "**تكسر** ساقك وتذهب إلى **المستشفى**، وقد يكون المستشفى **مزدحماً** جدّاً.",
+    "ex": [["My dad took me to the hospital.", "أخذني أبي إلى المستشفى."]]
+   },
+   {
+    "t": "vocab",
+    "q": "How do we say that a place or a photo is good?",
+    "qAr": "كيف نقول إنّ مكاناً أو صورة جيّدة؟",
+    "a": "We say it is **nice**. A **place** is a restaurant, a park or a city.",
+    "aAr": "نقول إنّه **nice** (لطيف). و**المكان** قد يكون مطعماً أو حديقة أو مدينة.",
+    "ex": [["The restaurant was a nice place.", "كان المطعم مكاناً لطيفاً."]]
+   },
+   {
+    "t": "vocab",
+    "q": "What do 'moon' and 'mirror' mean?",
+    "qAr": "ما معنى moon وmirror؟",
+    "a": "The **moon** shines in the sky at night. A **mirror** shows you your face, and the calm sea can look like one.",
+    "aAr": "**القمر** يضيء السماء ليلاً، و**المرآة** تُريك وجهك، وقد يبدو البحر الهادئ مثلها.",
+    "ex": [["The sea looked like a mirror that day!", "بدا البحر مثل مرآة في ذلك اليوم!"]]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make the past simple with regular verbs?",
+    "qAr": "كيف نكوّن الماضي البسيط مع الأفعال المنتظمة؟",
+    "a": "We add ==-ed== to the verb: look → **looked**, ask → **asked**.",
+    "aAr": "نضيف ==-ed== إلى الفعل: look → **looked** وask → **asked**.",
+    "ex": [["Omar looked at the photos.", "نظر عمر إلى الصور."]]
+   },
+   {
+    "t": "grammar",
+    "q": "Which irregular verbs are in this unit?",
+    "qAr": "ما الأفعال الشاذّة في هذه الوحدة؟",
+    "a": "**tell → told**, **break → broke**, **take → took**, **put → put**, **write → wrote**, **eat → ate**, **go → went**, **win → won**.",
+    "aAr": "tell ← **told**، break ← **broke**، take ← **took**، put ← **put**، write ← **wrote**، eat ← **ate**، go ← **went**، win ← **won**.",
+    "ex": [["Manchester United won.", "فاز مانشستر يونايتد."], ["We went to the park.", "ذهبنا إلى الحديقة."]]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make a past question and a negative?",
+    "qAr": "كيف نكوّن السؤال والنفي في الماضي؟",
+    "a": "We use ==did + V1== for questions and ==didn't + V1== for negatives.",
+    "aAr": "نستعمل ==did + V1== للسؤال و==didn't + V1== للنفي.",
+    "ex": [["Did Omar read about Ben in his blog?", "هل قرأ عمر عن بن في مدوّنته؟"], ["Ben didn't break his arm.", "لم يكسر بن ذراعه."]]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use him, her and them?",
+    "qAr": "متى نستعمل him وher وthem؟",
+    "a": "We use **him** for a boy, **her** for a girl and **them** for more than one person, after a verb or a preposition.",
+    "aAr": "نستعمل **him** للولد و**her** للبنت و**them** لأكثر من شخص، بعد الفعل أو حرف الجرّ.",
+    "ex": [["Let's ask her to come.", "لنطلب منها أن تأتي."], ["Look at them!", "انظر إليهم!"]]
+   },
+   {
+    "t": "reading",
+    "q": "What happened to Ben last summer?",
+    "qAr": "ماذا حدث لبن في الصيف الماضي؟",
+    "a": "Ben broke his leg at a football game. His dad took him to the hospital, and it was very busy.",
+    "aAr": "كسر بن ساقه في مباراة لكرة القدم، فأخذه أبوه إلى المستشفى وكان مزدحماً جدّاً.",
+    "ex": [["Last summer Ben broke his leg.", "في الصيف الماضي كسر بن ساقه."]]
+   },
+   {
+    "t": "reading",
+    "q": "What did the two families do?",
+    "qAr": "ماذا فعلت العائلتان؟",
+    "a": "They went to a nice restaurant and ate rice and chicken. After the restaurant, they went to the park.",
+    "aAr": "ذهبتا إلى مطعم لطيف وأكلتا الأرزّ والدجاج، وبعد المطعم ذهبتا إلى الحديقة.",
+    "ex": [["We ate rice and chicken.", "أكلنا الأرزّ والدجاج."]]
+   },
+   {
+    "t": "writing",
+    "q": "What must we remember when we write a sentence?",
+    "qAr": "ماذا يجب أن نتذكّر حين نكتب جملة؟",
+    "a": "Use the correct word, start with a **capital letter** and end with a **full stop**.",
+    "aAr": "نستعمل الكلمة الصحيحة، ونبدأ **بحرف كبير** وننهي **بنقطة**.",
+    "ex": [["Omar made a blog and Ben helped him.", "أنشأ عمر مدوّنة وساعده بن."]]
+   },
+   {
+    "t": "speaking",
+    "q": "What do we say to ask about someone's health?",
+    "qAr": "ماذا نقول حين نسأل عن صحّة أحد؟",
+    "a": "We ask **How's your leg?** and answer **Better, thanks.**",
+    "aAr": "نسأل **How's your leg?** ونجيب **Better, thanks.**",
+    "ex": [["Wow! It's beautiful!", "يا سلام! إنها جميلة!"]]
+   }
+  ]
+ }
+}

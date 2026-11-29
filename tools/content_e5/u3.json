@@ -1,0 +1,1013 @@
+{
+ "n": 3,
+ "title": "الألعاب الأولمبية المصغّرة",
+ "titleEn": "Mini-Olympics",
+ "lesson": {
+  "id": "3-1",
+  "title": "Mini-Olympics",
+  "titleAr": "الألعاب الأولمبية المصغّرة",
+  "vocab": [
+   {
+    "en": "metre",
+    "ar": "متر",
+    "em": "📏",
+    "ex": "It is a 50 metre race.",
+    "exAr": "إنه سباق مسافته ٥٠ متراً."
+   },
+   {
+    "en": "minute",
+    "ar": "دقيقة",
+    "em": "⏱️",
+    "ex": "I can run 100 metres in one minute.",
+    "exAr": "أستطيع أن أركض ١٠٠ متر في دقيقة واحدة."
+   },
+   {
+    "en": "slow",
+    "ar": "بطيء",
+    "em": "🐢",
+    "ex": "Fatima is very slow. She is tenth.",
+    "exAr": "فاطمة بطيئة جدّاً. إنها العاشرة."
+   },
+   {
+    "en": "first",
+    "ar": "الأوّل",
+    "em": "🥇",
+    "ex": "Reem is very fast! She's first!",
+    "exAr": "ريم سريعة جدّاً! إنها الأولى!"
+   },
+   {
+    "en": "second",
+    "ar": "الثاني",
+    "em": "🥈",
+    "ex": "Rania is second.",
+    "exAr": "رانيا هي الثانية."
+   },
+   {
+    "en": "third",
+    "ar": "الثالث",
+    "em": "🥉",
+    "ex": "Look! Omar is swimming fast. He's third!",
+    "exAr": "انظر! عمر يسبح بسرعة. إنه الثالث!"
+   },
+   {
+    "en": "fourth",
+    "ar": "الرابع",
+    "em": "4️⃣",
+    "ex": "No, he's not. He's fourth.",
+    "exAr": "لا، ليس كذلك. إنه الرابع."
+   },
+   {
+    "en": "fifth",
+    "ar": "الخامس",
+    "em": "5️⃣",
+    "ex": "Rania is fifth.",
+    "exAr": "رانيا هي الخامسة."
+   },
+   {
+    "en": "sixth",
+    "ar": "السادس",
+    "em": "6️⃣",
+    "ex": "Huda is sixth.",
+    "exAr": "هدى هي السادسة."
+   },
+   {
+    "en": "seventh",
+    "ar": "السابع",
+    "em": "7️⃣",
+    "ex": "Reem is seventh.",
+    "exAr": "ريم هي السابعة."
+   },
+   {
+    "en": "eighth",
+    "ar": "الثامن",
+    "em": "8️⃣",
+    "ex": "No, she isn't, she's eighth!",
+    "exAr": "لا، ليست كذلك، إنها الثامنة!"
+   },
+   {
+    "en": "ninth",
+    "ar": "التاسع",
+    "em": "9️⃣",
+    "ex": "Come on Rania, you are ninth!",
+    "exAr": "هيّا يا رانيا، أنتِ التاسعة!"
+   },
+   {
+    "en": "tenth",
+    "ar": "العاشر",
+    "em": "🔟",
+    "ex": "Fatima is very slow. She is tenth.",
+    "exAr": "فاطمة بطيئة جدّاً. إنها العاشرة."
+   },
+   {
+    "en": "eleventh",
+    "ar": "الحادي عشر",
+    "em": "1️⃣1️⃣",
+    "ex": "I am eleventh in the long jump.",
+    "exAr": "أنا الحادي عشر في القفز الطويل."
+   },
+   {
+    "en": "twelfth",
+    "ar": "الثاني عشر",
+    "em": "1️⃣2️⃣",
+    "ex": "My friend is twelfth.",
+    "exAr": "صديقي هو الثاني عشر."
+   }
+  ],
+  "reading": {
+   "title": "Mini-Olympics",
+   "paras": [
+    {
+     "en": "Ben, Omar, Anas and Jamal are getting ready to run the 100 metre race. Ben wants to come first. \"Run fast Ben! I want you to come first!\"",
+     "ar": "بن وعمر وأنس وجمال يستعدّون لركض سباق ١٠٠ متر. بن يريد أن يأتي الأوّل. «اركض بسرعة يا بن! أريدك أن تأتي الأوّل!»"
+    },
+    {
+     "en": "Rania and her friends are walking fast for the egg and spoon race. It is a 50 metre race. Rania is second. Her friend Reem is first. \"Walk fast Rania! You're coming second. Fatima is third!\" \"Reem is very fast! She's first! Well done Reem!\"",
+     "ar": "رانيا وصديقاتها يمشين بسرعة في سباق البيضة والملعقة. إنه سباق مسافته ٥٠ متراً. رانيا هي الثانية وصديقتها ريم هي الأولى. «امشي بسرعة يا رانيا! أنتِ الثانية. فاطمة هي الثالثة!» «ريم سريعة جدّاً! إنها الأولى! أحسنتِ يا ريم!»"
+    },
+    {
+     "en": "Omar is swimming. He is swimming in the 50 metre race. His parents are watching. His father is taking a photo. \"Look! Omar is swimming fast. He's third!\" \"No, he's not. He's fourth. Look at the board.\"",
+     "ar": "عمر يسبح. إنه يسبح في سباق ٥٠ متراً. والداه يشاهدانه، وأبوه يلتقط صورة. «انظروا! عمر يسبح بسرعة. إنه الثالث!» «لا، ليس كذلك. إنه الرابع. انظروا إلى اللوحة.»"
+    },
+    {
+     "en": "This is the 200 metre race for girls. Ten girls are running. Fatima is very slow. She is tenth. Reem is seventh, Huda is sixth, Rania is fifth.",
+     "ar": "هذا سباق ٢٠٠ متر للبنات. عشر بنات يركضن. فاطمة بطيئة جدّاً، وهي العاشرة. ريم هي السابعة، وهدى هي السادسة، ورانيا هي الخامسة."
+    },
+    {
+     "en": "\"Come on Rania, you are ninth!\" \"No, she isn't, she's eighth!\" \"No, she's fifth!\"",
+     "ar": "«هيّا يا رانيا، أنتِ التاسعة!» «لا، ليست كذلك، إنها الثامنة!» «لا، إنها الخامسة!»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who wants to come first in the 100 metre race?",
+     "o": [
+      "Omar",
+      "Ben",
+      "Anas"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How long is the egg and spoon race?",
+     "o": [
+      "200 metres",
+      "100 metres",
+      "50 metres"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who is taking a photo of Omar?",
+     "o": [
+      "His father",
+      "His mother",
+      "Ben"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "Rania is second in the egg and spoon race."
+    },
+    {
+     "q": "How many girls are running in the 200 metre race?",
+     "o": [
+      "Twelve",
+      "Ten",
+      "Seven"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who is very slow in the 200 metre race?",
+     "o": [
+      "Reem",
+      "Huda",
+      "Fatima"
+     ],
+     "a": 2
+    },
+    {
+     "tf": false,
+     "q": "Reem is fifth in the 200 metre race.",
+     "why": "Rania is fifth. Reem is seventh."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Ordinal numbers",
+    "titleAr": "الأعداد الترتيبية",
+    "explain": "نستعمل <b>الأعداد الترتيبية</b> لنقول <b>المركز</b> أو الترتيب: first (الأوّل)، second (الثاني)، third (الثالث). بعد الثالث نضيف غالباً <b>th</b> إلى العدد: four<b>th</b>، six<b>th</b>، seven<b>th</b>، ten<b>th</b>. انتبه لأربعة تغييرات: five ← fi<b>f</b>th، eight ← eight<b>h</b> (نضيف h فقط)، nine ← nin<b>th</b> (يسقط e)، twelve ← twel<b>f</b>th.",
+    "form": "Name + is + first / second / third / fourth … (+ in the race)",
+    "examples": [
+     {
+      "en": "Reem is **first** in the egg and spoon race.",
+      "ar": "ريم هي الأولى في سباق البيضة والملعقة."
+     },
+     {
+      "en": "Huda is **sixth** in the 200 metre race.",
+      "ar": "هدى هي السادسة في سباق ٢٠٠ متر."
+     },
+     {
+      "en": "Fatima is very slow. She is **tenth**.",
+      "ar": "فاطمة بطيئة جدّاً. إنها العاشرة."
+     },
+     {
+      "en": "Omar is **fourth** in the swimming race.",
+      "ar": "عمر هو الرابع في سباق السباحة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ben runs very fast. He comes ___.",
+      "o": [
+       "third",
+       "first",
+       "twelfth"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which word is spelled correctly?",
+      "o": [
+       "fifth",
+       "fiveth",
+       "fith"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The place after eighth is ___.",
+      "a": [
+       "ninth"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "Write 12th in words: ___.",
+      "a": [
+       "twelfth"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Huda",
+       "is",
+       "sixth",
+       "in",
+       "the",
+       "race."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Present continuous: what is happening now",
+    "titleAr": "المضارع المستمر: ما يحدث الآن",
+    "explain": "نستعمل <b>المضارع المستمر</b> للكلام عن شيءٍ <b>يحدث الآن</b> أمام أعيننا (Look! Omar is swimming). نكوّنه من <b>am / is / are + الفعل + ing</b>. نستعمل <b>is</b> مع المفرد (Omar, he, she) و<b>are</b> مع الجمع (the girls, they). انتبه للإملاء: run ← run<b>ning</b> (نكرّر الحرف)، swim ← swim<b>ming</b>، take ← tak<b>ing</b> (يسقط e)، walk ← walk<b>ing</b>.",
+    "form": "am / is / are + V-ing",
+    "examples": [
+     {
+      "en": "Omar is **swimming** in the 50 metre race.",
+      "ar": "عمر يسبح في سباق ٥٠ متراً."
+     },
+     {
+      "en": "His father is **taking** a photo.",
+      "ar": "أبوه يلتقط صورة."
+     },
+     {
+      "en": "Ten girls are **running**.",
+      "ar": "عشر بنات يركضن."
+     },
+     {
+      "en": "His parents are **watching**.",
+      "ar": "والداه يشاهدانه."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Look! Omar ___ fast.",
+      "o": [
+       "swims",
+       "is swimming",
+       "are swimming"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ten girls ___ in the race.",
+      "o": [
+       "runs",
+       "is running",
+       "are running"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "His father ___ a photo. (take)",
+      "a": [
+       "is taking",
+       "'s taking"
+      ]
+     },
+     {
+      "q": "Omar ___ swimming in the 100 metre race.",
+      "o": [
+       "isn't",
+       "aren't",
+       "doesn't"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "What",
+       "are",
+       "they",
+       "doing?"
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"metre\" means:",
+    "o": [
+     "متر",
+     "دقيقة",
+     "سباق"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"سباق\" in English is:",
+    "o": [
+     "slow",
+     "race",
+     "minute"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Ben wants to come first in the 100 metre race.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Omar is swimming in the 200 metre race.",
+    "why": "He is swimming in the 50 metre race.",
+    "lv": "easy"
+   },
+   {
+    "q": "The word for 1st is:",
+    "o": [
+     "third",
+     "tenth",
+     "first"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "first",
+      "الأوّل"
+     ],
+     [
+      "fifth",
+      "الخامس"
+     ],
+     [
+      "ninth",
+      "التاسع"
+     ],
+     [
+      "twelfth",
+      "الثاني عشر"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Omar's father ___ a photo of him.",
+    "o": [
+     "is taking",
+     "take",
+     "are taking"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Ten girls ___ in the 200 metre race. (run)",
+    "a": [
+     "are running"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Why is Fatima tenth?",
+    "o": [
+     "She is very fast.",
+     "She is very slow.",
+     "She is very tall."
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "I can swim 100 metres in two ___.",
+    "o": [
+     "metre",
+     "minute",
+     "minutes"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "q": "In the egg and spoon race Reem is first and Rania is second. Fatima is ___.",
+    "o": [
+     "third",
+     "tenth",
+     "fourth"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "She is the ___ girl in the 200 metre race. (10th)",
+    "a": [
+     "tenth"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Rania",
+     "is",
+     "second",
+     "in",
+     "the",
+     "egg",
+     "and",
+     "spoon",
+     "race."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Ben",
+     "wants",
+     "to",
+     "come",
+     "first."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Omar's parents ___ him swim. (watch)",
+    "a": [
+     "are watching"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Choose the correct sentence (Unit 3: Mini-Olympics).",
+    "o": [
+     "Reem is runing very fast.",
+     "Reem is running very fast.",
+     "Reem running very fast."
+    ],
+    "a": 1,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "3-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|ordinal numbers} to say the place of a person or thing: {t|first}, {t|second}, {t|third} …",
+    "useAr": "نستعمل {t|الأعداد الترتيبية} لنقول مركز الشخص أو الشيء: {t|first}، {t|second}، {t|third} …",
+    "signals": [
+     "first",
+     "second",
+     "third",
+     "tenth",
+     "in the race"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Place in a race",
+    "labelAr": "المركز في السباق",
+    "formula": "{s|Name} + {t|is} + {v|first / second / third …}",
+    "examples": [
+     {
+      "en": "Reem {t|is} {v|first}.",
+      "ar": "ريم هي الأولى."
+     },
+     {
+      "en": "Rania {t|is} {v|fifth} in the 200 metre race.",
+      "ar": "رانيا هي الخامسة في سباق ٢٠٠ متر."
+     }
+    ],
+    "tip": "نستعمل is مع شخصٍ واحد."
+   },
+   {
+    "k": "pos",
+    "label": "Adding th",
+    "labelAr": "إضافة th",
+    "formula": "{s|number} + {v|th}",
+    "examples": [
+     {
+      "en": "{s|four} → {v|fourth}",
+      "ar": "أربعة ← الرابع"
+     },
+     {
+      "en": "{s|six} → {v|sixth}",
+      "ar": "ستة ← السادس"
+     },
+     {
+      "en": "{s|ten} → {v|tenth}",
+      "ar": "عشرة ← العاشر"
+     }
+    ],
+    "tip": "بعد الثالث نضيف th في معظم الأعداد."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Who} + {t|is} + {v|first / second …}?",
+    "examples": [
+     {
+      "en": "{t|Who} {t|is} {v|first} in the race?",
+      "ar": "مَن الأوّل في السباق؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Careful",
+    "labelAr": "انتبه للتغييرات",
+    "body": "first وsecond وthird كلمات خاصّة. وبعدها: five ← fifth، eight ← eighth، nine ← ninth (بلا e)، twelve ← twelfth.",
+    "examples": [
+     {
+      "en": "five → fifth",
+      "ar": "خمسة ← الخامس"
+     },
+     {
+      "en": "nine → ninth",
+      "ar": "تسعة ← التاسع"
+     },
+     {
+      "en": "twelve → twelfth",
+      "ar": "اثنا عشر ← الثاني عشر"
+     }
+    ]
+   }
+  ],
+  "3-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present continuous} for things that are {t|happening now}.",
+    "useAr": "نستعمل {t|المضارع المستمر} للأشياء التي {t|تحدث الآن}.",
+    "signals": [
+     "now",
+     "Look!",
+     "at the moment",
+     "right now"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|am / is / are} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "Omar {t|is} {v|swimming}.",
+      "ar": "عمر يسبح."
+     },
+     {
+      "en": "His father {t|is} {v|taking} a photo.",
+      "ar": "أبوه يلتقط صورة."
+     },
+     {
+      "en": "Ten girls {t|are} {v|running}.",
+      "ar": "عشر بنات يركضن."
+     }
+    ],
+    "tip": "is مع المفرد وare مع الجمع وam مع I."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|is / are} + {n|not} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "He {t|isn't} {v|swimming} in the 200 metre race.",
+      "ar": "إنه لا يسبح في سباق ٢٠٠ متر."
+     },
+     {
+      "en": "Fatima {t|isn't} {v|running} fast.",
+      "ar": "فاطمة لا تركض بسرعة."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What} + {t|are / is} + {s|Subject} + {v|doing}?",
+    "examples": [
+     {
+      "en": "{t|What} {t|are} {s|they} {v|doing}?",
+      "ar": "ماذا يفعلون؟"
+     },
+     {
+      "en": "{t|Is} {s|Rania} {v|walking} fast?",
+      "ar": "هل رانيا تمشي بسرعة؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "إملاء ing",
+    "body": "مع بعض الأفعال نكرّر الحرف الأخير: run ← running، swim ← swimming. ومع الفعل المنتهي بـ e نحذفها: take ← taking.",
+    "examples": [
+     {
+      "en": "run → running",
+      "ar": "يركض"
+     },
+     {
+      "en": "swim → swimming",
+      "ar": "يسبح"
+     },
+     {
+      "en": "take → taking",
+      "ar": "يأخذ / يلتقط"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 3,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "One ___ has sixty seconds.",
+      "o": [
+       "minute",
+       "metre",
+       "race"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A person who is not fast is ___.",
+      "o": [
+       "first",
+       "twelfth",
+       "slow"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The number after seventh is ___.",
+      "a": [
+       "eighth"
+      ]
+     },
+     {
+      "q": "The opposite of \"last\" is ___.",
+      "o": [
+       "twelfth",
+       "first",
+       "slow"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The 11th place is ___.",
+      "a": [
+       "eleventh"
+      ]
+     },
+     {
+      "q": "A ___ is a competition to find who is the fastest.",
+      "o": [
+       "race",
+       "metre",
+       "minute"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Look! The girls ___ fast.",
+      "o": [
+       "are walking",
+       "walks",
+       "walking"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Look! I ___ taking a photo of Omar.",
+      "o": [
+       "am",
+       "is",
+       "are"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Ben and Omar ___ in the race. (run)",
+      "a": [
+       "are running"
+      ]
+     },
+     {
+      "q": "Fatima ___ running fast. She is slow.",
+      "o": [
+       "is",
+       "isn't",
+       "aren't"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "swim + ing = ___",
+      "a": [
+       "swimming"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Omar's",
+       "mother",
+       "is",
+       "watching",
+       "him."
+      ]
+     },
+     {
+      "q": "Dalia is 1st. She is ___.",
+      "o": [
+       "one",
+       "first",
+       "once"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What place is Omar in the 50 metre swimming race?",
+      "o": [
+       "Third",
+       "Fourth",
+       "First"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which girl is sixth in the 200 metre race?",
+      "o": [
+       "Reem",
+       "Rania",
+       "Huda"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "Omar's parents are watching him swim."
+     },
+     {
+      "tf": false,
+      "q": "Ben, Omar, Anas and Jamal are running the 200 metre race.",
+      "why": "They are running the 100 metre race."
+     },
+     {
+      "q": "What do people say to Reem?",
+      "o": [
+       "Look at the board!",
+       "Come on Reem!",
+       "Well done Reem!"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "الألعاب الأولمبية المصغّرة",
+  "titleEn": "Mini-Olympics",
+  "intro": "يتعلّم الطالب في هذه الوحدة الأعداد الترتيبية من first إلى twelfth لوصف المراكز في السباقات، ويتعلّم المضارع المستمر (is / are + V-ing) للكلام عمّا يحدث الآن، ويقرأ عن سباقات الجري والسباحة في الوحدة.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What are the ordinal numbers from 1st to 12th?",
+    "qAr": "ما الأعداد الترتيبية من الأوّل إلى الثاني عشر؟",
+    "a": "**first**, **second**, **third**, **fourth**, **fifth**, **sixth**, **seventh**, **eighth**, **ninth**, **tenth**, **eleventh**, **twelfth**.",
+    "aAr": "**first** الأوّل، **second** الثاني، **third** الثالث، **fourth** الرابع، **fifth** الخامس، **sixth** السادس، **seventh** السابع، **eighth** الثامن، **ninth** التاسع، **tenth** العاشر، **eleventh** الحادي عشر، **twelfth** الثاني عشر.",
+    "ex": [
+     [
+      "Reem is first.",
+      "ريم هي الأولى."
+     ],
+     [
+      "Rania is fifth.",
+      "رانيا هي الخامسة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "How do we say the length and time of a race?",
+    "qAr": "كيف نقول طول السباق ومدّته؟",
+    "a": "We use **metre** for the distance and **minute** for the time.",
+    "aAr": "نستعمل **metre** للمسافة و**minute** للزمن.",
+    "ex": [
+     [
+      "It is a 50 metre race.",
+      "إنه سباق مسافته ٥٠ متراً."
+     ],
+     [
+      "I can swim 100 metres in two minutes.",
+      "أستطيع أن أسبح ١٠٠ متر في دقيقتين."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "Which words describe how a runner goes?",
+    "qAr": "ما الكلمات التي تصف سرعة العدّاء؟",
+    "a": "A runner can be **fast** or **slow**. The fastest runner comes **first**.",
+    "aAr": "قد يكون العدّاء **سريعاً** (fast) أو **بطيئاً** (slow). والعدّاء الأسرع يأتي **الأوّل**.",
+    "ex": [
+     [
+      "Reem is very fast!",
+      "ريم سريعة جدّاً!"
+     ],
+     [
+      "Fatima is very slow.",
+      "فاطمة بطيئة جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make ordinal numbers?",
+    "qAr": "كيف نكوّن الأعداد الترتيبية؟",
+    "a": "After third we add **th**: four**th**, six**th**, ten**th**. Careful: fi**f**th, eight**h**, nin**th**, twel**f**th.",
+    "aAr": "بعد الثالث نضيف **th**: fourth وsixth وtenth. وانتبه: fifth وeighth وninth وtwelfth.",
+    "ex": [
+     [
+      "He is fourth.",
+      "هو الرابع."
+     ],
+     [
+      "She is ninth.",
+      "هي التاسعة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use the present continuous?",
+    "qAr": "متى نستعمل المضارع المستمر؟",
+    "a": "We use it for things happening **now**: **am / is / are + V-ing**.",
+    "aAr": "نستعمله لما يحدث **الآن**: **am / is / are + الفعل + ing**.",
+    "ex": [
+     [
+      "Omar is swimming.",
+      "عمر يسبح."
+     ],
+     [
+      "Ten girls are running.",
+      "عشر بنات يركضن."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make a negative present continuous sentence?",
+    "qAr": "كيف ننفي جملة المضارع المستمر؟",
+    "a": "We put **not** after is / are: He **isn't** swimming.",
+    "aAr": "نضع **not** بعد is / are: **isn't** swimming.",
+    "ex": [
+     [
+      "Fatima isn't running fast.",
+      "فاطمة لا تركض بسرعة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who is first in the egg and spoon race, and who is second?",
+    "qAr": "مَن الأولى في سباق البيضة والملعقة ومَن الثانية؟",
+    "a": "**Reem** is first and **Rania** is second.",
+    "aAr": "**ريم** هي الأولى و**رانيا** هي الثانية.",
+    "ex": [
+     [
+      "Rania is second.",
+      "رانيا هي الثانية."
+     ],
+     [
+      "Her friend Reem is first.",
+      "صديقتها ريم هي الأولى."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What is Omar's father doing?",
+    "qAr": "ماذا يفعل أبو عمر؟",
+    "a": "He is **taking a photo** while Omar is swimming.",
+    "aAr": "إنه **يلتقط صورة** بينما يسبح عمر.",
+    "ex": [
+     [
+      "His father is taking a photo.",
+      "أبوه يلتقط صورة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write a correct sentence?",
+    "qAr": "كيف نكتب جملة صحيحة؟",
+    "a": "We start with a **capital letter** and end with a **full stop**.",
+    "aAr": "نبدأ **بحرفٍ كبير** (capital letter) وننتهي **بنقطة** (full stop).",
+    "ex": [
+     [
+      "I'm second in the swimming race.",
+      "أنا الثاني في سباق السباحة."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How do we ask about the places in a race?",
+    "qAr": "كيف نسأل عن المراكز في سباق؟",
+    "a": "We ask: **Who's first** in the race? and we answer with a name and a place.",
+    "aAr": "نسأل: **Who's first** in the race؟ ونجيب باسمٍ ومركز.",
+    "ex": [
+     [
+      "Who's first in the skipping race?",
+      "مَن الأوّل في سباق القفز بالحبل؟"
+     ],
+     [
+      "Everyday English: Well done! Come on!",
+      "عبارات يومية: أحسنت! هيّا!"
+     ]
+    ]
+   }
+  ]
+ }
+}

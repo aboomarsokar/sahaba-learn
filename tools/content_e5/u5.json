@@ -1,0 +1,1068 @@
+{
+ "n": 5,
+ "title": "كرة السلة",
+ "titleEn": "Basketball",
+ "lesson": {
+  "id": "5-1",
+  "title": "Basketball",
+  "titleAr": "كرة السلة",
+  "vocab": [
+   {
+    "en": "fat",
+    "ar": "سمين",
+    "em": "🐷",
+    "ex": "Ben is shorter and fatter in the photo.",
+    "exAr": "بن أقصر وأسمن في الصورة."
+   },
+   {
+    "en": "thin",
+    "ar": "نحيف",
+    "em": "🥢",
+    "ex": "Thin people are lighter than fat people.",
+    "exAr": "الناس النحاف أخفّ وزناً من الناس السمان."
+   },
+   {
+    "en": "heavy",
+    "ar": "ثقيل",
+    "em": "🏋️",
+    "ex": "Dwight Howard is heavier than Ben.",
+    "exAr": "دوايت هوارد أثقل من بن."
+   },
+   {
+    "en": "light",
+    "ar": "خفيف",
+    "em": "🪶",
+    "ex": "In this photo I'm younger and lighter.",
+    "exAr": "في هذه الصورة أنا أصغر سنّاً وأخفّ."
+   },
+   {
+    "en": "high",
+    "ar": "عالٍ / عالياً",
+    "em": "⬆️",
+    "ex": "You need to throw the ball high.",
+    "exAr": "عليك أن ترمي الكرة عالياً."
+   },
+   {
+    "en": "low",
+    "ar": "منخفض / منخفضاً",
+    "em": "⬇️",
+    "ex": "Throw the ball low, not high.",
+    "exAr": "ارمِ الكرة منخفضة لا عالية."
+   },
+   {
+    "en": "young",
+    "ar": "صغير السنّ / شابّ",
+    "em": "🧒",
+    "ex": "Everyone can play: young and old.",
+    "exAr": "يستطيع الجميع اللعب: الصغار والكبار."
+   },
+   {
+    "en": "wide",
+    "ar": "عريض / واسع",
+    "em": "↔️",
+    "ex": "The Dead Sea is wider than a river.",
+    "exAr": "البحر الميّت أوسع من النهر."
+   },
+   {
+    "en": "strong",
+    "ar": "قويّ",
+    "em": "💪",
+    "ex": "You need to be strong and fast.",
+    "exAr": "عليك أن تكون قويّاً وسريعاً."
+   },
+   {
+    "en": "throw",
+    "ar": "يرمي",
+    "em": "🏀",
+    "ex": "He can throw the ball low and high.",
+    "exAr": "يستطيع أن يرمي الكرة منخفضة وعالية."
+   },
+   {
+    "en": "long",
+    "ar": "طويل (الطول بين طرفين)",
+    "em": "📏",
+    "ex": "The river is long.",
+    "exAr": "النهر طويل."
+   },
+   {
+    "en": "clever",
+    "ar": "ذكي / بارع",
+    "em": "🧠",
+    "ex": "He is clever at playing basketball.",
+    "exAr": "هو بارع في لعب كرة السلة."
+   },
+   {
+    "en": "shoulders",
+    "ar": "كتفان",
+    "em": "🤷",
+    "ex": "He has wide shoulders.",
+    "exAr": "له كتفان عريضتان."
+   },
+   {
+    "en": "arms",
+    "ar": "ذراعان",
+    "em": "🦾",
+    "ex": "He has very strong arms.",
+    "exAr": "له ذراعان قويّتان جدّاً."
+   }
+  ],
+  "reading": {
+   "title": "Basketball",
+   "paras": [
+    {
+     "en": "Basketball is a fast sport. Boys and girls can play basketball. It is great fun.",
+     "ar": "كرة السلة رياضة سريعة. يستطيع الأولاد والبنات لعب كرة السلة. إنها ممتعة جدّاً."
+    },
+    {
+     "en": "You need five people to play basketball. Everyone can play this sport: young, old, tall, short, thin, heavy and light too. You need to be clever and throw the ball high. You need to be strong and fast.",
+     "ar": "تحتاج إلى خمسة أشخاص لتلعب كرة السلة. يستطيع الجميع ممارسة هذه الرياضة: الصغار والكبار، الطوال والقصار، النحاف والثقال والخفاف أيضاً. عليك أن تكون ذكيّاً وأن ترمي الكرة عالياً. وعليك أن تكون قويّاً وسريعاً."
+    },
+    {
+     "en": "This is Dwight Howard. He is American. He is over 2 metres tall and is 120 kilos. He has wide shoulders and very strong arms. He is clever at playing basketball. He can throw the ball low and high.",
+     "ar": "هذا دوايت هوارد. إنه أمريكي. طوله أكثر من مترين ووزنه ١٢٠ كيلوغراماً. له كتفان عريضتان وذراعان قويّتان جدّاً. وهو بارع في لعب كرة السلة. يستطيع أن يرمي الكرة منخفضة وعالية."
+    },
+    {
+     "en": "Ben: I like playing basketball. In this photo I'm younger, shorter and fatter.",
+     "ar": "بن: أحبّ لعب كرة السلة. في هذه الصورة أنا أصغر سنّاً وأقصر وأسمن."
+    },
+    {
+     "en": "Omar: Hey, in this photo we're first in the basketball games. I'm younger and lighter. Dwight Howard? He's heavier than me. He's stronger than me. He's amazing!",
+     "ar": "عمر: انظر! في هذه الصورة نحن الأوائل في مباريات كرة السلة. أنا أصغر سنّاً وأخفّ. أمّا دوايت هوارد؟ فهو أثقل منّي وأقوى منّي. إنه مذهل!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people do you need to play basketball?",
+     "o": [
+      "Two",
+      "Five",
+      "Fifteen"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Dwight Howard have?",
+     "o": [
+      "Wide shoulders and very strong arms",
+      "Short arms and thin legs",
+      "A very small ball"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can Dwight Howard do?",
+     "o": [
+      "He can only throw the ball low.",
+      "He can only jump very high.",
+      "He can throw the ball low and high."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Omar say about Dwight Howard?",
+     "o": [
+      "He is slower than me.",
+      "He is amazing!",
+      "He is lighter than me."
+     ],
+     "a": 1
+    },
+    {
+     "q": "In his photo, Ben is ...",
+     "o": [
+      "older, taller and thinner",
+      "younger, shorter and fatter",
+      "lighter and first in the games"
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Boys and girls can play basketball."
+    },
+    {
+     "tf": false,
+     "q": "Dwight Howard is a short, thin man.",
+     "why": "هو طويل (أكثر من مترين) وله كتفان عريضتان وذراعان قويّتان."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Comparative adjectives",
+    "titleAr": "صفة المقارنة (er + than)",
+    "explain": "نستعمل <b>صفة المقارنة</b> لنقارن بين شخصين أو شيئين. نضيف <b>-er</b> إلى الصفة القصيرة ثم نكتب <b>than</b> (من): <b>heavier than</b> = أثقل من. انتبه للإملاء: <b>fat → fatter</b> و<b>thin → thinner</b> (نكرّر الحرف الأخير)، و<b>heavy → heavier</b> (نحوّل y إلى ier).",
+    "form": "Subject + is + adjective-er + than + ...",
+    "examples": [
+     {
+      "en": "Dwight Howard is **heavier** than Ben.",
+      "ar": "دوايت هوارد أثقل من بن."
+     },
+     {
+      "en": "He's **stronger** than me.",
+      "ar": "هو أقوى منّي."
+     },
+     {
+      "en": "In this photo I'm **younger** and **lighter**.",
+      "ar": "في هذه الصورة أنا أصغر سنّاً وأخفّ."
+     },
+     {
+      "en": "The Dead Sea is **wider** than a river.",
+      "ar": "البحر الميّت أوسع من النهر."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Omar is ___ than Ben. He is first in the race.",
+      "o": [
+       "slower",
+       "faster",
+       "fast"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The elephant is ___ than the cat. (heavy)",
+      "a": [
+       "heavier"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "A rope is ___ than a pencil. (long)",
+      "a": [
+       "longer"
+      ]
+     },
+     {
+      "q": "A boy of ten is ___ than a boy of five.",
+      "o": [
+       "younger",
+       "older",
+       "oldest"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Ben",
+       "is",
+       "fatter",
+       "than",
+       "Omar."
+      ]
+     },
+     {
+      "q": "Choose the correct spelling for «أنحف من».",
+      "o": [
+       "thiner",
+       "thinner",
+       "thinnner"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "title": "Like + verb-ing",
+    "titleAr": "أحبّ + فعل بصيغة ing",
+    "explain": "بعد الفعل <b>like</b> (يحبّ) نضيف إلى الفعل <b>-ing</b> للكلام عن الأشياء التي نحبّ فعلها: <b>I like playing basketball</b> = أحبّ لعب كرة السلة. مع الغائب (he / she) نقول <b>likes</b>.",
+    "form": "Subject + like(s) + verb-ing",
+    "examples": [
+     {
+      "en": "I like **playing** basketball.",
+      "ar": "أحبّ لعب كرة السلة."
+     },
+     {
+      "en": "Ben likes **playing** basketball.",
+      "ar": "بن يحبّ لعب كرة السلة."
+     },
+     {
+      "en": "Boys and girls like **playing** games.",
+      "ar": "يحبّ الأولاد والبنات ممارسة الألعاب."
+     },
+     {
+      "en": "She likes **watching** TV.",
+      "ar": "هي تحبّ مشاهدة التلفاز."
+     }
+    ],
+    "questions": [
+     {
+      "q": "We all like ___ with our friends.",
+      "o": [
+       "play",
+       "playing",
+       "played"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Omar likes ___ the ball. (throw)",
+      "a": [
+       "throwing"
+      ]
+     },
+     {
+      "q": "She likes ___ football on TV.",
+      "o": [
+       "watching",
+       "watch",
+       "watches"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which one is right? Choose.",
+      "o": [
+       "I like run fast.",
+       "I like running fast.",
+       "I like runs fast."
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Boys",
+       "and",
+       "girls",
+       "like",
+       "playing",
+       "basketball."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Need to / can",
+    "titleAr": "يحتاج إلى / يستطيع",
+    "explain": "نقول <b>need to</b> + فعل للشيء الذي نحتاج أن نفعله أو أن نكونه: <b>You need to be strong</b> = عليك أن تكون قويّاً. ونقول <b>can</b> + فعل بدون to للقدرة والإمكان: <b>He can throw the ball</b> = يستطيع أن يرمي الكرة.",
+    "form": "need to + verb   |   can + verb",
+    "examples": [
+     {
+      "en": "You **need to** be strong and fast.",
+      "ar": "عليك أن تكون قويّاً وسريعاً."
+     },
+     {
+      "en": "You **need to** throw the ball high.",
+      "ar": "عليك أن ترمي الكرة عالياً."
+     },
+     {
+      "en": "Everyone **can** play this sport.",
+      "ar": "يستطيع الجميع ممارسة هذه الرياضة."
+     },
+     {
+      "en": "He **can** throw the ball low and high.",
+      "ar": "يستطيع أن يرمي الكرة منخفضة وعالية."
+     }
+    ],
+    "questions": [
+     {
+      "q": "You need ___ clever to play.",
+      "o": [
+       "be",
+       "to be",
+       "being"
+      ],
+      "a": 1
+     },
+     {
+      "q": "He can ___ the ball high.",
+      "o": [
+       "throws",
+       "throw",
+       "to throw"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Boys and girls can ___ basketball. (play)",
+      "a": [
+       "play"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "need",
+       "to",
+       "be",
+       "strong."
+      ]
+     },
+     {
+      "q": "How many people do you need ___ a basketball team?",
+      "o": [
+       "to have",
+       "having",
+       "have"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "fat",
+      "سمين"
+     ],
+     [
+      "thin",
+      "نحيف"
+     ],
+     [
+      "strong",
+      "قويّ"
+     ],
+     [
+      "wide",
+      "عريض"
+     ],
+     [
+      "clever",
+      "ذكي"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة light في الجملة: Omar is younger and lighter؟",
+    "o": [
+     "خفيف",
+     "ثقيل",
+     "طويل"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "اختر الكلمة الإنجليزية التي تعني «منخفض»:",
+    "o": [
+     "high",
+     "low",
+     "long"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Basketball is a fast sport.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "You need ten people to play basketball.",
+    "why": "تحتاج إلى خمسة أشخاص (five people) فقط.",
+    "lv": "easy"
+   },
+   {
+    "q": "Who has wide shoulders and very strong arms?",
+    "o": [
+     "Omar",
+     "Amy",
+     "Dwight Howard"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Dwight Howard is ___ than Ben. (heavy)",
+    "a": [
+     "heavier"
+    ],
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Basketball",
+     "is",
+     "a",
+     "fast",
+     "sport."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "ما معنى: throw the ball high؟",
+    "o": [
+     "يمسك الكرة بقوّة",
+     "يرمي الكرة عالياً",
+     "يركل الكرة بعيداً"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "tf": false,
+    "q": "Dwight Howard can only throw the ball high.",
+    "why": "يستطيع أن يرمي الكرة منخفضة وعالية (low and high).",
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "We like ___ basketball at school. (play)",
+    "a": [
+     "playing"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence compares correctly?",
+    "o": [
+     "Omar is more young than Ben.",
+     "Omar is younger than Ben.",
+     "Omar is youngest than Ben."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "The Dead Sea is ___ than a river. (wide)",
+    "a": [
+     "wider"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "You",
+     "need",
+     "to",
+     "be",
+     "clever",
+     "and",
+     "strong."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Thin people are ___ than fat people.",
+    "o": [
+     "heavier",
+     "wider",
+     "lighter"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Short and thin people cannot play basketball.",
+    "why": "يستطيع الجميع لعبها: Everyone can play this sport.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "5-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|comparative adjectives} to compare two people or things: adjective + {t|-er} + {t|than}.",
+    "useAr": "نستعمل {t|صفة المقارنة} لنقارن بين شخصين أو شيئين: الصفة + {t|er} + {t|than}.",
+    "signals": [
+     "than",
+     "younger",
+     "heavier"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + is + {v|adjective-er} + {t|than} + ...",
+    "examples": [
+     {
+      "en": "Dwight Howard is {v|heavier} {t|than} Ben.",
+      "ar": "دوايت هوارد أثقل من بن."
+     },
+     {
+      "en": "He's {v|stronger} {t|than} me.",
+      "ar": "هو أقوى منّي."
+     }
+    ],
+    "tip": "لا تنسَ كلمة than بعد الصفة."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + is {n|not} + {v|adjective-er} + {t|than} + ...",
+    "examples": [
+     {
+      "en": "I am {n|not} {v|heavier} {t|than} Dwight Howard.",
+      "ar": "أنا لست أثقل من دوايت هوارد."
+     }
+    ],
+    "tip": "نضع not بعد is أو am أو are."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Is} + {s|Subject} + {v|adjective-er} + {t|than} + ...?",
+    "examples": [
+     {
+      "en": "{t|Is} Dwight Howard {v|heavier} {t|than} Ben?",
+      "ar": "هل دوايت هوارد أثقل من بن؟"
+     }
+    ],
+    "tip": "الجواب: Yes, he is. أو No, he isn't."
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "الإملاء",
+    "body": "fat ← fatter و thin ← thinner (نكرّر الحرف الأخير)، heavy ← heavier (y تصبح ier)، وبقيّة الصفات القصيرة نضيف er فقط: strong ← stronger.",
+    "examples": [
+     {
+      "en": "fat → fatter",
+      "ar": "سمين → أسمن"
+     },
+     {
+      "en": "heavy → heavier",
+      "ar": "ثقيل → أثقل"
+     }
+    ]
+   }
+  ],
+  "5-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|like} + {v|verb-ing} to talk about things we enjoy doing.",
+    "useAr": "نستعمل {t|like} + {v|الفعل مع ing} للكلام عمّا نحبّ فعله.",
+    "signals": [
+     "I like",
+     "likes",
+     "playing"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|like(s)} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "I {t|like} {v|playing} basketball.",
+      "ar": "أحبّ لعب كرة السلة."
+     },
+     {
+      "en": "Ben {t|likes} {v|playing} basketball.",
+      "ar": "بن يحبّ لعب كرة السلة."
+     }
+    ],
+    "tip": "مع he / she / الاسم المفرد نكتب likes."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|do not / does not} + like + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "I {n|do not} like {v|swimming}.",
+      "ar": "لا أحبّ السباحة."
+     }
+    ],
+    "tip": "مع he / she نقول does not ويبقى like بلا s."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Do / Does} + {s|Subject} + like + {v|verb-ing}?",
+    "examples": [
+     {
+      "en": "{t|Do} you like {v|playing} basketball?",
+      "ar": "هل تحبّ لعب كرة السلة؟"
+     }
+    ],
+    "tip": "الجواب: Yes, I do. أو No, I don't."
+   }
+  ],
+  "5-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|need to} for things that are necessary and {t|can} for things we are able to do.",
+    "useAr": "نستعمل {t|need to} لما هو لازم، و{t|can} لما نقدر على فعله.",
+    "signals": [
+     "need to",
+     "can",
+     "everyone"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|need to / can} + {v|verb}",
+    "examples": [
+     {
+      "en": "You {t|need to} {v|be} strong and fast.",
+      "ar": "عليك أن تكون قويّاً وسريعاً."
+     },
+     {
+      "en": "He {t|can} {v|throw} the ball low and high.",
+      "ar": "يستطيع أن يرمي الكرة منخفضة وعالية."
+     }
+    ],
+    "tip": "بعد can يأتي الفعل بلا to وبلا s."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|cannot (can't)} + {v|verb}",
+    "examples": [
+     {
+      "en": "I {n|can't} {v|throw} the ball very high.",
+      "ar": "لا أستطيع أن أرمي الكرة عالياً جدّاً."
+     }
+    ],
+    "tip": "can't اختصار cannot."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Can} + {s|Subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Can} girls {v|play} basketball?",
+      "ar": "هل تستطيع البنات لعب كرة السلة؟"
+     }
+    ],
+    "tip": "الجواب: Yes, they can."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 5,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "The opposite of «high» is ___.",
+      "o": [
+       "low",
+       "long",
+       "wide"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word means «ذراعان»؟",
+      "o": [
+       "shoulders",
+       "kilos",
+       "arms"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A person who is not old is ___.",
+      "o": [
+       "strong",
+       "young",
+       "heavy"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "He has wide ___ and strong arms.",
+      "a": [
+       "shoulders"
+      ]
+     },
+     {
+      "q": "The opposite of «thin» is ___.",
+      "o": [
+       "light",
+       "low",
+       "fat"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Basketball players ___ the ball to the basket.",
+      "a": [
+       "throw"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Ben is ___ than Dwight Howard.",
+      "o": [
+       "lighter",
+       "light",
+       "lightest"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I like ___ with my friends.",
+      "o": [
+       "play",
+       "played",
+       "playing"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "You need ___ be strong.",
+      "a": [
+       "to"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Dwight",
+       "Howard",
+       "is",
+       "taller",
+       "than",
+       "me."
+      ]
+     },
+     {
+      "q": "Boys and girls ___ play basketball.",
+      "o": [
+       "needs",
+       "can",
+       "likes"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Ben is ___ than Omar in the photo. (fat)",
+      "a": [
+       "fatter"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "tf": true,
+      "q": "Dwight Howard is American."
+     },
+     {
+      "q": "Basketball is a ___ sport.",
+      "o": [
+       "slow",
+       "quiet",
+       "fast"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Dwight Howard is over ___ metres tall.",
+      "o": [
+       "2",
+       "5",
+       "120"
+      ],
+      "a": 0
+     },
+     {
+      "tf": false,
+      "q": "The text says that basketball is not fun."
+     },
+     {
+      "type": "type",
+      "q": "Everyone can play this sport: young, old, tall, short, thin, heavy and ___ too.",
+      "a": [
+       "light"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "كرة السلة",
+  "titleEn": "Basketball",
+  "intro": "في هذه الوحدة تقرأ عن رياضة كرة السلة واللاعب دوايت هوارد، وتتعلّم أن تصف الناس (سمين، نحيف، قويّ، ذكيّ) وتقارن بينهم بصفة المقارنة مع than، وتتحدّث عمّا تحبّ فعله بـ like + ing، وعمّا يلزم ويمكن بـ need to وcan.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «clever» mean?",
+    "qAr": "ما معنى clever؟",
+    "a": "**Clever** means smart and good at something.",
+    "aAr": "clever تعني ذكيّ وبارع في شيء ما.",
+    "ex": [
+     [
+      "He is clever at playing basketball.",
+      "هو بارع في لعب كرة السلة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are the opposites of «high», «thin» and «heavy»?",
+    "qAr": "ما أضداد high وthin وheavy؟",
+    "a": "The opposites are **low**, **fat** and **light**.",
+    "aAr": "الأضداد هي low وfat وlight.",
+    "ex": [
+     [
+      "He can throw the ball low and high.",
+      "يستطيع أن يرمي الكرة منخفضة وعالية."
+     ],
+     [
+      "Thin people are lighter than fat people.",
+      "الناس النحاف أخفّ من الناس السمان."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we compare two people?",
+    "qAr": "كيف نقارن بين شخصين؟",
+    "a": "We use adjective + **-er** + **than**.",
+    "aAr": "نستعمل الصفة + er + than.",
+    "ex": [
+     [
+      "He's stronger than me.",
+      "هو أقوى منّي."
+     ],
+     [
+      "Dwight Howard is heavier than Ben.",
+      "دوايت هوارد أثقل من بن."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we spell the comparative of «fat» and «heavy»?",
+    "qAr": "كيف نكتب صفة المقارنة لـ fat وheavy؟",
+    "a": "fat becomes **fatter** and heavy becomes **heavier**.",
+    "aAr": "fat تصبح fatter وheavy تصبح heavier.",
+    "ex": [
+     [
+      "I'm younger, shorter and fatter.",
+      "أنا أصغر سنّاً وأقصر وأسمن."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what we enjoy doing?",
+    "qAr": "كيف نقول ما نحبّ فعله؟",
+    "a": "We use **like** + verb-**ing**.",
+    "aAr": "نستعمل like + الفعل مع ing.",
+    "ex": [
+     [
+      "I like playing basketball.",
+      "أحبّ لعب كرة السلة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What comes after «need» and «can»?",
+    "qAr": "ماذا يأتي بعد need وcan؟",
+    "a": "We say **need to** + verb and **can** + verb.",
+    "aAr": "نقول need to + فعل، وcan + فعل (بدون to).",
+    "ex": [
+     [
+      "You need to be strong and fast.",
+      "عليك أن تكون قويّاً وسريعاً."
+     ],
+     [
+      "Everyone can play this sport.",
+      "يستطيع الجميع ممارسة هذه الرياضة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How many people do you need to play basketball?",
+    "qAr": "كم شخصاً تحتاج لتلعب كرة السلة؟",
+    "a": "You need **five** people.",
+    "aAr": "تحتاج إلى خمسة أشخاص.",
+    "ex": [
+     [
+      "You need five people to play basketball.",
+      "تحتاج إلى خمسة أشخاص لتلعب كرة السلة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who is Dwight Howard?",
+    "qAr": "من هو دوايت هوارد؟",
+    "a": "He is an **American** man. He is very tall and strong and clever at basketball.",
+    "aAr": "هو رجل أمريكي، طويل جدّاً وقويّ وبارع في كرة السلة.",
+    "ex": [
+     [
+      "He has wide shoulders and very strong arms.",
+      "له كتفان عريضتان وذراعان قويّتان جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we start and end sentences and questions?",
+    "qAr": "كيف نبدأ الجمل وننهيها؟",
+    "a": "We start with a **capital letter**. We end a sentence with a **full stop** and a question with a **question mark**.",
+    "aAr": "نبدأ بحرف كبير، وننهي الجملة بنقطة والسؤال بعلامة استفهام.",
+    "ex": [
+     [
+      "How heavy is Dwight Howard?",
+      "كم وزن دوايت هوارد؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you compare yourself with a friend?",
+    "qAr": "كيف تقارن نفسك بصديقك؟",
+    "a": "Use an adjective with **-er** and **than**.",
+    "aAr": "استعمل صفة مع er ثم than.",
+    "ex": [
+     [
+      "I am taller than my friend.",
+      "أنا أطول من صديقي."
+     ],
+     [
+      "I am lighter than my friend.",
+      "أنا أخفّ من صديقي."
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1152 @@
+{
+ "n": 2,
+ "title": "وطننا",
+ "titleEn": "Our country",
+ "lesson": {
+  "id": "2-1",
+  "title": "Our country",
+  "titleAr": "وطننا",
+  "vocab": [
+   {
+    "en": "photo",
+    "ar": "صورة فوتوغرافية",
+    "em": "📷",
+    "ex": "Ben is showing Omar a photo of the Olympic Stadium.",
+    "exAr": "يُري بن عمر صورة للملعب الأولمبي."
+   },
+   {
+    "en": "stadium",
+    "ar": "ملعب (استاد)",
+    "em": "🏟️",
+    "ex": "We play football in a stadium.",
+    "exAr": "نلعب كرة القدم في ملعب."
+   },
+   {
+    "en": "building",
+    "ar": "مبنى",
+    "em": "🏢",
+    "ex": "It's a very big building!",
+    "exAr": "إنه مبنى كبير جدّاً!"
+   },
+   {
+    "en": "father",
+    "ar": "أب",
+    "em": "👨",
+    "ex": "This is my father. He's an engineer.",
+    "exAr": "هذا أبي. هو مهندس."
+   },
+   {
+    "en": "mother",
+    "ar": "أمّ",
+    "em": "👩",
+    "ex": "My mother and father live in a house.",
+    "exAr": "أمّي وأبي يعيشان في بيت."
+   },
+   {
+    "en": "people",
+    "ar": "ناس / أشخاص",
+    "em": "👥",
+    "ex": "These people are my mother and father.",
+    "exAr": "هؤلاء الأشخاص هم أمّي وأبي."
+   },
+   {
+    "en": "cable car",
+    "ar": "تلفريك (عربة معلّقة)",
+    "em": "🚠",
+    "ex": "You can go up the mountain in the cable car.",
+    "exAr": "يمكنك الصعود إلى الجبل بالتلفريك."
+   },
+   {
+    "en": "famous",
+    "ar": "مشهور",
+    "em": "🌟",
+    "ex": "This is the Dome of the Rock. It's famous.",
+    "exAr": "هذه قبّة الصخرة. إنها مشهورة."
+   },
+   {
+    "en": "valley",
+    "ar": "وادٍ",
+    "em": "🌄",
+    "ex": "Wadi al-Qilt is a famous valley.",
+    "exAr": "وادي القلط وادٍ مشهور."
+   },
+   {
+    "en": "hiking",
+    "ar": "التنزّه سيراً في الطبيعة",
+    "em": "🥾",
+    "ex": "We go hiking there.",
+    "exAr": "نذهب للتنزّه سيراً هناك."
+   },
+   {
+    "en": "boat",
+    "ar": "قارب",
+    "em": "⛵",
+    "ex": "Amy is in the boat.",
+    "exAr": "إيمي في القارب."
+   },
+   {
+    "en": "wheel",
+    "ar": "عجلة",
+    "em": "🛞",
+    "ex": "The duck bus has wheels.",
+    "exAr": "للحافلة البطّة عجلات."
+   },
+   {
+    "en": "mountain",
+    "ar": "جبل",
+    "em": "⛰️",
+    "ex": "Deir Qruntul is on a mountain.",
+    "exAr": "دير قرنطل على جبل."
+   },
+   {
+    "en": "river",
+    "ar": "نهر",
+    "em": "🌊",
+    "ex": "Amy is in the boat. It is in the river.",
+    "exAr": "إيمي في القارب، وهو في النهر."
+   }
+  ],
+  "reading": {
+   "title": "Our country",
+   "paras": [
+    {
+     "en": "Ben, Omar, Amy and Rania are drinking lemonade in the kitchen. They are looking at photos.",
+     "ar": "بن وعمر وإيمي ورانيا يشربون عصير الليمون (الليمونادة) في المطبخ. إنهم ينظرون إلى صور."
+    },
+    {
+     "en": "Ben is showing Omar a photo of the Olympic Stadium in London. Omar: What's that? It's a very big building! And who's this? Ben: This is the Olympic Stadium. It's a new building. It's for the Olympic Games. This is my father. He's an engineer.",
+     "ar": "يُري بن عمر صورة للملعب الأولمبي في لندن. عمر: ما هذا؟ إنه مبنى كبير جدّاً! ومن هذا؟ بن: هذا هو الملعب الأولمبي. إنه مبنى جديد. إنه للألعاب الأولمبية. وهذا أبي. هو مهندس."
+    },
+    {
+     "en": "Omar is showing Ben a photo of an old building. Omar: This is the Dome of the Rock. It's famous. It's in Jerusalem.",
+     "ar": "يُري عمر بن صورة لمبنى قديم. عمر: هذه قبّة الصخرة. إنها مشهورة. وهي في القدس."
+    },
+    {
+     "en": "Rania is showing a photo of the cable cars in Jericho and a photo of Wadi al-Qilt. Rania: This is Deir Qruntul. You can go up the mountain in the cable car. These people are my mother and father. And this is Wadi al-Qilt. It's a famous valley. We go hiking there.",
+     "ar": "تُري رانيا صورة للتلفريك في أريحا وصورة لوادي القلط. رانيا: هذا دير قرنطل. يمكنك الصعود إلى الجبل بالتلفريك. هؤلاء الأشخاص هم أمّي وأبي. وهذا وادي القلط. إنه وادٍ مشهور. نذهب للتنزّه سيراً هناك."
+    },
+    {
+     "en": "Amy is holding a photo of a boat. It is in the river. Amy is in the boat. Someone asks: What's that? Is it a boat? Is it a bus? It has wheels! Amy: It's a duck bus! It can go in the water and on the street.",
+     "ar": "تحمل إيمي صورة لقارب. وهو في النهر، وإيمي في القارب. يسأل أحدهم: ما هذا؟ هل هو قارب؟ هل هي حافلة؟ لها عجلات! إيمي: إنها حافلة بَطّة (duck bus)! تستطيع السير في الماء وعلى الشارع."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are Ben, Omar, Amy and Rania drinking?",
+     "o": [
+      "Tea",
+      "Lemonade",
+      "Milk"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the Olympic Stadium for?",
+     "o": [
+      "For the Olympic Games",
+      "For shopping",
+      "For hiking"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where is the Dome of the Rock?",
+     "o": [
+      "In Jericho",
+      "In London",
+      "In Jerusalem"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How can people go up the mountain at Deir Qruntul?",
+     "o": [
+      "By boat",
+      "By cable car",
+      "By duck bus"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can go in the water and on the street?",
+     "o": [
+      "A cable car",
+      "A duck bus",
+      "A stadium"
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Wadi al-Qilt is a famous valley."
+    },
+    {
+     "tf": false,
+     "q": "The Olympic Stadium is in Palestine.",
+     "why": "It is in London."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present continuous",
+    "titleAr": "المضارع المستمر (ما يحدث الآن)",
+    "explain": "نستعمل <b>المضارع المستمر</b> للكلام عمّا يحدث <b>الآن</b>: <b>am / is / are + فعل-ing</b>. أمّا ما نفعله <b>كلّ يوم</b> فنستعمل له المضارع البسيط: I <b>read</b> every day. ونسأل: <b>What are you doing now?</b>",
+    "form": "am / is / are + V-ing   ·   (الآن)",
+    "examples": [
+     {
+      "en": "Ben and Amy **are drinking** lemonade.",
+      "ar": "بن وإيمي يشربان عصير الليمون."
+     },
+     {
+      "en": "Ben **is showing** Omar a photo.",
+      "ar": "بن يُري عمر صورة."
+     },
+     {
+      "en": "Rania and Omar **are looking** at a photo of the duck bus.",
+      "ar": "رانيا وعمر ينظران إلى صورة حافلة البطّة."
+     },
+     {
+      "en": "I'm **sitting** on a chair.",
+      "ar": "أنا جالس على كرسيّ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Look! Ben ___ a photo of the stadium.",
+      "o": [
+       "shows",
+       "is showing",
+       "show"
+      ],
+      "a": 1,
+      "why": "الآن: is + V-ing"
+     },
+     {
+      "q": "Amy and Omar ___ lemonade now.",
+      "o": [
+       "are drinking",
+       "is drinking",
+       "drinks"
+      ],
+      "a": 0,
+      "why": "فاعل جمع: are + V-ing"
+     },
+     {
+      "q": "What are they ___ now?",
+      "o": [
+       "do",
+       "does",
+       "doing"
+      ],
+      "a": 2,
+      "why": "What are they doing now?"
+     },
+     {
+      "type": "type",
+      "q": "I'm ___ to the teacher now. (listen)",
+      "a": [
+       "listening"
+      ],
+      "why": "am + V-ing"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً",
+      "words": [
+       "What",
+       "are",
+       "they",
+       "doing",
+       "now?"
+      ]
+     },
+     {
+      "q": "Every day I ___ a book.",
+      "o": [
+       "am reading",
+       "read",
+       "reads"
+      ],
+      "a": 1,
+      "why": "every day: المضارع البسيط"
+     }
+    ]
+   },
+   {
+    "title": "is / are (singular and plural)",
+    "titleAr": "is / are: المفرد والجمع",
+    "explain": "نستعمل <b>is</b> مع الشيء الواحد (The stadium <b>is</b> new)، ونستعمل <b>are</b> مع أكثر من واحد (The wheels <b>are</b> big). ونتذكّر: <b>It is</b> للمفرد و<b>They are</b> للجمع.",
+    "form": "One thing: is   ·   More than one: are",
+    "examples": [
+     {
+      "en": "The Olympic Stadium **is** in London.",
+      "ar": "الملعب الأولمبي في لندن."
+     },
+     {
+      "en": "It **is** a big new building.",
+      "ar": "إنه مبنى جديد كبير."
+     },
+     {
+      "en": "The Gates of Jerusalem **are** in the old city.",
+      "ar": "بوّابات القدس في المدينة القديمة."
+     },
+     {
+      "en": "They **are** famous and old.",
+      "ar": "إنها مشهورة وقديمة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The Olympic Stadium ___ in England.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 0,
+      "why": "stadium مفرد"
+     },
+     {
+      "q": "The Gates of Jerusalem ___ in the old city.",
+      "o": [
+       "is",
+       "am",
+       "are"
+      ],
+      "a": 2,
+      "why": "gates جمع"
+     },
+     {
+      "q": "My mother and father ___ in the photo.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 1,
+      "why": "اثنان: are"
+     },
+     {
+      "type": "type",
+      "q": "It ___ a big new building. (be)",
+      "a": [
+       "is"
+      ],
+      "why": "it: is"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Wadi",
+       "al-Qilt",
+       "is",
+       "a",
+       "famous",
+       "valley."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "What's that? Who's this?",
+    "titleAr": "السؤال عن الأشياء والأشخاص",
+    "explain": "نسأل عن <b>الأشياء</b> بـ <b>What's that?</b> (ما ذلك؟) فنجيب <b>It's a …</b>. ونسأل عن <b>الأشخاص</b> بـ <b>Who's this?</b> (من هذا؟) فنجيب <b>This is my …</b>. وللسؤال بنعم أو لا نقول <b>Is it a boat?</b>",
+    "form": "What's that? → It's a …   ·   Who's this? → This is …",
+    "examples": [
+     {
+      "en": "**What's** that? It's a very big building!",
+      "ar": "ما هذا؟ إنه مبنى كبير جدّاً!"
+     },
+     {
+      "en": "**Who's** this? This is my father.",
+      "ar": "من هذا؟ هذا أبي."
+     },
+     {
+      "en": "**Is it** a boat?",
+      "ar": "هل هو قارب؟"
+     },
+     {
+      "en": "This **is** the Dome of the Rock.",
+      "ar": "هذه قبّة الصخرة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ that? It's a very big building.",
+      "o": [
+       "What's",
+       "Who's",
+       "Where's"
+      ],
+      "a": 0,
+      "why": "السؤال عن شيء: What"
+     },
+     {
+      "q": "___ this? This is my father.",
+      "o": [
+       "Where's",
+       "Who's",
+       "How's"
+      ],
+      "a": 1,
+      "why": "السؤال عن شخص: Who"
+     },
+     {
+      "q": "Is it a boat? No, ___. It's a bus.",
+      "o": [
+       "it doesn't",
+       "it aren't",
+       "it isn't"
+      ],
+      "a": 2,
+      "why": "النفي القصير: it isn't"
+     },
+     {
+      "type": "type",
+      "q": "Is it a duck bus? Yes, it ___.",
+      "a": [
+       "is"
+      ],
+      "why": "الجواب القصير: Yes, it is"
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً",
+      "words": [
+       "Who's",
+       "this",
+       "in",
+       "the",
+       "photo?"
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"stadium\" means:",
+    "o": [
+     "مبنى",
+     "ملعب (استاد)",
+     "جبل"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "q": "\"famous\" means:",
+    "o": [
+     "مشهور",
+     "قديم",
+     "كبير"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Amy is in the boat in her photo.",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «عجلة»؟",
+    "o": [
+     "wheel",
+     "boat",
+     "people"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Rania is showing a photo of a stadium.",
+    "why": "She is showing photos of the cable cars in Jericho and of Wadi al-Qilt.",
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "mountain",
+      "جبل"
+     ],
+     [
+      "river",
+      "نهر"
+     ],
+     [
+      "valley",
+      "وادٍ"
+     ],
+     [
+      "cable car",
+      "تلفريك (عربة معلّقة)"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Deir Qruntul is on a ___.",
+    "o": [
+     "valley",
+     "river",
+     "mountain"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "q": "Mahmoud Darweesh and Nelson Mandela are famous ___.",
+    "o": [
+     "people",
+     "buildings",
+     "valleys"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Ben, Omar, Amy and Rania ___ looking at photos.",
+    "o": [
+     "is",
+     "am",
+     "are"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "The ___ on the bus go round and round. (song)",
+    "a": [
+     "wheels"
+    ],
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "duck",
+     "bus",
+     "can",
+     "go",
+     "in",
+     "the",
+     "water."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Ben",
+     "is",
+     "showing",
+     "Omar",
+     "a",
+     "photo."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which sentence about the Gates of Jerusalem is correct?",
+    "o": [
+     "The Gates of Jerusalem is famous.",
+     "The Gates of Jerusalem are famous.",
+     "The Gates of Jerusalem am famous."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "q": "Who is showing photos of the cable cars in Jericho?",
+    "o": [
+     "Ben",
+     "Rania",
+     "Amy"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Rania and Omar ___ at a photo of the duck bus. (look)",
+    "a": [
+     "are looking"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What do Rania and her parents do in Wadi al-Qilt?",
+    "o": [
+     "They play football",
+     "They go swimming",
+     "They go hiking"
+    ],
+    "a": 2,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "2-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present continuous} for things that are happening {t|now}.",
+    "useAr": "نستعمل {t|المضارع المستمر} للأشياء التي تحدث {t|الآن}.",
+    "signals": [
+     "now",
+     "at the moment",
+     "Look!",
+     "What are you doing?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|am / is / are} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "{s|Ben and Amy} {t|are} {v|drinking} lemonade.",
+      "ar": "بن وإيمي يشربان عصير الليمون."
+     },
+     {
+      "en": "{s|Ben} {t|is} {v|showing} Omar a photo.",
+      "ar": "بن يُري عمر صورة."
+     },
+     {
+      "en": "{s|I'm} {v|sitting} on a chair.",
+      "ar": "أنا جالس على كرسيّ."
+     }
+    ],
+    "tip": "am مع I، وis مع he / she / it، وare مع we / you / they."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|am / is / are} + {n|not} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "{s|Amy} {t|is} {n|not} {v|sleeping}.",
+      "ar": "إيمي لا تنام."
+     },
+     {
+      "en": "{s|We} {t|are} {n|not} {v|writing}.",
+      "ar": "نحن لا نكتب."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What} + {t|are} + {s|you} + {v|doing} + now?",
+    "examples": [
+     {
+      "en": "{t|What} {t|are} {s|you} {v|doing} now?",
+      "ar": "ماذا تفعل الآن؟"
+     },
+     {
+      "en": "{t|What} {t|is} {s|he} {v|doing} now?",
+      "ar": "ماذا يفعل الآن؟"
+     }
+    ]
+   },
+   {
+    "k": "note",
+    "label": "Now or every day?",
+    "labelAr": "الآن أم كلّ يوم؟",
+    "body": "للشيء الذي يحدث <b>الآن</b> نقول I'm reading. وللشيء الذي نفعله <b>كلّ يوم</b> نقول I read. وبعض الأفعال تضاعف الحرف الأخير: run ← running.",
+    "examples": [
+     {
+      "en": "What do you do **every day**? I read.",
+      "ar": "ماذا تفعل كلّ يوم؟ أقرأ."
+     },
+     {
+      "en": "He's **running**.",
+      "ar": "إنه يركض."
+     }
+    ]
+   }
+  ],
+  "2-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|is} for one thing and {t|are} for more than one.",
+    "useAr": "نستعمل {t|is} للشيء الواحد و{t|are} لأكثر من واحد.",
+    "signals": [
+     "It is",
+     "They are",
+     "The … is",
+     "The … are"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "One thing",
+    "labelAr": "المفرد",
+    "formula": "{s|He / She / It / one thing} + {t|is}",
+    "examples": [
+     {
+      "en": "{s|The Olympic Stadium} {t|is} in London.",
+      "ar": "الملعب الأولمبي في لندن."
+     },
+     {
+      "en": "{s|It} {t|is} a big new building.",
+      "ar": "إنه مبنى جديد كبير."
+     }
+    ],
+    "tip": "لشيء واحد نقول is."
+   },
+   {
+    "k": "pos",
+    "label": "More than one",
+    "labelAr": "الجمع",
+    "formula": "{s|They / more than one thing} + {t|are}",
+    "examples": [
+     {
+      "en": "{s|The Gates of Jerusalem} {t|are} in the old city.",
+      "ar": "بوّابات القدس في المدينة القديمة."
+     },
+     {
+      "en": "{s|They} {t|are} famous and old.",
+      "ar": "إنها مشهورة وقديمة."
+     }
+    ],
+    "tip": "الاسم الجمع (gates, wheels, people) يأخذ are."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|is / are} + {n|not}",
+    "examples": [
+     {
+      "en": "{s|It} {t|is} {n|not} a boat.",
+      "ar": "إنه ليس قارباً."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Is / Are} + {s|subject} + …?",
+    "examples": [
+     {
+      "en": "{t|Is} {s|it} a boat?",
+      "ar": "هل هو قارب؟"
+     },
+     {
+      "en": "{t|Are} {s|they} famous?",
+      "ar": "هل هم مشهورون؟"
+     }
+    ]
+   }
+  ],
+  "2-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We ask {t|What's that?} about things and {t|Who's this?} about people.",
+    "useAr": "نسأل {t|What's that?} عن الأشياء و{t|Who's this?} عن الأشخاص.",
+    "signals": [
+     "What's that?",
+     "Who's this?",
+     "Is it …?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Things",
+    "labelAr": "الأشياء",
+    "formula": "{t|What's that?} → {s|It's} + {v|a …}",
+    "examples": [
+     {
+      "en": "{t|What's that?} {s|It's} {v|a very big building}!",
+      "ar": "ما هذا؟ إنه مبنى كبير جدّاً!"
+     },
+     {
+      "en": "{t|What's that?} {s|It's} {v|a duck bus}!",
+      "ar": "ما هذا؟ إنها حافلة بطّة!"
+     }
+    ],
+    "tip": "نجيب بـ It's a … عن الأشياء."
+   },
+   {
+    "k": "pos",
+    "label": "People",
+    "labelAr": "الأشخاص",
+    "formula": "{t|Who's this?} → {s|This is} + {v|my …}",
+    "examples": [
+     {
+      "en": "{t|Who's this?} {s|This is} {v|my father}.",
+      "ar": "من هذا؟ هذا أبي."
+     },
+     {
+      "en": "{s|These are} {v|my mother and father}.",
+      "ar": "هذان أمّي وأبي."
+     }
+    ],
+    "tip": "للجمع نقول These are."
+   },
+   {
+    "k": "q",
+    "label": "Yes / No question",
+    "labelAr": "سؤال بنعم أو لا",
+    "formula": "{t|Is} + {s|it} + {v|a …}?",
+    "examples": [
+     {
+      "en": "{t|Is} {s|it} {v|a boat}?",
+      "ar": "هل هو قارب؟"
+     },
+     {
+      "en": "{t|Is} {s|it} {v|a bus}?",
+      "ar": "هل هي حافلة؟"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 2,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "We play football in a ___.",
+      "o": [
+       "boat",
+       "stadium",
+       "valley"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A ___ goes on a river or in the sea.",
+      "o": [
+       "building",
+       "wheel",
+       "boat"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A ___ is a low place between two mountains.",
+      "o": [
+       "valley",
+       "river",
+       "stadium"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "You can go up a mountain in a cable ___.",
+      "a": [
+       "car"
+      ]
+     },
+     {
+      "q": "Rania is showing a ___ of the cable cars.",
+      "o": [
+       "mountain",
+       "photo",
+       "building"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "These ___ are my mother and father.",
+      "a": [
+       "people"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Amy ___ a photo of a boat now.",
+      "o": [
+       "is holding",
+       "holds",
+       "hold"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I read a book ___.",
+      "o": [
+       "now",
+       "at the moment",
+       "every day"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Dome of the Rock ___ in Jerusalem.",
+      "o": [
+       "are",
+       "am",
+       "is"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The cable cars ___ in Jericho. (be)",
+      "a": [
+       "are"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن سؤالاً",
+      "words": [
+       "What",
+       "is",
+       "Amy",
+       "doing?"
+      ]
+     },
+     {
+      "q": "Which sentence is correct?",
+      "o": [
+       "amy is ten years old.",
+       "Rania is eleven years old.",
+       "Omar are ten years old."
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where are the children drinking lemonade?",
+      "o": [
+       "In the garden",
+       "In the kitchen",
+       "At school"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Where is the Olympic Stadium?",
+      "o": [
+       "In London",
+       "In Jericho",
+       "In Jerusalem"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Who is in the boat in Amy's photo?",
+      "o": [
+       "Rania",
+       "Ben",
+       "Amy"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "You can go up Deir Qruntul in a cable car."
+     },
+     {
+      "q": "Which photo shows an old, famous building?",
+      "o": [
+       "The Dome of the Rock",
+       "The Olympic Stadium",
+       "The duck bus"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "وطننا",
+  "titleEn": "Our country",
+  "intro": "في هذه الوحدة ينظر الأصدقاء إلى صورٍ لأماكن مشهورة في فلسطين وفي لندن. يتعلّم الطالب كلمات الأماكن والمواصلات والناس، والمضارع المستمر لما يحدث الآن، واستعمال is / are، والسؤال بـ What's that? وWho's this?",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What words do we use for places?",
+    "qAr": "ما الكلمات التي نستعملها للأماكن؟",
+    "a": "A **stadium** and a **building** are made by people. A **mountain**, a **valley** and a **river** are in nature. People go **hiking** in a **valley**.",
+    "aAr": "**الملعب** و**المبنى** يبنيهما الناس، أمّا **الجبل** و**الوادي** و**النهر** فمن الطبيعة. ويتنزّه الناس سيراً في **الوادي**.",
+    "ex": [
+     [
+      "We play football in a stadium.",
+      "نلعب كرة القدم في ملعب."
+     ],
+     [
+      "Wadi al-Qilt is a famous valley.",
+      "وادي القلط وادٍ مشهور."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What words do we use for things that move?",
+    "qAr": "ما الكلمات التي نستعملها لما يتحرّك؟",
+    "a": "A **boat** goes on the river. A **cable car** goes up the mountain. A bus has **wheels**.",
+    "aAr": "**القارب** يسير في النهر، و**التلفريك** يصعد الجبل، والحافلة لها **عجلات**.",
+    "ex": [
+     [
+      "You can go up the mountain in the cable car.",
+      "يمكنك الصعود إلى الجبل بالتلفريك."
+     ],
+     [
+      "The wheels on the bus go round and round.",
+      "عجلات الحافلة تدور وتدور."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What words do we use for people and photos?",
+    "qAr": "ما الكلمات التي نستعملها للأشخاص والصور؟",
+    "a": "A **photo** shows **people**. Your **mother** and **father** are your parents. A place or a person can be **famous**.",
+    "aAr": "تُظهر **الصورة** **أشخاصاً**. **أمّك** و**أبوك** هما والداك. وقد يكون المكان أو الشخص **مشهوراً**.",
+    "ex": [
+     [
+      "These people are my mother and father.",
+      "هؤلاء الأشخاص هم أمّي وأبي."
+     ],
+     [
+      "The Dome of the Rock is famous.",
+      "قبّة الصخرة مشهورة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what is happening now?",
+    "qAr": "كيف نقول ما يحدث الآن؟",
+    "a": "We use **am / is / are + V-ing**.",
+    "aAr": "نستعمل **am / is / are + فعل-ing**.",
+    "ex": [
+     [
+      "Ben is showing Omar a photo.",
+      "بن يُري عمر صورة."
+     ],
+     [
+      "What are you doing now?",
+      "ماذا تفعل الآن؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is the difference between now and every day?",
+    "qAr": "ما الفرق بين «الآن» و«كلّ يوم»؟",
+    "a": "For now we say **I'm reading**. For every day we say **I read**.",
+    "aAr": "للآن نقول **I'm reading**، ولكلّ يوم نقول **I read**.",
+    "ex": [
+     [
+      "I'm reading now.",
+      "أنا أقرأ الآن."
+     ],
+     [
+      "I read every day.",
+      "أقرأ كلّ يوم."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use is and are?",
+    "qAr": "متى نستعمل is وare؟",
+    "a": "We use **is** for one thing and **are** for more than one.",
+    "aAr": "نستعمل **is** للمفرد و**are** للجمع.",
+    "ex": [
+     [
+      "The stadium is new.",
+      "الملعب جديد."
+     ],
+     [
+      "The Gates of Jerusalem are old.",
+      "بوّابات القدس قديمة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What are the children doing?",
+    "qAr": "ماذا يفعل الأطفال؟",
+    "a": "They are **drinking lemonade** in the kitchen and **looking at photos**.",
+    "aAr": "إنهم **يشربون عصير الليمون** في المطبخ و**ينظرون إلى الصور**.",
+    "ex": [
+     [
+      "They are looking at photos.",
+      "إنهم ينظرون إلى صور."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What is special about the duck bus?",
+    "qAr": "ما الذي يميّز حافلة البطّة؟",
+    "a": "It has **wheels** and it can go in the **water** and on the **street**.",
+    "aAr": "لها **عجلات** وتستطيع السير في **الماء** وعلى **الشارع**.",
+    "ex": [
+     [
+      "It can go in the water and on the street.",
+      "تستطيع السير في الماء وعلى الشارع."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write a correct sentence?",
+    "qAr": "كيف نكتب جملة صحيحة؟",
+    "a": "We start with a **capital letter** and end with a **full stop**. Names of people and places have capital letters too.",
+    "aAr": "نبدأ بـ**حرف كبير** وننتهي بـ**نقطة**، وأسماء الأشخاص والأماكن تبدأ بحرف كبير أيضاً.",
+    "ex": [
+     [
+      "Amy is ten years old.",
+      "إيمي عمرها عشر سنوات."
+     ],
+     [
+      "The Dome of the Rock is in Jerusalem.",
+      "قبّة الصخرة في القدس."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How do we ask about a photo?",
+    "qAr": "كيف نسأل عن صورة؟",
+    "a": "We ask **What's that?** about things and **Who's this?** about people.",
+    "aAr": "نسأل **What's that?** عن الأشياء و**Who's this?** عن الأشخاص.",
+    "ex": [
+     [
+      "What's that? It's a boat.",
+      "ما هذا؟ إنه قارب."
+     ],
+     [
+      "Who's this? This is my father.",
+      "من هذا؟ هذا أبي."
+     ]
+    ]
+   }
+  ]
+ }
+}
