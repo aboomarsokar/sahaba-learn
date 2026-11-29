@@ -1,0 +1,21 @@
+{
+"animal-all": "animal-all",
+"animal-mem": "animal-mem",
+"animal-cyt": "animal-cyt",
+"animal-nuc": "animal-nuc",
+"plant-all": "plant-all",
+"plant-wall": "plant-wall",
+"plant-mem": "plant-mem",
+"plant-chl": "plant-chl",
+"plant-cyt": "plant-cyt",
+"plant-nuc": "plant-nuc",
+"bact-all": "bact-all",
+"bact-wall": "bact-wall",
+"bact-cyt": "bact-cyt",
+"bact-gen": "bact-gen",
+"animal-env": "animal-nuc",
+"animal-gen": "animal-nuc",
+"plant-env": "plant-nuc",
+"plant-gen": "plant-nuc",
+"bact-mem": "bact-wall"
+}

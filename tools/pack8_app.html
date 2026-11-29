@@ -108,6 +108,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wgn{display:block;width:100%;border:0;border-radius:14px;padding:11px;margin-top:8px;font:800 1rem inherit;color:#fff;background:linear-gradient(135deg,#ff6d00,#ffab00);box-shadow:0 4px 0 #c43e00;cursor:pointer}.wgn.g{background:linear-gradient(135deg,#00c853,#64dd17);box-shadow:0 4px 0 #008a39}
 .w3c{display:block;width:100%;border-radius:18px;background:radial-gradient(circle at 50% 35%,#fffdf5,#e8f5e9 70%);box-shadow:inset 0 0 0 2px #e9dfc8;touch-action:none;cursor:grab}.w3c:active{cursor:grabbing}
 .w3i{margin:8px 0;padding:10px 12px;border-radius:14px;background:#fff8e1;box-shadow:inset 0 0 0 2px #ffe082;color:#4e2a00;display:grid;gap:2px}.w3i b{color:#0a5230}.w3i span{font-size:.95rem;line-height:1.7}
+.w3f{margin:8px 0;border-radius:14px;overflow:hidden;background:#0d1b1e;box-shadow:0 0 0 2px #e9dfc8;cursor:zoom-in}.w3f img{display:block;width:100%;max-height:300px;object-fit:contain}.w3f figcaption{padding:6px 10px;background:#fff8e1;color:#0a5230;font-weight:700;font-size:.9rem}.w3z{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:10px;cursor:zoom-out}.w3z img{max-width:100%;max-height:100%;border-radius:10px}
 .w3p{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.w3p button{border:0;border-radius:12px;padding:8px 12px;font:700 .92rem inherit;background:#fff;color:#0a5230;box-shadow:inset 0 0 0 2px #e9dfc8;cursor:pointer}.w3p button.dn{box-shadow:inset 0 0 0 2px #00a152;background:#e8f5e9}.w3p button.on{background:#ffc107;color:#3e2b00;box-shadow:none}
 .wgrow{display:flex;gap:8px}.wgrow .wgn{flex:1}
 .wgok{background:#00c853;color:#fff;border-radius:14px;padding:8px;text-align:center;font-weight:800;margin-top:8px;animation:wgpop .4s}
@@ -534,7 +535,8 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
   (function f(ts){var t=(ts-t0)/4000,all=1;bars.forEach(function(b,i){var w=Math.min(100,t*100*M[i][1]);b.style.width=w+"%";if(w<100)all=0});if(!all&&t<1.6)requestAnimationFrame(f);else{run=0;ms.textContent="✅ النحاس أسرع نقلاً للحرارة، والخشب والبلاستيك عازلان بطيئان";wBurst(box);mi.lastChild.textContent="الموصلات تنقل الحرارة بسرعة، والعوازل تبطئها";done()}})(t0)};box.appendChild(go)};
 
 /* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
-var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"]];
+/*W3MORE*/
+var WGK5=[[/^الخلية وأنواعها$/,"cell3d"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
 function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
 function W3(box,H,build,pick,oy){oy=oy||0;
  var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -566,6 +568,9 @@ function W3(box,H,build,pick,oy){oy=oy||0;
  return {sel:function(v){sel=v;if(still)draw()},view:function(a,b){ry=a;rx=b},draw:draw}}
 function w3Box(x0,x1,y0,y1,z0,z1,c,a,st,id,bias){var v=[[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],F=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[3,2,6,7],[0,3,7,4],[1,2,6,5]];return F.map(function(f){return {k:"p",p:f.map(function(i){return v[i]}),c:c,al:a,st:st,id:id,bias:bias||0}})}
 function w3Info(box,h,t){var e=wEl("div","w3i",'<b>'+h+'</b><span>'+t+'</span>');box.appendChild(e);return function(a,b){e.innerHTML='<b>'+a+'</b><span>'+b+'</span>'}}
+function w3Pic(box){var f=wEl("figure","w3f"),im=document.createElement("img"),cp=wEl("figcaption");im.loading="lazy";im.decoding="async";f.style.display="none";f.appendChild(im);f.appendChild(cp);box.appendChild(f);
+ f.onclick=function(){var z=wEl("div","w3z"),i2=document.createElement("img");i2.src=im.src;i2.alt=im.alt;z.appendChild(i2);z.onclick=function(){z.remove()};document.body.appendChild(z)};
+ return function(key,cap){var fn=window.SCI.imgs&&window.SCI.imgs[key];f.style.display=fn?"":"none";if(fn){im.src="images/"+fn+".webp";im.alt=cap||"";cp.textContent=cap||""}}}
 function w3Parts(box,list,cb){var r=wEl("div","w3p");var bs={};list.forEach(function(p){var b=wEl("button",null,p[1]);b.dataset.id=p[0];b.onclick=function(){cb(p[0])};r.appendChild(b);bs[p[0]]=b});box.appendChild(r);return function(id,seen){for(var k in bs){bs[k].classList.toggle("on",k==id);bs[k].classList.toggle("dn",!!seen[k]&&k!=id)}}}
 /* ١) الخلية: حيوانية ونباتية وبكتيرية */
 WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
@@ -580,12 +585,12 @@ WG.cell3d=function(box,done){var K="animal",seen={},sel=null,fin=0;
   if(K=="bact"){o.push({k:"c",a:[-62,0,0],b:[62,0,0],r:48,c:"#a5d6a7",al:.35,id:"wall"},{k:"c",a:[-62,0,0],b:[62,0,0],r:42,c:"#ffe0b2",al:.35,id:"mem"},{k:"c",a:[-62,0,0],b:[62,0,0],r:37,c:"#fff9c4",al:.5,id:"cyt"});
    for(var i=0;i<14;i++){var t=i/13*6.28;o.push({k:"s",x:-30+Math.sin(t*1.5)*22+i*3,y:Math.cos(t)*14,z:Math.sin(t)*12,r:4.5,c:"#ff7043",id:"gen"})}}
   return o},function(id){pick(id)});
- var info=w3Info(box,KIND[K][0],KIND[K][1]),mi=wMission(box,""),hk=wEl("div"),hp=wEl("div");box.appendChild(hk);box.appendChild(hp);
+ var info=w3Info(box,KIND[K][0],KIND[K][1]),pic=w3Pic(box),mi=wMission(box,""),hk=wEl("div"),hp=wEl("div");box.appendChild(hk);box.appendChild(hp);
  function cnt(){return KIND[K][2].filter(function(p){return seen[K+p]}).length}
- function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);render(1)}
+ function pick(id){if(!T[id]||KIND[K][2].indexOf(id)<0)return;sel=id;cv.sel(id);seen[K+id]=1;info(T[id][0],T[id][1]);pic(K+"-"+id,T[id][0]);render(1)}
  function render(keep){hk.innerHTML="";var r=wEl("div","wgc");[["animal","حيوانية","#d81b60"],["plant","نباتية","#2e7d32"],["bact","بكتيرية","#ef6c00"]].forEach(function(k){var b=wEl("button",k[0]==K?"on":"",k[1]);b.style.setProperty("--c",k[2]);b.onclick=function(){K=k[0];sel=null;cv.sel(null);cv.view(.6,-.3);render()};r.appendChild(b)});hk.appendChild(r);
   hp.innerHTML="";w3Parts(hp,KIND[K][2].map(function(p){return [p,T[p][0]]}),pick)(sel,Object.keys(seen).reduce(function(o,k){if(k.indexOf(K)==0)o[k.slice(K.length)]=1;return o},{}));
-  if(!keep)info(KIND[K][0],KIND[K][1]);var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
+  if(!keep){info(KIND[K][0],KIND[K][1]);pic(K+"-all",KIND[K][0])}var c=cnt(),n=KIND[K][2].length;mi.lastChild.textContent="المس كلّ جزء لتعرف وظيفته: "+ar(c)+" / "+ar(n);
   if(c==n&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ اكتشفت كلّ أجزاء الخلية!";done()}}
  render()};
 /* ٢) الجهاز الهيكلي: أنواع المفاصل */
@@ -598,15 +603,15 @@ WG.joint3d=function(box,done){var K="movable",th=0,yaw=0,pit=0,tried={},fin=0;
   if(K=="movable"){var a=th*Math.PI/180;o.push({k:"c",a:[-100,0,0],b:[0,0,0],r:11,c:"#eceff1",id:"b"},{k:"c",a:[0,0,0],b:[95*Math.cos(a),-95*Math.sin(a),0],r:10,c:"#eceff1",id:"b"},{k:"s",x:0,y:0,z:0,r:16,c:"#ffb74d",st:"#e65100",id:"j"},{k:"t",x:0,y:42,z:0,s:"مفصل المرفق"})}
   if(K=="wide"){var A=yaw*Math.PI/180,B=pit*Math.PI/180;o.push({k:"c",a:[0,70,0],b:[0,-70,0],r:20,c:"#b0bec5",al:.35,id:"b"},{k:"c",a:[0,0,0],b:[100*Math.sin(A)*Math.cos(B),-100*Math.cos(A)*Math.cos(B),100*Math.sin(B)],r:10,c:"#eceff1",id:"b"},{k:"s",x:0,y:0,z:0,r:17,c:"#64b5f6",st:"#0d47a1",id:"j"},{k:"t",x:0,y:50,z:0,s:"مفصل الكتف"})}
   return o},function(){say()});
- var info=w3Info(box,KIND[K][0],KIND[K][1]),mi=wMission(box,""),hk=wEl("div"),sl=wEl("div");box.appendChild(hk);box.appendChild(sl);
- function say(){info(KIND[K][0],KIND[K][1])}
+ var info=w3Info(box,KIND[K][0],KIND[K][1]),pic=w3Pic(box),mi=wMission(box,""),hk=wEl("div"),sl=wEl("div");box.appendChild(hk);box.appendChild(sl);
+ function say(){info(KIND[K][0],KIND[K][1]);pic("joint-"+K,KIND[K][0])}
  function prog(){var c=Object.keys(tried).length;mi.lastChild.textContent="جرّب حركة كلّ نوع من المفاصل: "+ar(c)+" / "+ar(3);if(c==3&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ عرفت أنواع المفاصل الثلاثة!";done()}}
  function render(){hk.innerHTML="";var r=wEl("div","wgc");Object.keys(KIND).forEach(function(k){var b=wEl("button",k==K?"on":"",KIND[k][0]);b.style.setProperty("--c",KIND[k][2]);b.onclick=function(){K=k;th=yaw=pit=0;cv.view(.4,-.2);say();render()};r.appendChild(b)});hk.appendChild(r);
   sl.innerHTML="";if(K=="fixed")wSlider(sl,"حاول تحريك العظمتين",0,100,1,0,"٪","#8d6e63",function(v){if(v>5){tried.fixed=1;info("لا يتحرك!","المفصل الثابت يربط العظام بإحكام فلا يسمح بأيّ حركة.");prog()}});
   if(K=="movable")wSlider(sl,"ثني الساعد",0,140,1,0,"°","#ef6c00",function(v){th=v;if(v>40){tried.movable=1;prog()}});
   if(K=="wide"){wSlider(sl,"تحريك الذراع جانباً",-30,150,1,0,"°","#1565c0",function(v){yaw=v;if(Math.abs(v)>40){tried.wide=1;prog()}});wSlider(sl,"تحريك الذراع للأمام والخلف",-60,60,1,0,"°","#00897b",function(v){pit=v})}
   prog()}
- render()};
+ render();pic("joint-"+K,KIND[K][0])};
 /* ٣) الجهاز العضلي: عضلتان متقابلتان */
 WG.muscle3d=function(box,done){var th=0,bent=0,ext=0,fin=0;
  var T={bi:["العضلة ذات الرأسين","عند ثني الذراع تنقبض فتقصر وتزداد سماكة وتشدّ العظم."],tri:["العضلة ثلاثية الرؤوس","عند ثني الذراع تنبسط (ترتخي)، وعند فردها تنقبض."]};
@@ -614,8 +619,8 @@ WG.muscle3d=function(box,done){var th=0,bent=0,ext=0,fin=0;
   return [{k:"c",a:S,b:E,r:11,c:"#eceff1"},{k:"c",a:E,b:F,r:9,c:"#eceff1"},{k:"s",x:E[0],y:E[1],z:0,r:13,c:"#cfd8dc"},
    {k:"c",a:[S[0]+10,S[1]-6,16],b:[E[0]+12,E[1]+22+c*10,14],r:11+c*9,c:"#e57373",id:"bi",st:null},
    {k:"c",a:[S[0]+10,S[1]-6,-16],b:[E[0]+12,E[1]+14,-14],r:15-c*8,c:"#ef9a9a",id:"tri"}]},function(id){pick(id)},-8);
- var info=w3Info(box,"عضلات الذراع","اسحب شريط الثني وراقب العضلتين: إحداهما تنقبض والأخرى تنبسط."),mi=wMission(box,"ثنِّ الذراع تماماً ثم افردها لتكتشف عمل العضلتين المتقابلتين");
- function pick(id){cv.sel(id);info(T[id][0],T[id][1])}
+ var info=w3Info(box,"عضلات الذراع","اسحب شريط الثني وراقب العضلتين: إحداهما تنقبض والأخرى تنبسط."),pic=w3Pic(box),mi=wMission(box,"ثنِّ الذراع تماماً ثم افردها لتكتشف عمل العضلتين المتقابلتين");pic("muscle-all","عضلات الذراع");
+ function pick(id){cv.sel(id);info(T[id][0],T[id][1]);pic("muscle-"+id,T[id][0])}
  w3Parts(box,[["bi","العضلة ذات الرأسين"],["tri","العضلة ثلاثية الرؤوس"]],pick);
  wSlider(box,"ثني الذراع",0,140,1,0,"°","#e53935",function(v){th=v;if(v>=120)bent=1;if(bent&&v<=15)ext=1;if(v>=120&&!ext)info("الذراع مثنيّة","ذات الرأسين منقبضة (قصيرة وسميكة) وثلاثية الرؤوس منبسطة.");if(bent&&v<=15)info("الذراع مفرودة","ثلاثية الرؤوس منقبضة وذات الرأسين منبسطة. العضلات تعمل في أزواج متقابلة.");if(bent&&ext&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ فهمت: العضلات تعمل في أزواج متقابلة!";done()}})};
 /* ٤) الجلد: طبقاته وما فيه */
@@ -630,8 +635,8 @@ WG.skin3d=function(box,done){var seen={},sel=null,fin=0;
   o.push({k:"c",a:[-70,16,-10],b:[70,16,-10],r:3.2,c:"#d32f2f",id:"blood"},{k:"c",a:[-70,10,-18],b:[70,10,-18],r:3.2,c:"#1e88e5",id:"blood"});
   o.push({k:"c",a:[0,6,-20],b:[0,45,-20],r:1.8,c:"#fdd835",id:"nerve"},{k:"s",x:0,y:45,z:-20,r:5,c:"#ffeb3b",st:"#f9a825",id:"nerve"});
   return o},function(id){pick(id)});
- var info=w3Info(box,"الجلد","اسحب لتدوير قطعة الجلد، والمس أيّ جزء أو اختره من الأزرار."),mi=wMission(box,""),hp=wEl("div");box.appendChild(hp);
- function pick(id){sel=id;cv.sel(id);seen[id]=1;info(T[id][0],T[id][1]);render()}
+ var info=w3Info(box,"الجلد","اسحب لتدوير قطعة الجلد، والمس أيّ جزء أو اختره من الأزرار."),pic=w3Pic(box),mi=wMission(box,""),hp=wEl("div");box.appendChild(hp);pic("skin-all","الجلد");
+ function pick(id){sel=id;cv.sel(id);seen[id]=1;info(T[id][0],T[id][1]);pic("skin-"+id,T[id][0]);render()}
  function render(){hp.innerHTML="";w3Parts(hp,P,pick)(sel,seen);var c=Object.keys(seen).length;mi.lastChild.textContent="تعرّف على أجزاء الجلد: "+ar(c)+" / "+ar(P.length);if(c==P.length&&!fin){fin=1;wBurst(box);mi.lastChild.textContent="✅ تعرّفت على كلّ مكوّنات الجلد!";done()}}
  render()};
 /* ٥) التكهرب: دلك البالون بالشعر */
