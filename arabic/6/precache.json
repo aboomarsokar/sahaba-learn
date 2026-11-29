@@ -1,0 +1,12 @@
+{
+"files": [
+"./data/curriculum.js",
+"./data/dict.js",
+"./data/quiz.js",
+"./data/wisdom.js",
+"./icon-192.png",
+"./icon-512.png",
+"./index.html",
+"./manifest.webmanifest"
+]
+}
