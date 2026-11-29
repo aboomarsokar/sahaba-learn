@@ -1,0 +1,1123 @@
+{
+ "n": 4,
+ "title": "عطل في فلسطين",
+ "titleEn": "Holidays in Palestine",
+ "lesson": {
+  "id": "4-1",
+  "title": "Holidays in Palestine",
+  "titleAr": "عطل في فلسطين",
+  "vocab": [
+   {
+    "en": "month",
+    "ar": "شهر",
+    "em": "🗓️",
+    "ex": "October is the tenth month of the year.",
+    "exAr": "تشرين الأول هو الشهر العاشر من السنة."
+   },
+   {
+    "en": "year",
+    "ar": "سنة / عام",
+    "em": "📆",
+    "ex": "There are twelve months in a year.",
+    "exAr": "في السنة اثنا عشر شهراً."
+   },
+   {
+    "en": "season",
+    "ar": "فصل (من فصول السنة)",
+    "em": "🌦️",
+    "ex": "The season of autumn is windy.",
+    "exAr": "فصل الخريف كثير الرياح."
+   },
+   {
+    "en": "winter",
+    "ar": "الشتاء",
+    "em": "❄️",
+    "ex": "December, January and February are in winter. It is very cold.",
+    "exAr": "كانون الأول وكانون الثاني وشباط في الشتاء. الجوّ بارد جدّاً."
+   },
+   {
+    "en": "spring",
+    "ar": "الربيع",
+    "em": "🌸",
+    "ex": "Spring is in the months of March, April and May.",
+    "exAr": "الربيع في أشهر آذار ونيسان وأيار."
+   },
+   {
+    "en": "summer",
+    "ar": "الصيف",
+    "em": "☀️",
+    "ex": "June, July and August are in summer.",
+    "exAr": "حزيران وتموز وآب في الصيف."
+   },
+   {
+    "en": "autumn",
+    "ar": "الخريف",
+    "em": "🍁",
+    "ex": "The months of September, October and November are in autumn.",
+    "exAr": "أشهر أيلول وتشرين الأول وتشرين الثاني في الخريف."
+   },
+   {
+    "en": "windy",
+    "ar": "كثير الرياح",
+    "em": "💨",
+    "ex": "Look Ben! We can fly our kites in October. It's windy.",
+    "exAr": "انظر يا بن! نستطيع تطيير طائراتنا الورقية في تشرين الأول. الجوّ عاصف."
+   },
+   {
+    "en": "rainy",
+    "ar": "ماطر",
+    "em": "🌧️",
+    "ex": "It is sometimes rainy in spring.",
+    "exAr": "الجوّ ماطر أحياناً في الربيع."
+   },
+   {
+    "en": "sunny",
+    "ar": "مشمس",
+    "em": "🌞",
+    "ex": "Rania likes the sunny days in June.",
+    "exAr": "رانيا تحبّ الأيام المشمسة في حزيران."
+   },
+   {
+    "en": "indoors",
+    "ar": "داخل البيت (في الداخل)",
+    "em": "🏠",
+    "ex": "Amy likes to stay indoors.",
+    "exAr": "إيمي تحبّ البقاء في البيت."
+   },
+   {
+    "en": "outdoors",
+    "ar": "في الخارج (في الهواء الطلق)",
+    "em": "🌳",
+    "ex": "Rania likes to go outdoors.",
+    "exAr": "رانيا تحبّ الخروج إلى الهواء الطلق."
+   },
+   {
+    "en": "olives",
+    "ar": "زيتون",
+    "em": "🫒",
+    "ex": "Rania and I are collecting olives.",
+    "exAr": "أنا ورانيا نقطف الزيتون."
+   },
+   {
+    "en": "kite",
+    "ar": "طائرة ورقية",
+    "em": "🪁",
+    "ex": "I like to fly my kite.",
+    "exAr": "أحبّ تطيير طائرتي الورقية."
+   },
+   {
+    "en": "horse",
+    "ar": "حصان",
+    "em": "🐴",
+    "ex": "We can ride the horses at Aunt Amina's farm.",
+    "exAr": "نستطيع ركوب الأحصنة في مزرعة العمّة أمينة."
+   },
+   {
+    "en": "farm",
+    "ar": "مزرعة",
+    "em": "🚜",
+    "ex": "We're going to Aunt Amina's farm.",
+    "exAr": "سنذهب إلى مزرعة العمّة أمينة."
+   }
+  ],
+  "reading": {
+   "title": "Holidays in Palestine",
+   "paras": [
+    {
+     "en": "Amy and Ben want to go on holiday. The long summer holiday is in the months of June, July and August. \"June, July and August are very hot. I want to go to the beach.\" \"Oh good! It's the summer holiday. I want to go to Haifa.\"",
+     "ar": "إيمي وبن يريدان الذهاب في عطلة. العطلة الصيفية الطويلة في أشهر حزيران وتموز وآب. «حزيران وتموز وآب حارّة جدّاً. أريد أن أذهب إلى الشاطئ.» «رائع! إنها العطلة الصيفية. أريد أن أذهب إلى حيفا.»"
+    },
+    {
+     "en": "Omar and Rania look at the winter months of December, January and February. In February we have a holiday too. \"December and January are very cold. What are we going to do in February?\" \"It's a holiday. We're going to Aunt Amina's farm. We can ride the horses.\"",
+     "ar": "عمر ورانيا ينظران إلى أشهر الشتاء: كانون الأول وكانون الثاني وشباط. وفي شباط لدينا عطلة أيضاً. «كانون الأول وكانون الثاني باردان جدّاً. ماذا سنفعل في شباط؟» «إنها عطلة. سنذهب إلى مزرعة العمّة أمينة. نستطيع ركوب الأحصنة.»"
+    },
+    {
+     "en": "The season of autumn is windy. The months of September, October and November are in autumn. \"Look Ben! We can fly our kites in October. It's windy.\" \"Great! I like to fly my kite. What are you doing in that photo?\" \"Rania and I are collecting olives.\"",
+     "ar": "فصل الخريف كثير الرياح. أشهر أيلول وتشرين الأول وتشرين الثاني في الخريف. «انظر يا بن! نستطيع تطيير طائراتنا الورقية في تشرين الأول. الجوّ عاصف.» «رائع! أحبّ تطيير طائرتي الورقية. ماذا تفعلون في تلك الصورة؟» «أنا ورانيا نقطف الزيتون.»"
+    },
+    {
+     "en": "Amy and Rania look at the internet. They look at the spring flowers. Spring is in the months of March, April and May. \"I like spring. Spring is March, April and May?\" \"Yes, sometimes it's rainy in spring and we play indoors.\"",
+     "ar": "إيمي ورانيا تنظران إلى الإنترنت. إنهما تنظران إلى أزهار الربيع. الربيع في أشهر آذار ونيسان وأيار. «أحبّ الربيع. الربيع هو آذار ونيسان وأيار، أليس كذلك؟» «نعم، يكون الجوّ ماطراً أحياناً في الربيع ونلعب داخل البيت.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When is the long summer holiday?",
+     "o": [
+      "December, January and February",
+      "June, July and August",
+      "March, April and May"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which season is windy?",
+     "o": [
+      "Winter",
+      "Spring",
+      "Autumn"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What can they do in October when it is windy?",
+     "o": [
+      "Fly kites",
+      "Swim",
+      "Ride horses"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where are Omar and Rania going in February?",
+     "o": [
+      "To the beach",
+      "To Aunt Amina's farm",
+      "To Haifa"
+     ],
+     "a": 1
+    },
+    {
+     "tf": true,
+     "q": "Spring is in March, April and May."
+    },
+    {
+     "tf": false,
+     "q": "In spring it is sometimes snowy and they play indoors.",
+     "why": "It is sometimes rainy in spring."
+    },
+    {
+     "q": "What are they collecting in the photo?",
+     "o": [
+      "Flowers",
+      "Olives",
+      "Kites"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Months and seasons with in",
+    "titleAr": "الشهور والفصول مع in",
+    "explain": "في السنة <b>١٢ شهراً</b> وأربعة <b>فصول</b>. في فلسطين: الشتاء (winter) كانون الأول وكانون الثاني وشباط، والربيع (spring) آذار ونيسان وأيار، والصيف (summer) حزيران وتموز وآب، والخريف (autumn) أيلول وتشرين الأول وتشرين الثاني. نستعمل الحرف <b>in</b> قبل الشهر أو الفصل، ونكتب اسم الشهر بـ<b>حرفٍ كبير</b>: January، February، March، April، May، June، July، August، September، October، November، December.",
+    "form": "in + month / season",
+    "examples": [
+     {
+      "en": "The long summer holiday is **in** June, July and August.",
+      "ar": "العطلة الصيفية الطويلة في حزيران وتموز وآب."
+     },
+     {
+      "en": "We can fly our kites **in** October.",
+      "ar": "نستطيع تطيير طائراتنا الورقية في تشرين الأول."
+     },
+     {
+      "en": "Spring is **in** March, April and May.",
+      "ar": "الربيع في آذار ونيسان وأيار."
+     },
+     {
+      "en": "**In** February we have a holiday too.",
+      "ar": "في شباط لدينا عطلة أيضاً."
+     }
+    ],
+    "questions": [
+     {
+      "q": "We collect olives ___ October.",
+      "o": [
+       "in",
+       "on",
+       "at"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "June, July and ___ are the summer months.",
+      "a": [
+       "August"
+      ]
+     },
+     {
+      "q": "Which month is the first month of the year?",
+      "o": [
+       "December",
+       "January",
+       "February"
+      ],
+      "a": 1
+     },
+     {
+      "q": "September, October and November are in ___.",
+      "o": [
+       "spring",
+       "summer",
+       "autumn"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Spring",
+       "is",
+       "in",
+       "March,",
+       "April",
+       "and",
+       "May."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Present simple and present continuous",
+    "titleAr": "المضارع البسيط والمضارع المستمر",
+    "explain": "نستعمل <b>المضارع البسيط</b> لما نفعله <b>كلّ يوم</b> (every day): I wash my hands. ومع he / she / it نضيف <b>s</b> أو <b>es</b>: She ride<b>s</b> her bike، He brush<b>es</b> his teeth، She go<b>es</b> to school، He do<b>es</b> his homework. ونستعمل <b>المضارع المستمر</b> (am / is / are + V-ing) لما يحدث <b>الآن</b>: Omar and his friends <b>are flying</b> their kites now. للنفي نستعمل <b>don't / doesn't</b> + الفعل.",
+    "form": "كلّ يوم: V / V(s)   ·   الآن: am / is / are + V-ing",
+    "examples": [
+     {
+      "en": "I **wash** my hands every day.",
+      "ar": "أغسل يديّ كلّ يوم."
+     },
+     {
+      "en": "She **rides** her bike every day.",
+      "ar": "تركب درّاجتها كلّ يوم."
+     },
+     {
+      "en": "He **goes** to the mosque.",
+      "ar": "يذهب إلى المسجد."
+     },
+     {
+      "en": "Rania and I **are collecting** olives.",
+      "ar": "أنا ورانيا نقطف الزيتون الآن."
+     }
+    ],
+    "questions": [
+     {
+      "q": "She ___ her bike every day.",
+      "o": [
+       "ride",
+       "rides",
+       "is riding"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Every day I ___ my hands.",
+      "o": [
+       "wash",
+       "washes",
+       "washing"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "He ___ his teeth every day. (brush)",
+      "a": [
+       "brushes"
+      ]
+     },
+     {
+      "q": "Look! Omar and his friends ___ their kites now.",
+      "o": [
+       "fly",
+       "flies",
+       "are flying"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "He",
+       "goes",
+       "to",
+       "the",
+       "mosque",
+       "every",
+       "day."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Joining with and",
+    "titleAr": "الربط بـ and",
+    "explain": "نستعمل <b>and</b> (و) لنربط كلمتين أو جملتين متقاربتين في المعنى، فلا نكرّر الكلمات نفسها. عند ذكر ثلاثة أشياء نضع فاصلة بين الأوّلين ونضع and قبل الأخير: June, July <b>and</b> August. ولا ننسَ <b>الحرف الكبير</b> في أوّل الجملة و<b>النقطة</b> في آخرها.",
+    "form": "A + and + B   /   A, B and C",
+    "examples": [
+     {
+      "en": "We collect oranges **and** lemons in December.",
+      "ar": "نقطف البرتقال والليمون في كانون الأول."
+     },
+     {
+      "en": "In July we collect grapes **and** figs.",
+      "ar": "في تموز نقطف العنب والتين."
+     },
+     {
+      "en": "In August you can collect apples **and** go swimming.",
+      "ar": "في آب تستطيع قطف التفّاح والسباحة."
+     },
+     {
+      "en": "June, July **and** August are very hot.",
+      "ar": "حزيران وتموز وآب حارّة جدّاً."
+     }
+    ],
+    "questions": [
+     {
+      "q": "We collect grapes ___ figs in July.",
+      "o": [
+       "and",
+       "in",
+       "on"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "In August you can go swimming ___ collect apples.",
+      "a": [
+       "and"
+      ]
+     },
+     {
+      "q": "Which sentence is correct?",
+      "o": [
+       "We collect and oranges lemons in December.",
+       "We collect oranges lemons and in December.",
+       "We collect oranges and lemons in December."
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Amy",
+       "and",
+       "Rania",
+       "look",
+       "at",
+       "the",
+       "internet."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We start a sentence with a capital letter and end it with a full stop."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "q": "\"month\" means:",
+    "o": [
+     "شهر",
+     "سنة",
+     "فصل"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "q": "\"سنة\" in English is:",
+    "o": [
+     "month",
+     "year",
+     "season"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "There are twelve months in a year.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "July is a cold month.",
+    "why": "July is a hot month in summer.",
+    "lv": "easy"
+   },
+   {
+    "q": "\"olives\" means:",
+    "o": [
+     "أحصنة",
+     "مزرعة",
+     "زيتون"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "winter",
+      "الشتاء"
+     ],
+     [
+      "spring",
+      "الربيع"
+     ],
+     [
+      "summer",
+      "الصيف"
+     ],
+     [
+      "autumn",
+      "الخريف"
+     ]
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "In autumn it is ___ and we fly kites.",
+    "o": [
+     "hot",
+     "windy",
+     "snowy"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "Rania doesn't like to get wet. On rainy days she stays ___.",
+    "o": [
+     "outdoors",
+     "indoors",
+     "windy"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "Omar and Rania are going to Aunt Amina's ___ in February.",
+    "o": [
+     "farm",
+     "kite",
+     "olives"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "q": "Amy and Ben want to go to the beach in ___.",
+    "o": [
+     "December",
+     "August",
+     "February"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "Which season is in September, October and November?",
+    "o": [
+     "Spring",
+     "Winter",
+     "Autumn"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "February has 28 days and sometimes ___ days.",
+    "a": [
+     "29",
+     "twenty-nine",
+     "twenty nine"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Amy ___ snowy days. She stays indoors. (not / like)",
+    "a": [
+     "doesn't like",
+     "does not like"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "It",
+     "is",
+     "sometimes",
+     "rainy",
+     "in",
+     "spring."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "We",
+     "can",
+     "fly",
+     "our",
+     "kites",
+     "in",
+     "October."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which sentence about every day is correct?",
+    "o": [
+     "She wash her hands every day.",
+     "She washes her hands every day.",
+     "She is wash her hands every day."
+    ],
+    "a": 1,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "4-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|in} before a {s|month} or a {s|season}.",
+    "useAr": "نستعمل {t|in} قبل {s|الشهر} أو {s|الفصل}.",
+    "signals": [
+     "in June",
+     "in October",
+     "in winter",
+     "in spring"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Months",
+    "labelAr": "الشهور",
+    "formula": "{s|Event} + {t|in} + {v|Month}",
+    "examples": [
+     {
+      "en": "We fly our kites {t|in} {v|October}.",
+      "ar": "نطيّر طائراتنا الورقية في تشرين الأول."
+     },
+     {
+      "en": "{t|In} {v|February} we have a holiday.",
+      "ar": "في شباط لدينا عطلة."
+     }
+    ],
+    "tip": "نكتب اسم الشهر دائماً بحرفٍ كبير."
+   },
+   {
+    "k": "pos",
+    "label": "Seasons",
+    "labelAr": "الفصول",
+    "formula": "{s|Season} + {t|is in} + {v|three months}",
+    "examples": [
+     {
+      "en": "{s|Spring} {t|is in} {v|March, April and May}.",
+      "ar": "الربيع في آذار ونيسان وأيار."
+     },
+     {
+      "en": "{s|Autumn} {t|is in} {v|September, October and November}.",
+      "ar": "الخريف في أيلول وتشرين الأول وتشرين الثاني."
+     }
+    ],
+    "tip": "كلّ فصلٍ ثلاثة أشهر."
+   },
+   {
+    "k": "note",
+    "label": "Days in the months",
+    "labelAr": "عدد أيام الشهور",
+    "body": "نحفظ هذه الأنشودة: Thirty days in September, April, June and November. باقي الشهور ٣١ يوماً، ما عدا شباط (February): ٢٨ يوماً، و٢٩ في السنة الكبيسة (leap year).",
+    "examples": [
+     {
+      "en": "April has thirty days.",
+      "ar": "نيسان فيه ثلاثون يوماً."
+     },
+     {
+      "en": "February has 28 and sometimes 29 days.",
+      "ar": "شباط فيه ٢٨ يوماً وأحياناً ٢٩."
+     }
+    ]
+   }
+  ],
+  "4-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present simple} for things we do {t|every day}. We use the {t|present continuous} for things happening {t|now}.",
+    "useAr": "نستعمل {t|المضارع البسيط} لما نفعله {t|كلّ يوم}، و{t|المضارع المستمر} لما يحدث {t|الآن}.",
+    "signals": [
+     "every day",
+     "usually",
+     "now",
+     "Look!"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Every day: I / you / we / they",
+    "labelAr": "كلّ يوم: I / you / we / they",
+    "formula": "{s|I / we / they} + {v|V}",
+    "examples": [
+     {
+      "en": "I {v|wash} my hands every day.",
+      "ar": "أغسل يديّ كلّ يوم."
+     },
+     {
+      "en": "We {v|eat} breakfast every day.",
+      "ar": "نتناول الفطور كلّ يوم."
+     }
+    ],
+    "tip": "الفعل كما هو بلا تغيير."
+   },
+   {
+    "k": "pos",
+    "label": "Every day: he / she / it",
+    "labelAr": "كلّ يوم: he / she / it",
+    "formula": "{s|He / she} + {v|V + s / es}",
+    "examples": [
+     {
+      "en": "She {v|rides} her bike.",
+      "ar": "تركب درّاجتها."
+     },
+     {
+      "en": "He {v|brushes} his teeth.",
+      "ar": "يفرّش أسنانه."
+     },
+     {
+      "en": "He {v|goes} to the mosque.",
+      "ar": "يذهب إلى المسجد."
+     }
+    ],
+    "tip": "نضيف es بعد wash وbrush وgo وdo."
+   },
+   {
+    "k": "pos",
+    "label": "Now",
+    "labelAr": "الآن",
+    "formula": "{s|Subject} + {t|am / is / are} + {v|V-ing}",
+    "examples": [
+     {
+      "en": "Omar and his friends {t|are} {v|flying} their kites.",
+      "ar": "عمر وأصدقاؤه يطيّرون طائراتهم الورقية الآن."
+     }
+    ],
+    "tip": "نستعمله مع now وLook!"
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|He / she} + {n|doesn't} + {v|V}",
+    "examples": [
+     {
+      "en": "Amy {n|doesn't} {v|like} snowy days.",
+      "ar": "إيمي لا تحبّ الأيام الثلجية."
+     },
+     {
+      "en": "Rania {n|doesn't} {v|like} to get wet.",
+      "ar": "رانيا لا تحبّ أن تتبلّل."
+     }
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What} + {t|do / does} + {s|Subject} + {v|do} + every day?",
+    "examples": [
+     {
+      "en": "{t|What} {t|do} {s|you} {v|do} every day?",
+      "ar": "ماذا تفعل كلّ يوم؟"
+     },
+     {
+      "en": "{t|What} {t|does} {s|he} {v|do} every day?",
+      "ar": "ماذا يفعل كلّ يوم؟"
+     }
+    ]
+   }
+  ],
+  "4-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|and} to join words or sentences that go together.",
+    "useAr": "نستعمل {t|and} (و) لنربط الكلمات أو الجمل المتقاربة في المعنى.",
+    "signals": [
+     "and",
+     "June, July and August"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Joining words",
+    "labelAr": "ربط كلمتين",
+    "formula": "{s|Word 1} + {t|and} + {s|Word 2}",
+    "examples": [
+     {
+      "en": "We collect {s|oranges} {t|and} {s|lemons} in December.",
+      "ar": "نقطف البرتقال والليمون في كانون الأول."
+     },
+     {
+      "en": "In July we collect {s|grapes} {t|and} {s|figs}.",
+      "ar": "في تموز نقطف العنب والتين."
+     }
+    ],
+    "tip": "لا نكرّر بقية الجملة."
+   },
+   {
+    "k": "pos",
+    "label": "Joining actions",
+    "labelAr": "ربط فعلين",
+    "formula": "{s|Subject} + {v|action 1} + {t|and} + {v|action 2}",
+    "examples": [
+     {
+      "en": "In August you can {v|collect apples} {t|and} {v|go swimming}.",
+      "ar": "في آب تستطيع قطف التفّاح والسباحة."
+     }
+    ],
+    "tip": "الجملة تبدأ بحرف كبير وتنتهي بنقطة."
+   },
+   {
+    "k": "note",
+    "label": "Three things",
+    "labelAr": "ثلاثة أشياء",
+    "body": "عند ذكر ثلاثة أشياء نفصل بين الأوّلين بفاصلة ونضع and قبل الأخير.",
+    "examples": [
+     {
+      "en": "June, July {t|and} August are very hot.",
+      "ar": "حزيران وتموز وآب حارّة جدّاً."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 4,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A ___ is a part of the year, like winter.",
+      "o": [
+       "season",
+       "olive",
+       "farm"
+      ],
+      "a": 0
+     },
+     {
+      "q": "You can fly a ___ on a windy day.",
+      "o": [
+       "horse",
+       "kite",
+       "farm"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We collect ___ in October.",
+      "o": [
+       "horses",
+       "kites",
+       "olives"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The opposite of \"indoors\" is ___.",
+      "a": [
+       "outdoors"
+      ]
+     },
+     {
+      "q": "We can ride a ___ at the farm.",
+      "o": [
+       "season",
+       "horse",
+       "month"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The cold season with short days is ___.",
+      "a": [
+       "winter"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "My brother ___ his teeth every day.",
+      "o": [
+       "brush",
+       "brushes",
+       "is brushing"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Look! The girls ___ olives now.",
+      "o": [
+       "collects",
+       "collect",
+       "are collecting"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "My father ___ his car every day. (drive)",
+      "a": [
+       "drives"
+      ]
+     },
+     {
+      "q": "Amy's birthday is ___ January.",
+      "o": [
+       "on",
+       "in",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I ___ my homework every day. (do)",
+      "a": [
+       "do"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Amy",
+       "likes",
+       "spring",
+       "and",
+       "summer."
+      ]
+     },
+     {
+      "q": "Which month has 30 days?",
+      "o": [
+       "February",
+       "April",
+       "August"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What do Amy and Rania look at on the internet?",
+      "o": [
+       "Summer beaches",
+       "Spring flowers",
+       "Winter snow"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which months are in the winter?",
+      "o": [
+       "June, July and August",
+       "December, January and February",
+       "March, April and May"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "In February Omar and Rania have a holiday too."
+     },
+     {
+      "tf": false,
+      "q": "The summer holiday is in December, January and February.",
+      "why": "The long summer holiday is in June, July and August."
+     },
+     {
+      "q": "What can Omar and Rania do at Aunt Amina's farm?",
+      "o": [
+       "Fly kites",
+       "Collect olives",
+       "Ride the horses"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "عطل في فلسطين",
+  "titleEn": "Holidays in Palestine",
+  "intro": "يتعلّم الطالب في هذه الوحدة أشهر السنة الاثني عشر وفصولها الأربعة في فلسطين وما نفعله في كلّ فصل، ويتعلّم استعمال in مع الشهور والفصول، والفرق بين المضارع البسيط (كلّ يوم) والمضارع المستمر (الآن)، وربط الكلمات والجمل بـ and.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "How many months are in a year, and what are they?",
+    "qAr": "كم شهراً في السنة وما أسماؤها؟",
+    "a": "There are **twelve months** in a **year**: January, February, March, April, May, June, July, August, September, October, November and December.",
+    "aAr": "في **السنة** اثنا عشر **شهراً**: كانون الثاني، شباط، آذار، نيسان، أيار، حزيران، تموز، آب، أيلول، تشرين الأول، تشرين الثاني، كانون الأول.",
+    "ex": [
+     [
+      "October is the tenth month of the year.",
+      "تشرين الأول هو الشهر العاشر من السنة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are the four seasons?",
+    "qAr": "ما فصول السنة الأربعة؟",
+    "a": "**winter**, **spring**, **summer** and **autumn**. Each **season** has three months.",
+    "aAr": "**winter** الشتاء، **spring** الربيع، **summer** الصيف، **autumn** الخريف. وكلّ **فصل** ثلاثة أشهر.",
+    "ex": [
+     [
+      "Spring is in March, April and May.",
+      "الربيع في آذار ونيسان وأيار."
+     ],
+     [
+      "Winter is in December, January and February.",
+      "الشتاء في كانون الأول وكانون الثاني وشباط."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What words describe the weather?",
+    "qAr": "ما الكلمات التي تصف الطقس؟",
+    "a": "The weather can be **sunny**, **rainy**, **windy** or very hot or cold.",
+    "aAr": "قد يكون الجوّ **مشمساً** (sunny) أو **ماطراً** (rainy) أو **عاصفاً** (windy).",
+    "ex": [
+     [
+      "It's windy. We can fly our kites.",
+      "الجوّ عاصف. نستطيع تطيير طائراتنا الورقية."
+     ],
+     [
+      "It is sometimes rainy in spring.",
+      "الجوّ ماطر أحياناً في الربيع."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do we do in Palestine in autumn and in February?",
+    "qAr": "ماذا نفعل في فلسطين في الخريف وفي شباط؟",
+    "a": "In autumn we collect **olives** and fly **kites**. In February we can go to a **farm** and ride a **horse**.",
+    "aAr": "في الخريف نقطف **الزيتون** ونطيّر **الطائرات الورقية**. وفي شباط نستطيع الذهاب إلى **مزرعة** وركوب **حصان**.",
+    "ex": [
+     [
+      "We can ride the horses.",
+      "نستطيع ركوب الأحصنة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Which word do we use with months and seasons?",
+    "qAr": "أيّ حرفٍ نستعمل مع الشهور والفصول؟",
+    "a": "We use **in**: in June, in October, in winter.",
+    "aAr": "نستعمل **in**: in June وin October وin winter.",
+    "ex": [
+     [
+      "We fly our kites in October.",
+      "نطيّر طائراتنا الورقية في تشرين الأول."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what we do every day?",
+    "qAr": "كيف نقول ما نفعله كلّ يوم؟",
+    "a": "We use the **present simple**. With he / she we add **s** or **es**: She **rides**, he **brushes**.",
+    "aAr": "نستعمل **المضارع البسيط**، ومع he / she نضيف **s** أو **es**: rides وbrushes.",
+    "ex": [
+     [
+      "I wash my hands every day.",
+      "أغسل يديّ كلّ يوم."
+     ],
+     [
+      "He brushes his teeth.",
+      "يفرّش أسنانه."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what is happening now?",
+    "qAr": "كيف نقول ما يحدث الآن؟",
+    "a": "We use the **present continuous**: am / is / are + V-ing.",
+    "aAr": "نستعمل **المضارع المستمر**: am / is / are + الفعل + ing.",
+    "ex": [
+     [
+      "Rania and I are collecting olives.",
+      "أنا ورانيا نقطف الزيتون."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "When is the long summer holiday?",
+    "qAr": "متى العطلة الصيفية الطويلة؟",
+    "a": "It is in **June, July and August**.",
+    "aAr": "هي في **حزيران وتموز وآب**.",
+    "ex": [
+     [
+      "June, July and August are very hot.",
+      "حزيران وتموز وآب حارّة جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we join two sentences with and?",
+    "qAr": "كيف نربط جملتين بـ and؟",
+    "a": "We join the parts that are the same: We collect oranges **and** lemons in December.",
+    "aAr": "نربط الأجزاء المتشابهة ولا نكرّرها: We collect oranges **and** lemons.",
+    "ex": [
+     [
+      "In July we collect grapes and figs.",
+      "في تموز نقطف العنب والتين."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How do we talk about our favourite season?",
+    "qAr": "كيف نتحدّث عن فصلنا المفضّل؟",
+    "a": "We say: I like **spring**. It is in March, April and May. When it is rainy, I play **indoors**.",
+    "aAr": "نقول: I like **spring**. أحبّ الربيع، فهو في آذار ونيسان وأيار.",
+    "ex": [
+     [
+      "I like spring.",
+      "أحبّ الربيع."
+     ],
+     [
+      "Great! I like to fly my kite.",
+      "رائع! أحبّ تطيير طائرتي الورقية."
+     ]
+    ]
+   }
+  ]
+ }
+}
