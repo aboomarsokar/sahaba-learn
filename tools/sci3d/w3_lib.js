@@ -91,4 +91,4 @@ function w3Spiral(cx,cy,cz,r0,r1,h,turns,n){var p=[],i;for(i=0;i<=n;i++){var f=i
 function w3Ring(cx,cy,cz,r,pl,n){var p=[],i;for(i=0;i<=n;i++){var a=i/n*6.2832,c=r*Math.cos(a),s=r*Math.sin(a);p.push(pl=="xy"?[cx+c,cy+s,cz]:pl=="yz"?[cx,cy+c,cz+s]:[cx+c,cy,cz+s])}return p}
 
 /* جسمٌ بشريّ شفّاف مبسّط (رأس وعنق وجذع وأطراف) لإظهار مواقع الأعضاء */
-function w3Body(al,col){col=col||"#ffe0b2";return [].concat(w3Ell(0,94,0,22,26,22,col,{al:al*1.35,nu:12,nv:8}),w3Tube([[0,72,0],[0,60,0]],8,col,{al:al}),w3Ell(0,22,0,38,52,20,col,{al:al,nu:14,nv:8}),w3Tube([[-40,50,0],[-60,-10,0]],7,col,{al:al}),w3Tube([[40,50,0],[60,-10,0]],7,col,{al:al}),w3Tube([[-14,-34,0],[-16,-110,0]],9,col,{al:al}),w3Tube([[14,-34,0],[16,-110,0]],9,col,{al:al}))}
+function w3Body(al,col){col=col||"#ffe0b2";return [].concat(w3Ell(0,94,0,22,26,22,col,{al:al*1.35,nu:12,nv:8}),w3Tube([[0,72,0],[0,60,0]],8,col,{al:al}),w3Ell(0,22,0,38,52,20,col,{al:al,nu:14,nv:8}),w3Tube([[-40,50,0],[-58,-6,0]],7,col,{al:al}),w3Tube([[40,50,0],[58,-6,0]],7,col,{al:al}),w3Tube([[-14,-34,0],[-16,-104,0]],9,col,{al:al}),w3Tube([[14,-34,0],[16,-104,0]],9,col,{al:al}))}

@@ -393,7 +393,7 @@ function openCalc(){var d=document.createElement("div");d.id="calc";var keys=[["
  [].forEach.call(d.querySelectorAll(".ck button"),function(b){b.onclick=function(){var k=b.dataset.k;if(k=="C")ex="";else if(k=="⌫")ex=ex.slice(0,-1);else if(k=="x²")ex+="^2";else if(k=="="){var r=calcEval(ex);ce.textContent=ex+" =";if(isNaN(r)||!isFinite(r)){cv.textContent="خطأ";ex=""}else{var v=String(+r.toPrecision(12));cv.textContent=v;ex=v}return}else ex+=k;show()}})}
 /* ---------- محاكاة صغيرة «جرّب بنفسك» (العلوم العامة) ---------- */
 var WGK=[[/التسارع الثابت|القانون الثاني/,"newton"],[/^الكثافة$/,"dens"],[/أرخميدس/,"arch"],[/الضغط في السوائل/,"press"],[/تركيز المحاليل/,"conc"],[/تركيب الذر/,"build"],[/^الحرارة$|الموصلة/,"heat"],[/المجاهر/,"micro"],[/طاقة الحركة/,"ke"],[/طاقة الوضع/,"pe"],[/حفظ الطاقة/,"cons"],[/التوزيع الإلكتروني|العناصر والجدول/,"atom"],[/خصائص الأمواج|أمواج الصوت/,"wave"],[/تصنيف الكائنات|ممالك|المملكة/,"class"]];
-function wgKey(t){if(!CFG.widgets)return null;var G=typeof W3GK!="undefined"&&W3GK[CFG.dir];if(G)for(var g=0;g<G.length;g++)if(G[g][0].test(t))return G[g][1];if(CFG.dir=="science/6"||CFG.dir=="science/9")return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
+function wgKey(t){if(window.MAK){var mk=MAK(CFG.dir,t);if(mk)return mk}if(!CFG.widgets)return null;if(window.CELLGK)for(var cg=0;cg<CELLGK.length;cg++)if(CELLGK[cg][0].test(t))return CELLGK[cg][1];var G=typeof W3GK!="undefined"&&W3GK[CFG.dir];if(G)for(var g=0;g<G.length;g++)if(G[g][0].test(t))return G[g][1];if(CFG.dir=="science/6"||CFG.dir=="science/9")return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
 function wdone(key,el){var k="w|"+key;if(S.chk[k])return;S.chk[k]=1;S.xp+=5;save();if(el){var b=document.createElement("div");b.className="wgok";b.textContent="🌟 أحسنت! +٥ نقاط";el.appendChild(b);setTimeout(function(){b.remove()},2600)}}
 function wEl(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
 function wSlider(box,label,min,max,step,val,unit,col,cb){var r=wEl("div","wgs"),l=wEl("label",null,'<span>'+label+'</span><b style="color:'+col+'"></b>'),i=wEl("input");i.type="range";i.min=min;i.max=max;i.step=step;i.value=val;i.style.accentColor=col;var o=l.querySelector("b");
@@ -536,6 +536,7 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
 
 /* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
 
+
 /* ===== مجسّمات ثلاثية الأبعاد توضيحية لعلوم الصفوف ٦–٩: مكتبة مشتركة =====
    رسمٌ بالكود على canvas (منظومة W3 في القالب): سحبٌ للتدوير ولمسٌ لقراءة الجزء. لا مكتبات ولا صور.
    تُحقن مع ملف الصف (w3_s6.js … w3_s9.js) في موضع W3GRADE من القالب لتطبيقات science/6..9 فقط. */
@@ -628,6 +629,9 @@ function w3Spiral(cx,cy,cz,r0,r1,h,turns,n){var p=[],i;for(i=0;i<=n;i++){var f=i
 /* حلقةٌ (قنواتٌ هلالية): دائرة في مستوى محدَّد (pl: "xy" أو "yz" أو "xz") */
 function w3Ring(cx,cy,cz,r,pl,n){var p=[],i;for(i=0;i<=n;i++){var a=i/n*6.2832,c=r*Math.cos(a),s=r*Math.sin(a);p.push(pl=="xy"?[cx+c,cy+s,cz]:pl=="yz"?[cx,cy+c,cz+s]:[cx+c,cy,cz+s])}return p}
 
+/* جسمٌ بشريّ شفّاف مبسّط (رأس وعنق وجذع وأطراف) لإظهار مواقع الأعضاء */
+function w3Body(al,col){col=col||"#ffe0b2";return [].concat(w3Ell(0,94,0,22,26,22,col,{al:al*1.35,nu:12,nv:8}),w3Tube([[0,72,0],[0,60,0]],8,col,{al:al}),w3Ell(0,22,0,38,52,20,col,{al:al,nu:14,nv:8}),w3Tube([[-40,50,0],[-58,-6,0]],7,col,{al:al}),w3Tube([[40,50,0],[58,-6,0]],7,col,{al:al}),w3Tube([[-14,-34,0],[-16,-104,0]],9,col,{al:al}),w3Tube([[14,-34,0],[16,-104,0]],9,col,{al:al}))}
+
 /* ===== مجسّمات ثلاثية الأبعاد توضيحية: علوم السابع (science/7) =====
    تُربط بالدرس حسب عنوانه في W3GK (لا تظهر إلا في هذا الصف). المسميات من كتاب «العلوم والحياة» للسابع. */
 var W3GK={"science/7":[[/^الجهاز العصبي$/,"neu7"],[/^جهاز الغدد الصماء$/,"endo7"],[/^المستقبلات الحسية$/,"sense7"],[/^الغلاف الجوي$/,"atm7"]]};
@@ -661,7 +665,7 @@ WG.neu7=function(box,done){
     o=o.concat(w3Ell(0,22,-18,60,40,22,"#f48fb1",{id:"cb",hl:H("cb"),bump:.06,bf:7,nu:18,nv:10}),w3Ell(0,22,18,60,40,22,"#f06292",{id:"cb",hl:H("cb"),bump:.06,bf:7,nu:18,nv:10}),w3Ell(-32,-26,0,28,17,26,"#ba68c8",{id:"cl",hl:H("cl"),bump:.07,bf:9,nu:16,nv:9}),
      w3Tube([[-6,-8,0],[-14,-40,0],[-18,-60,0]],9,"#ffb74d",{id:"bs"}),w3Tube([[-18,-60,0],[-24,-112,0]],6,"#ffe082",{id:"sc"}));
     for(i=0;i<5;i++){var yy=-70-i*9;o=o.concat(w3Tube([[-20-i*1.1,yy,0],[-6-i*1.1,yy-8,26]],1.5,"#fff176",{id:"sc"}),w3Tube([[-20-i*1.1,yy,0],[-34-i*1.1,yy-8,-26]],1.5,"#fff176",{id:"sc"}))}
-    o.push(T3(8,76,0,"نصفا المخ: أيمن وأيسر"))}
+    o.push(T3(8,76,0,"نصفا المخ: أيمن وأيسر"));o=w3Scale(o,.8,[8,8,0])}
    return o},
   ctl:function(b,m,st,lab){if(m=="a")wSlider(b,"قرّب يدك من الشمعة",0,100,1,0,"٪","#e65100",function(v){st.f=v;if(v>55)lab.say("فعل منعكس","الحبل الشوكي يصدر الأمر إلى العضلة مباشرة دون الرجوع إلى الدماغ، فتكون الاستجابة سريعة وتحمي الجسم.")})}},done)};
 
@@ -669,15 +673,15 @@ WG.neu7=function(box,done){
 WG.endo7=function(box,done){
  var P=[["pit","الغدة النخامية"],["thy","الغدة الدرقية"],["pan","البنكرياس"],["adr","الغدتان الكظريتان"]],
   T={pit:["الغدة النخامية","قاعدة الدماغ داخل تجويف عظمي بقاعدة الجمجمة، كتلتها نصف غرام. هرموناتها: النمو والبرولاكتين والأوكسيتوسين. تُسمّى «سيدة الغدد» لأنها تسيطر على عمل جميع الغدد الصماء."],thy:["الغدة الدرقية","أمام الرقبة حول القصبة الهوائية والحنجرة، من فصّين وتشبه الفراشة. هرموناتها: الثيروكسين (ينظّم أكسدة الغذاء وإطلاق الطاقة والنمو) والكالسيتونين (توازن الكالسيوم)."],pan:["البنكرياس (جزر لانغرهانز)","خلف المعدة في البطن. يفرز الأنسولين والغلوكاغون اللذين يعملان معاً على ثبات السكر في الدم."],adr:["الغدتان الكظريتان","كلّ غدة فوق كلية. تفرزان الأدرينالين في المواقف الطارئة فيزيد عدد ضربات القلب وحركات التنفس."]};
- w3Lab(box,{H:295,sc:.86,mv:[0,-6,0],P:P,T:T,st:{fear:0},view:{},
+ w3Lab(box,{H:300,sc:1.0,mv:[0,-8,0],P:P,T:T,st:{fear:0},view:{},
   intro:["الغدد الصماء","المس الغدد الملوّنة في الجسم لتعرف موقع كلّ غدة وهرموناتها. حرّك المنزلق لتتخيّل موقفاً مخيفاً."],msg:"اكتشف الغدد الصماء",okmsg:"✅ عرفت مواقع الغدد الصماء وهرموناتها!",
   build:function(m,sel,st,t){var o=[],H=function(x){return sel==x},fr=st.fear/100,bt=Math.max(0,Math.sin(t*(4+fr*9)));
-   o=o.concat(w3Ell(0,94,0,22,26,22,"#ffe0b2",{al:.3,nu:12,nv:8}),w3Tube([[0,72,0],[0,60,0]],8,"#ffe0b2",{al:.3}),w3Ell(0,22,0,38,52,20,"#ffe0b2",{al:.22,nu:14,nv:8}),w3Tube([[-40,50,0],[-60,-10,0]],7,"#ffe0b2",{al:.22}),w3Tube([[40,50,0],[60,-10,0]],7,"#ffe0b2",{al:.22}),w3Tube([[-14,-34,0],[-16,-110,0]],9,"#ffe0b2",{al:.22}),w3Tube([[14,-34,0],[16,-110,0]],9,"#ffe0b2",{al:.22}));
+   o=o.concat(w3Body(.32));
    o=o.concat(w3Ell(-22,18,-6,8,12,8,"#cfd8dc",{al:.7,nu:8,nv:5}),w3Ell(22,18,-6,8,12,8,"#cfd8dc",{al:.7,nu:8,nv:5}),w3Ell(2,38,2,11+bt*2.5,13+bt*2.5,10+bt*2,"#e53935",{nu:10,nv:6}));
-   o=o.concat(w3Ell(0,92,4,6.5,5.5,6,"#ab47bc",{id:"pit",hl:H("pit"),nu:10,nv:6}),w3Ell(-9,66,5,8,5.5,5,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(9,66,5,8,5.5,5,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(0,66,5,3,4,4,"#00acc1",{id:"thy",hl:H("thy"),nu:8,nv:5}),
-    w3Tube([[-16,8,2],[0,6,4],[18,8,2]],5.5,"#ffa000",{id:"pan"}),w3Ell(-22,30+fr*0,-6,6+fr*3,5+fr*3,5+fr*3,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}),w3Ell(22,30,-6,6+fr*3,5+fr*3,5+fr*3,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}));
-   o.push(T3(0,118,0,"الغدة النخامية","#8e24aa"),T3(-44,74,0,"الدرقية","#00838f"),T3(44,2,0,"البنكرياس","#e65100"),T3(-46,40,0,"الكظرية","#2e7d32"));
-   if(fr>.05)o.push(T3(0,52,10,"❤ "+ar(Math.round(70+fr*90))+" نبضة/د","#c62828"));return o},
+   o=o.concat(w3Ell(0,92,6,9.5,8,8,"#ab47bc",{id:"pit",hl:H("pit"),nu:10,nv:6}),w3Ell(-10,66,7,10,7.5,6,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(10,66,7,10,7.5,6,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(0,65,7,4,5,5,"#00acc1",{id:"thy",hl:H("thy"),nu:8,nv:5}),
+    w3Tube([[-18,6,6],[0,4,8],[20,6,6]],8,"#ffa000",{id:"pan"}),w3Ell(-24,30,0,9+fr*4,7+fr*4,7+fr*4,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}),w3Ell(24,30,0,9+fr*4,7+fr*4,7+fr*4,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}));
+   o.push(T3(0,118,0,"الغدة النخامية","#8e24aa"),T3(-46,80,0,"الدرقية","#00838f"),T3(46,-6,0,"البنكرياس","#e65100"),T3(50,44,0,"الكظرية","#2e7d32"));
+   if(fr>.05)o.push(T3(-48,16,0,"❤ "+ar(Math.round(70+fr*90))+" نبضة/د","#c62828"));return o},
   ctl:function(b,m,st,lab){wSlider(b,"مستوى الخوف",0,100,1,0,"٪","#c62828",function(v){st.fear=v;if(v>70)lab.say("الأدرينالين","استجابت الغدتان الكظريتان لأوامر الدماغ فأفرزتا الأدرينالين: زادت ضربات القلب وحركات التنفس.")})}},done)};
 
 /* ٣) المستقبلات الحسية: الأذن والعين */
@@ -702,7 +706,7 @@ WG.sense7=function(box,done){
     o=o.concat(w3Ell(0,0,0,44,44,44,"#f5f5f5",{id:"scl",hl:H("scl"),nu:18,nv:10,cut:peel(1)}),w3Ell(0,0,0,41.5,41.5,41.5,"#6d4c41",{id:"cho",hl:H("cho"),nu:18,nv:10,cut:peel(.82)}),w3Ell(0,0,0,39,39,39,"#ef9a9a",{id:"ret",hl:H("ret"),nu:18,nv:10,cut:peel(.64)}),
      w3Ell(20,0,0,28,26,26,"#b3e5fc",{id:"cor",hl:H("cor"),al:.38,nu:14,nv:9,bias:-50,cut:function(u,v){return Math.cos(v)*Math.cos(u)<.6}}),w3DiskX(30,0,0,19,1,"#26a69a",{id:"iri",hl:H("iri")}),w3DiskX(31.4,0,0,pr,1,"#0d1a1f",{bias:-3}),w3Ell(18,0,0,7,12,12,"#fff9c4",{id:"len",hl:H("len"),al:.9,nu:12,nv:8}),w3Tube([[-42,-8,0],[-112,-8,0]],7,"#ffd54f",{id:"opt"}));
     for(i=0;i<5;i++){var f=(t*.25+i/5)%1,ya=(i-2)*7*(1-f*.6);o.push(C3([92-f*46,ya,0],[98-f*46,ya,0],1.7,"#fff176",{al:.85}))}
-    o.push(T3(0,-64,0,"البؤبؤ: "+ar(Math.round(pr*2))+" مم"))}
+    o.push(T3(0,-64,0,"البؤبؤ: "+(pr>12?"واسع":pr>8?"متوسط":"ضيّق")))}
    return o},
   ctl:function(b,m,st,lab){if(m=="y"){wSlider(b,"قشّر طبقات العين",0,100,1,0,"٪","#6d4c41",function(v){st.pl=v});wSlider(b,"شدّة الضوء",0,100,1,55,"٪","#f9a825",function(v){st.lt=v;if(v>85)lab.say("ضوءٌ ساطع","تتحكّم القزحية بفتحة البؤبؤ فيصغر لتقلّ كمية الضوء الداخلة إلى العين.");if(v<15)lab.say("ضوءٌ خافت","يتّسع البؤبؤ لتزيد كمية الضوء الداخلة إلى العين.")})}}},done)};
 
@@ -717,7 +721,7 @@ WG.atm7=function(box,done){
   intro:["طبقات الغلاف الجوي","حرّك المنزلق ليصعد الصاروخ، أو المس طبقةً لتقرأ عنها. (الارتفاعات هنا للتوضيح وليست بمقياس رسم)."],msg:"",okmsg:"✅ عبرت طبقات الغلاف الجوي الخمس!",
   onpick:function(id,st,lab){vis[id]=1;lab.prog()},
   build:function(m,sel,st,t){var o=[],H=function(x){return sel==x},y0=-104;
-   o=o.concat(w3Cyl(0,y0-10,y0,0,62,"#43a047",{n:16}),[T3(0,y0-26,0,"سطح الأرض","#2e7d32")]);
+   o=o.concat(w3Cyl(0,y0-10,y0,0,62,"#43a047",{n:16}),[T3(56,y0-22,0,"سطح الأرض","#2e7d32"),T3(0,104,0,"الحرارة مع الارتفاع: ↑ تزداد، ↓ تتناقص","#37474f")]);
    L.forEach(function(l){var a=y0+l[4]*1.75,b=y0+l[5]*1.75;o=o.concat(w3Cyl(0,a,b,0,58-l[4]*.12,l[3],{n:16,al:H(l[0])?.8:.42,id:l[0],hl:H(l[0]),open:true,bias:l[4]}))});
    var hy=y0+st.h*1.75,L0=layerAt(st.h);
    o=o.concat([C3([0,hy-9,0],[0,hy+12,0],6,"#eceff1",{st:"#546e7a"}),S3(0,hy+17,0,5,"#e53935"),S3(0,hy-14,0,4+Math.abs(Math.sin(t*8))*3,"#ffb300",{al:.9})]);
