@@ -7,8 +7,12 @@
 "o-nuc": "o-nuc",
 "o-wall": "o-wall",
 "o-chl": "o-chl",
-"o-bwall": "o-bwall",
-"o-bcyt": "o-bcyt",
-"o-bgen": "o-bgen",
-"o-bmem": "o-bwall"
+"b-flag": "b-flag",
+"b-fimb": "b-fimb",
+"b-caps": "b-caps",
+"b-wall": "b-wall",
+"b-mem": "b-mem",
+"b-cyt": "b-cyt",
+"b-dna": "b-dna",
+"b-ribo": "b-ribo"
 }

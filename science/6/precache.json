@@ -12,6 +12,15 @@
 "../../shared/fonts/IBMPlexSansArabic-Regular.ttf",
 "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
 "../../shared/icons/portal-192.png",
-"../../shared/icons/portal-512.png"
+"../../shared/icons/portal-512.png",
+"./images/b-caps.webp",
+"./images/b-cyt.webp",
+"./images/b-dna.webp",
+"./images/b-fimb.webp",
+"./images/b-flag.webp",
+"./images/b-mem.webp",
+"./images/b-ribo.webp",
+"./images/b-wall.webp",
+"./images/cell-bact.webp"
 ]
 }

@@ -329,12 +329,12 @@ function iaWire(){
   [].forEach.call(cs,function(c){c.onclick=function(){c.classList.add("rv");chk()}});w.querySelector(".tbs").onclick=function(){[].forEach.call(cs,function(c){c.classList.add("rv")});chk()};if(!cs.length)iaDone(w)});
  iaProg(document.querySelector("#deck .dc"))}
 function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();S.last=[u,l];if(t!=null)deckI=t;else deckI=0;save();
- var secs=parse(ls.e),chk=pickChecks(ls,secs),wk=wgKey(ls.t),n=secs.length+(wk?1:0)+1,p=P(u,l);
+ var wk=wgKey(ls.t),secs=wk&&WGSOLO[wk]?[]:parse(ls.e),chk=pickChecks(ls,secs),n=secs.length+(wk?1:0)+1,p=P(u,l);
  var h=topbar(ls.t,"#unit/"+u)+'<div class="body"><div class="dots2" id="dots"></div><div class="deck" id="deck"></div><div class="dnav"><button id="pv">→ السابق</button><button class="pri" id="nx2">التالي ←</button></div></div>'+nav("lessons");
  $("#app").innerHTML=h;var rev=false,seen={};
  function card(i){
   if(i<secs.length){var sc=secs[i];return '<div class="dc'+(rev?" rev":"")+'" data-k="'+u+'-'+l+'-'+i+'"><h3>'+svg(x.ic,"")+esc(i?sc.h:ls.t)+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div class="ipb"><i></i></div><small class="ipt"></small>'+sc.b.map(blkI).join("")+(chk[i]?'<div class="chk" data-ia data-i="'+i+'"><div class="ck-h">🧠 تحقّق سريع</div><div class="ck-q">'+esc(chk[i].q)+'</div>'+chk[i].o.map(function(o,j){return '<button class="ck-o" data-j="'+j+'">'+esc(o)+'</button>'}).join("")+'<div class="ck-f"></div></div>':"")+'</div>'}
-  if(wk&&i==secs.length)return '<div class="dc'+(rev?" rev":"")+'"><h3>🎮 جرّب بنفسك<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';
+  if(wk&&i==secs.length)return '<div class="dc'+(rev?" rev":"")+'"><h3>'+(WGSOLO[wk]?'🔬 '+esc(ls.t):'🎮 جرّب بنفسك')+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';
   return '<div class="dc'+(rev?" rev":"")+'"><h3>✅ راجع نفسك<em>'+ar(n)+'/'+ar(n)+'</em></h3><p style="color:var(--mut)">أجب عن كل سؤال في ذهنك أو على ورقة، وعلّم ما أجبت عنه:</p>'+ls.q.map(function(q){return '<button class="rq" type="button"><i>✓</i><span>'+esc(q.replace(/^- /,""))+'</span></button>'}).join("")+'<div class="sec" style="margin:14px 0 8px;font-size:1.05rem"><i>✦</i>اختبر نفسك</div>'+(ls.quiz.length<24?'<div class="empty">أسئلة هذا الدرس قريباً بإذن الله.</div>':'')+(ls.quiz.length<24?[]:LVN).map(function(v,k){var s2=p.lv[k];return '<button class="lv" data-l="'+k+'" style="border-color:'+v.c+'"><i>'+v.i+'</i><span><b>'+v.n+'</b><small>٨ أسئلة • النجاح بـ '+ar(need())+'</small></span><span class="st" style="color:'+(s2>=need()?"var(--ok)":"var(--mut)")+'">'+(s2?ar(s2)+" / ٨":"—")+(s2>=need()?" ✓":"")+'</span></button>'}).join("")+(p.b?'<div class="card" style="text-align:center;margin-top:6px">🏅 نلتَ وسام هذا الدرس!</div>':'')+'</div>'}
  function paint(){seen[deckI]=1;$("#deck").innerHTML=card(deckI);
   $("#dots").innerHTML=Array.apply(null,Array(n)).map(function(_,i){return '<button aria-label="بطاقة '+(i+1)+'" class="'+(i==deckI?"on":seen[i]?"dn":"")+'" data-i="'+i+'"></button>'}).join("");
@@ -393,14 +393,14 @@ function openCalc(){var d=document.createElement("div");d.id="calc";var keys=[["
  [].forEach.call(d.querySelectorAll(".ck button"),function(b){b.onclick=function(){var k=b.dataset.k;if(k=="C")ex="";else if(k=="⌫")ex=ex.slice(0,-1);else if(k=="x²")ex+="^2";else if(k=="="){var r=calcEval(ex);ce.textContent=ex+" =";if(isNaN(r)||!isFinite(r)){cv.textContent="خطأ";ex=""}else{var v=String(+r.toPrecision(12));cv.textContent=v;ex=v}return}else ex+=k;show()}})}
 /* ---------- محاكاة صغيرة «جرّب بنفسك» (العلوم العامة) ---------- */
 var WGK=[[/التسارع الثابت|القانون الثاني/,"newton"],[/^الكثافة$/,"dens"],[/أرخميدس/,"arch"],[/الضغط في السوائل/,"press"],[/تركيز المحاليل/,"conc"],[/تركيب الذر/,"build"],[/^الحرارة$|الموصلة/,"heat"],[/المجاهر/,"micro"],[/طاقة الحركة/,"ke"],[/طاقة الوضع/,"pe"],[/حفظ الطاقة/,"cons"],[/التوزيع الإلكتروني|العناصر والجدول/,"atom"],[/خصائص الأمواج|أمواج الصوت/,"wave"],[/تصنيف الكائنات|ممالك|المملكة/,"class"]];
-function wgKey(t){if(!CFG.widgets)return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
+function wgKey(t){if(window.MAK){var mk=MAK(CFG.dir,t);if(mk)return mk}if(!CFG.widgets)return null;if(window.CELLGK)for(var cg=0;cg<CELLGK.length;cg++)if(CELLGK[cg][0].test(t))return CELLGK[cg][1];var G=typeof W3GK!="undefined"&&W3GK[CFG.dir];if(G)for(var g=0;g<G.length;g++)if(G[g][0].test(t))return G[g][1];if(CFG.dir=="science/6"||CFG.dir=="science/9")return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
 function wdone(key,el){var k="w|"+key;if(S.chk[k])return;S.chk[k]=1;S.xp+=5;save();if(el){var b=document.createElement("div");b.className="wgok";b.textContent="🌟 أحسنت! +٥ نقاط";el.appendChild(b);setTimeout(function(){b.remove()},2600)}}
 function wEl(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
 function wSlider(box,label,min,max,step,val,unit,col,cb){var r=wEl("div","wgs"),l=wEl("label",null,'<span>'+label+'</span><b style="color:'+col+'"></b>'),i=wEl("input");i.type="range";i.min=min;i.max=max;i.step=step;i.value=val;i.style.accentColor=col;var o=l.querySelector("b");
  function up(){o.textContent=ar(i.value)+" "+unit;cb(+i.value)}i.oninput=up;r.appendChild(l);r.appendChild(i);box.appendChild(r);up();return {set:function(v){i.value=v;up()},get:function(){return +i.value}}}
 function wMission(box,txt){var m=wEl("div","wgm",'<span>🎯</span><b>'+txt+'</b>');box.appendChild(m);return m}
 function wBurst(box){var b=wEl("div","wgb","🎉✨🌟🎊");box.appendChild(b);setTimeout(function(){b.remove()},1400)}
-var WG={};
+var WG={};var WGSOLO={celllab:1}; /* دروسٌ تفتح مباشرةً على أداتها التفاعلية بلا شرحٍ نصّي */
 /* 1) المجهر: قوة التكبير */
 WG.micro=function(box,done){var E=5,O=10,tgt=0,TG=[50,100,150,400,600,1000,1500];
  box.innerHTML='<div class="wgv"><svg viewBox="0 0 200 200" width="190" height="190"><defs><clipPath id="mcl"><circle cx="100" cy="100" r="92"/></clipPath></defs><circle cx="100" cy="100" r="96" fill="#101a2b"/><g clip-path="url(#mcl)"><g id="mcg" style="transform-origin:100px 100px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)"></g></g><circle cx="100" cy="100" r="96" fill="none" stroke="#ffb300" stroke-width="5"/></svg></div><div class="wgbig" id="mct"></div>';
@@ -536,15 +536,17 @@ WG.heat=function(box,done){var M=[["النحاس",1,"#ff6d00","موصل ممتا
 
 /* ---------- مجسّمات ثلاثية الأبعاد توضيحية (علوم الخامس): رسم بالكود على canvas بلا مكتبات؛ اسحب للتدوير والمس الجزء لتقرأ عنه ---------- */
 /*W3MORE*/
+/*MATHACT*/
+/*W3GRADE*/
 var WGK5=[[/^الخلية وأنواعها$/,"celllab"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
 function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
 function W3(box,H,build,pick,oy){oy=oy||0;
  var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
  box.appendChild(cv);cv.style.height=H+"px";
- function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth||320;cv.width=W*d;cv.height=H*d;ctx=cv.getContext("2d");ctx.setTransform(d,0,0,d,0,0);S=Math.min(W/270,H/240)}
+ function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth||320;cv.width=W*d;cv.height=H*d;ctx=cv.getContext("2d");ctx.setTransform(d,0,0,d,0,0);ctx.lineJoin="round";S=Math.min(W/270,H/240)}
  size();
  function pr(x,y,z){y-=oy;var cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),x1=x*cy-z*sy,z1=x*sy+z*cy,y1=y*cx-z1*sx,z2=y*sx+z1*cx,k=420/(420+z2);return {x:W/2+x1*S*k,y:H/2-y1*S*k,z:z2,k:k*S}}
- function paint(d){var m=d.m,a=m.al==null?1:m.al,hi=m.id&&m.id==sel;ctx.globalAlpha=a;
+ function paint(d){var m=d.m,a=m.al==null?1:m.al,hi=m.id&&m.id==sel&&!m.nh;ctx.globalAlpha=a;
   if(m.k=="s"){var r=m.r*d.k,g=ctx.createRadialGradient(d.x-r*.35,d.y-r*.35,r*.08,d.x,d.y,r);g.addColorStop(0,w3lite(m.c));g.addColorStop(1,m.c);ctx.fillStyle=g;ctx.beginPath();ctx.arc(d.x,d.y,r,0,7);ctx.fill();if(m.st||hi){ctx.strokeStyle=hi?"#ffc107":m.st;ctx.lineWidth=hi?3.5:1.4;ctx.stroke()}}
   else if(m.k=="c"){var w=m.r*(d.a.k+d.b.k);ctx.lineCap="round";ctx.beginPath();ctx.moveTo(d.a.x,d.a.y);ctx.lineTo(d.b.x,d.b.y);ctx.strokeStyle=hi?"#ffc107":m.c;ctx.lineWidth=w+(hi?5:0);ctx.stroke();if(hi){ctx.beginPath();ctx.moveTo(d.a.x,d.a.y);ctx.lineTo(d.b.x,d.b.y);ctx.strokeStyle=m.c;ctx.lineWidth=w;ctx.stroke()}
    ctx.globalAlpha=a*.55;ctx.beginPath();ctx.moveTo(d.a.x-w*.18,d.a.y-w*.18);ctx.lineTo(d.b.x-w*.18,d.b.y-w*.18);ctx.strokeStyle=w3lite(m.c);ctx.lineWidth=w*.35;ctx.stroke()}

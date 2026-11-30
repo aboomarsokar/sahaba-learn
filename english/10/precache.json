@@ -206,6 +206,7 @@
 "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
 "../../shared/wisdom.js",
 "../../shared/offline.js",
-"../../shared/motion.js"
+"../../shared/motion.js",
+"../../shared/activities_en.js"
 ]
 }

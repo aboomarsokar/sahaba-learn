@@ -1373,6 +1373,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="../../shared/durra.js"></script>
+<script src="../../shared/activities_en.js"></script>
 <script>Durra.init({dir:"english/10",frames:".avatar,.av",vars:function(t){var r=document.documentElement;if(r.dataset.mode==="dark"&&!t.dark)return{};var v=t.v;return {"--bg1":v.bg2,"--bg2":v.bg,"--bg3":t.dark?v.soft:"#ffffff","--gold":v.gold,"--gold2":v.gold2,"--g3":v.pri2,"--btn1":v.gold2,"--btn2":v.gold,"--btnText":"#ffffff","--text":v.ink,"--muted":v.mut,"--word":v.pri,"--cardBd":v.bd,"--fieldBd":v.bd};}});</script>
 <script src="data/lessons.js"></script>
 <script src="data/practice.js"></script>
@@ -2267,6 +2268,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       '<div class="hub">'+tiles.map(function(t){var i=t[0],lock=!unlocked(i),done=!!r.st[i];
         return '<button type="button" class="ptile pimg'+(done?' done':'')+(lock?' lock':'')+'" data-sec="'+i+'"'+(lock?' aria-disabled="true"':'')+' aria-label="'+t[2]+'"><span class="pim"><img loading="lazy" decoding="async" alt="'+t[2]+'" src="images/hub/'+t[1]+'.webp" draggable="false"></span><small>'+t[3]+'</small>'+
           '<span class="bd">'+(lock?'🔒':done?'✅':'')+'</span></button>'}).join('')+'</div>';
+    if(window.EnActivities&&EnActivities.count(L)){var ab=document.createElement('button');ab.type='button';ab.className='btn gold act-go';ab.style.cssText='display:flex;margin:4px auto 12px;min-height:48px;padding:.6rem 1.6rem';ab.innerHTML='🎮 '+T('نشاط تفاعلي','Interactive activities');ab.addEventListener('click',function(){EnActivities.open(L,{addXP:addXP,beep:beep,confetti:confetti,toast:toast,key:K.prog+'-act'})});st.appendChild(ab)}
     if(r.st[4])st.appendChild(nextBtn('🏆 '+(r.done?T('شهادتي','My certificate'):T('استلم شهادتك','Get your certificate')),function(){cur=5;renderStation()}));
     st.querySelectorAll('[data-sec]').forEach(function(b){b.addEventListener('click',function(){
       var i=+b.dataset.sec;if(!unlocked(i)){toast(T('تُفتح ورقة العمل بعد إنجاز المفردات والقواعد والقراءة 🔒','The worksheet opens after Vocabulary, Grammar and Reading 🔒'));return}
