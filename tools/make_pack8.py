@@ -306,7 +306,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v7", "science": "v8", "science9": "v8", "math5": "v5", "math": "v7", "math9": "v6"}.get(sid) or ("v6" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v8", "science": "v9", "science9": "v9", "math5": "v6", "math": "v8", "math9": "v7"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]

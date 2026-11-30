@@ -329,12 +329,13 @@ function iaWire(){
   [].forEach.call(cs,function(c){c.onclick=function(){c.classList.add("rv");chk()}});w.querySelector(".tbs").onclick=function(){[].forEach.call(cs,function(c){c.classList.add("rv")});chk()};if(!cs.length)iaDone(w)});
  iaProg(document.querySelector("#deck .dc"))}
 function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();S.last=[u,l];if(t!=null)deckI=t;else deckI=0;save();
- var wk=wgKey(ls.t),secs=wk&&WGSOLO[wk]?[]:parse(ls.e),chk=pickChecks(ls,secs),n=secs.length+(wk?1:0)+1,p=P(u,l);
+ var wk=wgKey(ls.t),secs=parse(ls.e),wf=!!(wk&&WGSOLO[wk]),chk=pickChecks(ls,secs),n=secs.length+(wk?1:0)+1,p=P(u,l);
  var h=topbar(ls.t,"#unit/"+u)+'<div class="body"><div class="dots2" id="dots"></div><div class="deck" id="deck"></div><div class="dnav"><button id="pv">→ السابق</button><button class="pri" id="nx2">التالي ←</button></div></div>'+nav("lessons");
  $("#app").innerHTML=h;var rev=false,seen={};
- function card(i){
-  if(i<secs.length){var sc=secs[i];return '<div class="dc'+(rev?" rev":"")+'" data-k="'+u+'-'+l+'-'+i+'"><h3>'+svg(x.ic,"")+esc(i?sc.h:ls.t)+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div class="ipb"><i></i></div><small class="ipt"></small>'+sc.b.map(blkI).join("")+(chk[i]?'<div class="chk" data-ia data-i="'+i+'"><div class="ck-h">🧠 تحقّق سريع</div><div class="ck-q">'+esc(chk[i].q)+'</div>'+chk[i].o.map(function(o,j){return '<button class="ck-o" data-j="'+j+'">'+esc(o)+'</button>'}).join("")+'<div class="ck-f"></div></div>':"")+'</div>'}
-  if(wk&&i==secs.length)return '<div class="dc'+(rev?" rev":"")+'"><h3>'+(WGSOLO[wk]?'🔬 '+esc(ls.t):'🎮 جرّب بنفسك')+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';
+ function card(i){var wi=i;
+  if(wf){if(i==0)return '<div class="dc'+(rev?" rev":"")+'"><h3>🔬 '+esc(ls.t)+'<em>'+ar(1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';i--}
+  if(i<secs.length){var sc=secs[i];return '<div class="dc'+(rev?" rev":"")+'" data-k="'+u+'-'+l+'-'+i+'"><h3>'+svg(x.ic,"")+esc(i?sc.h:(wf?'📖 ملخّص الدرس':ls.t))+'<em>'+ar(wi+1)+'/'+ar(n)+'</em></h3><div class="ipb"><i></i></div><small class="ipt"></small>'+sc.b.map(blkI).join("")+(chk[i]?'<div class="chk" data-ia data-i="'+i+'"><div class="ck-h">🧠 تحقّق سريع</div><div class="ck-q">'+esc(chk[i].q)+'</div>'+chk[i].o.map(function(o,j){return '<button class="ck-o" data-j="'+j+'">'+esc(o)+'</button>'}).join("")+'<div class="ck-f"></div></div>':"")+'</div>'}
+  if(wk&&!wf&&i==secs.length)return '<div class="dc'+(rev?" rev":"")+'"><h3>'+'🎮 جرّب بنفسك'+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';
   return '<div class="dc'+(rev?" rev":"")+'"><h3>✅ راجع نفسك<em>'+ar(n)+'/'+ar(n)+'</em></h3><p style="color:var(--mut)">أجب عن كل سؤال في ذهنك أو على ورقة، وعلّم ما أجبت عنه:</p>'+ls.q.map(function(q){return '<button class="rq" type="button"><i>✓</i><span>'+esc(q.replace(/^- /,""))+'</span></button>'}).join("")+'<div class="sec" style="margin:14px 0 8px;font-size:1.05rem"><i>✦</i>اختبر نفسك</div>'+(ls.quiz.length<24?'<div class="empty">أسئلة هذا الدرس قريباً بإذن الله.</div>':'')+(ls.quiz.length<24?[]:LVN).map(function(v,k){var s2=p.lv[k];return '<button class="lv" data-l="'+k+'" style="border-color:'+v.c+'"><i>'+v.i+'</i><span><b>'+v.n+'</b><small>٨ أسئلة • النجاح بـ '+ar(need())+'</small></span><span class="st" style="color:'+(s2>=need()?"var(--ok)":"var(--mut)")+'">'+(s2?ar(s2)+" / ٨":"—")+(s2>=need()?" ✓":"")+'</span></button>'}).join("")+(p.b?'<div class="card" style="text-align:center;margin-top:6px">🏅 نلتَ وسام هذا الدرس!</div>':'')+'</div>'}
  function paint(){seen[deckI]=1;$("#deck").innerHTML=card(deckI);
   $("#dots").innerHTML=Array.apply(null,Array(n)).map(function(_,i){return '<button aria-label="بطاقة '+(i+1)+'" class="'+(i==deckI?"on":seen[i]?"dn":"")+'" data-i="'+i+'"></button>'}).join("");
@@ -400,7 +401,7 @@ function wSlider(box,label,min,max,step,val,unit,col,cb){var r=wEl("div","wgs"),
  function up(){o.textContent=ar(i.value)+" "+unit;cb(+i.value)}i.oninput=up;r.appendChild(l);r.appendChild(i);box.appendChild(r);up();return {set:function(v){i.value=v;up()},get:function(){return +i.value}}}
 function wMission(box,txt){var m=wEl("div","wgm",'<span>🎯</span><b>'+txt+'</b>');box.appendChild(m);return m}
 function wBurst(box){var b=wEl("div","wgb","🎉✨🌟🎊");box.appendChild(b);setTimeout(function(){b.remove()},1400)}
-var WG={};var WGSOLO={celllab:1}; /* دروسٌ تفتح مباشرةً على أداتها التفاعلية بلا شرحٍ نصّي */
+var WG={};var WGSOLO={celllab:1}; /* دروسٌ تفتح أولاً على أداتها التفاعلية ثم يأتي ملخّصها النصّي تحتها */
 /* 1) المجهر: قوة التكبير */
 WG.micro=function(box,done){var E=5,O=10,tgt=0,TG=[50,100,150,400,600,1000,1500];
  box.innerHTML='<div class="wgv"><svg viewBox="0 0 200 200" width="190" height="190"><defs><clipPath id="mcl"><circle cx="100" cy="100" r="92"/></clipPath></defs><circle cx="100" cy="100" r="96" fill="#101a2b"/><g clip-path="url(#mcl)"><g id="mcg" style="transform-origin:100px 100px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)"></g></g><circle cx="100" cy="100" r="96" fill="none" stroke="#ffb300" stroke-width="5"/></svg></div><div class="wgbig" id="mct"></div>';
