@@ -2255,6 +2255,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       '<div class="hub">'+tiles.map(function(t){var i=t[0],lock=!unlocked(i),done=!!r.st[i];
         return '<button type="button" class="ptile pimg'+(done?' done':'')+(lock?' lock':'')+'" data-sec="'+i+'"'+(lock?' aria-disabled="true"':'')+' aria-label="'+t[2]+'"><span class="pim"><img loading="lazy" decoding="async" alt="'+t[2]+'" src="images/hub/'+t[1]+'.webp" draggable="false"></span><small>'+t[3]+'</small>'+
           '<span class="bd">'+(lock?'🔒':done?'✅':'')+'</span></button>'}).join('')+'</div>';
+    if(window.EnActivities&&EnActivities.count(L)){var ab=document.createElement('button');ab.type='button';ab.className='btn gold act-go';ab.style.cssText='display:flex;margin:4px auto 12px;min-height:48px;padding:.6rem 1.6rem';ab.innerHTML='🎮 '+T('نشاط تفاعلي','Interactive activities');ab.addEventListener('click',function(){EnActivities.open(L,{addXP:addXP,beep:beep,confetti:confetti,toast:toast,key:K.prog+'-act'})});st.appendChild(ab)}
     if(r.st[4])st.appendChild(nextBtn('🏆 '+(r.done?T('شهادتي','My certificate'):T('استلم شهادتك','Get your certificate')),function(){cur=5;renderStation()}));
     st.querySelectorAll('[data-sec]').forEach(function(b){b.addEventListener('click',function(){
       var i=+b.dataset.sec;if(!unlocked(i)){toast(T('تُفتح ورقة العمل بعد إنجاز المفردات والقواعد والقراءة 🔒','The worksheet opens after Vocabulary, Grammar and Reading 🔒'));return}
@@ -2959,6 +2960,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script>(function(){var w=window.SahabaWisdom&&window.SahabaWisdom.today("english"),e=document.getElementById("wisdomCard");if(w&&e){e.querySelector("p").textContent=w[0];e.querySelector(".src").textContent="— "+w[1]}})();</script>
 <script>/*skip-welcome*/(function(){if(!location.hash||location.hash==="#"){setTimeout(function(){var b=document.getElementById("start");if(b)b.click()},0)}})();</script>
 <script src="../../shared/offline.js" defer></script>
+<script src="../../shared/activities_en.js" defer></script>
 <script src="../../shared/motion.js" defer></script>
 </body>
 </html>

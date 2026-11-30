@@ -77,7 +77,7 @@ def build(units):
     import make_pack8 as mp
     c = {"dir": "science/6", "grade": "6", "gradeName": "الصف السادس", "gradeFor": "للصف السادس", "name": "العلوم العامة", "short": "العلوم",
          "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم", "theme": "sci", "key": "sci6:st", "wid": "science", "kxid": "science6",
-         "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": False, "pack": mp.LINKS.get("science6"), "pre": "sci6-",
+         "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": mp.LINKS.get("science6"), "pre": "sci6-",
          "unitsHint": "أربع وحدات من رزمة العلوم والحياة: المجهر والكائنات الدقيقة وتركيب المادة، والعناصر والحركة والقوّة، والدوران والبناء الضوئي، والكهرباء والتمغنط. اضغط وحدة لترى دروسها."}
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [], "imgs": {}}
@@ -87,6 +87,7 @@ def build(units):
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
     html = html.replace("/*W3MORE*/", "")
+    html = html.replace("/*W3GRADE*/", mp.w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c["gradeName"])
     (out / "index.html").write_text(html, encoding="utf-8")
     (out / "manifest.webmanifest").write_text(json.dumps({
@@ -94,7 +95,7 @@ def build(units):
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v1"'), encoding="utf-8")
+    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v2"'), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"]
