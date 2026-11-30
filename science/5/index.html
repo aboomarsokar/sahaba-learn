@@ -393,7 +393,7 @@ function openCalc(){var d=document.createElement("div");d.id="calc";var keys=[["
  [].forEach.call(d.querySelectorAll(".ck button"),function(b){b.onclick=function(){var k=b.dataset.k;if(k=="C")ex="";else if(k=="⌫")ex=ex.slice(0,-1);else if(k=="x²")ex+="^2";else if(k=="="){var r=calcEval(ex);ce.textContent=ex+" =";if(isNaN(r)||!isFinite(r)){cv.textContent="خطأ";ex=""}else{var v=String(+r.toPrecision(12));cv.textContent=v;ex=v}return}else ex+=k;show()}})}
 /* ---------- محاكاة صغيرة «جرّب بنفسك» (العلوم العامة) ---------- */
 var WGK=[[/التسارع الثابت|القانون الثاني/,"newton"],[/^الكثافة$/,"dens"],[/أرخميدس/,"arch"],[/الضغط في السوائل/,"press"],[/تركيز المحاليل/,"conc"],[/تركيب الذر/,"build"],[/^الحرارة$|الموصلة/,"heat"],[/المجاهر/,"micro"],[/طاقة الحركة/,"ke"],[/طاقة الوضع/,"pe"],[/حفظ الطاقة/,"cons"],[/التوزيع الإلكتروني|العناصر والجدول/,"atom"],[/خصائص الأمواج|أمواج الصوت/,"wave"],[/تصنيف الكائنات|ممالك|المملكة/,"class"]];
-function wgKey(t){if(!CFG.widgets)return null;var G=typeof W3GK!="undefined"&&W3GK[CFG.dir];if(G)for(var g=0;g<G.length;g++)if(G[g][0].test(t))return G[g][1];if(CFG.dir=="science/6"||CFG.dir=="science/9")return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
+function wgKey(t){if(window.MAK){var mk=MAK(CFG.dir,t);if(mk)return mk}if(!CFG.widgets)return null;if(window.CELLGK)for(var cg=0;cg<CELLGK.length;cg++)if(CELLGK[cg][0].test(t))return CELLGK[cg][1];var G=typeof W3GK!="undefined"&&W3GK[CFG.dir];if(G)for(var g=0;g<G.length;g++)if(G[g][0].test(t))return G[g][1];if(CFG.dir=="science/6"||CFG.dir=="science/9")return null;if(CFG.dir=="science/5"){for(var j=0;j<WGK5.length;j++)if(WGK5[j][0].test(t))return WGK5[j][1];return null}for(var i=0;i<WGK.length;i++)if(WGK[i][0].test(t))return WGK[i][1];return null}
 function wdone(key,el){var k="w|"+key;if(S.chk[k])return;S.chk[k]=1;S.xp+=5;save();if(el){var b=document.createElement("div");b.className="wgok";b.textContent="🌟 أحسنت! +٥ نقاط";el.appendChild(b);setTimeout(function(){b.remove()},2600)}}
 function wEl(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
 function wSlider(box,label,min,max,step,val,unit,col,cb){var r=wEl("div","wgs"),l=wEl("label",null,'<span>'+label+'</span><b style="color:'+col+'"></b>'),i=wEl("input");i.type="range";i.min=min;i.max=max;i.step=step;i.value=val;i.style.accentColor=col;var o=l.querySelector("b");
@@ -951,7 +951,7 @@ WG.celllab=function(box,done){
  function total(){var n=0;KINDS.forEach(function(k){n+=cnt(k)});return n}
  function allParts(){var n=0;KINDS.forEach(function(k){n+=k.parts.length});return n}
  function stop(){if(tm){clearTimeout(tm);clearInterval(tm);tm=null}}
- function top(title,backTxt,backFn){var t=wEl("div","cl-top"),h=wEl("h4",null,title),b=wEl("button","cl-back",backTxt);b.onclick=backFn;t.appendChild(h);t.appendChild(b);return t}
+ function top(title,backTxt,backFn){var t=wEl("div","cl-top"),h=wEl("h4",null,title),b=wEl("button","cl-back",backTxt);b.onclick=backFn;t.appendChild(h);if(!(KINDS.length==1&&!C.diff&&backTxt=="◂ الخلايا"))t.appendChild(b);return t}
  function lead(){var r=R.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)window.scrollTo({top:window.scrollY+r.top-70,behavior:still?"auto":"smooth"})}
  /* انتقال ناعم بين الشاشات: تلاشٍ وانزلاق للخارج ثم ظهور الجديد */
  function go(fn){if(busy)return;stop();
@@ -959,7 +959,8 @@ WG.celllab=function(box,done){
   busy=1;R.classList.add("cl-out");
   setTimeout(function(){R.classList.remove("cl-out");fn();R.classList.add("cl-enter");lead();setTimeout(function(){R.classList.remove("cl-enter");busy=0},430)},220)}
  /* ---- العجلة ---- */
- function wheel(){K=null;P=null;stop();R.innerHTML="";
+ function wheel(){if(KINDS.length==1&&!C.diff){kind(KINDS[0].id);return}   /* نوعٌ واحد بلا مقارنة (علوم ٦): بلا عجلة */
+  K=null;P=null;stop();R.innerHTML="";
   R.appendChild(wEl("div","cl-pick","اختر من أين تبدأ ↓"));
   var secs=KINDS.map(function(k){return{id:k.id,ar:k.ar,sub:k.sub,color:k.color,icon:k.icon,n:cnt(k),t:k.parts.length,kind:1}});
   if(C.diff&&KINDS.length>1)secs.push({id:"diff",ar:C.diff.ar,sub:C.diff.sub,color:C.diff.color,icon:C.diff.icon,n:prog["diff|seen"]?1:0,t:1});
@@ -1066,13 +1067,16 @@ WG.celllab=function(box,done){
  wheel()};
 })();
 
+if(window.CELLKEY&&WG.celllab)WG[CELLKEY]=WG.celllab;
+
+
 
 var WGK5=[[/^الخلية وأنواعها$/,"celllab"],[/^الجهاز الهيكلي$/,"joint3d"],[/^الجهاز العضلي$/,"muscle3d"],[/^الجلد$/,"skin3d"],[/^التكهرب$/,"charge3d"],[/^الكشاف الكهربائي$/,"elec3d"],[/^أنواع المواد وخصائصها$/,"pure3d"],[/^طرائق فصل المواد$/,"sep3d"],[/^التغيرات الفيزيائية والكيميائية$/,"states3d"],[/^الطاقة وأشكالها$/,"energy3d"],[/^تحولات الطاقة$/,"gen3d"],[/^الطاقة والبيئة$/,"env3d"],[/^ظواهر مرتبطة بالكهرباء السكونية$/,"lightning3d"],[/^المياه في فلسطين$/,"water3d"],[/^النفط والغاز الطبيعي$/,"oil3d"]];
 function w3lite(c){var n=parseInt(c.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return "rgb("+Math.round(r+(255-r)*.5)+","+Math.round(g+(255-g)*.5)+","+Math.round(b+(255-b)*.5)+")"}
 function W3(box,H,build,pick,oy){oy=oy||0;
  var cv=wEl("canvas","w3c"),ctx,W,S,ry=.6,rx=-.3,drag=null,moved=0,sel=null,sc=[],still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
  box.appendChild(cv);cv.style.height=H+"px";
- function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth||320;cv.width=W*d;cv.height=H*d;ctx=cv.getContext("2d");ctx.setTransform(d,0,0,d,0,0);S=Math.min(W/270,H/240)}
+ function size(){var d=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth||320;cv.width=W*d;cv.height=H*d;ctx=cv.getContext("2d");ctx.setTransform(d,0,0,d,0,0);ctx.lineJoin="round";S=Math.min(W/270,H/240)}
  size();
  function pr(x,y,z){y-=oy;var cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),x1=x*cy-z*sy,z1=x*sy+z*cy,y1=y*cx-z1*sx,z2=y*sx+z1*cx,k=420/(420+z2);return {x:W/2+x1*S*k,y:H/2-y1*S*k,z:z2,k:k*S}}
  function paint(d){var m=d.m,a=m.al==null?1:m.al,hi=m.id&&m.id==sel&&!m.nh;ctx.globalAlpha=a;
