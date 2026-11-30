@@ -13,10 +13,11 @@ function w3Sh(c,f){var k=c+"|"+Math.round(f*40);if(w3ShC[k])return w3ShC[k];var 
  return w3ShC[k]="rgb("+Math.round(r)+","+Math.round(g)+","+Math.round(b)+")"}
 /* مجسّم إهليلجي (عضو/خلية/رأس) من أسطحٍ مظلَّلة؛ o: {id,al,hl,nu,nv,bias,bx,by,bz (انتفاخ موضعي)} */
 function w3Ell(cx,cy,cz,rx,ry,rz,c,o){o=o||{};var nu=o.nu||14,nv=o.nv||7,out=[],i,j,hl=o.hl?.2:0;
- function pt(u,v){var cv=Math.cos(v),x=cv*Math.cos(u),y=Math.sin(v),z=cv*Math.sin(u);return [cx+rx*x,cy+ry*y,cz+rz*z]}
+ function pt(u,v){var cv=Math.cos(v),x=cv*Math.cos(u),y=Math.sin(v),z=cv*Math.sin(u),k=1+(o.bump||0)*Math.sin(u*(o.bf||6))*Math.sin(v*(o.bf||6)*.8+1);return [cx+rx*x*k,cy+ry*y*k,cz+rz*z*k]}
  for(i=0;i<nu;i++)for(j=0;j<nv;j++){var u0=i/nu*6.2832,u1=(i+1)/nu*6.2832,v0=-1.5708+j/nv*3.1416,v1=-1.5708+(j+1)/nv*3.1416,um=(u0+u1)/2,vm=(v0+v1)/2,
    nx=Math.cos(vm)*Math.cos(um)/rx,ny=Math.sin(vm)/ry,nz=Math.cos(vm)*Math.sin(um)/rz,nl=Math.sqrt(nx*nx+ny*ny+nz*nz)||1,d=(-.35*nx+.75*ny+.55*nz)/nl,
    col=w3Sh(c,Math.max(.45,Math.min(1.12,.74+.34*d))+hl);
+   if(o.cut&&o.cut(um,vm))continue;
    out.push({k:"p",p:[pt(u0,v0),pt(u1,v0),pt(u1,v1),pt(u0,v1)],c:col,st:o.al==null?col:null,al:o.al,id:o.id,nh:1,bias:o.bias||0})}
  return out}
 /* أنبوبٌ منحنٍ يمرّ بنقاطٍ (قطعٌ كبسولية متّصلة) */
@@ -42,7 +43,7 @@ function w3Lab(box,c,done){
  var seen={},sel=null,fin=0,mode=c.modes?c.modes[0][0]:"",st=c.st||{},cv,info,mi,hk=wEl("div"),sl=wEl("div"),hp=wEl("div"),total=0,k,lab={};
  if(c.modes)for(k in c.P)total+=c.P[k].length;else total=c.P.length;
  var need=Math.min(total,c.need||total);
- cv=W3(box,c.H||250,function(){var it=c.build(mode,sel,st,Date.now()/700);return c.sc?w3Scale(it,c.sc):it},function(id){pick(id)},c.oy);
+ cv=W3(box,c.H||250,function(){var it=c.build(mode,sel,st,Date.now()/700);return c.sc||c.mv?w3Scale(it,c.sc||1,c.mv):it},function(id){pick(id)},c.oy);
  info=w3Info(box,c.intro[0],c.intro[1]);mi=wMission(box,"");box.appendChild(hk);box.appendChild(sl);box.appendChild(hp);
  function plist(){return c.modes?c.P[mode]:c.P}
  function pick(id){if(c.onpick)c.onpick(id,st,lab);if(!c.T[id])return;sel=id;cv.sel(id);seen[id]=1;info(c.T[id][0],c.T[id][1]);parts()}
@@ -68,8 +69,8 @@ function w3Heart(sel,t,o){var out=[],ox=o.ox,p=1+.035*Math.max(0,Math.sin(t*5)),
  return out}
 
 /* تكبير/تصغير مشهدٍ كاملٍ حول المركز (لضبط حجم المجسّم داخل اللوحة) */
-function w3Scale(it,f){var q=function(a){return [a[0]*f,a[1]*f,a[2]*f]};return it.map(function(m){var n={},k;for(k in m)n[k]=m[k];
- if(m.k=="s"){n.x*=f;n.y*=f;n.z*=f;n.r*=f}else if(m.k=="c"){n.a=q(m.a);n.b=q(m.b);n.r*=f}else if(m.k=="p")n.p=m.p.map(q);else if(m.k=="t"){n.x*=f;n.y*=f;n.z*=f}return n})}
+function w3Scale(it,f,mv){mv=mv||[0,0,0];var q=function(a){return [a[0]*f+mv[0],a[1]*f+mv[1],a[2]*f+mv[2]]};return it.map(function(m){var n={},k;for(k in m)n[k]=m[k];
+ if(m.k=="s"||m.k=="t"){n.x=m.x*f+mv[0];n.y=m.y*f+mv[1];n.z=m.z*f+mv[2];if(m.r)n.r=m.r*f}else if(m.k=="c"){n.a=q(m.a);n.b=q(m.b);n.r*=f}else if(m.k=="p")n.p=m.p.map(q);return n})}
 /* قرصٌ محوره z (عجلة/ضابط): مركز، نصف القطر، نصف السماكة */
 function w3DiskZ(cx,cy,cz,r,hz,c,o){o=o||{};var n=o.n||12,out=[],i,fr=[],bk=[];
  for(i=0;i<n;i++){var a0=i/n*6.2832,a1=(i+1)/n*6.2832,col=w3Sh(c,.72+.3*Math.cos(a0+.8));
@@ -77,3 +78,14 @@ function w3DiskZ(cx,cy,cz,r,hz,c,o){o=o||{};var n=o.n||12,out=[],i,fr=[],bk=[];
   fr.push([cx+r*Math.cos(a0),cy+r*Math.sin(a0),cz+hz]);bk.push([cx+r*Math.cos(a0),cy+r*Math.sin(a0),cz-hz])}
  out.push({k:"p",p:fr,c:w3Sh(c,1.1),st:w3Sh(c,1.1),id:o.id,nh:1,bias:(o.bias||0)-.5},{k:"p",p:bk,c:w3Sh(c,.75),st:w3Sh(c,.75),id:o.id,nh:1,bias:(o.bias||0)+.5});
  if(o.hl)out.forEach(function(m){m.c=m.st=w3Sh(c,1.2)});return out}
+
+/* قرصٌ محوره x (طبلة الأذن/قزحية العين) */
+function w3DiskX(cx,cy,cz,r,hx,c,o){o=o||{};var n=o.n||14,out=[],i,fr=[],bk=[];
+ for(i=0;i<n;i++){var a0=i/n*6.2832,a1=(i+1)/n*6.2832,col=w3Sh(c,.74+.3*Math.cos(a0+.8));
+  out.push({k:"p",p:[[cx-hx,cy+r*Math.cos(a0),cz+r*Math.sin(a0)],[cx-hx,cy+r*Math.cos(a1),cz+r*Math.sin(a1)],[cx+hx,cy+r*Math.cos(a1),cz+r*Math.sin(a1)],[cx+hx,cy+r*Math.cos(a0),cz+r*Math.sin(a0)]],c:col,st:col,al:o.al,id:o.id,nh:1,bias:o.bias||0});
+  fr.push([cx+hx,cy+r*Math.cos(a0),cz+r*Math.sin(a0)]);bk.push([cx-hx,cy+r*Math.cos(a0),cz+r*Math.sin(a0)])}
+ var f1=w3Sh(c,o.hl?1.25:1.08),f2=w3Sh(c,.8);out.push({k:"p",p:fr,c:f1,st:f1,al:o.al,id:o.id,nh:1,bias:(o.bias||0)-.5},{k:"p",p:bk,c:f2,st:f2,al:o.al,id:o.id,nh:1,bias:(o.bias||0)+.5});return out}
+/* حلزونٌ (قوقعة): نقاطٌ تلتفّ حول محور y من نصف قطر r0 إلى r1 وارتفاع h */
+function w3Spiral(cx,cy,cz,r0,r1,h,turns,n){var p=[],i;for(i=0;i<=n;i++){var f=i/n,a=f*turns*6.2832,r=r0+(r1-r0)*f;p.push([cx+r*Math.cos(a),cy+h*f,cz+r*Math.sin(a)])}return p}
+/* حلقةٌ (قنواتٌ هلالية): دائرة في مستوى محدَّد (pl: "xy" أو "yz" أو "xz") */
+function w3Ring(cx,cy,cz,r,pl,n){var p=[],i;for(i=0;i<=n;i++){var a=i/n*6.2832,c=r*Math.cos(a),s=r*Math.sin(a);p.push(pl=="xy"?[cx+c,cy+s,cz]:pl=="yz"?[cx,cy+c,cz+s]:[cx+c,cy,cz+s])}return p}

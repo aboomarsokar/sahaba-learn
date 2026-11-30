@@ -1,4 +1,4 @@
-/*h:fe56ab216f*/ /* أنشطة تفاعلية للعربية (9): مولَّد من tools/arabic_act/act-9.json بـ tools/arabic_act/wire.py — لا يُعدَّل يدوياً. */
+/*h:582130334d*/ /* أنشطة تفاعلية للعربية (9): مولَّد من tools/arabic_act/act-9.json بـ tools/arabic_act/wire.py — لا يُعدَّل يدوياً. */
 window.ACT = {
 "u7|المفعول به": [
 {

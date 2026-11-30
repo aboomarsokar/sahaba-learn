@@ -68,7 +68,7 @@ WG.celllab=function(box,done){
  function total(){var n=0;KINDS.forEach(function(k){n+=cnt(k)});return n}
  function allParts(){var n=0;KINDS.forEach(function(k){n+=k.parts.length});return n}
  function stop(){if(tm){clearTimeout(tm);clearInterval(tm);tm=null}}
- function top(title,backTxt,backFn){var t=wEl("div","cl-top"),h=wEl("h4",null,title),b=wEl("button","cl-back",backTxt);b.onclick=backFn;t.appendChild(h);t.appendChild(b);return t}
+ function top(title,backTxt,backFn){var t=wEl("div","cl-top"),h=wEl("h4",null,title),b=wEl("button","cl-back",backTxt);b.onclick=backFn;t.appendChild(h);if(!(KINDS.length==1&&!C.diff&&backTxt=="◂ الخلايا"))t.appendChild(b);return t}
  function lead(){var r=R.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)window.scrollTo({top:window.scrollY+r.top-70,behavior:still?"auto":"smooth"})}
  /* انتقال ناعم بين الشاشات: تلاشٍ وانزلاق للخارج ثم ظهور الجديد */
  function go(fn){if(busy)return;stop();
@@ -76,7 +76,8 @@ WG.celllab=function(box,done){
   busy=1;R.classList.add("cl-out");
   setTimeout(function(){R.classList.remove("cl-out");fn();R.classList.add("cl-enter");lead();setTimeout(function(){R.classList.remove("cl-enter");busy=0},430)},220)}
  /* ---- العجلة ---- */
- function wheel(){K=null;P=null;stop();R.innerHTML="";
+ function wheel(){if(KINDS.length==1&&!C.diff){kind(KINDS[0].id);return}   /* نوعٌ واحد بلا مقارنة (علوم ٦): بلا عجلة */
+  K=null;P=null;stop();R.innerHTML="";
   R.appendChild(wEl("div","cl-pick","اختر من أين تبدأ ↓"));
   var secs=KINDS.map(function(k){return{id:k.id,ar:k.ar,sub:k.sub,color:k.color,icon:k.icon,n:cnt(k),t:k.parts.length,kind:1}});
   if(C.diff&&KINDS.length>1)secs.push({id:"diff",ar:C.diff.ar,sub:C.diff.sub,color:C.diff.color,icon:C.diff.icon,n:prog["diff|seen"]?1:0,t:1});

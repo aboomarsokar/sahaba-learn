@@ -725,16 +725,17 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
   function actBtn(u, i) {            /* زرّ «نشاط تفاعلي» بعد الدرس إن كانت له أنشطة */
     var k = u.id + "|" + i.t, a = window.ACT && ACT[k]; if (!a || !window.ActAr) return null;
     var d = a.filter(function (x, n) { return AS[k + "#" + n]; }).length;
-    return h("button", { cls: "btn alt", style: "margin:0 0 12px", t: "🎮 نشاط تفاعلي" + (a.length > 1 ? " (" + a.length + " أنشطة)" : "") + (d >= a.length ? " ✓" : ""), on: { click: function () { location.hash = "act/" + encodeURIComponent(k); } } });
+    return h("button", { cls: "btn", style: "margin:12px 0", t: "🎮 نشاط تفاعلي" + (a.length > 1 ? " (" + a.length + " أنشطة)" : "") + (d >= a.length ? " ✓" : ""), on: { click: function () { location.hash = "act/" + encodeURIComponent(k); } } });
   }
   function actPage(key) {
     var acts = window.ACT && ACT[key], p = key.split("|"), u = findUnit(p[0]);
     if (!acts || !window.ActAr) return home();
     var box = h("div", null);
     ActAr.page(box, acts, { onDone: function (i, r) { var kk = key + "#" + i; if (!AS[kk]) { AS[kk] = r.score + "/" + r.total; save(); try { Durra.earn(5, "نشاط تفاعلي"); toast("🎮 +٥ دُرّات على النشاط"); } catch (e) {} } } });
-    app.replaceChildren(top("🎮 " + p[1], true), h("div", { cls: "kind", t: (u ? u.n + " — " : "") + "أنشطة من درس «" + p[1] + "»" }), box, h("button", { cls: "btn alt", t: "‹ العودة إلى الدرس", on: { click: function () { history.length > 1 ? history.back() : (location.hash = "unit/" + p[0]); } } }));
+    app.replaceChildren(top("🎮 " + p[1], true), h("div", { cls: "kind", t: (u ? u.n + " — " : "") + "أنشطة من درس «" + p[1] + "»" }), box, h("button", { cls: "btn", t: "‹ العودة إلى الدرس", on: { click: function () { history.length > 1 ? history.back() : (location.hash = "unit/" + p[0]); } } }));
     nav("sub");
   }
+/*act-ar-end*/
   function unit(id, tab) {
     var u = findUnit(id); if (!u) return home(); var sem = semOf(id);
     S.last = id; S.seen = S.seen || {}; S.seen[id] = 1; save();

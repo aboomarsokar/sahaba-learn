@@ -17,25 +17,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 HERE = Path(__file__).resolve().parent
 MARK = "/*act-ar*/"
-
-IDX_HTML = [
-    ('<script src="data/quiz.js"></script>', '<script src="data/quiz.js"></script>\n<script src="data/act.js"></script>\n<script src="../../shared/activities_ar.js"></script>'),
-    ('  function unit(id, tab) {', MARK + r'''
+MARK_END = "/*act-ar-end*/"
+BLOCK = r'''
   var AS = S.act = S.act || {};
   function actBtn(u, i) {            /* زرّ «نشاط تفاعلي» بعد الدرس إن كانت له أنشطة */
     var k = u.id + "|" + i.t, a = window.ACT && ACT[k]; if (!a || !window.ActAr) return null;
     var d = a.filter(function (x, n) { return AS[k + "#" + n]; }).length;
-    return h("button", { cls: "btn alt", style: "margin:0 0 12px", t: "🎮 نشاط تفاعلي" + (a.length > 1 ? " (" + a.length + " أنشطة)" : "") + (d >= a.length ? " ✓" : ""), on: { click: function () { location.hash = "act/" + encodeURIComponent(k); } } });
+    return h("button", { cls: "btn", style: "margin:12px 0", t: "🎮 نشاط تفاعلي" + (a.length > 1 ? " (" + a.length + " أنشطة)" : "") + (d >= a.length ? " ✓" : ""), on: { click: function () { location.hash = "act/" + encodeURIComponent(k); } } });
   }
   function actPage(key) {
     var acts = window.ACT && ACT[key], p = key.split("|"), u = findUnit(p[0]);
     if (!acts || !window.ActAr) return home();
     var box = h("div", null);
     ActAr.page(box, acts, { onDone: function (i, r) { var kk = key + "#" + i; if (!AS[kk]) { AS[kk] = r.score + "/" + r.total; save(); try { Durra.earn(5, "نشاط تفاعلي"); toast("🎮 +٥ دُرّات على النشاط"); } catch (e) {} } } });
-    app.replaceChildren(top("🎮 " + p[1], true), h("div", { cls: "kind", t: (u ? u.n + " — " : "") + "أنشطة من درس «" + p[1] + "»" }), box, h("button", { cls: "btn alt", t: "‹ العودة إلى الدرس", on: { click: function () { history.length > 1 ? history.back() : (location.hash = "unit/" + p[0]); } } }));
+    app.replaceChildren(top("🎮 " + p[1], true), h("div", { cls: "kind", t: (u ? u.n + " — " : "") + "أنشطة من درس «" + p[1] + "»" }), box, h("button", { cls: "btn", t: "‹ العودة إلى الدرس", on: { click: function () { history.length > 1 ? history.back() : (location.hash = "unit/" + p[0]); } } }));
     nav("sub");
   }
-  function unit(id, tab) {'''),
+'''
+
+IDX_HTML = [
+    ('<script src="data/quiz.js"></script>', '<script src="data/quiz.js"></script>\n<script src="data/act.js"></script>\n<script src="../../shared/activities_ar.js"></script>'),
+    ('  function unit(id, tab) {', MARK + BLOCK + MARK_END + '\n  function unit(id, tab) {'),
     ('cur[2].forEach(function (i) { if (i.jr) cards.push(ruleCard(u, i)); else cards.push(h("div", null, lessonView(u, i, function () { unit(id, cur[0]); }))); });',
      'cur[2].forEach(function (i) { if (i.jr) cards.push(ruleCard(u, i)); else cards.push(h("div", null, lessonView(u, i, function () { unit(id, cur[0]); }))); var ab = actBtn(u, i); if (ab) cards.push(ab); });'),
     ('else if (p[0] === "jr") journey(decodeURIComponent(p[1]));', 'else if (p[0] === "act") actPage(decodeURIComponent(p[1])); else if (p[0] === "jr") journey(decodeURIComponent(p[1]));'),
@@ -45,7 +47,10 @@ IDX_HTML = [
 def patch_html(g):
     p = ROOT / "arabic" / g / "index.html"
     s = p.read_text(encoding="utf-8")
-    if MARK in s:
+    if MARK in s:                       # حُقن سابقاً: حدّث الكتلة فقط
+        i, j = s.index(MARK), s.index(MARK_END)
+        s = s[:i] + MARK + BLOCK + s[j:]
+        p.write_text(s, encoding="utf-8")
         return
     for a, b in IDX_HTML:
         assert s.count(a) == 1, (g, a[:60], s.count(a))

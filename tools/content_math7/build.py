@@ -17,6 +17,8 @@ data = {"cfg": cfg, "units": units, "pack": "", "books": [], "imgs": {}}
 html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
 assert html.count("/*DATA*/") == 1
 html = html.replace("/*W3MORE*/", "")
+_d = ROOT / "tools" / "math_act"
+html = html.replace("/*MATHACT*/", (_d / "math_act.js").read_text(encoding="utf-8") + "\n" + (_d / "map.js").read_text(encoding="utf-8"))
 html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", "الرياضيات").replace("__GRADE__", "الصف السابع")
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "index.html").write_text(html, encoding="utf-8")
@@ -26,8 +28,9 @@ OUT.mkdir(parents=True, exist_ok=True)
     "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
               {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
 sw = (ROOT / "math" / "9" / "sw.js").read_text(encoding="utf-8")
-sw = sw.replace("math9-", "math7-").replace('P + "v5"', 'P + "v2"').replace("(الثامن)", "(السابع)")
-assert 'const P = "math7-"' in sw and 'P + "v2"' in sw
+import re
+sw = re.sub(r'P \+ "v\d+"', 'P + "v3"', sw.replace("math9-", "math7-")).replace("(الثامن)", "(السابع)")
+assert 'const P = "math7-"' in sw and 'P + "v3"' in sw
 (OUT / "sw.js").write_text(sw, encoding="utf-8")
 pre = json.load(open(ROOT / "math" / "9" / "precache.json", encoding="utf-8"))
 (OUT / "precache.json").write_text(json.dumps(pre, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")

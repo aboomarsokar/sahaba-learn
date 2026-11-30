@@ -17,6 +17,8 @@
 "../../shared/fonts/aref-ruqaa-arabic-700.woff2",
 "../../shared/wisdom.js",
 "../../shared/offline.js",
-"../../shared/motion.js"
+"../../shared/motion.js",
+"./data/act.js",
+"../../shared/activities_ar.js"
 ]
 }

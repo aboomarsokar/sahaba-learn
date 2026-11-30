@@ -246,12 +246,44 @@ def w3grade(d: str) -> str:
     return (ROOT / "tools" / "sci3d" / "w3_lib.js").read_text(encoding="utf-8") + "\n" + f.read_text(encoding="utf-8")
 
 
+def mathact_js(sid: str) -> str:
+    """أنشطة الرياضيات التفاعلية (tools/math_act): تُحقن في تطبيقات math/* فقط."""
+    if not sid.startswith("math"):
+        return ""
+    d = ROOT / "tools" / "math_act"
+    return (d / "math_act.js").read_text(encoding="utf-8") + "\n" + (d / "map.js").read_text(encoding="utf-8")
+
+
+CELL_IMG = {"5": "content5/img", "6": "content_sci6/img_cell", "8": "content8/img_cell"}   # مجلّد صور درس الخلية لكلّ صف (map.json فيه؛ قيمه قد تشير نسبياً إلى مجلّدٍ آخر)
+
+
+def cell_imgs(c: dict):
+    """صور درس الخلية للتطبيق: ({مفتاح: اسم}, {اسم: ملف المصدر}) أو ({}, {}) إن لم يكن له درس خلية."""
+    g = str(c.get("grade", "8"))
+    d = ROOT / "tools" / CELL_IMG[g] if c["dir"].startswith("science/") and g in CELL_IMG else None
+    if not d or not (d / "map.json").exists():
+        return {}, {}
+    imgs, src = {}, {}
+    for k, v in json.loads((d / "map.json").read_text(encoding="utf-8")).items():
+        p = (d / f"{v}.webp").resolve()
+        imgs[k] = p.stem
+        src[p.stem] = p
+    return imgs, src
+
+
+def cell_js(c: dict) -> str:
+    """إعدادات درس الخلية للصف (tools/content_cell/cell-<الصف>.js) + المحرّك؛ يُحقن في علوم ٥ و٦ و٨ فقط."""
+    f = ROOT / "tools" / "content_cell" / f"cell-{c.get('grade', '8')}.js"
+    if not c["dir"].startswith("science/") or not f.exists():
+        return ""
+    return "\n" + f.read_text(encoding="utf-8") + "\n" + (ROOT / "tools" / "cell_lab.js").read_text(encoding="utf-8") + "\nif(window.CELLKEY&&WG.celllab)WG[CELLKEY]=WG.celllab;\n"
+
+
 def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
-    imgdir = ROOT / "tools" / "content5" / "img"
-    imgs = json.loads((imgdir / "map.json").read_text(encoding="utf-8")) if sid == "science5" and (imgdir / "map.json").exists() else {}
+    imgs, imgsrc = cell_imgs(c)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
     shutil.rmtree(out, ignore_errors=True)
@@ -259,23 +291,22 @@ def build(sid: str) -> None:
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
     extra = (ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") if sid == "science5" else ""
-    cellcfg = ROOT / "tools" / "content_cell" / f"cell-{c.get('grade')}.js"      # درس الخلية التفاعلي: المحرّك + إعدادات الصف
-    if cellcfg.exists():
-        extra += "\n" + cellcfg.read_text(encoding="utf-8") + "\n" + (ROOT / "tools" / "cell_lab.js").read_text(encoding="utf-8")
+    extra += cell_js(c)      # درس الخلية التفاعلي: إعدادات الصف + المحرّك (علوم ٥ و٦ و٨)
     html = html.replace("/*W3MORE*/", extra)
+    html = html.replace("/*MATHACT*/", mathact_js(sid))
     html = html.replace("/*W3GRADE*/", w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
     (out / "index.html").write_text(html, encoding="utf-8")
     if imgs:
         (out / "images").mkdir()
         for n in sorted(set(imgs.values())):
-            shutil.copy(imgdir / f"{n}.webp", out / "images" / f"{n}.webp")
+            shutil.copy(imgsrc[n], out / "images" / f"{n}.webp")
     (out / "manifest.webmanifest").write_text(json.dumps({
         "name": f"{c['name']} — {c.get('gradeName', 'الصف الثامن')}", "short_name": c["short"], "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone",
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v7", "science": "v7", "science9": "v8"}.get(sid) or ("v6" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v7", "science": "v8", "science9": "v8", "math5": "v5", "math": "v7", "math9": "v6"}.get(sid) or ("v6" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
