@@ -258,7 +258,11 @@ def build(sid: str) -> None:
     out.mkdir(parents=True)
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
-    html = html.replace("/*W3MORE*/", ((ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") + "\n" + (ROOT / "tools" / "cell_lab.js").read_text(encoding="utf-8")) if sid == "science5" else "")
+    extra = (ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") if sid == "science5" else ""
+    cellcfg = ROOT / "tools" / "content_cell" / f"cell-{c.get('grade')}.js"      # درس الخلية التفاعلي: المحرّك + إعدادات الصف
+    if cellcfg.exists():
+        extra += "\n" + cellcfg.read_text(encoding="utf-8") + "\n" + (ROOT / "tools" / "cell_lab.js").read_text(encoding="utf-8")
+    html = html.replace("/*W3MORE*/", extra)
     html = html.replace("/*W3GRADE*/", w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
     (out / "index.html").write_text(html, encoding="utf-8")
@@ -271,7 +275,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v7", "science": "v7", "science9": "v8"}.get(sid) or ("v5" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v7", "science": "v7", "science9": "v8"}.get(sid) or ("v6" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]

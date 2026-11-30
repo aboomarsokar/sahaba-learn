@@ -98,6 +98,7 @@
   }
   function msg(root, text, kind) { root.className = "aa-msg" + (kind ? " " + kind : ""); root.textContent = text; }
   function shake(el) { el.classList.remove("aa-shake"); void el.offsetWidth; el.classList.add("aa-shake"); }
+  function plain(t) { return String(t).replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/[.,،؛:؟!«»"()\-–]/g, "").trim(); }
   function vib(ms) { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} }
 
   /* ===== سحب أو ضغط: يفرّق بين النقرة والسحب ===== */
@@ -158,7 +159,7 @@
     return frame(act, "تصنيف", ctx, function (body, api) {
       var cats = act.cats, items = act.items.map(function (it, i) { return { w: it[0], c: it[1], why: it[2] || "", i: i, tries: 0 }; }), left = items.length, firstOk = 0, selected = null;
       var pool = h("div", "aa-pool"), bks = h("div", "aa-buckets"), m = h("div", "aa-msg", "اسحب البطاقة إلى مجموعتها، أو اضغطها ثم اضغط المجموعة."), bkEls = [];
-      bks.style.setProperty("--n", Math.min(cats.length, 3));
+      bks.style.setProperty("--n", cats.length === 4 ? 2 : Math.min(cats.length, 3));
       cats.forEach(function (c, ci) {
         var b = h("div", "aa-bk", null, [h("b", "", c)]); b.setAttribute("role", "button"); b.tabIndex = 0;
         function tapB() { if (selected) place(selected, ci, b); }
@@ -171,7 +172,7 @@
           msg(m, "✓ " + it.w + (it.why ? " — " + it.why : ""), "ok");
           if (!left) api.finish(firstOk, items.length);
         } else {
-          it.tries++; vib(40); it.el.classList.add("no"); shake(it.el); setTimeout(function () { it.el.classList.remove("no"); }, 700);
+          it.tries++; vib(40); if (selected === it) selected = null; it.el.classList.remove("sel"); it.el.classList.add("no"); shake(it.el); setTimeout(function () { it.el.classList.remove("no"); }, 700);
           msg(m, "ليست في «" + cats[ci] + "». تأمّل الكلمة في جملتها ثم جرّب مجموعةً أخرى.", "no");
         }
       }
@@ -300,7 +301,8 @@
   function pick(act, ctx) {
     return frame(act, "اختر من النصّ", ctx, function (body, api) {
       var raw = String(act.text).replace(/\[\[([^\]|]*)(?:\|([^\]]*))?\]\]/g, function (_, w, n) { return "\u0001" + w.replace(/ /g, "\u0003") + "\u0002" + (n ? "\u0004" + n.replace(/ /g, "\u0003") + "\u0005" : ""); });
-      var total = 0, found = 0, wrong = 0, ask = act.ask || {}, pending = null, targets = [];
+      var total = 0, found = 0, wrong = 0, ask = act.ask || {}, askP = {}, pending = null, targets = [];
+      Object.keys(ask).forEach(function (k) { askP[plain(k)] = ask[k]; });
       var q = h("div", "aa-msg", act.q || "اضغط على الكلمات المطلوبة في الفقرة."), cnt = h("div", "aa-hint", ""), text = h("div", "aa-text"), box = h("div");
       raw.split("\n").forEach(function (line) {
         var par = h("p");
@@ -310,7 +312,7 @@
           if (t.indexOf("\u0001") >= 0) { isT = true; t = t.replace(/[\u0001\u0002]/g, ""); }
           t = t.replace(/\u0003/g, " ");
           var w = h("span", "aa-w", t); w.setAttribute("role", "button"); w.tabIndex = 0;
-          if (isT) { total++; var core = t.replace(/[.,،؛:؟!«»"()\-–]/g, "").trim(); var o = { el: w, note: note, done: false, core: core }; targets.push(o); (function (o) { function tp() { tapT(o); } w.addEventListener("click", tp); key(w, tp); })(o); }
+          if (isT) { total++; var core = plain(t); var o = { el: w, note: note, done: false, core: core }; targets.push(o); (function (o) { function tp() { tapT(o); } w.addEventListener("click", tp); key(w, tp); })(o); }
           else { (function (w) { function tp() { if (pending) return; wrong++; w.classList.add("no"); vib(40); shake(w); setTimeout(function () { w.classList.remove("no"); }, 650); msg(q, "ليست هي. أعد قراءة المطلوب: " + (act.q || ""), "no"); } w.addEventListener("click", tp); key(w, tp); })(w); }
           par.appendChild(w); par.appendChild(D.createTextNode(" "));
         });
@@ -319,7 +321,7 @@
       function upd() { cnt.textContent = "وجدتَ " + ar(found) + " من " + ar(total); }
       function ok(o) { o.done = true; found++; o.el.classList.add("ok"); o.el.setAttribute("data-lock", "1"); msg(q, "✓ " + (o.note || "إجابة صحيحة."), "ok"); upd(); if (found === total) api.finish(Math.max(0, total - wrong) , total, wrong ? ar(wrong) + " ضغطات خاطئة" : "بلا أخطاء"); }
       function tapT(o) {
-        if (o.done || pending) return; var a = ask[o.core];
+        if (o.done || pending) return; var a = askP[o.core];
         if (!a) return ok(o);
         pending = o; o.el.classList.add("sel"); box.textContent = "";
         var b = h("div", "aa-ask", null, [h("b", "", a.q || "ما إعرابها؟")]);

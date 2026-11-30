@@ -213,8 +213,9 @@
       '.ea-chip.sel{border-color:#ffc107;box-shadow:0 0 0 3px rgba(255,193,7,.45)}.ea-chip.off{opacity:.35;pointer-events:none}',
       '.ea-chip.good,.ea-cell.good{background:#d9f3e4;border-color:#00a152;color:#0a5230}.ea-chip.bad,.ea-cell.bad{background:#fde4e2;border-color:#e53935;color:#8a1c18}',
       '.ea-ghost{position:fixed;z-index:120;pointer-events:none;opacity:.92;transform:translate(-50%,-50%) scale(1.06);box-shadow:0 8px 22px rgba(0,0,0,.28)}',
+      '.ea-bank.stick{position:sticky;bottom:-28px;z-index:5;margin:10px -4px 0;background:var(--bg2,#FAF6EB);box-shadow:0 -6px 14px rgba(0,0,0,.12);border:2px solid #ffc107}',
       '.ea-bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0;padding:10px;border-radius:16px;background:rgba(255,193,7,.14);min-height:64px;direction:ltr}',
-      '.ea-sent{background:var(--bg3,#fff);border:2px solid var(--cardBd);border-radius:14px;padding:10px 12px;margin-bottom:10px;direction:ltr;text-align:left;line-height:2.2;font-size:1.02rem}',
+      '.ea-sent{background:var(--bg3,#fff);border:2px solid var(--cardBd);border-radius:14px;padding:10px 12px;margin-bottom:10px;direction:ltr;text-align:left;line-height:2;font-size:1.02rem}',
       '.ea-sent .clue{display:block;direction:rtl;text-align:right;color:var(--muted);font-size:.82rem;line-height:1.5;margin-top:2px}',
       '.ea-blank{display:inline-block;min-width:78px;min-height:34px;vertical-align:middle;border:2px dashed #c9902f;border-radius:10px;margin:0 3px;padding:0 8px;text-align:center;line-height:30px;font-weight:700}',
       '.ea-blank.hot{background:rgba(255,193,7,.35);border-style:solid}.ea-blank.good{border:2px solid #00a152;background:#d9f3e4;color:#0a5230}.ea-blank.bad{border-color:#e53935;background:#fde4e2}',
@@ -290,9 +291,9 @@
   /* ---------- المشغّلات ---------- */
   function Session(host, ctx, kind, data, finish) {
     var S = { mistakes: 0, total: 0 };
-    S.prog = function (i, n) { var p = host.querySelector('.ea-prog'); if (p) { p.querySelector('u').style.width = Math.round(i / n * 100) + '%'; p.querySelector('span').textContent = i + ' / ' + n; } };
+    S.prog = function (i, n) { var p = host.querySelector('.ea-prog'); if (p) { p.querySelector('u').style.width = Math.round(i / n * 100) + '%'; p.querySelector('span').innerHTML = '<bdi dir="ltr">' + i + ' / ' + n + '</bdi>'; } };
     S.frame = function (title, n) {
-      host.innerHTML = '<div class="ea-prog"><span>0 / ' + n + '</span><i><u></u></i></div><div class="ea-title">' + esc(title) + '</div><div id="eaPlay"></div>';
+      host.innerHTML = '<div class="ea-prog"><span><bdi dir="ltr">0 / ' + n + '</bdi></span><i><u></u></i></div><div class="ea-title">' + esc(title) + '</div><div id="eaPlay"></div>';
       return host.querySelector('#eaPlay');
     };
     S.ok = function () { ctx.beep && ctx.beep(true); };
@@ -311,7 +312,7 @@
       var p = it.text.split('___');
       return '<div class="ea-sent">' + esc(p[0]) + '<span class="ea-blank" data-drop="' + i + '" data-i="' + i + '"></span>' + esc(p[1]) + (it.clue ? '<span class="clue">' + esc(it.clue) + '</span>' : '') + '</div>';
     }).join('');
-    area.innerHTML = html + '<div class="ea-msg" id="cM"></div><div class="ea-bank" id="cB"></div>';
+    area.innerHTML = html + '<div class="ea-msg" id="cM"></div><div class="ea-bank stick" id="cB"></div>';
     var bank = area.querySelector('#cB'), msg = area.querySelector('#cM');
     function tryPut(chip, blank) {
       var it = d.items[+blank.dataset.i];
@@ -419,7 +420,7 @@
     area.innerHTML = '<div class="ea-mem" id="mG"></div><div class="ea-msg" id="mM">الحركات: 0</div>';
     var grid = area.querySelector('#mG'), msg = area.querySelector('#mM');
     cards.forEach(function (c) {
-      var b = el('button', 'ea-card', '<i class="b">؟</i><i class="f' + (c.en ? ' en' : '') + '">' + esc(c.t) + '</i>'); b.type = 'button'; grid.appendChild(b);
+      var b = el('button', 'ea-card', '<i class="b">؟</i><i class="f' + (c.en ? ' en' : '') + '">' + esc(c.t) + '</i>'); b.type = 'button'; b.dataset.k = c.k; grid.appendChild(b);
       b.addEventListener('click', function () {
         if (lock || b.classList.contains('up') || b.classList.contains('hit')) return;
         b.classList.add('up'); open.push({ b: b, c: c });
