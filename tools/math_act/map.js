@@ -91,11 +91,13 @@ var M={
  [/^الجداول التكرارية$/,"bars",{}],
  [/^مقاييس النزعة المركزية للجداول التكرارية$/,"stats",{kind:"central",focus:["mean","median","mode"]}],
  [/^الانحراف المعياري للجداول التكرارية$/,"stats",{kind:"spread",focus:["range","sd0","meanrange"]}]]};
+function fixSq(box){var busy=0;function run(){if(busy)return;busy=1;var w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT),n,L=[];while(n=w.nextNode())if(/[√∛]/.test(n.nodeValue))L.push(n);L.forEach(function(n){var v=n.nodeValue.replace(/\u2066?([√∛])((?:[٠-٩0-9]|٫)+|\([^)]*\))\u2069?/g,"\u2066$1$2\u2069");if(v!==n.nodeValue)n.nodeValue=v});busy=0}
+ new MutationObserver(run).observe(box,{childList:true,subtree:true,characterData:true});run()}
 function nz(s){return String(s).replace(/[ً-ٰٟـ]/g,"")}
 window.MAMAP=M;
 window.MAK=function(dir,t){var L=M[dir];if(!L)return null;t=nz(t).trim();
  for(var i=0;i<L.length;i++)if(L[i][0].test(t)){var key="ma"+dir.replace("/","_")+"_"+i;
-  if(!WG[key])(function(e){WG[key]=function(box,done){MA.style();box.classList.add("maw");var s=e[3]||SAY[e[1]];if(s)box.appendChild(wEl("div","mai","💡 "+s));MA[e[1]](box,done,JSON.parse(JSON.stringify(e[2])))}})(L[i]);
+  if(!WG[key])(function(e){WG[key]=function(box,done){MA.style();box.classList.add("maw");fixSq(box);var s=e[3]||SAY[e[1]];if(s)box.appendChild(wEl("div","mai","💡 "+s));MA[e[1]](box,done,JSON.parse(JSON.stringify(e[2])))}})(L[i]);
   return key}
  return null};
 })();

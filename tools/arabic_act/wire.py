@@ -59,12 +59,12 @@ def patch_html(g):
 
 
 def vocab_pairs(vocab, n, maxw, maxm):
-    seen, out = set(), []
+    seen, seenm, out = set(), set(), []
     for w, m in vocab:
         w = w.strip(); m = m.strip()
-        if w in seen or w == m or len(w) > maxw or len(m) > maxm or "،" in w:
+        if w in seen or m in seenm or w == m or len(w) > maxw or len(m) > maxm or "،" in w or "↔" in w or "(" in m:
             continue
-        seen.add(w); out.append([w, m])
+        seen.add(w); seenm.add(m); out.append([w, m])
     if len(out) <= n:
         return out
     step = len(out) / n

@@ -1,5 +1,6 @@
 {
 "files": [
+"./data/act.js",
 "./data/curriculum.js",
 "./data/dict.js",
 "./data/quiz.js",
@@ -8,6 +9,7 @@
 "./icon-512.png",
 "./index.html",
 "./manifest.webmanifest",
+"../../shared/activities_ar.js",
 "../../shared/durra.js",
 "../../shared/intro.js",
 "../../shared/kinex.jpg",

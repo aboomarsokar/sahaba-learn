@@ -1,4 +1,4 @@
-/*h:a18b319e2f*/ /* أنشطة تفاعلية للعربية (8): مولَّد من tools/arabic_act/act-8.json بـ tools/arabic_act/wire.py — لا يُعدَّل يدوياً. */
+/*h:4686b62db9*/ /* أنشطة تفاعلية للعربية (8): مولَّد من tools/arabic_act/act-8.json بـ tools/arabic_act/wire.py — لا يُعدَّل يدوياً. */
 window.ACT = {
 "u6|الطباق": [
 {

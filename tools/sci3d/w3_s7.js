@@ -42,7 +42,7 @@ WG.endo7=function(box,done){
  w3Lab(box,{H:295,sc:.86,mv:[0,-6,0],P:P,T:T,st:{fear:0},view:{},
   intro:["الغدد الصماء","المس الغدد الملوّنة في الجسم لتعرف موقع كلّ غدة وهرموناتها. حرّك المنزلق لتتخيّل موقفاً مخيفاً."],msg:"اكتشف الغدد الصماء",okmsg:"✅ عرفت مواقع الغدد الصماء وهرموناتها!",
   build:function(m,sel,st,t){var o=[],H=function(x){return sel==x},fr=st.fear/100,bt=Math.max(0,Math.sin(t*(4+fr*9)));
-   o=o.concat(w3Ell(0,94,0,22,26,22,"#ffe0b2",{al:.3,nu:12,nv:8}),w3Tube([[0,72,0],[0,60,0]],8,"#ffe0b2",{al:.3}),w3Ell(0,22,0,38,52,20,"#ffe0b2",{al:.22,nu:14,nv:8}),w3Tube([[-40,50,0],[-60,-10,0]],7,"#ffe0b2",{al:.22}),w3Tube([[40,50,0],[60,-10,0]],7,"#ffe0b2",{al:.22}),w3Tube([[-14,-34,0],[-16,-110,0]],9,"#ffe0b2",{al:.22}),w3Tube([[14,-34,0],[16,-110,0]],9,"#ffe0b2",{al:.22}));
+   o=o.concat(w3Body(.22));
    o=o.concat(w3Ell(-22,18,-6,8,12,8,"#cfd8dc",{al:.7,nu:8,nv:5}),w3Ell(22,18,-6,8,12,8,"#cfd8dc",{al:.7,nu:8,nv:5}),w3Ell(2,38,2,11+bt*2.5,13+bt*2.5,10+bt*2,"#e53935",{nu:10,nv:6}));
    o=o.concat(w3Ell(0,92,4,6.5,5.5,6,"#ab47bc",{id:"pit",hl:H("pit"),nu:10,nv:6}),w3Ell(-9,66,5,8,5.5,5,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(9,66,5,8,5.5,5,"#00acc1",{id:"thy",hl:H("thy"),nu:10,nv:6}),w3Ell(0,66,5,3,4,4,"#00acc1",{id:"thy",hl:H("thy"),nu:8,nv:5}),
     w3Tube([[-16,8,2],[0,6,4],[18,8,2]],5.5,"#ffa000",{id:"pan"}),w3Ell(-22,30+fr*0,-6,6+fr*3,5+fr*3,5+fr*3,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}),w3Ell(22,30,-6,6+fr*3,5+fr*3,5+fr*3,"#43a047",{id:"adr",hl:H("adr"),nu:8,nv:5}));

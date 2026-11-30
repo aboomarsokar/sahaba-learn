@@ -68,7 +68,7 @@
     ".aa-ask b{display:block;margin-bottom:6px}",
     ".aa-ask .aa-chip{margin:3px}",
     ".aa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}",
-    ".aa-card{position:relative;height:92px;perspective:600px;cursor:pointer;touch-action:manipulation}",
+    ".aa-card{position:relative;height:92px;perspective:600px;cursor:pointer;touch-action:manipulation;overflow:hidden;border-radius:14px}",
     ".aa-card>i{position:absolute;inset:0;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:4px;text-align:center;font-style:normal;font-weight:700;font-size:.9rem;line-height:1.45;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .35s}",
     ".aa-card .f{background:linear-gradient(135deg," + GOOD + ",#0a5230);color:#fff;font-size:1.5rem}",
     ".aa-card .b{background:var(--solid,#fff);border:2px solid " + GOLD + ";color:var(--ink,#0a5230);transform:rotateY(180deg)}",
