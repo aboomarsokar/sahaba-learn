@@ -924,14 +924,14 @@ function loadMap(cb){if(G.TTSMAP||mapState==2||typeof document=="undefined")retu
  var done=function(){if(mapState==2)return;mapState=2;MAP=null;WIX=null;cacheL={};var q=mapCbs.splice(0);q.forEach(function(f){try{f()}catch(e){}})};
  try{var s=document.createElement("script");s.src="tts-map.js";s.onload=done;s.onerror=done;document.head.appendChild(s);setTimeout(done,4500)}catch(e){done()}}
 /* ======================= الصوت العربي ======================= */
-var voice=null,state="wait",t0=0,pollT=0,waiters=[];
+var voice=null,state="wait",t0=0,pollT=0,waiters=[],blind=false;
 function vscore(v){var l=String(v.lang||"").replace(/_/g,"-").toLowerCase();if(l.indexOf("ar")!=0||(l.length>2&&l[2]!="-"))return -1;var s=l=="ar-sa"?3:l=="ar-eg"?2:1;if(v.localService)s+=1.5;return s}
 function bestOf(vs){var b=null,bs=-1;(vs||[]).forEach(function(v){var s=vscore(v);if(s>bs){bs=s;b=v}});return b}
 function setState(s){if(state==s)return;state=s;try{document.documentElement.classList.toggle("tts-none",s=="none")}catch(e){}if(s!="wait"){var w=waiters.splice(0);w.forEach(function(f){try{f(s=="ok")}catch(e){}})}}
 function scan(){var vs=[];try{vs=speechSynthesis.getVoices()||[]}catch(e){}var b=bestOf(vs);if(b){voice=b;setState("ok");return true}return false}
 function init(){if(typeof speechSynthesis=="undefined"||typeof SpeechSynthesisUtterance=="undefined"){setState("none");return}
  t0=Date.now();if(scan())return;try{speechSynthesis.addEventListener("voiceschanged",scan)}catch(e){try{speechSynthesis.onvoiceschanged=scan}catch(x){}}
- pollT=setInterval(function(){if(scan()){clearInterval(pollT);return}if(Date.now()-t0>2200){clearInterval(pollT);setState("none")}},250)}
+ pollT=setInterval(function(){if(scan()){clearInterval(pollT);return}if(Date.now()-t0>2200){clearInterval(pollT);blind=true;setState("ok")}},250)}
 function whenReady(f){if(state=="wait")waiters.push(f);else f(state=="ok")}
 /* ======================= سرعة القراءة ======================= */
 function slow(){return ls(KR)=="slow"}
@@ -940,10 +940,11 @@ function auto(){return ls(KA)=="1"}
 /* ======================= محرّك التشغيل ======================= */
 var run=0,itok=0,cur=null,wd=0,gap=0;
 function cancelNow(){try{speechSynthesis.cancel()}catch(e){}}
-function say(text,cb,tok){var u;try{u=new SpeechSynthesisUtterance(text)}catch(e){return cb()}
+function failBlind(){if(!blind)return;blind=false;itok++;try{cancelNow()}catch(e){}try{endRun(true)}catch(e){}setState("none");noVoice()}
+function say(text,cb,tok){var u,started=false;try{u=new SpeechSynthesisUtterance(text)}catch(e){return cb()}
  u.lang=voice&&voice.lang?String(voice.lang).replace(/_/g,"-"):"ar-SA";if(voice)u.voice=voice;u.rate=rate();u.pitch=1;u.volume=1;var fin=false;
  function f(){if(fin)return;fin=true;clearTimeout(wd);if(tok!=itok)return;cb()}
- u.onend=f;u.onerror=f;clearTimeout(wd);wd=setTimeout(function(){if(tok!=itok||fin)return;cancelNow();f()},4000+text.length*(slow()?260:190));
+ u.onstart=function(){started=true};u.onend=f;u.onerror=function(e){if(blind&&!started&&e&&/language|synthesis|invalid|not-allowed|unavailable/i.test(String(e.error||""))){failBlind();return}f()};if(blind)setTimeout(function(){if(blind&&!started&&tok==itok&&!fin)failBlind()},3500);clearTimeout(wd);wd=setTimeout(function(){if(tok!=itok||fin)return;cancelNow();f()},4000+text.length*(slow()?260:190));
  try{speechSynthesis.speak(u)}catch(e){f()}}
 function paint(btn,on){if(!btn)return;btn.classList.toggle("on",!!on);if(btn.dataset.tts=="all"){btn.textContent=on?"⏹ إيقاف":"🔊 اسمع"}else if(btn.classList.contains("tts1"))btn.textContent=on?"⏹":"🔊";var row=btn.parentNode;if(row&&row.classList&&row.classList.contains("ttsrow")){var sk=row.querySelector(".tts-skip");if(sk)sk.hidden=!on}}
 function hl(el,on){if(!el)return;el.classList.toggle("ttsh",!!on);if(on){try{var r=el.getBoundingClientRect(),h=innerHeight;if(r.top<70||r.bottom>h-90)el.scrollIntoView({block:"center",behavior:"smooth"})}catch(e){}}}
