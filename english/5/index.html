@@ -41,7 +41,7 @@ if(/[?&]debug=1/.test(location.search))addEventListener('error',function(e){try{
   --word:#0a5230; --shadow:rgba(17,61,46,.15);
   color-scheme:light;
 }
-:root[data-fs="s"]{font-size:14px} :root[data-fs="m"]{font-size:16px} :root[data-fs="l"]{font-size:18.5px}
+:root[data-fs="s"]{font-size:19.2px} :root[data-fs="m"]{font-size:21.9px} :root[data-fs="l"]{font-size:25.3px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{
@@ -623,7 +623,10 @@ body.has-tabs .toast{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
 .ptile.pimg .bd{top:0;inset-inline-start:6px;transform:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}
 .ptile.pimg.done .pim img{filter:drop-shadow(0 0 0 2px #2fbf71) drop-shadow(0 4px 8px rgba(0,0,0,.25))}
 .mi.pc{background:color-mix(in srgb,var(--pc) 28%,transparent)!important;border-color:var(--pc)!important;color:inherit!important}
-[data-speak],[data-say],#qSay{display:none!important}
+.sayb{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:var(--bg3,#fff);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;display:inline-grid;place-items:center;padding:0;touch-action:manipulation}
+.sayb:active{transform:scale(.92);background:var(--gold)}
+.nosay .sayb,.nosay #vAll{display:none!important}
+#vAll{display:flex;margin:.7rem auto 0;min-height:44px}
 /* --- المفردات: مستطيل مقسوم نصفين --- */
 .vrect{padding:0;overflow:hidden;position:relative;display:flex;flex-direction:column;min-height:280px}
 .vrect .vtop{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;padding:1.2rem 1rem;border-bottom:3px solid var(--wc);background:color-mix(in srgb,var(--wc) 12%,transparent)}
@@ -863,6 +866,20 @@ body.sm-notr .sm-ans .aa,body.sm-notr .sm-q .qa,body.sm-notr .sm-ex .ar{display:
 #summaries .sv{color:#9a5b0f;font-weight:700;background:rgba(202,166,134,.28);border-radius:5px;padding:0 .2em}
 #summaries .sg{color:#fff;background:var(--sg3);font-weight:700;border-radius:5px;padding:0 .25em}
 #summaries .sm-empty{padding:1.5rem;text-align:center;color:var(--sm);background:var(--sc);border-radius:16px;border:1px dashed var(--sb)}
+/*FS37*/
+#home .topbar{flex-wrap:wrap;row-gap:.4rem}
+#home .hello{flex:1 1 100%;order:-1}
+.hello-t{font-size:clamp(1.1rem,5vw,1.45rem)}
+.penta b{font-size:clamp(.85rem,3.6vw,1.1rem)}
+.penta small{font-size:.58rem;line-height:1.2}
+.penta .in{padding-top:20%;gap:.15rem}
+.penta svg{width:26px;height:26px}
+.tabbar button{font-size:.56rem;white-space:nowrap}
+.vrect .w{font-size:2rem;text-align:center;overflow-wrap:anywhere}
+.vrect .m{font-size:1.45rem}
+.vrect .vsen .x{font-size:1.05rem}
+.vrect .vsen .xa{font-size:.95rem}
+/*FS37END*/
 </style>
 </head>
 <body>
@@ -1592,10 +1609,18 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     var chosen=set[lang==='ar'?'voiceAr':'voiceEn'];            /* صوت اختاره الطالب بنفسه */
     if(chosen){var c=vs.filter(function(v){return v.name===chosen})[0];if(c)return c}
     var want=set.voice==='f'?FEMALE:MALE,avoid=set.voice==='f'?MALE:FEMALE;
-    if(lang==='en')vs.sort(function(a,b){return (/en-(gb|us)/i.test(b.lang)?1:0)-(/en-(gb|us)/i.test(a.lang)?1:0)});
+    if(lang==='en'){var q=function(x){return /en[-_]us/i.test(x.lang)?2:/en[-_]gb/i.test(x.lang)?1:0};vs.sort(function(a,b){return q(b)-q(a)})}
     return vs.filter(function(v){return want.test(v.name)})[0]||vs.filter(function(v){return !avoid.test(v.name)})[0]||vs[0];
   }
-  if('speechSynthesis' in window&&speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',function(){});
+  /* لا صوت إنجليزي على الجهاز: نُخفي أزرار النطق ونُنبّه مرّة واحدة */
+  var noEnWarned=false;
+  function checkEn(){
+    var none=!('speechSynthesis' in window)||(voices().length>0&&!voices().some(function(v){return /^en/i.test(v.lang||'')}));
+    document.documentElement.classList.toggle('nosay',none);
+    if(none&&!noEnWarned){noEnWarned=true;toast(T('لا يوجد صوت إنجليزي على جهازك، لذلك أُخفيت أزرار النطق','No English voice on this device, so the sound buttons are hidden'))}
+  }
+  if('speechSynthesis' in window&&speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',checkEn);
+  setTimeout(checkEn,1200);
   /* ===== الصوت: تسجيلات رجل جاهزة داخل التطبيق (audio/)، وصوت الجهاز بديلٌ لما لا تسجيل له ===== */
   var AUDIO=window.LEXORA_AUDIO||{en:{},ar:{}},AU=new Audio(),auOk=false,playTok=0;
   AU.preload='auto';
@@ -1618,6 +1643,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     if(!('speechSynthesis' in window)){toast(T('جهازك لا يدعم النطق','Your device does not support speech'));cb();return}
     var u=new SpeechSynthesisUtterance(text),v=pickVoice(l);
     if(l==='ar'&&!v&&voices().length){toast(T('لا يوجد صوت عربي على جهازك','No Arabic voice on this device'));cb();return}
+    if(l==='en'&&!v&&voices().length){checkEn();cb();return}
     u.lang=v?v.lang:(l==='ar'?'ar-SA':'en-US');if(v)u.voice=v;
     var custom=v&&v.name===set[l==='ar'?'voiceAr':'voiceEn'];
     u.rate=rate?rate*.8:(set.slow?.6:.8);u.volume=1;
@@ -2020,6 +2046,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       groups[u].forEach(function(w){
         h+='<div class="card word"><div class="top">'+
           '<button class="icon-btn sm" type="button" data-del="'+w.id+'" aria-label="'+T('حذف','Delete')+'"><svg><use href="#i-trash"/></svg></button>'+
+          '<button class="sayb" type="button" data-say="'+w.id+'" aria-label="'+T('استمع','Listen')+'">🔊</button>'+
 
           '<span class="en">'+esc(w.en)+'</span></div><div class="ar">'+esc(w.ar)+'</div>'+(w.ex?'<div class="ex">'+esc(w.ex)+'</div>':'')+'</div>';
       });
@@ -2029,7 +2056,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   $('dList').addEventListener('click',function(e){
     var b=e.target.closest('button');if(!b)return;
     var id=b.dataset.say||b.dataset.del,w=dict.filter(function(x){return x.id==id})[0];if(!w)return;
-    if(b.dataset.say)speak([[w.en,'en'],[w.ar,'ar'],[w.ex,'en']]);
+    if(b.dataset.say)speak([[w.en,'en'],[w.ex,'en']],null,{rate:set.slow?0:1});
     else if(confirm(T('حذف «'+w.en+'» من قاموسك؟','Delete “'+w.en+'”?'))){dict=dict.filter(function(x){return x.id!=id});save(K.dict,dict);renderDict()}
   });
   $('dForm').addEventListener('submit',function(e){
@@ -2288,9 +2315,10 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   }
   function nextBtn(label,fn){var b=document.createElement('button');b.type='button';b.className='btn gold next';b.innerHTML='<span>'+label+'</span>';b.addEventListener('click',fn);return b}
   function hl(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>')}
-  function sayBtn(){return ''}
+  function sayBtn(t,r){return t?'<button class="sayb" type="button" data-speak="'+esc(t)+'" data-lang="en" data-rate="'+(r||1.06)+'" aria-label="'+T('استمع','Listen')+'">🔊</button>':''}
   $('stage').addEventListener('click',function(e){
-    var b=e.target.closest('[data-speak]');if(b){e.stopPropagation();speak(b.dataset.speak,b.dataset.lang);return}
+    var kw=e.target.closest('.swg .sw');if(kw){speak([[kw.querySelector('b').textContent,'en']],null,{rate:set.slow?0:1});return}
+    var b=e.target.closest('[data-speak]');if(b){e.stopPropagation();speak(b.dataset.speak,b.dataset.lang,{rate:set.slow?0:(+b.dataset.rate||0)});return}
     var ex=e.target.closest('.exl.tap');if(ex&&!e.target.closest('button')){var a=ex.querySelector('.a');if(a){a.hidden=!a.hidden;ex.classList.toggle('open',!a.hidden);if(!a.hidden)speak([[a.textContent,'ar']])}return}
     var t=e.target.closest('[data-tf]');if(t){var box=t.parentNode,to=box.querySelector('.to');to.hidden=false;box.querySelector('.a').hidden=false;t.remove();beep(true);speak(to.textContent)}
   });
@@ -2445,12 +2473,20 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       var w=v[i],col=WCOL[i%WCOL.length],last=i===v.length-1;saveSub({s:0,i:i});
       area.innerHTML=phaseBar(0)+'<div class="card vrect flip" id="fc" style="--wc:'+col+'">'+
         '<button class="vstar" type="button" id="vStar" aria-label="'+T('المفضّلة','Favourite')+'">☆</button>'+
-        '<div class="vtop"><span class="em">'+emImg(w.em)+'</span><span class="w">'+esc(w.en)+'</span></div>'+
+        '<div class="vtop"><span class="em">'+emImg(w.em)+'</span><span class="w">'+esc(w.en)+'</span>'+sayBtn(w.en,1)+'</div>'+
         '<div class="vbot"><span class="m">'+esc(w.ar)+'</span></div>'+
-        (w.ex?'<div class="vsen"><span class="x">'+enHl(w)+'</span></div>'+
+        (w.ex?'<div class="vsen"><span class="x">'+enHl(w)+'</span>'+sayBtn(w.ex)+'</div>'+
           (w.exAr?'<div class="vsen ar"><span class="xa">'+arHl(w)+'</span></div>':''):'')+'</div>'+
         '<div class="navrow"><button class="icon-btn sm" type="button" id="vPrev" aria-label="السابق"><svg style="transform:scaleX(-1)"><use href="#i-back"/></svg></button>'+
         '<bdi dir="ltr">'+(i+1)+' / '+v.length+'</bdi><span style="width:38px"></span></div>';
+      var allB=document.createElement('button');allB.type='button';allB.id='vAll';allB.className='btn';allB.textContent='🔊 '+T('اقرأ الكلمات وأمثلتها كلها','Read all words and examples');
+      var allOn=false;allB.addEventListener('click',function(){
+        if(allOn){allOn=false;stopVoice();allB.textContent='🔊 '+T('اقرأ الكلمات وأمثلتها كلها','Read all words and examples');return}
+        var parts=[];v.forEach(function(x){parts.push([x.en,'en']);if(x.ex)parts.push([x.ex,'en'])});
+        allOn=true;allB.textContent='⏹ '+T('إيقاف','Stop');
+        speak(parts,null,{rate:set.slow?0:1.06,done:function(){allOn=false;allB.textContent='🔊 '+T('اقرأ الكلمات وأمثلتها كلها','Read all words and examples')}});
+      });
+      area.appendChild(allB);
       area.appendChild(nextBtn(last?T('اختبر نفسك في الكلمات ◀','Quiz me on the words ◀'):T('انتقل إلى الكلمة التالية ◀','Next word ◀'),function(){if(last)quiz();else{i++;words()}}));
       bindStar(w);
       $('vPrev').addEventListener('click',function(){if(i>0){i--;words()}});
