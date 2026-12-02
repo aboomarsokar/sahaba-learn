@@ -45,7 +45,7 @@ function prep(secs,ls){var out=[];
 /* ---- رسم البلوكات الخاصة ---- */
 function esc2(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function blk(b){
- if(b.t=="img"){var f=window.PA&&PA[b.k];return f?'<figure class="pfig">'+f()+(b.c?'<figcaption>'+esc2(b.c)+'</figcaption>':'')+'</figure>':""}
+ if(b.t=="img"){var f=window.PA&&PA[b.k];return f?'<figure class="pfig">'+(window.PAH&&PAH.has(b.k)?PAH.wrap(b.k):f())+(b.c?'<figcaption>'+esc2(b.c)+'</figcaption>':'')+'</figure>':""}
  if(b.t=="pick")return '<div class="pk" data-ia data-ex="'+esc2(b.ex||"")+'"><div class="qh">'+esc2(b.q)+'<small>اضغط على كلّ الإجابات الصحيحة</small></div><div>'+b.o.map(function(o,i){return '<button type="button" class="pkb" data-i="'+i+'" data-ok="'+(o.ok?1:0)+'">'+esc2(o.s)+'</button>'}).join("")+'</div><div class="pkf"></div></div>';
  if(b.t=="ord"){var n=b.v.length,sh=n==2?1:n==3?1:Math.floor(n/2),idx=b.v.map(function(_,i){return (i+sh)%n});
   return '<div class="od" data-ia><div class="qh">'+esc2(b.h)+'<small>اضغط الخطوات بالترتيب الصحيح</small></div><div class="odl">'+b.v.map(function(_,i){return '<div><i>'+AR(i+1)+'</i><span></span></div>'}).join("")+'</div>'+idx.map(function(i){return '<button type="button" class="odb" data-i="'+i+'">'+esc2(b.v[i])+'</button>'}).join("")+'<div class="pkf"></div></div>'}
@@ -54,6 +54,7 @@ function blk(b){
  return null}
 /* ---- بعد الرسم: ربط التفاعل وتظليل الكلمات ---- */
 function wire(ls,deck){
+ if(window.PAH)PAH.wire(deck);
  [].forEach.call(deck.querySelectorAll(".pk"),function(c){var bs=c.querySelectorAll(".pkb"),tot=0,got=0,f=c.querySelector(".pkf");[].forEach.call(bs,function(b){if(b.dataset.ok=="1")tot++});
   [].forEach.call(bs,function(b){b.onclick=function(){if(b.disabled)return;if(b.dataset.ok=="1"){b.classList.add("ok");b.disabled=true;got++;f.innerHTML=kx(1);if(got==tot){[].forEach.call(bs,function(x){x.disabled=true});f.innerHTML=kx(1)+(c.dataset.ex?'<div style="margin-top:4px">💡 '+esc2(c.dataset.ex)+'</div>':"");iaDone(c)}}else{b.classList.add("bad");b.disabled=true;f.innerHTML=kx(0)+'<div>ليس هذا؛ حاول مرة أخرى.</div>'}}})});
  [].forEach.call(deck.querySelectorAll(".od"),function(c){var f=c.querySelector(".pkf"),slots=c.querySelectorAll(".odl div"),bs=c.querySelectorAll(".odb"),k=0,n=slots.length;
