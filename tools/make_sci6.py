@@ -80,6 +80,7 @@ def build(units):
          "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": mp.LINKS.get("science6"), "pre": "sci6-",
          "unitsHint": "أربع وحدات من رزمة العلوم والحياة: المجهر والكائنات الدقيقة وتركيب المادة، والعناصر والحركة والقوّة، والدوران والبناء الضوئي، والكهرباء والتمغنط. اضغط وحدة لترى دروسها."}
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
+    cfg["primary"] = True
     imgs, imgsrc = mp.cell_imgs(c)   # صور درس الخلية (بكتيريا)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [], "imgs": imgs}
     out = ROOT / c["dir"]
@@ -87,6 +88,7 @@ def build(units):
     out.mkdir(parents=True)
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
+    html = html.replace("/*PRIMARY*/", mp.primary_js("science6"))
     html = html.replace("/*W3MORE*/", mp.cell_js(c))
     html = html.replace("/*W3GRADE*/", mp.w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c["gradeName"])
@@ -100,7 +102,7 @@ def build(units):
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v4"'), encoding="utf-8")
+    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v5"'), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
