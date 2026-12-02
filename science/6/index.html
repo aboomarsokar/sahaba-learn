@@ -258,7 +258,7 @@ function svg(k,cls){return '<svg viewBox="0 0 64 64" '+(cls?'class="'+cls+'" ':'
 var NAV=[["home","الرئيسية",'<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>'],["lessons","دروسي",'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z M12 6v14"/>'],["quizzes","الاختبارات",'<path d="M9 3h6M10 3v6L4 20a1.5 1.5 0 0 0 1.4 2h13.2A1.5 1.5 0 0 0 20 20L14 9V3"/><path d="M7.5 15h9"/>'],["points","نقاطي",'<path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/>'],["me","حسابي",'<circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c.8-4.6 4.3-6.5 8.5-6.5s7.7 1.9 8.5 6.5z"/>']];
 if(CFG.theme=="math")NAV=[NAV[0],["lessons","الدروس",NAV[1][2]],["points","الإنجازات",'<path d="M7 4h10v5a5 5 0 0 1-10 0z M7 6H4v2a3 3 0 0 0 3 3 M17 6h3v2a3 3 0 0 1-3 3 M12 14v4 M8 21h8"/>'],["me","الملف",NAV[4][2]]];
 function nav(on){return '<nav class="nav" style="--n:'+NAV.length+'">'+NAV.map(function(n){return '<a href="#'+n[0]+'"'+(on===n[0]?' class="on"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+n[2]+'</svg>'+n[1]+'</a>'}).join("")+'</nav>'}
-function topbar(t,back){return '<div class="top"><a class="ib" href="'+(back||"#home")+'" aria-label="رجوع">›</a><h1>'+esc(t)+'</h1>'+(CFG.primary&&window.PRIM?PRIM.snd():"")+'<a class="ib" href="../../index.html" aria-label="بوابة الصحابة التعليمية">🏠</a></div>'}
+function topbar(t,back){return '<div class="top"><a class="ib" href="'+(back||"#home")+'" aria-label="رجوع">›</a><h1>'+esc(t)+'</h1>'+(CFG.primary&&window.PRIM?PRIM.snd():(CFG.tts&&window.TTS?TTS.autoBtn():""))+'<a class="ib" href="../../index.html" aria-label="بوابة الصحابة التعليمية">🏠</a></div>'}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 /* ---------- الرئيسية ---------- */
 var query="";
@@ -349,7 +349,7 @@ function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();
   [].forEach.call(document.querySelectorAll(".chk"),function(c){var q=chk[+c.dataset.i],key=u+"-"+l+"|"+q.q;[].forEach.call(c.querySelectorAll(".ck-o"),function(b){b.onclick=function(){if(c.dataset.done)return;c.dataset.done=1;iaDone(c);var j=+b.dataset.j,ok=j==q.a;
    [].forEach.call(c.querySelectorAll(".ck-o"),function(o,k){if(k==q.a)o.classList.add("ok");else if(k==j)o.classList.add("bad")});
    var f=c.querySelector(".ck-f");if(ok){var add=!S.chk[key];f.innerHTML=(CFG.primary&&window.PRIM?PRIM.kx(1):"✅ أحسنت!")+(add?" +٢ نقطة":"");if(add){S.chk[key]=1;S.xp+=2;save()}}else f.innerHTML=(CFG.primary&&window.PRIM?PRIM.kx(0):"")+"💡 "+esc((ls.hints||{})[q.q]||("الجواب الصحيح: «"+q.o[q.a]+"»"))}})});
-  iaWire();if(CFG.primary&&window.PRIM)PRIM.after(ls,$("#deck"));var wb=document.getElementById("wgbox");if(wb&&wk)WG[wk](wb,function(){wdone(wk+u+"-"+l,wb)});window.scrollTo(0,0)}
+  iaWire();if(CFG.primary&&window.PRIM)PRIM.after(ls,$("#deck"));else if(CFG.tts&&window.TTS)try{TTS.decorate($("#deck"))}catch(e){}var wb=document.getElementById("wgbox");if(wb&&wk)WG[wk](wb,function(){wdone(wk+u+"-"+l,wb)});window.scrollTo(0,0)}
  function go(i){rev=i<deckI;deckI=Math.max(0,Math.min(n-1,i));paint()}
  $("#pv").onclick=function(){go(deckI-1)};$("#nx2").onclick=function(){go(deckI+1)};
  var sx=null,dk=$("#deck");dk.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});dk.addEventListener("touchend",function(e){if(sx==null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)go(deckI+(dx<0?1:-1))},{passive:true});
@@ -371,6 +371,7 @@ function startDaily(){var x=dailyUnit(),all=x.uq.slice(),r=dayNum(),qs=[];for(va
 function quiz(){if(!cur)return home();var c=cur,q=c.qs[c.i];if(!q)return finish();
  var h='<div class="top" style="flex-direction:column;align-items:stretch;gap:8px"><div style="display:flex;align-items:center;gap:12px"><a class="ib" href="'+c.spec.back+'" aria-label="خروج">✕</a><h1>'+esc(c.spec.title)+'</h1><span>'+ar(c.i+1)+' / '+ar(c.qs.length)+'</span></div><div class="prog"><i style="width:'+Math.round(c.i*100/c.qs.length)+'%"></i></div></div><div class="body">'+(q.k?'<span class="kk">'+(q.k=="p"?"🧪 تطبيقي":"📖 نظري")+'</span>':"")+'<div class="q">'+esc(q.q)+'</div><div id="ops">'+q.o.map(function(o,i){return '<button class="op" data-i="'+i+'">'+esc(o)+'</button>'}).join("")+'</div><div id="fb"></div></div>';
  $("#app").innerHTML=h;
+ if(CFG.tts&&!CFG.primary&&window.TTS)try{TTS.quizDecor($(".q"),function(){return [].slice.call(document.querySelectorAll("#ops .op"))})}catch(e){}
  [].forEach.call(document.querySelectorAll("#ops .op"),function(b){b.onclick=function(){if(c.ans!=null)return;var i=+b.dataset.i;c.ans=i;var ok=i==q.a;if(ok)c.sc++;
   [].forEach.call(document.querySelectorAll("#ops .op"),function(x,j){if(j==q.a)x.classList.add("ok");else if(j==i)x.classList.add("bad")});
   var fb=(ok?'<div class="hint" style="background:#e5f6ec;border-color:var(--ok)">'+(CFG.primary&&window.PRIM?PRIM.kx(1):"✅ أحسنت!")+'</div>':'<div class="hint">'+(CFG.primary&&window.PRIM?PRIM.kx(0):"")+'💡 '+esc(q.h||"راجع شرح الدرس ثم أعد المحاولة. الجواب الصحيح: «"+q.o[q.a]+"»")+'</div>');
@@ -795,7 +796,8 @@ var css='.fxcv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:no
 (function(){try{var s=document.createElement("style");s.textContent=css;document.head.appendChild(s)}catch(e){}})();
 return {sndBtn:sndBtn,tgl:tgl,react:react,cardDone:cardDone,termOf:termOf,mtBlock:mtBlock,para:para,extra:extra,card:card,wire:wire,burst:burst,sfx:sfx}})();
 
-/* قراءة صوتية «🔊 اسمع» لدروس الابتدائي (math5 / science5 / math6 / science6) — يُحقن مع primary_fx.js حين CFG.primary فقط.
+/* قراءة صوتية «🔊 اسمع» — الابتدائي (math5 / science5 / math6 / science6: يُحقن مع primary_fx.js حين CFG.primary)،
+   والصفوف ٧–٩ (math7/8/9 وscience7/8/9) بالصوت وحده حين CFG.tts (وضع «lite»: زرّ اسمع أسفل عنوان البطاقة + 🔊 على أسئلة التحقّق والاختبارات + 🎧 تلقائي)، بلا قراءة تدريجية ولا تغيير في الخط.
    - speechSynthesis بصوتٍ عربي (ar-SA ثم ar-EG ثم أيّ ar، والمحلّي أولاً) ويُعاد البحث عنه ~٢ث (أندرويد يتأخّر).
    - النصّ المنطوق: نصّ مشكَّل من tts-map.js (يُحمَّل كسولاً عند أول ضغطة؛ مفتاحه norm(النص)) وإلا النصّ العادي، ثم fix() لتطبيع الرموز والأرقام.
    - القراءة مقاطع (≤٢٠٠ حرف) بالتتابع؛ الإيقاف والتخطّي؛ تظليل الفقرة الجارية؛ تتزامن مع القراءة التدريجية (PFX.reveal عبر card.__rv).
@@ -805,6 +807,7 @@ return {sndBtn:sndBtn,tgl:tgl,react:react,cardDone:cardDone,termOf:termOf,mtBloc
 var G=typeof window!="undefined"?window:globalThis;
 var KR="sahaba-tts-rate",KA="sahaba-tts-auto",KM="sahaba-tts-msg";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function lite(){return !(typeof CFG!="undefined"&&CFG&&CFG.primary)}   /* CFG من نطاق التطبيق (القالب)؛ غيابه (اختبار Node) = lite */
 /* ======================= تطبيع النص (يطابق tools/tts_data/norm.py) ======================= */
 function norm(s){return String(s==null?"":s).replace(/[ً-ٰٟۖ-ۭـ]/g,"").replace(/ /g," ").replace(/\s+/g," ").trim()}
 /* ======================= أرقام بالكلمات (للكسور والعشرية) ======================= */
@@ -846,6 +849,7 @@ function fix(s){s=String(s==null?"":s);
  s=s.replace(/(\d)\s*(كم|سم|مم|م|كغ|غ|مل|ث)(?![ء-يً-ٟ])/g,function(m,d,u){var n={"كم":"كِيلُومِتْر","سم":"سَنْتِيمِتْر","مم":"مِلِّيمِتْر","م":"مِتْر","كغ":"كِيلُوغْرَام","غ":"غْرَام","مل":"مِلِلِتْر","ث":"ثَانِيَة"}[u];return d+" "+n});
  s=s.replace(/(\d)\s*°\s*(?:[Cc]|م|س)?/g,function(m){return /[Ccمس]$/.test(m.trim())?m.replace(/°.*$/,"")+" دَرَجَةً مِئَوِيَّة":m.replace(/°.*$/,"")+" دَرَجَة"}).replace(/°/g," دَرَجَة ");
  /* أسّ */
+ if(lite())s=s.replace(/⁻([⁰¹²³⁴-⁹]+)/g,function(m,d){return " أُسّ سَالِب "+d.split("").map(function(c){return SUP[c]||c}).join("")+" "});
  s=s.replace(/([⁰¹²³⁴-⁹]+)/g,function(m){return " أُسّ "+m.split("").map(function(c){return SUP[c]||c}).join("")+" "});
  s=s.replace(/\^\s*\(?\s*(−|-)?\s*(\d+)\s*\)?/g,function(m,n,d){return " أُسّ "+(n?"سَالِب ":"")+d+" "});
  /* جذور وثوابت */
@@ -866,11 +870,21 @@ function fix(s){s=String(s==null?"":s);
  /* فراغات الأسئلة */
  s=s.replace(/_{2,}|▁+|\.{4,}|(?:\.\s){3,}\.?/g," فَرَاغ ").replace(/…|\.{3}/g," ، ");
  s=s.replace(/\u0001/g," فَرَاغ ");
+ if(lite())s=s.replace(/(\d|(?:^|[^ء-ي])[أبجدهسصعلمنقطك])\s*[\/⁄]\s*(?=\d|[أبجدهسصعلمنقطك](?![ء-ي]))/g,"$1 عَلَى ");   /* أ/ب ، ٣/ب ← «على» لا «أو» */
  s=s.replace(/\s*\/\s*/g," أَوْ ");
  /* حروف مفردة: أ ب ج / س + ٣ */
+ if(lite())s=latin(symbols(s));
  s=letters(s);
  s=s.replace(/[()\[\]{}«»"“”‘’'`#|\\~^_]/g," ").replace(/\s*=>\s*/g," ").replace(/\*/g," ");
  return s.replace(/\s+([،؛؟!.,:])/g,"$1").replace(/\s+/g," ").trim()}
+/* لاتينية (الصفوف ٧–٩: رموز العناصر والصيغ وsin/cos وx وy…): تُهجّأ أسماء الحروف بالعربية؛ والرموز السفلية ₂ أرقام */
+var LAT={a:"إِيه",b:"بِي",c:"سِي",d:"دِي",e:"إِي",f:"إِف",g:"جِي",h:"إِتْش",i:"آي",j:"جَيْ",k:"كَيْ",l:"إِل",m:"إِم",n:"إِن",o:"أَوْ",p:"بِي",q:"كِيُو",r:"آر",s:"إِس",t:"تِي",u:"يُو",v:"فِي",w:"دَبْلِيُو",x:"إِكْس",y:"وَايْ",z:"زِيد"};
+var LW={sin:"جَا",cos:"جَتَا",tan:"ظَا",Shift:"شِفْت"};
+function latin(s){s=s.replace(/[₀-₉]/g,function(d){return " "+(d.charCodeAt(0)-0x2080)+" "});
+ return s.replace(/[A-Za-z]+/g,function(w){if(LW[w])return " "+LW[w]+" ";if(w.length>3&&w!=w.toUpperCase())return w;return " "+w.toLowerCase().split("").map(function(c){return LAT[c]}).join(" ")+" "})}
+/* رموز المجموعات والإحصاء والهندسة (الصفوف ٧–٩) */
+var SYM={"∩":"تَقَاطُع","∪":"اتِّحَاد","∈":"تَنْتَمِي إِلَى","∉":"لَا تَنْتَمِي إِلَى","⊂":"مَجْمُوعَةٌ جُزْئِيَّةٌ مِنْ","⊆":"مَجْمُوعَةٌ جُزْئِيَّةٌ مِنْ","⊈":"لَيْسَتْ مَجْمُوعَةً جُزْئِيَّةً مِنْ","⊇":"مَجْمُوعَةٌ شَامِلَةٌ لِـ","Ø":"المَجْمُوعَةُ الخَالِيَة","∅":"المَجْمُوعَةُ الخَالِيَة","∞":"مَا لَا نِهَايَة","∠":"الزَّاوِيَة","Σ":"مَجْمُوع","Δ":"دَلْتَا","Ω":"أُومِيغَا","σ":"سِيغْمَا","ρ":"رُو","±":"زَائِد أَوْ نَاقِص","∼":"يُشَابِه","∘":"تَرْكِيب","⟹":"وَمِنْهَا","⃞":"فَرَاغ","⊥":"عَمُودِيٌّ عَلَى","∥":"يُوَازِي","△":"المُثَلَّث","∴":"إِذَنْ","≅":"يُطَابِق","⁺":"مُوجَب","⁻":"سَالِب","′":"شَرْطَة","ⁿ":"أُسّ إِن","ₙ":"إِن","₋":"نَاقِص"};
+function symbols(s){return s.replace(/[\u0304\u0305\u1D2C]/g,"").replace(/[∩∪∈∉⊂⊆⊈⊇Ø∅∞∠ΣΔΩσρ±∼∘⟹⃞⊥∥△∴≅⁺⁻′ⁿₙ₋]/g,function(c){return " "+SYM[c]+" "})}
 var OPW=/^(?:يُسَاوِي|زَائِد|نَاقِص|فِي|أَصْغَرُ|أَكْبَرُ|مِنْ|مَقْسُومٌ|عَلَى|لَا|يُقَارِب|إِلَى|سَالِب|أُسّ|أَوْ)$/;
 function letters(s){
  s=s.replace(/ع\s*\.\s*م\s*\.\s*أ/g," الْعَامِلُ الْمُشْتَرَكُ الْأَكْبَر ").replace(/م\s*\.\s*م\s*\.\s*أ/g," الْمُضَاعَفُ الْمُشْتَرَكُ الْأَصْغَر ");
@@ -951,7 +965,7 @@ function play(items,o){o=o||{};stop();if(!items.length)return;var my=++run;cur={
 /* ======================= بناء المقاطع من البطاقة ======================= */
 var ORD=["الأَوَّل","الثَّانِي","الثَّالِث","الرَّابِع","الخَامِس","السَّادِس"];
 function txt(el,ex){var c=el.cloneNode(true);[].forEach.call(c.querySelectorAll(".tts1,.ttsrow,small,.kxm,.rvn,.pkf,.ck-f,.ck-h,.gfb,.fxcv,.bnk"+(ex?","+ex:"")),function(x){x.remove()});
- [].forEach.call(c.querySelectorAll(".cl,.blk:not(.rvd)"),function(b){b.replaceWith("\u0001")});return c.textContent.replace(EMO,"").replace(/\s+/g," ").trim()}
+ [].forEach.call(c.querySelectorAll(lite()?".cl:not(.rv),.blk:not(.rvd)":".cl,.blk:not(.rvd)"),function(b){b.replaceWith("\u0001")});return c.textContent.replace(EMO,"").replace(/\s+/g," ").trim()}
 function splitParts(t){var out=[];t.split("\u0001").forEach(function(x,i,a){x=x.trim();if(x)out.push(x);if(i<a.length-1)out.push({r:"فَرَاغ"})});return out}
 function optSegs(qEl,opts,qText){var out=[];if(qEl)out.push({el:qEl,parts:[qText!=null?qText:txt(qEl)]});opts.forEach(function(o,i){out.push({el:o,parts:[{r:"الخِيَارُ "+(ORD[i]||"")+":"},txt(o)]})});return out}
 function segOf(u){var s=[],c=u.classList;
@@ -963,7 +977,7 @@ function segOf(u){var s=[],c=u.classList;
  if(c.contains("mt")){var q3=u.querySelector(".qh");s=[{el:q3,parts:[txt(q3)]}];[].forEach.call(u.querySelectorAll(".mtl .mtb"),function(b){s.push({el:b,parts:[txt(b)]})});s[s.length-1].gate=1;return s}
  if(c.contains("fcs")){[].forEach.call(u.querySelectorAll(".fc"),function(b){s.push(fcSeg(b))});return s}
  if(c.contains("fc")){return [fcSeg(u)]}
- if(c.contains("tbw")){[].forEach.call(u.querySelectorAll("tr"),function(r){var cells=[].map.call(r.children,function(x){return txt(x)}).filter(Boolean);if(cells.length)s.push({el:r,parts:cells})});return s}
+ if(c.contains("tbw")){[].forEach.call(u.querySelectorAll("tr"),function(r){var cells=[].map.call(r.children,function(x){return lite()&&x.classList.contains("mk")&&!x.classList.contains("rv")?{r:"فَرَاغ"}:txt(x)}).filter(function(x){return x&&(x.r!=null||x)});if(cells.length)s.push({el:r,parts:cells})});return s}
  if(c.contains("nt")){var b2=u.querySelector(".bd2");return [{el:u,parts:[txt(b2||u)]}]}
  if(c.contains("ex2")){var h=u.querySelector(".hd2"),b=u.querySelector(".bd2");var qq=h?txt(h):"";var aa="";if(b){var bb=b.cloneNode(true);var bq=bb.querySelector("b");if(bq){bq.remove();aa=bb.textContent.replace(/\s+/g," ").trim()}}
   var o=[];if(qq)o.push(qq);if(aa){o.push({r:"الحَلّ:"});o.push(aa)}return [{el:u,parts:o}]}
@@ -1001,11 +1015,17 @@ function gameItems(host){var q=host.querySelector(".gq"),tfq=host.querySelector(
 function decGame(host){var q=host.querySelector(".gq,.tfq");if(q)addMini(q,true,function(){return gameItems(host)})}
 function decorate(deck,ls_){stop();var card=deck.querySelector(".dc");if(!card)return;
  if(state=="none"&&ls(KM)=="1")document.documentElement.classList.add("tts-hide");
+ try{document.documentElement.classList.toggle("tts-lite",lite())}catch(e){}
  if(card.dataset.k||card.querySelector(".rq"))addRow(card);
  [].forEach.call(card.querySelectorAll(".chk"),function(c){addMini(c.querySelector(".ck-q"),true,function(){return optSegs(c.querySelector(".ck-q"),[].slice.call(c.querySelectorAll(".ck-o")))})});
- [].forEach.call(card.querySelectorAll(".fc"),function(f){var ff=f.querySelector(".ff");if(!ff||ff.querySelector(".tts1"))return;var b=document.createElement("span");b.className="tts1 tts1s";b.setAttribute("role","button");b.setAttribute("aria-label","اسمع");b.textContent="🔊";b.dataset.tts="1";b.onpointerdown=function(e){e.stopPropagation()};b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,[fcSeg(f)])};ff.appendChild(b)});
- var gm=card.querySelector(".gm");if(gm){decGame(gm);try{new MutationObserver(function(){decGame(gm)}).observe(gm,{childList:true})}catch(e){}}
+ if(!lite())[].forEach.call(card.querySelectorAll(".fc"),function(f){var ff=f.querySelector(".ff");if(!ff||ff.querySelector(".tts1"))return;var b=document.createElement("span");b.className="tts1 tts1s";b.setAttribute("role","button");b.setAttribute("aria-label","اسمع");b.textContent="🔊";b.dataset.tts="1";b.onpointerdown=function(e){e.stopPropagation()};b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,[fcSeg(f)])};ff.appendChild(b)});
+ var gm=lite()?null:card.querySelector(".gm");if(gm){decGame(gm);try{new MutationObserver(function(){decGame(gm)}).observe(gm,{childList:true})}catch(e){}}
  if(card.dataset.k&&auto()&&state!="none"){whenReady(function(ok){if(ok&&deck.contains(card))loadMap(function(){if(!deck.contains(card))return;var b=card.querySelector(".ttsmain");if(b&&!cur)readAll(card,b)})})}}
+/* شاشة الاختبار (الصفوف ٧–٩): 🔊 بجانب السؤال يقرأ السؤال ثم الخيارات مرقّمة؛ والقراءة التلقائية (🎧) تقرؤه عند ظهوره */
+function quizDecor(q,getOps){if(!q)return;stop();try{document.documentElement.classList.toggle("tts-lite",lite())}catch(e){}
+ if(state=="none"&&ls(KM)=="1")document.documentElement.classList.add("tts-hide");
+ var items=function(){return optSegs(q,getOps())},b=addMini(q,true,items);
+ if(b&&auto()&&state!="none")whenReady(function(ok){if(ok&&document.contains(q))loadMap(function(){if(document.contains(q)&&!cur)readMini(b,items())})})}
 function autoTgl(b){var on=!auto();ls(KA,on?"1":"0");[].forEach.call(document.querySelectorAll(".ttsa"),function(x){x.classList.toggle("on",on);x.setAttribute("aria-pressed",on?"true":"false")});toast(on?"القراءة التلقائية: مفعّلة. ستُقرأ كل بطاقة وحدها.":"القراءة التلقائية: متوقّفة.",2600);if(!on)stop()}
 function autoBtn(){if(typeof speechSynthesis=="undefined")return "";return '<button type="button" class="ib ttsa'+(auto()?" on":"")+'" aria-pressed="'+(auto()?"true":"false")+'" aria-label="قراءة تلقائية لكل بطاقة" onclick="TTS.autoTgl(this)">🎧</button>'}
 /* ======================= أنماط ======================= */
@@ -1018,12 +1038,13 @@ var css='.ttsrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6
 +'.ttsa{position:relative}.ttsa:not(.on){opacity:.55}.ttsa.on{background:var(--y);opacity:1}'
 +'.ttsmsg{position:fixed;inset-inline:12px;bottom:calc(86px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto;z-index:90;background:#fffdf0;border:3px solid var(--y);border-radius:20px;padding:12px 14px;box-shadow:0 8px 22px rgba(0,0,0,.28);font-size:1.08rem;line-height:1.8;color:#073d22;white-space:pre-line}.ttsmsg button{display:block;margin:8px auto 0;border:0;border-radius:99px;background:var(--g);color:#fff;font-weight:700;font-size:1rem;padding:9px 24px}'
 +'html.tts-none .tts1,html.tts-none .ttsa,html.tts-none .tts-sec,html.tts-none .tts-skip{display:none}html.tts-none.tts-hide .ttsrow{display:none}html.tts-none .ttsmain{background:#9aa79f;box-shadow:0 4px 0 #78857d}'
++'html.tts-lite .ttsrow{margin:2px 0 8px;gap:6px}html.tts-lite .ttsb{font-size:.95rem;padding:6px 16px;min-height:42px;box-shadow:none}html.tts-lite .ttsb.sec{font-size:.88rem;padding:4px 12px;min-height:38px}html.tts-lite .tts1{width:34px;height:34px;font-size:.95rem}'
 +'@media(prefers-reduced-motion:reduce){.ttsh{transition:none}}';
 try{if(typeof document!="undefined"){var st=document.createElement("style");st.textContent=css;document.head.appendChild(st)}}catch(e){}
 function vis(){try{if(document.hidden)stop()}catch(e){}}
 try{if(typeof window!="undefined"){addEventListener("pagehide",stop);addEventListener("hashchange",stop);addEventListener("beforeunload",stop);document.addEventListener("visibilitychange",vis)}}catch(e){}
 init();
-var API={fix:fix,norm:norm,numWords:numWords,chunk:chunk,lookup:lookup,collect:collect,spokenSeg:spokenSeg,decorate:decorate,stop:stop,skip:skip,play:play,autoTgl:autoTgl,autoBtn:autoBtn,state:function(){return state},voice:function(){return voice},pick:bestOf,vscore:vscore,rate:rate,loadMap:loadMap,reset:function(){MAP=null;WIX=null;cacheL={}}};
+var API={fix:fix,norm:norm,numWords:numWords,chunk:chunk,lookup:lookup,collect:collect,spokenSeg:spokenSeg,decorate:decorate,quizDecor:quizDecor,optSegs:optSegs,txt:txt,stop:stop,skip:skip,play:play,autoTgl:autoTgl,autoBtn:autoBtn,state:function(){return state},voice:function(){return voice},pick:bestOf,vscore:vscore,rate:rate,loadMap:loadMap,reset:function(){MAP=null;WIX=null;cacheL={}}};
 G.TTS=API;
 if(typeof module!="undefined"&&module.exports)module.exports=API;
 })();
