@@ -258,7 +258,7 @@ function svg(k,cls){return '<svg viewBox="0 0 64 64" '+(cls?'class="'+cls+'" ':'
 var NAV=[["home","الرئيسية",'<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>'],["lessons","دروسي",'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z M12 6v14"/>'],["quizzes","الاختبارات",'<path d="M9 3h6M10 3v6L4 20a1.5 1.5 0 0 0 1.4 2h13.2A1.5 1.5 0 0 0 20 20L14 9V3"/><path d="M7.5 15h9"/>'],["points","نقاطي",'<path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/>'],["me","حسابي",'<circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c.8-4.6 4.3-6.5 8.5-6.5s7.7 1.9 8.5 6.5z"/>']];
 if(CFG.theme=="math")NAV=[NAV[0],["lessons","الدروس",NAV[1][2]],["points","الإنجازات",'<path d="M7 4h10v5a5 5 0 0 1-10 0z M7 6H4v2a3 3 0 0 0 3 3 M17 6h3v2a3 3 0 0 1-3 3 M12 14v4 M8 21h8"/>'],["me","الملف",NAV[4][2]]];
 function nav(on){return '<nav class="nav" style="--n:'+NAV.length+'">'+NAV.map(function(n){return '<a href="#'+n[0]+'"'+(on===n[0]?' class="on"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+n[2]+'</svg>'+n[1]+'</a>'}).join("")+'</nav>'}
-function topbar(t,back){return '<div class="top"><a class="ib" href="'+(back||"#home")+'" aria-label="رجوع">›</a><h1>'+esc(t)+'</h1><a class="ib" href="../../index.html" aria-label="بوابة الصحابة التعليمية">🏠</a></div>'}
+function topbar(t,back){return '<div class="top"><a class="ib" href="'+(back||"#home")+'" aria-label="رجوع">›</a><h1>'+esc(t)+'</h1>'+(CFG.primary&&window.PRIM?PRIM.snd():"")+'<a class="ib" href="../../index.html" aria-label="بوابة الصحابة التعليمية">🏠</a></div>'}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 /* ---------- الرئيسية ---------- */
 var query="";
@@ -319,7 +319,7 @@ function blkI(b){
  if(b.t=="tb")return '<div class="tbw" data-ia><table class="tbl">'+b.v.map(function(r,i){return '<tr>'+r.map(function(c,j){return i&&j?'<td class="mk">'+esc(c)+'</td>':(i?'<td>':'<th>')+esc(c)+(i?'</td>':'</th>')}).join("")+'</tr>'}).join("")+'</table><button class="tbs" type="button">أظهر الكل</button></div>';
  return '<p class="ip">'+cloze(b.v)+'</p>'}
 function iaProg(c){if(!c)return;var all=c.querySelectorAll("[data-ia]"),d=c.querySelectorAll("[data-ia].done"),n=all.length,bar=c.querySelector(".ipb i"),t=c.querySelector(".ipt");if(!n)return;bar.style.width=Math.round(d.length*100/n)+"%";t.textContent=d.length==n?"✨ أحسنت! أكملتَ هذه البطاقة":"تفاعلتَ مع "+ar(d.length)+" من "+ar(n)+" — اضغط على العناصر";
- var k="s|"+c.dataset.k;if(d.length==n&&c.dataset.k&&!S.chk[k]){S.chk[k]=1;S.xp+=3;save()}}
+ var k="s|"+c.dataset.k;if(d.length==n&&CFG.primary&&window.PRIM)PRIM.done(c);if(d.length==n&&c.dataset.k&&!S.chk[k]){S.chk[k]=1;S.xp+=3;save()}}
 function iaDone(el){if(!el.classList.contains("done")){el.classList.add("done");iaProg(el.closest(".dc"))}}
 function iaWire(){
  [].forEach.call(document.querySelectorAll("#deck .fc"),function(b){b.onclick=function(){b.classList.toggle("on");iaDone(b)}});
@@ -330,10 +330,11 @@ function iaWire(){
   [].forEach.call(cs,function(c){c.onclick=function(){c.classList.add("rv");chk()}});w.querySelector(".tbs").onclick=function(){[].forEach.call(cs,function(c){c.classList.add("rv")});chk()};if(!cs.length)iaDone(w)});
  iaProg(document.querySelector("#deck .dc"))}
 function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();S.last=[u,l];if(t!=null)deckI=t;else deckI=0;save();
- var wk=wgKey(ls.t),secs=CFG.primary&&window.PRIM?PRIM.prep(parse(ls.e),ls):parse(ls.e),wf=!!(wk&&WGSOLO[wk]),chk=pickChecks(ls,secs),n=secs.length+(wk?1:0)+1,p=P(u,l);
+ var wk=wgKey(ls.t),secs=CFG.primary&&window.PRIM?PRIM.prep(parse(ls.e),ls):parse(ls.e),wf=!!(wk&&WGSOLO[wk]),chk=pickChecks(ls,secs),ex=CFG.primary&&window.PRIM?PRIM.extra(ls):[],n=secs.length+(wk?1:0)+1+ex.length,p=P(u,l);
  var h=topbar(ls.t,"#unit/"+u)+'<div class="body"><div class="dots2" id="dots"></div><div class="deck" id="deck"></div><div class="dnav"><button id="pv">→ السابق</button><button class="pri" id="nx2">التالي ←</button></div></div>'+nav("lessons");
  $("#app").innerHTML=h;var rev=false,seen={};
  function card(i){var wi=i;
+  if(ex.length&&i>=n-1-ex.length&&i<n-1)return PRIM.card(ex[i-(n-1-ex.length)],ls,u,l,i,n,rev);
   if(wf){if(i==0)return '<div class="dc'+(rev?" rev":"")+'"><h3>🔬 '+esc(ls.t)+'<em>'+ar(1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';i--}
   if(i<secs.length){var sc=secs[i];return '<div class="dc'+(rev?" rev":"")+'" data-k="'+u+'-'+l+'-'+i+'"><h3>'+svg(x.ic,"")+esc(i?sc.h:(wf?'📖 ملخّص الدرس':ls.t))+'<em>'+ar(wi+1)+'/'+ar(n)+'</em></h3><div class="ipb"><i></i></div><small class="ipt"></small>'+sc.b.map(blkI).join("")+(chk[i]?'<div class="chk" data-ia data-i="'+i+'"><div class="ck-h">🧠 تحقّق سريع</div><div class="ck-q">'+esc(chk[i].q)+'</div>'+chk[i].o.map(function(o,j){return '<button class="ck-o" data-j="'+j+'">'+esc(o)+'</button>'}).join("")+'<div class="ck-f"></div></div>':"")+'</div>'}
   if(wk&&!wf&&i==secs.length)return '<div class="dc'+(rev?" rev":"")+'"><h3>'+'🎮 جرّب بنفسك'+'<em>'+ar(i+1)+'/'+ar(n)+'</em></h3><div id="wgbox"></div></div>';

@@ -18,7 +18,7 @@ ICONS = ["root", "tri", "eq", "alg", "frac", "cyl", "quick"]
 
 M.SUBJ["math6"] = {
     "dir": "math/6", "grade": "6", "gradeName": "الصف السادس", "gradeFor": "للصف السادس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً",
-    "unitsTitle": "الوحدات الدراسية", "theme": "math", "key": "math6:st", "wid": "math", "kxid": "math6", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات",
+    "unitsTitle": "الوحدات الدراسية", "theme": "math", "primary": True, "key": "math6:st", "wid": "math", "kxid": "math6", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات",
     "pack": None, "pre": "math6-", "books": [],
     "unitsHint": "سبع وحدات من رزمة الرياضيات: الأسس والجذور وأولويات العمليات، والمثلثات، والأشكال الرباعية، والجبر، والنسبة والتناسب والنسبة المئوية، والمساحة والارتفاع، والدائرة. اضغط وحدة لترى دروسها.",
 }
@@ -36,6 +36,6 @@ def math6_units():
 M.math_units = math6_units
 M.build("math6")
 out = ROOT / "math" / "6"
-sw = (out / "sw.js").read_text(encoding="utf-8").replace("(الثامن)", "(السادس)").replace('P + "v4"', 'P + "v7"')
+sw = (out / "sw.js").read_text(encoding="utf-8").replace("(الثامن)", "(السادس)").replace('P + "v4"', 'P + "v9"')
 (out / "sw.js").write_text(sw, encoding="utf-8")
 (out / "index.html").write_text((out / "index.html").read_text(encoding="utf-8").replace("الرياضيات — الصف الثامن", "الرياضيات — الصف السادس"), encoding="utf-8")

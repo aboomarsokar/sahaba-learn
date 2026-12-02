@@ -13,6 +13,7 @@
 "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
 "../../shared/icons/portal-192.png",
 "../../shared/icons/portal-512.png",
+"./tts-map.js",
 "./images/b-caps.webp",
 "./images/b-cyt.webp",
 "./images/b-dna.webp",
