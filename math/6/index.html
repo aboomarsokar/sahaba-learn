@@ -988,7 +988,7 @@ function addRow(card){if(card.querySelector(".ttsrow"))return;var row=document.c
  var sk=mk("ttsb sec tts-skip","⏭ التالي","تخطّي الفقرة");sk.hidden=true;sk.onclick=function(e){e.stopPropagation();skip()};
  var sp=mk("ttsb sec tts-sec",slow()?"🐢 بطيء":"🚶 عادي","سرعة القراءة");sp.onclick=function(e){e.stopPropagation();ls(KR,slow()?"normal":"slow");[].forEach.call(document.querySelectorAll(".tts-sec"),function(x){x.textContent=slow()?"🐢 بطيء":"🚶 عادي"});if(cur&&cur.btn===main){/* تُطبَّق على الفقرة التالية */}};
  row.appendChild(main);row.appendChild(sk);row.appendChild(sp);var h=card.querySelector("h3");if(h&&h.nextSibling)card.insertBefore(row,h.nextSibling);else card.appendChild(row);return row}
-function addMini(host,before,getItems){if(!host||host.querySelector(":scope > .tts1"))return;var b=mk("tts1","🔊","اسمع");b.dataset.tts="1";b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,getItems())};
+function addMini(host,before,getItems){if(!host||host.querySelector(":scope > .tts1"))return;var b=mk("tts1","🔊","اسمع");b.dataset.tts="1";b.onpointerdown=function(e){e.stopPropagation()};b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,getItems())};
  if(before)host.insertBefore(b,host.firstChild);else host.appendChild(b);return b}
 function gameItems(host){var q=host.querySelector(".gq"),tfq=host.querySelector(".tfq");
  if(q)return optSegs(q,[].slice.call(host.querySelectorAll(".gmo")));
@@ -999,7 +999,7 @@ function decorate(deck,ls_){stop();var card=deck.querySelector(".dc");if(!card)r
  if(state=="none"&&ls(KM)=="1")document.documentElement.classList.add("tts-hide");
  if(card.dataset.k||card.querySelector(".rq"))addRow(card);
  [].forEach.call(card.querySelectorAll(".chk"),function(c){addMini(c.querySelector(".ck-q"),true,function(){return optSegs(c.querySelector(".ck-q"),[].slice.call(c.querySelectorAll(".ck-o")))})});
- [].forEach.call(card.querySelectorAll(".fc"),function(f){var ff=f.querySelector(".ff");if(!ff||ff.querySelector(".tts1"))return;var b=document.createElement("span");b.className="tts1 tts1s";b.setAttribute("role","button");b.setAttribute("aria-label","اسمع");b.textContent="🔊";b.dataset.tts="1";b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,[fcSeg(f)])};ff.appendChild(b)});
+ [].forEach.call(card.querySelectorAll(".fc"),function(f){var ff=f.querySelector(".ff");if(!ff||ff.querySelector(".tts1"))return;var b=document.createElement("span");b.className="tts1 tts1s";b.setAttribute("role","button");b.setAttribute("aria-label","اسمع");b.textContent="🔊";b.dataset.tts="1";b.onpointerdown=function(e){e.stopPropagation()};b.onclick=function(e){e.stopPropagation();e.preventDefault();readMini(b,[fcSeg(f)])};ff.appendChild(b)});
  var gm=card.querySelector(".gm");if(gm){decGame(gm);try{new MutationObserver(function(){decGame(gm)}).observe(gm,{childList:true})}catch(e){}}
  if(card.dataset.k&&auto()&&state!="none"){whenReady(function(ok){if(ok&&deck.contains(card))loadMap(function(){if(!deck.contains(card))return;var b=card.querySelector(".ttsmain");if(b&&!cur)readAll(card,b)})})}}
 function autoTgl(b){var on=!auto();ls(KA,on?"1":"0");[].forEach.call(document.querySelectorAll(".ttsa"),function(x){x.classList.toggle("on",on);x.setAttribute("aria-pressed",on?"true":"false")});toast(on?"القراءة التلقائية: مفعّلة. ستُقرأ كل بطاقة وحدها.":"القراءة التلقائية: متوقّفة.",2600);if(!on)stop()}
