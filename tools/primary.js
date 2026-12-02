@@ -31,12 +31,13 @@ function line(l){var m;
  if(m=/^@order:\s*(.+)$/.exec(l)){var r=m[1].split("|").map(function(x){return x.trim()});return {t:"ord",h:r.shift(),v:r}}
  return null}
 /* ---- تقسيم الأقسام الطويلة ---- */
-function wt(b){if(b.t=="ul")return b.v.reduce(function(s,x){return s+x.length+30},0);if(b.t=="tb")return 50*b.v.length+40;if(b.t=="ex")return b.v.length+70;if(b.t=="img")return 40;if(b.t=="pick"||b.t=="ord")return 130;return String(b.v||"").length+(b.t=="note"?40:0)}
+function wt(b){if(b.t=="ul")return b.v.reduce(function(s,x){return s+x.length+30},0);if(b.t=="tb")return 50*b.v.length+40;if(b.t=="ex")return b.v.length+70;if(b.t=="img")return 40;if(b.t=="pick"||b.t=="ord"||b.t=="mt")return 130+(b.t=="mt"?40*b.v.length:0);return String(b.v||"").length+(b.t=="note"?40:0)}
 var MAXW=330;
 var CUR=null;
 function prep(secs,ls){CUR=ls;var out=[];
  secs.forEach(function(sc){var units=[];sc.b.forEach(function(b){if(b.t=="ul")b.v.forEach(function(x){units.push({t:"li",v:x})});else units.push(b)});
-  var chunks=[],cur=[],w=0,inter=0;units.forEach(function(u){var uw=u.t=="li"?u.v.length+30:wt(u),it=(u.t=="li"||u.t=="note"||u.t=="ex"||u.t=="tb"||u.t=="pick"||u.t=="ord")?1:0;
+  if(window.PFX){var pr=[],fi=-1;units.forEach(function(u,i){var m=u.t=="li"&&PFX.termOf(u.v);if(m){pr.push([m[1].trim(),m[2].trim()]);if(fi<0)fi=i}});if(pr.length>=3){units=units.filter(function(u){return !(u.t=="li"&&PFX.termOf(u.v))});units.splice(Math.min(fi,units.length),0,{t:"mt",v:pr})}}
+  var chunks=[],cur=[],w=0,inter=0;units.forEach(function(u){var uw=u.t=="li"?u.v.length+30:wt(u),it=(u.t=="li"||u.t=="note"||u.t=="ex"||u.t=="tb"||u.t=="pick"||u.t=="ord"||u.t=="mt")?1:0;
    if(cur.length&&(w+uw>MAXW||inter>=4)){chunks.push(cur);cur=[];w=0;inter=0}cur.push(u);w+=uw;inter+=it});if(cur.length)chunks.push(cur);
   chunks.forEach(function(ch,ci){var im=ch.filter(function(u){return u.t=="img"}),rest=ch.filter(function(u){return u.t!="img"}),bl=[];
    im.concat(rest).forEach(function(u){if(u.t=="li"){var last=bl[bl.length-1];if(last&&last.t=="ul")last.v.push(u.v);else bl.push({t:"ul",v:[u.v]})}else bl.push(u)});
@@ -51,7 +52,7 @@ function blk(b){
  if(b.t=="ord"){var n=b.v.length,sh=n==2?1:n==3?1:Math.floor(n/2),idx=b.v.map(function(_,i){return (i+sh)%n});
   return '<div class="od" data-ia><div class="qh">'+esc2(b.h)+'<small>اضغط الخطوات بالترتيب الصحيح</small></div><div class="odl">'+b.v.map(function(_,i){return '<div><i>'+AR(i+1)+'</i><span></span></div>'}).join("")+'</div>'+idx.map(function(i){return '<button type="button" class="odb" data-i="'+i+'">'+esc2(b.v[i])+'</button>'}).join("")+'<div class="pkf"></div></div>'}
  if(b.t=="p")return window.PFX?PFX.para(b.v,CUR):'<p class="ip">'+esc2(b.v)+'</p>';
- if(b.t=="ul"&&window.PFX){var mu=PFX.ulBlock(b);if(mu)return mu}
+ if(b.t=="mt")return PFX.mtBlock(b.v);
  if(b.t=="wl")return '<div class="fcs">'+b.v.map(function(w){return '<button class="fc'+(w[1].length>60?" wide":"")+'" type="button" data-ia><span class="ff"><b>'+esc2(w[0])+'</b><small>اضغط لترى المعنى</small></span><span class="fb">'+esc2(w[1])+'</span></button>'}).join("")+'</div>';
  return null}
 /* ---- بعد الرسم: ربط التفاعل وتظليل الكلمات ---- */
