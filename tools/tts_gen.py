@@ -6,7 +6,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tts_data"))
 from norm import norm
 D = Path(__file__).resolve().parent / "tts_data"
-APP = {"math5": "math5", "science5": "sci5", "math6": "math6", "science6": "sci6"}
+APP = {"math5": "math5", "science5": "sci5", "math6": "math6", "science6": "sci6",
+       "math7": "math7", "math": "math8", "math9": "math9", "science7": "sci7", "science": "sci8", "science9": "sci9"}
 
 def write_map(out_dir, sid):
     app = APP[sid]; f = D / f"tashkeel-{app}.json"; arr = []; bad = 0
