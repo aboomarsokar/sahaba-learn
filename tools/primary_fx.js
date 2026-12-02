@@ -136,16 +136,16 @@ function reveal(deck){clearTimeout(rvT);clearInterval(rvP);var card=deck.querySe
   try{btn.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}
   if(i>=units.length-1){btn.remove();setTimeout(function(){u.classList.remove("rvc")},1600);return}plan()}
  function plan(){clearTimeout(rvT);clearInterval(rvP);if(card.__ttsHold)return;var u=units[i];
-  var t0=Date.now();if(gated(u)){rvP=setInterval(function(){if(u.classList.contains("done")){clearInterval(rvP);clearTimeout(rvT);rvT=setTimeout(nextU,900)}},400);rvT=setTimeout(function(){clearInterval(rvP);nextU()},6500);return}
+  var t0=Date.now();btn.disabled=false;if(gated(u)){rvP=setInterval(function(){if(u.classList.contains("done")){clearInterval(rvP);clearTimeout(rvT);btn.disabled=false;rvT=setTimeout(nextU,900)}},400);btn.disabled=true;return}
   rvT=setTimeout(nextU,1300+Math.min(1200,(u.textContent||"").length*5))}
- btn.onclick=function(e){e.stopPropagation();nextU()};
+ btn.onclick=function(e){e.stopPropagation();if(gated(units[i])&&!units[i].classList.contains("done"))return;nextU()};
  card.addEventListener("click",function(e){var u=units[i];if(!u||!u.classList.contains("rvc")||i>=units.length-1)return;if(e.target.closest("button,.fc,a,.wd"))return;if(u.contains(e.target)&&!gated(u))nextU()});
  card.__rv={to:function(u){var k=units.indexOf(u);while(k>0&&i<k&&btn.isConnected)nextU()},plan:plan};
  plan()}
 /* ---------- أنماط ---------- */
 var css='.fxcv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:95;display:none}'
 +'.sndb{font-size:1.15rem}'
-+'.rvh{display:none!important}.rvi{animation:rvin .5s cubic-bezier(.2,.9,.3,1) both}.rvc{background:#fff6cf;box-shadow:0 0 0 6px #fff6cf;border-radius:12px;transition:background .4s,box-shadow .4s}.pfig.rvc,.pk.rvc,.od.rvc,.mt.rvc,.cz.rvc,.chk.rvc{box-shadow:0 0 0 4px #ffe58a}'
++'.rvh{display:none!important}.rvn[disabled]{opacity:.45;pointer-events:none}.rvi{animation:rvin .5s cubic-bezier(.2,.9,.3,1) both}.rvc{background:#fff6cf;box-shadow:0 0 0 6px #fff6cf;border-radius:12px;transition:background .4s,box-shadow .4s}.pfig.rvc,.pk.rvc,.od.rvc,.mt.rvc,.cz.rvc,.chk.rvc{box-shadow:0 0 0 4px #ffe58a}'
 +'@keyframes rvin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}'
 +'.rvn{display:block;margin:14px auto 4px;border:0;border-radius:99px;background:var(--g);color:#fff;font-weight:700;font-size:1.05rem;padding:10px 26px;box-shadow:0 5px 14px rgba(0,100,50,.35);animation:nudge 1.6s ease-in-out infinite;}'
 +'@keyframes nudge{0%,100%{box-shadow:0 5px 14px rgba(0,100,50,.35)}50%{box-shadow:0 5px 14px rgba(0,100,50,.35),0 0 0 7px rgba(0,161,82,.22)}}'
