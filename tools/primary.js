@@ -58,7 +58,7 @@ function blk(b){
 /* ---- بعد الرسم: ربط التفاعل وتظليل الكلمات ---- */
 function wire(ls,deck){
  if(window.PAH)PAH.wire(deck);
- if(window.PFX)PFX.wire(deck,ls,iaDone);
+ if(window.PFX)PFX.wire(deck,ls,iaDone);if(window.TTS)try{TTS.decorate(deck,ls)}catch(e){}
  [].forEach.call(deck.querySelectorAll(".pk"),function(c){var bs=c.querySelectorAll(".pkb"),tot=0,got=0,f=c.querySelector(".pkf");[].forEach.call(bs,function(b){if(b.dataset.ok=="1")tot++});
   [].forEach.call(bs,function(b){b.onclick=function(){if(b.disabled)return;if(b.dataset.ok=="1"){b.classList.add("ok");b.disabled=true;got++;f.innerHTML=kx(1);if(got==tot){[].forEach.call(bs,function(x){x.disabled=true});f.innerHTML=kx(1)+(c.dataset.ex?'<div style="margin-top:4px">💡 '+esc2(c.dataset.ex)+'</div>':"");iaDone(c)}}else{b.classList.add("bad");b.disabled=true;f.innerHTML=kx(0)+'<div>ليس هذا؛ حاول مرة أخرى.</div>'}}})});
  [].forEach.call(deck.querySelectorAll(".od"),function(c){var f=c.querySelector(".pkf"),slots=c.querySelectorAll(".odl div"),bs=c.querySelectorAll(".odb"),k=0,n=slots.length;
@@ -73,4 +73,4 @@ function wire(ls,deck){
    var par=tn.parentNode;par.insertBefore(document.createTextNode(txt.slice(0,s)),tn);par.insertBefore(sp,tn);tn.nodeValue=txt.slice(e)})});
  [].forEach.call(deck.querySelectorAll(".wd"),function(s){s.onclick=function(ev){ev.stopPropagation();pop(s.dataset.t,s.dataset.m)}})}
 function pop(t,m){var o=document.querySelector(".wdp");if(o)o.remove();var d=document.createElement("div");d.className="wdp";d.innerHTML='<b></b><span></span>';d.firstChild.textContent="📖 "+t;d.lastChild.textContent=m;document.body.appendChild(d);var off=function(){d.remove();document.removeEventListener("pointerdown",hd,true)},hd=function(e){if(!d.contains(e.target)||true)off()};setTimeout(function(){document.addEventListener("pointerdown",hd,true)},50);setTimeout(off,9000)}
-return {line:line,prep:prep,blk:blk,after:wire,kx:kx,snd:function(){return window.PFX?PFX.sndBtn():""},tgl:function(b){PFX.tgl(b)},extra:function(ls){return window.PFX?PFX.extra(ls):[]},card:function(k,ls,u,l,i,n,rev){return PFX.card(k,ls,u,l,i,n,rev)},done:function(c){if(window.PFX)PFX.cardDone(c)}}})();
+return {line:line,prep:prep,blk:blk,after:wire,kx:kx,snd:function(){return (window.PFX?PFX.sndBtn():"")+(window.TTS?TTS.autoBtn():"")},tgl:function(b){PFX.tgl(b)},extra:function(ls){return window.PFX?PFX.extra(ls):[]},card:function(k,ls,u,l,i,n,rev){return PFX.card(k,ls,u,l,i,n,rev)},done:function(c){if(window.PFX)PFX.cardDone(c)}}})();

@@ -36,6 +36,6 @@ def math6_units():
 M.math_units = math6_units
 M.build("math6")
 out = ROOT / "math" / "6"
-sw = (out / "sw.js").read_text(encoding="utf-8").replace("(الثامن)", "(السادس)").replace('P + "v4"', 'P + "v8"')
+sw = (out / "sw.js").read_text(encoding="utf-8").replace("(الثامن)", "(السادس)").replace('P + "v4"', 'P + "v9"')
 (out / "sw.js").write_text(sw, encoding="utf-8")
 (out / "index.html").write_text((out / "index.html").read_text(encoding="utf-8").replace("الرياضيات — الصف الثامن", "الرياضيات — الصف السادس"), encoding="utf-8")

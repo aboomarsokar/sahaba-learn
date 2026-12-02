@@ -135,11 +135,12 @@ function reveal(deck){clearTimeout(rvT);clearInterval(rvP);var card=deck.querySe
  function nextU(){if(i>=units.length-1)return fin();units[i].classList.remove("rvc");i++;var u=units[i];u.classList.remove("rvh");u.classList.add("rvi","rvc");sfx("tap");
   try{btn.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}
   if(i>=units.length-1){btn.remove();setTimeout(function(){u.classList.remove("rvc")},1600);return}plan()}
- function plan(){clearTimeout(rvT);clearInterval(rvP);var u=units[i];
+ function plan(){clearTimeout(rvT);clearInterval(rvP);if(card.__ttsHold)return;var u=units[i];
   var t0=Date.now();if(gated(u)){rvP=setInterval(function(){if(u.classList.contains("done")){clearInterval(rvP);clearTimeout(rvT);rvT=setTimeout(nextU,900)}},400);rvT=setTimeout(function(){clearInterval(rvP);nextU()},6500);return}
   rvT=setTimeout(nextU,1300+Math.min(1200,(u.textContent||"").length*5))}
  btn.onclick=function(e){e.stopPropagation();nextU()};
  card.addEventListener("click",function(e){var u=units[i];if(!u||!u.classList.contains("rvc")||i>=units.length-1)return;if(e.target.closest("button,.fc,a,.wd"))return;if(u.contains(e.target)&&!gated(u))nextU()});
+ card.__rv={to:function(u){var k=units.indexOf(u);while(k>0&&i<k&&btn.isConnected)nextU()},plan:plan};
  plan()}
 /* ---------- أنماط ---------- */
 var css='.fxcv{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:95;display:none}'
