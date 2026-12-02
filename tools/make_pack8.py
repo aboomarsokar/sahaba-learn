@@ -36,14 +36,14 @@ SUBJ = {
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science9_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science9_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: أجهزة الجسم، والكهرباء، والعناصر والتفاعلات، والضوء، والنبات الزهري. اضغط وحدة لترى دروسها."},
     "science5": {"dir": "science/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "العلوم والحياة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
-                 "theme": "sci", "key": "sci5:st", "wid": "science", "kxid": "science5", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science5"), "pre": "sci5-",
+                 "theme": "sci", "primary": True, "key": "sci5:st", "wid": "science", "kxid": "science5", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science5"), "pre": "sci5-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science5_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science5_b2")]],
                  "unitsHint": "أربع وحدات من رزمة العلوم والحياة: الخلية والمادة، والتغيّرات والطاقة، والجهاز الهيكلي والعضلي والجلد والتكهرب، والكهرباء السكونية والثروات الطبيعية. اضغط وحدة لترى دروسها."},
     "science7": {"dir": "science/7", "grade": "7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
                  "theme": "sci", "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: الكائنات الحية، والذرة والتفاعلات، والحركة وقوانين نيوتن، والكثافة والضغط والمحاليل، وأجهزة الجسم والحرارة. اضغط وحدة لترى دروسها."},
-    "math5": {"dir": "math/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math",
+    "math5": {"dir": "math/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "primary": True,
               "key": "math5:st", "wid": "math", "kxid": "math5", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math5"), "pre": "math5-",
               "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math5_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math5_b2")]],
               "unitsHint": "ست وحدات من رزمة الرياضيات: العوامل والمضاعفات، وضرب الكسور العادية وقسمتها، وضرب الكسور العشرية وقسمتها، والمثلثات والمساحة، والأشكال الرباعية والحجم والقياس، والإحصاء. اضغط وحدة لترى دروسها."},
@@ -63,7 +63,7 @@ def science_units() -> list:
     for s, i, ic, col in SCI_ORDER:
         u = src[s]["units"][i]
         out.append({"title": u["title"], "ic": ic, "color": col, "uq": u["unit_quiz"],
-                    "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]})
+                    "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in u["lessons"]]})
     return out
 
 SCI9_TOC = [("العناصر والتفاعلات الكيميائية في حياتنا", "🧪", "mol", ["الجدول الدوري الحديث", "الروابط الكيميائية وتمثيل لويس", "أنواع التفاعلات الكيميائية", "مفهوم التأكسد والاختزال"]),
@@ -89,7 +89,7 @@ def science9_units() -> tuple:
         uq = []
         for p in ps:
             uq += p["units"][0]["unit_quiz"][:12 // len(ps) if len(ps) > 1 else 12]
-        units.append({"title": u0["title"], "ic": ic, "color": col, "uq": uq, "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in lessons]})
+        units.append({"title": u0["title"], "ic": ic, "color": col, "uq": uq, "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in lessons]})
         for p in ps:
             bank += p.get("bank", [])
     for t, _e, ic, ls in SCI9_TOC:
@@ -127,7 +127,7 @@ def science7_units() -> tuple:
         for p in ps:
             uq += p["units"][0]["unit_quiz"][:12 // len(ps)]
         units.append({"title": ps[0]["units"][0]["title"], "ic": ic, "color": "#cfe2b0", "uq": uq,
-                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in lessons]})
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in lessons]})
     return units, bank
 
 
@@ -149,7 +149,7 @@ def science5_units() -> tuple:
             continue
         u = json.load(open(fp, encoding="utf-8"))["units"][0]
         units.append({"title": u["title"], "ic": ic, "color": "#cfe2b0", "uq": u["unit_quiz"],
-                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]})
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in u["lessons"]]})
     return units, []
 
 
@@ -173,7 +173,7 @@ def math5_units() -> list:
             continue
         u = json.load(open(fp, encoding="utf-8"))["units"][0]
         units.append({"title": u["title"], "ic": ic, "color": "#cfe2b0", "uq": u["unit_quiz"],
-                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]})
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in u["lessons"]]})
     return units
 
 
@@ -193,7 +193,7 @@ def math9_units() -> list:
                 if q[1] not in seen:
                     seen.add(q[1]); pool.append(q)
         units.append({"title": u0["title"], "ic": ICONS[n][0], "color": ICONS[n][1], "uq": pool[:12],
-                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for p in ps for l in p["units"][0]["lessons"]]})
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for p in ps for l in p["units"][0]["lessons"]]})
     return units
 
 
@@ -205,7 +205,7 @@ def math_units() -> list:
             raw += json.load(open(f, encoding="utf-8"))["units"]
     if len(raw) == len(MATH_TOC):
         return [{"title": u["title"], "ic": MATH_ICONS[i], "color": "#cfe2b0", "uq": u["unit_quiz"],
-                 "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {})} for l in u["lessons"]]} for i, u in enumerate(raw)]
+                 "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in u["lessons"]]} for i, u in enumerate(raw)]
     print("⚠ محتوى الرياضيات غير مكتمل: أستعمل الفهرس بمحتوى «قريباً» للمعاينة فقط")
     return [{"title": t, "ic": MATH_ICONS[i], "color": "#cfe2b0", "uq": [],
              "lessons": [{"t": l, "e": ["# قريباً", "سيُضاف شرح هذا الدرس وأنشطته بإذن الله."], "q": [], "quiz": [], "hints": {}} for l in ls]} for i, (t, ls) in enumerate(MATH_TOC)]
@@ -282,7 +282,7 @@ def cell_js(c: dict) -> str:
 def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
-    cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor")}
+    cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary")}
     imgs, imgsrc = cell_imgs(c)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
@@ -293,6 +293,8 @@ def build(sid: str) -> None:
     extra = (ROOT / "tools" / "w3_more.js").read_text(encoding="utf-8") if sid == "science5" else ""
     extra += cell_js(c)      # درس الخلية التفاعلي: إعدادات الصف + المحرّك (علوم ٥ و٦ و٨)
     html = html.replace("/*W3MORE*/", extra)
+    # أسلوب «المرحلة الابتدائية» (tools/primary.js + primary_art.js): للصفوف ذات "primary": True فقط (تجريبي: علوم ٥ ورياضيات ٥)
+    html = html.replace("/*PRIMARY*/", ((ROOT / "tools" / "primary_art.js").read_text(encoding="utf-8") + "\n" + ((ROOT / "tools" / "primary_bio.js").read_text(encoding="utf-8") + "\n" if sid == "science5" else "") + (ROOT / "tools" / "primary.js").read_text(encoding="utf-8")) if c.get("primary") else "")
     html = html.replace("/*MATHACT*/", mathact_js(sid))
     html = html.replace("/*W3GRADE*/", w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
@@ -306,7 +308,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v8", "science": "v9", "science9": "v9", "math5": "v6", "math": "v8", "math9": "v7"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v8", "science": "v9", "science9": "v9", "science5": "v9", "math5": "v7", "math": "v8", "math9": "v7"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
