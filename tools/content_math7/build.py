@@ -12,11 +12,12 @@ for i in range(1, 9):
 cfg = {"widgets": False, "name": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية",
        "unitsHint": "ثماني وحدات من رزمة الرياضيات: الأعداد الصحيحة والمستوى الديكارتي، والهرم الرباعي، والتناسب ومقياس الرسم، ومقاييس النزعة المركزية، والمجموعات، والمقادير الجبرية والمعادلات، والزوايا والمضلّعات، والاحتمال. اضغط وحدة لترى دروسها.",
        "theme": "math", "key": "math7:st", "wid": "math", "kxid": "math7", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات",
-       "dir": "math/7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع"}
+       "dir": "math/7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "tts": True}
 data = {"cfg": cfg, "units": units, "pack": "", "books": [], "imgs": {}}
 html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
 assert html.count("/*DATA*/") == 1
 html = html.replace("/*W3MORE*/", "")
+html = html.replace("/*PRIMARY*/", (ROOT / "tools" / "tts.js").read_text(encoding="utf-8") + "\n")   # القراءة الصوتية (وضع lite)
 _d = ROOT / "tools" / "math_act"
 html = html.replace("/*MATHACT*/", (_d / "math_act.js").read_text(encoding="utf-8") + "\n" + (_d / "map.js").read_text(encoding="utf-8"))
 html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", "الرياضيات").replace("__GRADE__", "الصف السابع")
@@ -29,9 +30,14 @@ OUT.mkdir(parents=True, exist_ok=True)
               {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
 sw = (ROOT / "math" / "9" / "sw.js").read_text(encoding="utf-8")
 import re
-sw = re.sub(r'P \+ "v\d+"', 'P + "v4"', sw.replace("math9-", "math7-")).replace("(الثامن)", "(السابع)")
-assert 'const P = "math7-"' in sw and 'P + "v4"' in sw
+sw = re.sub(r'P \+ "v\d+"', 'P + "v5"', sw.replace("math9-", "math7-")).replace("(الثامن)", "(السابع)")
+assert 'const P = "math7-"' in sw and 'P + "v5"' in sw
 (OUT / "sw.js").write_text(sw, encoding="utf-8")
+sys.path.insert(0, str(ROOT / "tools"))
+import tts_gen
+tts_gen.write_map(OUT, "math7")
 pre = json.load(open(ROOT / "math" / "9" / "precache.json", encoding="utf-8"))
+if "./tts-map.js" not in pre["files"]:
+    pre["files"].append("./tts-map.js")
 (OUT / "precache.json").write_text(json.dumps(pre, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
 print("lessons", sum(len(u["lessons"]) for u in units), "index KB", (OUT / "index.html").stat().st_size // 1024)

@@ -28,10 +28,10 @@ MATH_TOC = [("الأعداد النسبية", ["العدد النسبي", "ال�
             ("القياس والأشكال", ["متوازي الأضلاع", "القطاع الدائري والقطعة الدائرية", "الأسطوانة", "المخروط"])]
 
 SUBJ = {
-    "science": {"dir": "science/8", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم", "theme": "sci", "key": "sci8:st", "wid": "science",
+    "science": {"tts": True, "dir": "science/8", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم", "theme": "sci", "key": "sci8:st", "wid": "science",
                 "kxid": "science8", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS["science"], "pre": "sci8-",
                 "unitsHint": "ثماني وحدات تغطّي الخلية والطاقة والذرّة والكيمياء والأمواج وتصنيف الكائنات. اضغط وحدة لترى دروسها."},
-    "science9": {"dir": "science/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
+    "science9": {"tts": True, "dir": "science/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
                  "theme": "sci", "key": "sci9:st", "wid": "science", "kxid": "science9", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science9"), "pre": "sci9-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science9_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science9_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: أجهزة الجسم، والكهرباء، والعناصر والتفاعلات، والضوء، والنبات الزهري. اضغط وحدة لترى دروسها."},
@@ -39,7 +39,7 @@ SUBJ = {
                  "theme": "sci", "primary": True, "key": "sci5:st", "wid": "science", "kxid": "science5", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science5"), "pre": "sci5-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science5_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science5_b2")]],
                  "unitsHint": "أربع وحدات من رزمة العلوم والحياة: الخلية والمادة، والتغيّرات والطاقة، والجهاز الهيكلي والعضلي والجلد والتكهرب، والكهرباء السكونية والثروات الطبيعية. اضغط وحدة لترى دروسها."},
-    "science7": {"dir": "science/7", "grade": "7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
+    "science7": {"tts": True, "dir": "science/7", "grade": "7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
                  "theme": "sci", "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: الكائنات الحية، والذرة والتفاعلات، والحركة وقوانين نيوتن، والكثافة والضغط والمحاليل، وأجهزة الجسم والحرارة. اضغط وحدة لترى دروسها."},
@@ -47,11 +47,11 @@ SUBJ = {
               "key": "math5:st", "wid": "math", "kxid": "math5", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math5"), "pre": "math5-",
               "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math5_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math5_b2")]],
               "unitsHint": "ست وحدات من رزمة الرياضيات: العوامل والمضاعفات، وضرب الكسور العادية وقسمتها، وضرب الكسور العشرية وقسمتها، والمثلثات والمساحة، والأشكال الرباعية والحجم والقياس، والإحصاء. اضغط وحدة لترى دروسها."},
-    "math9": {"dir": "math/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math",
+    "math9": {"tts": True, "dir": "math/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math",
               "key": "math9:st", "wid": "math", "kxid": "math9", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math9"), "pre": "math9-",
               "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math9_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math9_b2")]],
               "unitsHint": "أربع وحدات من رزمة الرياضيات: الأعداد الحقيقية والمستوى الديكارتي، والعلاقات والاقترانات والإحصاء، والمثلثات والمتباينات وكثيرات الحدود، والاقترانات والاحتمالات والدائرة. اضغط وحدة لترى دروسها."},
-    "math": {"dir": "math/8", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "key": "math8:st", "wid": "math",
+    "math": {"tts": True, "dir": "math/8", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "key": "math8:st", "wid": "math",
              "kxid": "math8", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS["math"], "pre": "math8-",
              "unitsHint": "سبع وحدات: الأعداد، والجبر، والهندسة، والإحصاء، والمعادلات، والقياس. اضغط وحدة لترى دروسها."},
 }
@@ -286,10 +286,15 @@ def primary_js(sid):
     return rd("primary_art.js") + (rd("primary_bio.js") if sid == "science5" else "") + rd("primary_fx.js") + rd("tts.js") + rd("primary.js")
 
 
+def tts_js():
+    """القراءة الصوتية وحدها (الصفوف ٧–٩): tools/tts.js بوضع lite حين CFG.tts دون CFG.primary."""
+    return (ROOT / "tools" / "tts.js").read_text(encoding="utf-8") + "\n"
+
+
 def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
-    cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary")}
+    cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary", "tts")}
     imgs, imgsrc = cell_imgs(c)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
@@ -301,7 +306,7 @@ def build(sid: str) -> None:
     extra += cell_js(c)      # درس الخلية التفاعلي: إعدادات الصف + المحرّك (علوم ٥ و٦ و٨)
     html = html.replace("/*W3MORE*/", extra)
     # أسلوب «المرحلة الابتدائية» (tools/primary.js + primary_art.js): للصفوف ذات "primary": True فقط (تجريبي: علوم ٥ ورياضيات ٥)
-    html = html.replace("/*PRIMARY*/", primary_js(sid) if c.get("primary") else "")
+    html = html.replace("/*PRIMARY*/", primary_js(sid) if c.get("primary") else (tts_js() if c.get("tts") else ""))
     html = html.replace("/*MATHACT*/", mathact_js(sid))
     html = html.replace("/*W3GRADE*/", w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
@@ -315,14 +320,14 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v8", "science": "v9", "science9": "v9", "science5": "v11", "math5": "v9", "math": "v8", "math9": "v7"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
-    if c.get("primary"):
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v9", "science": "v10", "science9": "v10", "science5": "v11", "math5": "v9", "math": "v9", "math9": "v8"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    if c.get("primary") or c.get("tts"):
         sys.path.insert(0, str(ROOT / "tools"))
         import tts_gen
         tts_gen.write_map(out, sid)
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
-             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + (["./tts-map.js"] if c.get("primary") else []) + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
+             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + (["./tts-map.js"] if c.get("primary") or c.get("tts") else []) + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
     (out / "precache.json").write_text(json.dumps({"files": files}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     n = sum(len(u["lessons"]) for u in units)
     print(f"▶ {c['name']} ({c.get('grade', 8)}): {len(units)} وحدات، {n} دروس، {(out / 'index.html').stat().st_size // 1024} ك.ب")
