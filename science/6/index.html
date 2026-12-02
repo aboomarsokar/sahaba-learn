@@ -890,8 +890,11 @@ function stripP(w){return w.replace(/[.,،؛:：؟?!"“”«»()\[\]]/g,"")}
 function prepMap(){if(MAP)return;MAP={};var src=G.TTSMAP;if(src){if(Array.isArray(src))src.forEach(function(v){if(typeof v=="string")MAP[norm(v)]=v;else if(v&&v.length==2)MAP[v[0]]=v[1]});else Object.keys(src).forEach(function(k){MAP[norm(k)]=src[k]})}}
 function buildIx(){if(WIX)return;prepMap();WIX={};KEYS=Object.keys(MAP);KEYS.forEach(function(k,ei){var kw=k.split(" "),vw=String(MAP[k]).trim().split(/\s+/);if(kw.length!=vw.length)return;kw.forEach(function(w,j){var sw=stripP(w);if(!sw)return;(WIX[sw]||(WIX[sw]=[])).push([ei,j])})})}
 /* نتيجة {v:المشكَّل|null,how:"exact"|"slice"|null} */
+var STATIC={"أجب عن كل سؤال في ذهنك أو على ورقة، وعلّم ما أجبت عنه:":"أَجِبْ عَنْ كُلِّ سُؤَالٍ فِي ذِهْنِكَ أَوْ عَلَى وَرَقَةٍ، وَعَلِّمْ مَا أَجَبْتَ عَنْهُ:","طابِق كلّ كلمةٍ بمعناها":"طَابِقْ كُلَّ كَلِمَةٍ بِمَعْنَاهَا"};
+Object.keys(STATIC).forEach(function(k){STATIC[norm(k)]=STATIC[k]});
 function lookup(text){var q=norm(text);if(!q)return {v:null,how:null};if(cacheL[q])return cacheL[q];prepMap();var r;
  if(MAP[q])r={v:MAP[q],how:"exact"};
+ else if(STATIC[q])r={v:STATIC[q],how:"exact"};
  else{buildIx();var qw=q.split(" ").map(stripP).filter(Boolean),found=[];
   if(qw.length&&WIX[qw[0]]){var cands=WIX[qw[0]];for(var c=0;c<cands.length&&found.length<6;c++){var e=cands[c][0],j=cands[c][1],kw=KEYS[e].split(" "),ok=true;if(j+qw.length>kw.length)continue;for(var t=1;t<qw.length;t++)if(stripP(kw[j+t])!=qw[t]){ok=false;break}
     if(ok){var vw=String(MAP[KEYS[e]]).trim().split(/\s+/);found.push(vw.slice(j,j+qw.length).join(" "))}}}
@@ -948,10 +951,11 @@ function play(items,o){o=o||{};stop();if(!items.length)return;var my=++run;cur={
 /* ======================= بناء المقاطع من البطاقة ======================= */
 var ORD=["الأَوَّل","الثَّانِي","الثَّالِث","الرَّابِع","الخَامِس","السَّادِس"];
 function txt(el,ex){var c=el.cloneNode(true);[].forEach.call(c.querySelectorAll(".tts1,.ttsrow,small,.kxm,.rvn,.pkf,.ck-f,.ck-h,.gfb,.fxcv,.bnk"+(ex?","+ex:"")),function(x){x.remove()});
- [].forEach.call(c.querySelectorAll(".cl,.blk:not(.rvd)"),function(b){b.replaceWith("\u0001")});return c.textContent.replace(/\s+/g," ").trim()}
+ [].forEach.call(c.querySelectorAll(".cl,.blk:not(.rvd)"),function(b){b.replaceWith("\u0001")});return c.textContent.replace(EMO,"").replace(/\s+/g," ").trim()}
 function splitParts(t){var out=[];t.split("\u0001").forEach(function(x,i,a){x=x.trim();if(x)out.push(x);if(i<a.length-1)out.push({r:"فَرَاغ"})});return out}
 function optSegs(qEl,opts,qText){var out=[];if(qEl)out.push({el:qEl,parts:[qText!=null?qText:txt(qEl)]});opts.forEach(function(o,i){out.push({el:o,parts:[{r:"الخِيَارُ "+(ORD[i]||"")+":"},txt(o)]})});return out}
 function segOf(u){var s=[],c=u.classList;
+ if(c.contains("lv")||c.contains("sec")||c.contains("card")||c.contains("empty")||c.contains("gm"))return s;
  if(c.contains("ttsrow")||c.contains("rvn")||c.contains("pfig")||c.contains("kxm")||c.contains("ipb")||c.contains("ipt"))return s;
  if(c.contains("chk")){optSegs(u.querySelector(".ck-q"),[].slice.call(u.querySelectorAll(".ck-o"))).forEach(function(x){x.gate=0;s.push(x)});if(s.length){s[s.length-1].gate=1}return s}
  if(c.contains("pk")){var q=u.querySelector(".qh");s=optSegs(q,[].slice.call(u.querySelectorAll(".pkb")),txt(q));s.push({el:null,parts:[{r:"اُضْغَطْ عَلَى كُلِّ الْإِجَابَاتِ الصَّحِيحَة"}]});s[s.length-1].gate=1;return s}

@@ -19,7 +19,7 @@ const MOCK=`(()=>{class U{constructor(t){this.text=t}};window.SpeechSynthesisUtt
    await p.evaluate(([u,l])=>{location.hash='#lesson/'+u+'/'+l},[u,l]);await p.waitForTimeout(120);
    for(let i=0;i<40;i++){cards++;
     const got=await p.evaluate(()=>{const card=document.querySelector('#deck .dc');if(!card)return [];
-     let segs=TTS.collect(card);
+     let segs=card.dataset.x?[]:TTS.collect(card);
      card.querySelectorAll('.chk').forEach(c=>{});/* chk داخل collect */
      const gm=card.querySelector('.gm');
      if(gm){const q=gm.querySelector('.gq,.tfq');if(q)segs=segs.concat([{parts:[q.textContent.replace('🔊','').trim()]}]);gm.querySelectorAll('.gmo,.tfa').forEach(o=>segs.push({parts:[o.cloneNode(true)&&(()=>{const c=o.cloneNode(true);c.querySelectorAll('small').forEach(s=>s.remove());return c.textContent.trim()})()]}))}
