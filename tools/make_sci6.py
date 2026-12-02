@@ -102,7 +102,7 @@ def build(units):
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v6"'), encoding="utf-8")
+    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v7"'), encoding="utf-8")
     import tts_gen
     tts_gen.write_map(out, "science6")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",

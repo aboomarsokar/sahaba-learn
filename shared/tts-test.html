@@ -1,0 +1,21 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فحص الصوت العربي</title>
+<style>body{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#FAF6EB;color:#0a5230;margin:0;padding:16px;line-height:1.8}h1{font-size:1.25rem;margin:0 0 8px}
+.c{background:#fff;border:1px solid #e9dfc8;border-radius:14px;padding:12px;margin:10px 0}button{font:inherit;font-weight:700;border:0;border-radius:12px;background:#00a152;color:#fff;padding:10px 16px;margin:4px 4px 4px 0}
+button.s{background:#fff;color:#0a5230;border:2px solid #ffc107}pre{white-space:pre-wrap;direction:ltr;text-align:left;background:#f4f1e7;border-radius:8px;padding:8px;font-size:.8rem;max-height:240px;overflow:auto}</style></head><body>
+<h1>🔊 فحص الصوت العربي في هاتفك</h1><div class="c"><b>المتصفح:</b> <span id="ua"></span><br><b>الدعم:</b> <span id="sup"></span></div>
+<div class="c"><b>الأصوات التي يراها المتصفح:</b> <span id="cnt"></span><pre id="vl">…</pre></div>
+<div class="c"><button id="b1">جرّب بصوت عربي (إن وُجد)</button><button id="b2" class="s">جرّب بلغة ar-SA دون اختيار صوت</button><button id="b3" class="s">جرّب بالإنجليزية</button><button id="b4" class="s">إيقاف</button>
+<p>الجملة: «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، هَذَا اخْتِبَارُ الصَّوْتِ.»</p></div>
+<div class="c"><b>سجل النتيجة:</b><pre id="log"></pre><p>صوّر هذه الشاشة وأرسلها إن لم يعمل الصوت.</p></div>
+<script>
+var $=function(i){return document.getElementById(i)},L=function(m){$('log').textContent+=m+'\n'};
+$('ua').textContent=navigator.userAgent;var ss=window.speechSynthesis;$('sup').textContent=ss&&window.SpeechSynthesisUtterance?'نعم':'لا — المتصفح لا يدعم النطق (جرّب Chrome)';
+function voices(){var v=ss?ss.getVoices():[];$('cnt').textContent=v.length;$('vl').textContent=v.map(function(x){return x.lang+' | '+x.name+(x.localService?' | محلي':' | شبكة')}).join('\n')||'(لا أصوات ظاهرة بعد)';return v}
+function ar(v){return v.filter(function(x){return /^ar([-_]|$)/i.test(x.lang)})}
+if(ss){voices();ss.onvoiceschanged=function(){voices()};setTimeout(voices,1500)}
+function say(txt,lang,vo){if(!ss){L('لا يوجد speechSynthesis');return}ss.cancel();var u=new SpeechSynthesisUtterance(txt);u.lang=lang;if(vo)u.voice=vo;u.rate=.85;
+u.onstart=function(){L('بدأ النطق ('+lang+(vo?' / '+vo.name:'')+')')};u.onend=function(){L('انتهى النطق')};u.onerror=function(e){L('خطأ: '+e.error)};
+L('طلب النطق… عدد أصوات العربية الظاهرة: '+ar(voices()).length);ss.speak(u);setTimeout(function(){if(!/بدأ/.test($('log').textContent.split('طلب النطق').pop()))L('لم يبدأ النطق خلال 3 ثوانٍ — غالباً لا يوجد صوت عربي منزَّل أو المحرك غير مفعّل')},3000)}
+var T='بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، هَذَا اخْتِبَارُ الصَّوْتِ.';
+$('b1').onclick=function(){var a=ar(voices());say(T,a[0]?a[0].lang:'ar-SA',a[0]||null)};$('b2').onclick=function(){say(T,'ar-SA',null)};$('b3').onclick=function(){say('This is a pronunciation test.','en-US',null)};$('b4').onclick=function(){ss&&ss.cancel();L('أُوقف')};
+</script></body></html>
