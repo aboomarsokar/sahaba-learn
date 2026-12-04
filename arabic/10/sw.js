@@ -1,8 +1,8 @@
 /* عامل خدمة اللغة العربية (العاشر): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (ara10-). */
 const P = "ara10-";
-const V = P + "v52";
+const V = P + "v55";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js", "./data/act.js", "../../shared/activities_ar.js"];
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js", "./data/act.js", "../../shared/activities_ar.js", "../../shared/mistakes_ar.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith(P) && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 
@@ -32,3 +32,4 @@ async function precacheAll() {
   }));
 }
 self.addEventListener("message", e => { if (e.data && e.data.type === "precache") e.waitUntil(precacheAll()); });
+/*mist:8d2bb73f43*/

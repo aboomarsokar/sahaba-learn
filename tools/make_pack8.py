@@ -286,6 +286,18 @@ def primary_js(sid):
     return rd("primary_art.js") + (rd("primary_bio.js") if sid == "science5" else "") + rd("primary_fx.js") + rd("tts.js") + rd("primary.js")
 
 
+GLOSS_FILE = {"science7": "sci7", "science": "sci8", "science9": "sci9", "math": "math8", "math9": "math9"}
+
+
+def gloss_js(sid: str) -> str:
+    """قاموس المصطلحات: tools/glossary/<التطبيق>.json (الصفوف ٧–٩ فقط) يُحقن مضمَّناً في الصفحة."""
+    f = GLOSS_FILE.get(sid)
+    p = ROOT / "tools" / "glossary" / f"{f}.json" if f else None
+    if not p or not p.exists():
+        return ""
+    return "window.GLOSS=" + json.dumps(json.load(open(p, encoding="utf-8")), ensure_ascii=False, separators=(",", ":")) + ";"
+
+
 def tts_js():
     """القراءة الصوتية وحدها (الصفوف ٧–٩): tools/tts.js بوضع lite حين CFG.tts دون CFG.primary."""
     return (ROOT / "tools" / "tts.js").read_text(encoding="utf-8") + "\n"
@@ -308,6 +320,7 @@ def build(sid: str) -> None:
     # أسلوب «المرحلة الابتدائية» (tools/primary.js + primary_art.js): للصفوف ذات "primary": True فقط (تجريبي: علوم ٥ ورياضيات ٥)
     html = html.replace("/*PRIMARY*/", primary_js(sid) if c.get("primary") else (tts_js() if c.get("tts") else ""))
     html = html.replace("/*MATHACT*/", mathact_js(sid))
+    html = html.replace("/*GLOSS*/", gloss_js(sid))
     html = html.replace("/*W3GRADE*/", w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c.get("gradeName", "الصف الثامن"))
     (out / "index.html").write_text(html, encoding="utf-8")
@@ -320,7 +333,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v12", "science": "v13", "science9": "v13", "science5": "v14", "math5": "v12", "math": "v12", "math9": "v11"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v14", "science": "v15", "science9": "v15", "science5": "v15", "math5": "v13", "math": "v14", "math9": "v13"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     if c.get("primary") or c.get("tts"):
         sys.path.insert(0, str(ROOT / "tools"))
         import tts_gen

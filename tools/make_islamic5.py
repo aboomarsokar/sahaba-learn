@@ -57,6 +57,7 @@ def main() -> None:
     m = dst / "manifest.webmanifest"
     m.write_text(m.read_text(encoding="utf-8").replace("التاسع", "الخامس"), encoding="utf-8")
     subprocess.run(["python3", str(ROOT / "tools" / "gen_precache.py"), "islamic/5"], check=True, cwd=ROOT)
+    subprocess.run(["python3", str(ROOT / "tools" / "islamic_mist" / "wire.py"), "5", "--bump"], check=True, cwd=ROOT)   # حلقة «هيا نصحّح أخطاءنا» (shared/mistakes_isl.js)
     nl = sum(len(u["lessons"]) for t in S["terms"] for u in t["units"])
     print(f"▶ islamic/5: {nl} درساً في {sum(len(t['units']) for t in S['terms'])} وحدات، المحتوى جاهز لـ{len(have)} وحدات")
 

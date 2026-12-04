@@ -51,12 +51,13 @@ def main() -> None:
 
     sw = D / "sw.js"
     t = sw.read_text(encoding="utf-8")
-    t = re.sub(r'"\./data/u\d+\.js", ', "", t)
+    t = re.sub(r',\s*"\./data/u\d+\.js"', "", t)
     t = t.replace('"./data/curriculum.js"', '"./data/curriculum.js", ' + ", ".join('"./data/u%d.js"' % n for n in UNITS), 1)
     m = re.search(r'const V = P \+ "v(\d+)"', t)
     t = t.replace(m.group(0), 'const V = P + "v%d"' % (int(m.group(1)) + 1))
     sw.write_text(t, encoding="utf-8")
     subprocess.run(["python3", str(ROOT / "tools" / "gen_precache.py"), "islamic/9"], check=True, cwd=ROOT)
+    subprocess.run(["python3", str(ROOT / "tools" / "islamic_mist" / "wire.py"), "9"], check=True, cwd=ROOT)   # حلقة «هيا نصحّح أخطاءنا» (آمن للتكرار)
     print("▶ التربية الإسلامية (9): الفصل الثاني —", sum(len(v) for v in UNITS.values()), "درساً في", len(UNITS), "وحدات")
 
 

@@ -1391,6 +1391,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 
 <script src="../../shared/durra.js"></script>
 <script src="../../shared/activities_en.js"></script>
+<script src="../../shared/mistakes_en.js"></script>
 <script>Durra.init({dir:"english/8",frames:".avatar,.av",vars:function(t){var r=document.documentElement;if(r.dataset.mode==="dark"&&!t.dark)return{};var v=t.v;return {"--bg1":v.bg2,"--bg2":v.bg,"--bg3":t.dark?v.soft:"#ffffff","--gold":v.gold,"--gold2":v.gold2,"--g3":v.pri2,"--btn1":v.gold2,"--btn2":v.gold,"--btnText":"#ffffff","--text":v.ink,"--muted":v.mut,"--word":v.pri,"--cardBd":v.bd,"--fieldBd":v.bd};}});</script>
 <script src="data/lessons.js"></script>
 <script src="data/practice.js"></script>
@@ -1502,7 +1503,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   /* ملخّص الإنجازات للبوابة (إنجازاتي وشهاداتي) */
   function pubAch(){try{var done=0,tot=LESSONS_PER_UNIT.length;for(var n=1;n<=tot;n++)if(unitDone(n))done++;
     var certs=[];Object.keys(prog.lessons).forEach(function(k){var r=prog.lessons[k];if(r&&r.done){var L=findLesson(k);certs.push({t:'اللغة الإنجليزية — '+(L?(L.titleAr||L.title):k),d:''})}});
-    localStorage.setItem('sahaba-ach:english/8',JSON.stringify({pct:pct(),units:{done:done,total:tot},certs:certs,badges:[],updated:new Date().toISOString()}))}catch(e){}}
+    localStorage.setItem('sahaba-ach:english/8',JSON.stringify({pct:pct(),units:{done:done,total:tot},certs:certs,badges:[],extra:(window.EnMis&&EnMis.fixed()?['أخطاء صحّحتُها: '+EnMis.fixed()]:[]),updated:new Date().toISOString()}))}catch(e){}}
   /* ترتيب الأقسام الجديد: 0 مفردات، 1 قواعد، 2 قراءة، 3 (مخفي)، 4 ورقة عمل. التقدّم القديم يُرحَّل مرّة واحدة */
   if(!prog.v3){Object.keys(prog.lessons).forEach(function(k){var r=prog.lessons[k],o=(r.st||[]).slice();
       r.st=r.done?[true,true,true,true,true]:[!!o[0],!!(o[2]&&o[3]),!!o[1],!!(o[2]&&o[3]),false];r.cur=0;r.sub=null});
@@ -1821,7 +1822,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   document.querySelectorAll('[data-tab]').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.tab)})});
   function updateFab(el){
     var f=$('resumeFab'),L0=profile&&prog.resume&&findLesson(prog.resume.id),R0=L0&&prog.lessons[prog.resume.id];
-    var ok=L0&&R0&&!R0.done&&el&&el!=='lesson'&&el!=='profile';
+    var ok=L0&&R0&&!R0.done&&el&&el!=='lesson'&&el!=='profile'&&el!=='fix'&&el!=='review';
     f.hidden=!ok;if(ok)f.querySelector('span').textContent=T('أكمل من حيث وصلت','Continue where you stopped');
   }
   $('resumeFab').addEventListener('click',function(){if(prog.resume)go(lessonHash(prog.resume.id))});
@@ -2001,11 +2002,12 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     var msg=p>=90?T('ممتاز! أداءٌ رائع 🌟','Excellent! 🌟'):p>=70?T('أحسنت! 👏','Well done! 👏'):p>=50?T('جيّد، ويمكنك أفضل 💪','Good — you can do better 💪'):T('راجع الوحدة ثم حاول مرّة أخرى 📚','Review the unit and try again 📚');
     st.innerHTML='<div class="card result"><span class="big">'+p+'%</span><p><b dir="ltr">'+score+' / '+total+'</b></p><p>'+msg+'</p>'+
       (better?'<p>'+T('🎉 هذه أفضل علامة لك!','🎉 Your best score!')+'</p>':'')+'</div>';
+    if(window.EnMis){var mxk=SH.from||'_g';if(EnMis.count(mxk))st.appendChild(EnMis.card(mxk))}
     var b=document.createElement('div');b.className='btns';st.appendChild(b);
     if(SH.from){
       var lr=lp(SH.from);
       if(p>=PASS){if(!lr.st[4]){lr.st[4]=true;lr.cur=-1;saveProg();addXP(XP_STATION);confetti(30)}
-        st.querySelector('.result').insertAdjacentHTML('beforeend','<p>'+T('🎓 فُتحت شهادتك!','🎓 Your certificate is unlocked!')+'</p>')}
+        st.querySelector('.result').insertAdjacentHTML('beforeend','<p>'+((window.EnMis&&EnMis.count(SH.from))?T('🛠️ صحّح أخطاءك لتُفتح شهادتك','🛠️ Fix your mistakes to unlock your certificate'):T('🎓 فُتحت شهادتك!','🎓 Your certificate is unlocked!'))+'</p>')}
       else st.querySelector('.result').insertAdjacentHTML('beforeend','<p>'+T('تحتاج 70% على الأقل لتفتح الشهادة. حاول مرة أخرى 💪','You need at least 70% to unlock the certificate. Try again 💪')+'</p>');
     }
     b.appendChild(nextBtn(T('أعِد المحاولة','Try again'),function(){renders.sheet(SH.id+(SH.from?'&from='+SH.from:''))}));
@@ -2255,7 +2257,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     {k:'cert',ar:'الشهادة',en:'Certificate',ic:'🏆',subAr:'شهادة الدرس',subEn:'Lesson certificate'}
   ];
   var L=null,cur=0;
-  function unlocked(i){var r=lp(L.id);if(i<=2)return true;if(i===4)return !!(r.st[0]&&r.st[1]&&r.st[2]);if(i===5)return !!r.st[4];return false}
+  function unlocked(i){var r=lp(L.id);if(i<=2)return true;if(i===4)return !!(r.st[0]&&r.st[1]&&r.st[2]);if(i===5)return !!r.st[4]&&(r.done||!(window.EnMis&&EnMis.count(L.id)));return false}
   function lessonHash(id){var r=prog.lessons[id];return 'lesson='+id+(r&&r.cur>=0&&r.cur<5&&r.cur!==3&&!r.st[r.cur]?'&s='+r.cur:'')}
   renders.lesson=function(id){
     var sp=id.split('&s='),want=sp[1]!=null?+sp[1]:-1;id=sp[0].replace(/&cert$/,'');
@@ -2282,7 +2284,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
         return '<button type="button" class="ptile pimg'+(done?' done':'')+(lock?' lock':'')+'" data-sec="'+i+'"'+(lock?' aria-disabled="true"':'')+' aria-label="'+t[2]+'"><span class="pim"><img loading="lazy" decoding="async" alt="'+t[2]+'" src="images/hub/'+t[1]+'.webp" draggable="false"></span><small>'+t[3]+'</small>'+
           '<span class="bd">'+(lock?'🔒':done?'✅':'')+'</span></button>'}).join('')+'</div>';
     if(window.EnActivities&&EnActivities.count(L)){var ab=document.createElement('button');ab.type='button';ab.className='btn gold act-go';ab.style.cssText='display:flex;margin:4px auto 12px;min-height:48px;padding:.6rem 1.6rem';ab.innerHTML='🎮 '+T('نشاط تفاعلي','Interactive activities');ab.addEventListener('click',function(){EnActivities.open(L,{addXP:addXP,beep:beep,confetti:confetti,toast:toast,key:K.prog+'-act'})});st.appendChild(ab)}
-    if(r.st[4])st.appendChild(nextBtn('🏆 '+(r.done?T('شهادتي','My certificate'):T('استلم شهادتك','Get your certificate')),function(){cur=5;renderStation()}));
+    if(window.EnMis&&!r.done&&EnMis.count(L.id))st.appendChild(EnMis.card(L.id,r.st[4]?'شهادتك تنتظر تصحيح أخطائك 🏆':''));
+    if(r.st[4]&&(r.done||!(window.EnMis&&EnMis.count(L.id))))st.appendChild(nextBtn('🏆 '+(r.done?T('شهادتي','My certificate'):T('استلم شهادتك','Get your certificate')),function(){cur=5;renderStation()}));
     st.querySelectorAll('[data-sec]').forEach(function(b){b.addEventListener('click',function(){
       var i=+b.dataset.sec;if(!unlocked(i)){toast(T('تُفتح ورقة العمل بعد إنجاز المفردات والقواعد والقراءة 🔒','The worksheet opens after Vocabulary, Grammar and Reading 🔒'));return}
       cur=i;renderStation()})});
@@ -2330,6 +2333,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     var i=opt.start||0,score=0,streak=0;
     function cheer(c,ok,first){
       var d=c.querySelector('.cheer'),msg;
+      if(!ok&&!opt.noRec&&!c.dataset.mis&&window.EnMis){c.dataset.mis=1;EnMis.rec(qs[i])}   /* دفتر الأخطاء: أوّل خطأ في السؤال */
       if(!d){d=document.createElement('div');var qt=c.querySelector('.qtop');qt.parentNode.insertBefore(d,qt.nextSibling)}
       if(ok){
         if(first){streak++;var pr=rnd(PRAISE);msg=T(pr[0],pr[1])+(streak>=2?'  🔥 '+streak+' '+T('متتالية','in a row'):'');if(streak%3===0)confetti(14)}
@@ -2879,6 +2883,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   /* 6) الشهادة */
   function certificate(st){
     var r=lp(L.id);
+    if(!r.done&&window.EnMis&&EnMis.count(L.id)){cur=-1;renderHub();return}   /* لا شهادة قبل تصحيح الأخطاء */
     if(!r.done){r.done=true;r.date=new Date().toISOString();r.sub=null;if(prog.resume&&prog.resume.id===L.id)prog.resume=null;
       if(!prog.certs.some(function(c){return c.id===L.id}))prog.certs.push({id:L.id,title:L.titleAr||L.title,date:r.date,score:r.score||100,no:prog.certs.length+1,level:levelInfo().level});
       saveProg();addXP(XP_CERT);renderSteps();confetti(70);
@@ -2986,6 +2991,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     else toast(T('من قائمة المتصفّح (⋮) اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»','From the browser menu (⋮) choose “Install app”'));
   });
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(function(){});
+
+  if(window.EnMis)EnMis.init({esc:esc,prog:function(){return prog},saveProg:saveProg,go:go,renders:renders,shuffle:shuffle,beep:beep,confetti:confetti,speak:speak,runQs:runQs,addXP:addXP,findLesson:findLesson});
 
   show();
 })();
