@@ -28,6 +28,8 @@ def main() -> None:
     src, dst = ROOT / "islamic" / "9", ROOT / "islamic" / "5"
     S = json.load(open(C5 / "structure.json", encoding="utf-8"))
     L = json.load(open(ROOT / "tools" / "content8" / "links.json", encoding="utf-8"))
+    _m = re.search(r'const V = P \+ "v(\d+)"', (dst / "sw.js").read_text(encoding="utf-8")) if (dst / "sw.js").exists() else None
+    PREV_V = int(_m.group(1)) if _m else 0
     shutil.rmtree(dst, ignore_errors=True)
     shutil.copytree(src, dst, ignore=shutil.ignore_patterns("u*.js", "u*.meta.json"))
     have = sorted((int(re.sub(r"\D", "", f.stem)) for f in C5.glob("u[0-9]*.js")))
@@ -52,7 +54,7 @@ def main() -> None:
     (dst / "index.html").write_text(s, encoding="utf-8")
     sw = (dst / "sw.js").read_text(encoding="utf-8").replace("isl9-", "isl5-").replace("(التاسع)", "(الخامس)")
     sw = re.sub(r'"\./data/curriculum\.js"(?:, "\./data/u\d+\.js")*', '"./data/curriculum.js"' + "".join(', "./data/u%d.js"' % n for n in have), sw, count=1)
-    sw = re.sub(r'(const V = P \+ ")v\d+"', r'\1v1"', sw)
+    sw = re.sub(r'(const V = P \+ ")v\d+"', r'\g<1>v%d"' % (PREV_V + 1), sw)
     (dst / "sw.js").write_text(sw, encoding="utf-8")
     m = dst / "manifest.webmanifest"
     m.write_text(m.read_text(encoding="utf-8").replace("التاسع", "الخامس"), encoding="utf-8")
