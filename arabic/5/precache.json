@@ -19,6 +19,7 @@
 "../../shared/fonts/aref-ruqaa-arabic-700.woff2",
 "../../shared/wisdom.js",
 "../../shared/offline.js",
-"../../shared/motion.js"
+"../../shared/motion.js",
+"../../shared/mistakes_ar.js"
 ]
 }

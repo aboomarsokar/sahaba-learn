@@ -197,6 +197,7 @@
 "../../shared/wisdom.js",
 "../../shared/offline.js",
 "../../shared/motion.js",
-"../../shared/activities_en.js"
+"../../shared/activities_en.js",
+"../../shared/mistakes_en.js"
 ]
 }

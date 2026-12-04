@@ -16,7 +16,7 @@ const rel = d => path.relative(ROOT, d) || '.';
 
 /** يستخرج مصفوفة نصوص من تعريف CORE في sw.js */
 function coreOf(sw) {
-  const m = sw.match(/const\s+CORE\s*=\s*\[([\s\S]*?)\]\s*;/);
+  const m = sw.match(/(?:const|,)\s*(?:CORE|FILES)\s*=\s*\[([\s\S]*?)\]\s*[;,]/);
   return m ? [...m[1].matchAll(/["']([^"']+)["']/g)].map(x => x[1]) : [];
 }
 const norm = f => f.replace(/^\.\//, '').split('?')[0].split('#')[0];
@@ -24,8 +24,10 @@ const norm = f => f.replace(/^\.\//, '').split('?')[0].split('#')[0];
 /** ملفات الصفحة المحلية (script src / link href / img src) من index.html */
 function localRefs(html) {
   const refs = new Set();
-  for (const m of html.matchAll(/<(?:script|link|img|source|audio|video)\b[^>]*?\b(?:src|href)\s*=\s*["']([^"'#]+)["']/gi)) {
-    const u = m[1];
+  for (const m of html.matchAll(/<(script|link|img|source|audio|video)\b([^>]*?)\b(?:src|href)\s*=\s*["']([^"'#]+)["']/gi)) {
+    const u = m[3];
+    if (m[1].toLowerCase() === 'link' && /apple-touch-icon|rel=["']?(alternate|canonical|prefetch|dns-prefetch|preconnect)/i.test(m[2] + html.slice(m.index, m.index + m[0].length + 80))) continue;
+    if (u.endsWith('/') || /[+{}$]|'\s*\+/.test(u)) continue;   /* مجلّد أو قالب نصّي مولَّد بالجافاسكربت */
     if (/^(https?:|data:|\/\/|mailto:|javascript:|blob:)/i.test(u)) continue;
     refs.add(norm(decodeURI(u)));
   }
@@ -38,8 +40,9 @@ function cacheIntegrity() {
   for (const d of dirs) {
     const name = rel(d), issues = [], notes = [];
     const sw = fs.readFileSync(path.join(d, 'sw.js'), 'utf8');
-    const P = (sw.match(/const\s+P\s*=\s*["']([^"']+)["']/) || [])[1];
-    const Vm = sw.match(/const\s+V\s*=\s*(?:P\s*\+\s*)?["']([^"']+)["']/);
+    if (/unregister\(\)/.test(sw) && !/addEventListener\(\s*["']fetch/.test(sw)) { rows.push({ name, P: '(متقاعد)', V: '-', files: 0, mb: 0, issues: [], notes: ['تطبيق متقاعد: يمسح ذاكرته ويُلغي نفسه'] }); continue; }
+    const P = (sw.match(/const\s+P\s*=\s*["']([^"']+)["']/) || sw.match(/startsWith\(\s*["']([\w-]+-)["']\s*\)/) || [])[1];
+    const Vm = sw.match(/(?:const|,)\s*V\s*=\s*(?:P\s*\+\s*)?["']([^"']+)["']/);
     if (!P) issues.push('لا بادئة P');
     if (!Vm) issues.push('لا V');
     if (/(^|[^.\w])caches\.match\(/.test(sw.replace(/\/\*[\s\S]*?\*\//g, ''))) issues.push('caches.match العامة (تبحث في ذواكر كل المواد)');

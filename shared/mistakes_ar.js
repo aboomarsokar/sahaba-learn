@@ -56,7 +56,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
     ".ma-card h3{margin:6px 0 4px;color:#0a5230;font-size:1.12rem;line-height:1.7}.ma-card p{margin:0 0 4px;color:#5b4a1a}.ma-card .btn{margin-top:10px}" +
     ".ma-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}.ma-bub{flex:1;background:#fff;border:2px solid #ffc107;border-radius:18px;padding:10px 14px;font-weight:700;color:#0a5230;line-height:1.7}" +
     ".ma-ans{background:#e5f6ec;border:2px solid #00a152;border-radius:16px;padding:10px 14px;margin:10px 0;color:#0a5230}.ma-ans small{display:block;color:#3b6b4e}.ma-ans b{display:block;font-size:1.15rem;margin-top:2px;line-height:1.8}" +
-    ".ma-w{color:var(--bad,#c62828);margin:4px 0;font-weight:700}" +
+    ".ma-w{background:#fff0f0;border:2px solid #e57373;border-radius:14px;padding:8px 12px;color:#8a1230;margin:8px 0;font-weight:700;line-height:1.8}" +
     ".ma-hint{background:#fff6dc;border:1.5px dashed #ffc107;border-radius:14px;padding:10px 12px;margin:10px 0;color:#5b4a1a;line-height:1.9}.ma-hint em{font-style:normal;font-weight:700;color:#0a5230}" +
     ".qo.ma-pre{border-color:var(--ok,#2fbf71);background:rgba(47,191,113,.22);box-shadow:0 0 0 4px rgba(0,161,82,.18);animation:maP 1.2s ease-in-out infinite}" +
     ".ma-blank{display:inline-block;min-width:3.4em;border-bottom:3px solid #ffc107;text-align:center;color:var(--g);font-weight:700;padding:0 4px}" +
@@ -66,7 +66,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
     ".ma-fx{display:flex;align-items:center;gap:12px;width:100%;text-align:right;border:2px solid #ffc107;background:#fff6dc;color:#0a5230;border-radius:18px;padding:11px 14px;margin:0 0 10px;font-weight:700}.ma-fx span:first-child{font-size:1.6rem}.ma-fx small{display:block;font-weight:400;color:#5b4a1a}" +
     ".ma-fx.rv{border-color:#00a152;background:#e5f6ec}.ma-fall{position:fixed;top:-30px;z-index:90;pointer-events:none;font-size:22px;animation:maFall 2.2s ease-in forwards}" +
     ".ma-stat{display:flex;gap:10px;justify-content:center;margin:10px 0}.ma-stat div{background:#fff;border:1.5px solid #ffc107;border-radius:14px;padding:8px 14px;color:#5b4a1a;font-size:.85rem}.ma-stat b{display:block;font-size:1.3rem;color:#0a5230}" +
-    ".ma-mute{float:left;border:1px solid var(--cardb);background:var(--card);border-radius:12px;padding:2px 10px;font-size:.85rem}";
+    ".btn.ma-alt{color:#0a5230!important;border:2px solid #00a152;background:rgba(255,255,255,.7)!important}.ma-mute{float:left;border:1px solid var(--cardb);background:var(--card);border-radius:12px;padding:2px 10px;font-size:.85rem}";
 
   /* ---------- صوت وقصاصات ---------- */
   var AC = null;
@@ -149,7 +149,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
     return (cache[k] = out);
   }
   function sentences(t) { return t.split(/[.؟!؛\n]+/).map(function (s) { return s.trim(); }).filter(function (s) { return s.length > 8; }); }
-  function clip(s) { return s.length > 190 ? s.slice(0, 187) + "…" : s; }
+  function clip(s) { s = s.replace(/^[•\-*·\s]+/, ""); return s.length > 190 ? s.slice(0, 187) + "…" : s; }
   function dictFind(x) {
     var D = C.DICT, nx = norm(x), r = null;
     if (!D) return null;
@@ -182,7 +182,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
   /* ---------- مكوّنات الواجهة ---------- */
   function stuEl(mood, size) { var d = document.createElement("div"); d.innerHTML = stu(mood, size); return d.firstChild; }
   function screen(title, kids) {
-    C.app.replaceChildren.apply(C.app, [C.top(title, true)].concat(kids));
+    C.app.replaceChildren.apply(C.app, [C.top(title, true)].concat(kids.filter(Boolean)));
     C.nav("sub"); try { scrollTo(0, 0); } catch (e) {}
   }
   function muteBtn() {
@@ -270,7 +270,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
     opened.forEach(function (uid) { var u = C.findUnit(uid); if (u) kids.push(h("div", { cls: "ma-ok", t: "🏅 فُتحت شهادة «" + u.n + "» ووسامها بعد تصحيح الأخطاء!" })); });
     var more = countAll();
     kids.push(h("button", { cls: "btn", t: "العودة", on: { click: function () { fx = null; history.length > 1 ? history.back() : (location.hash = "home"); } } }));
-    if (more) kids.push(h("button", { cls: "btn alt", t: "📒 دفتر أخطائي (" + ar(more) + ")", on: { click: function () { fx = null; location.hash = "mist"; } } }));
+    if (more) kids.push(h("button", { cls: "btn alt ma-alt", t: "📒 دفتر أخطائي (" + ar(more) + ")", on: { click: function () { fx = null; location.hash = "mist"; } } }));
     publish(); sfxWin(); burst(opened.length ? 40 : 24); fx = null;
     screen("أحسنت!", kids);
   }
@@ -327,7 +327,7 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
       h("div", { cls: "ma-stat" }, [h("div", null, [h("b", { t: ar(r.ok) + " / " + ar(r.q.length) }), document.createTextNode("الصحيح")])]),
       r.bad ? h("p", { t: "أُعيد " + ar(r.bad) + (r.bad === 1 ? " سؤال" : " أسئلة") + " إلى دفتر أخطائك لنصحّحها معاً 🛠️" }) : null])];
     if (r.bad) kids.push(h("button", { cls: "btn", t: "📒 دفتر أخطائي", on: { click: function () { location.hash = "mist"; } } }));
-    kids.push(h("button", { cls: "btn alt", t: "الرئيسية", on: { click: function () { location.hash = "home"; } } }));
+    kids.push(h("button", { cls: "btn alt ma-alt", t: "الرئيسية", on: { click: function () { location.hash = "home"; } } }));
     if (r.ok >= r.bad) { sfxWin(); burst(all ? 36 : 18); }
     rv = null; screen("مراجعة اليوم", kids);
   }

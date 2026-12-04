@@ -37,13 +37,12 @@ function apps() {
   return out;
 }
 
-/** سكربت تهيئة: ملفّ شخصي تجريبي وتجاوز الغلاف والجولة وبوابة الحكمة لكلّ المفاتيح المحتملة. */
+/** سكربت تهيئة: ملفّ شخصي تجريبي، وتجاوز الغلاف والجولة وبوابة الحكمة لأيّ id (يُعترض getItem للمفاتيح المعروفة). */
 function initScript(app) {
-  const keys = [app.subject, app.subject + app.grade, app.subject + '-' + app.grade, app.dir, app.subject + '/' + app.grade, 'math', 'science', 'math5', 'math6', 'science5', 'science6'];
   return `(()=>{try{
-  var ks=${JSON.stringify(keys)};
   localStorage.setItem('sahaba-portal-profile',JSON.stringify({first:'تجربة',father:'أ',family:'ب'}));
-  ks.forEach(function(k){try{sessionStorage.setItem('sw-gate:'+k,'1');sessionStorage.setItem('sahaba-cover:'+k,'1');localStorage.setItem('kx-tour:'+k,'1');sessionStorage.setItem('wisdom-gate:'+k,'1')}catch(e){}});
+  var P=/^(kx-tour:|sahaba-cover:|sw-gate:)/;
+  [Storage.prototype].forEach(function(pr){var g=pr.getItem;pr.getItem=function(k){if(P.test(String(k)))return '1';return g.call(this,k)}});
   }catch(e){}})()`;
 }
 

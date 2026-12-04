@@ -276,7 +276,6 @@
     ask(box, it.m, it.t, 'fix', it,
       function (ok, w) { if (ok) { fixed(f.lk, it.m); f.gain++; } else { it.w = w || it.w; it.t = Math.min(2, it.t + 1); } },
       function () {
-        if (it.okd === undefined && f.q[0] === it) { /* تقدّم */ }
         if (isFixed(f.lk, it.m)) { f.q.shift(); f.done++; var n = f.q[0]; f.st = n && !n.seen ? 'learn' : 'ask'; f.why = false; }
         else { f.st = 'learn'; f.why = true; }
         fxRender();
