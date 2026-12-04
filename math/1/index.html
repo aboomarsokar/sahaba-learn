@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الرياضيات — الصف الأول</title>
+<meta name="theme-color" content="#0a5230">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../../shared/icons/portal-192.png">
+<link rel="apple-touch-icon" href="../../shared/icons/portal-180.png">
+<style>
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--hd:#0a5230;--hd2:#073d22;--bg:#FAF6EB;--card:#fff;--ink:#0a5230;--mut:#4b7a5f;--g:#00a152;--y:#ffc107;--bd:#e9dfc8;--ok:#1f9d55;--bad:#e0483d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Plex Arabic",system-ui,Tahoma,sans-serif;line-height:1.6;min-height:100vh;-webkit-user-select:none;user-select:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+#app{max-width:min(640px,100%);margin:0 auto;min-height:100vh;position:relative;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+/* الرأس */
+.hdr{background:var(--hd);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 38px}
+.hdr .row1{display:flex;align-items:center;gap:12px}
+.av{width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--y);display:grid;place-items:center;overflow:hidden;flex:none;color:var(--g);font-weight:700;font-size:1.5rem}
+.av img{width:100%;height:100%;object-fit:cover}
+.hi{flex:1;min-width:0}.hi b{display:block;font-size:1.25rem;line-height:1.3}
+.pts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#f3dc92;font-size:.9rem}
+.portal{display:flex;align-items:center;gap:6px;color:var(--y);text-decoration:none;font-weight:700;font-size:.95rem;flex:none;background:rgba(255,255,255,.12);border-radius:999px;padding:8px 12px}
+.sheet{background:var(--bg);margin-top:-26px;border-radius:26px 26px 0 0;padding:14px 14px 0;position:relative}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:18px;padding:12px 14px;margin:0 0 12px}
+.wis small{color:var(--mut)}
+.wis p{margin:6px 0;font-weight:700}
+.sec{display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin:6px 2px 10px}
+.cont{display:flex;align-items:center;gap:12px;width:100%;background:var(--y);color:#3a2c00;border-radius:20px;padding:12px 16px;margin-bottom:14px;box-shadow:0 5px 0 #d99f00;text-align:right}
+.cont i{font-style:normal;font-size:2rem}.cont b{display:block;font-size:1.1rem}.cont small{font-size:.85rem}
+.units{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+a.uc,a.lt,a.cont{text-decoration:none}a.lt{color:var(--ink)}
+.uc{border-radius:22px;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;color:#fff;text-align:center;box-shadow:0 6px 0 var(--s);background:linear-gradient(160deg,var(--c1),var(--c2));min-height:148px;justify-content:center}
+.uc i{font-style:normal;font-size:2.6rem;line-height:1.1;filter:drop-shadow(0 2px 0 rgba(0,0,0,.2))}
+.uc b{font-size:1.05rem;line-height:1.3}.uc small{opacity:.95;font-weight:700}
+.bar{width:84%;height:9px;background:rgba(255,255,255,.35);border-radius:9px;overflow:hidden}.bar u{display:block;height:100%;background:#fff;border-radius:9px}
+/* شريط التنقل */
+.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(640px,100%);display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:2px solid var(--bd);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:20}
+.nav a{display:flex;flex-direction:column;align-items:center;gap:0;color:var(--mut);text-decoration:none;font-size:.78rem;font-weight:700;padding:2px}
+.nav a.on{color:var(--g)}.nav i{font-style:normal;font-size:1.5rem;line-height:1.2}
+/* الشريط العلوي */
+.top{display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--hd);color:#fff;position:sticky;top:0;z-index:15}
+.top h1{flex:1;margin:0;font-size:1.05rem;text-align:center;line-height:1.3}
+.ib{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;display:grid;place-items:center;font-size:1.4rem;text-decoration:none;flex:none}
+.body{padding:12px 14px}
+/* قائمة الدروس */
+.ls{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lt{background:#fff;border:2px solid var(--bd);border-radius:18px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;box-shadow:0 4px 0 var(--bd);min-height:112px;justify-content:center;position:relative}
+.lt .no{width:42px;height:42px;border-radius:50%;background:var(--c1,#00a152);color:#fff;display:grid;place-items:center;font-size:1.3rem;font-weight:700}
+.lt b{font-size:.82rem;line-height:1.35}
+.lt .st{font-size:.9rem;letter-spacing:1px;color:#e0a400;height:18px}
+.lt.done{border-color:var(--g)}.lt.done::after{content:"✓";position:absolute;top:4px;left:6px;color:var(--g);font-weight:700}
+/* شاشة الدرس */
+.bubw{display:flex;gap:10px;align-items:center;margin:8px 0 6px}
+.bubw img{width:60px;height:60px;border-radius:50%;border:3px solid var(--y);object-fit:cover;flex:none;background:#fff}
+.bub{flex:1;background:#fff;border:2px solid var(--bd);border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:1.15rem;font-weight:700;line-height:1.5;position:relative;min-height:56px;display:flex;align-items:center}
+.bub::before{content:"";position:absolute;right:-9px;top:20px;border:9px solid transparent;border-left-color:var(--bd);border-right:0}
+.dots{display:flex;gap:6px;justify-content:center;margin:6px 0}
+.dots i{width:12px;height:12px;border-radius:50%;background:#d9cfae}.dots i.on{background:var(--y)}.dots i.dn{background:var(--g)}
+.stage{min-height:320px;padding:6px 0 12px;position:relative}
+.foot{display:flex;justify-content:center;gap:10px;margin-top:6px}
+.fb{background:#fff;border:2px solid var(--bd);border-radius:999px;padding:8px 18px;font-weight:700;font-size:1rem}
+.toast{position:fixed;top:30%;left:50%;transform:translate(-50%,-50%) scale(.6);z-index:50;background:var(--g);color:#fff;font-size:1.9rem;font-weight:700;padding:14px 30px;border-radius:30px;box-shadow:0 8px 0 #007a3d;opacity:0;pointer-events:none}
+.toast.go{animation:pop 1s ease forwards}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-70%) scale(1)}}
+.conf{position:fixed;top:-30px;font-size:1.6rem;z-index:49;pointer-events:none;animation:fall 1.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(360deg);opacity:.8}}
+.shake{animation:shk .4s}@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.hint{animation:hnt .8s infinite alternate;outline:4px solid var(--y);outline-offset:2px}
+@keyframes hnt{to{transform:scale(1.07)}}
+.hintsvg{animation:hsv .8s infinite alternate}@keyframes hsv{to{opacity:.35}}
+.shakesvg{animation:shk .4s}
+/* النتيجة */
+.res{text-align:center;padding:18px 10px}.res .big{font-size:4rem;letter-spacing:6px}.res h2{margin:6px 0 4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:#fff;border-radius:18px;padding:12px 22px;font-weight:700;font-size:1.1rem;box-shadow:0 5px 0 #007a3d;margin:6px;text-decoration:none}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--bd);box-shadow:0 5px 0 var(--bd)}
+.btn.big{font-size:1.3rem;padding:14px 30px}.btn:disabled{opacity:.45;box-shadow:none}
+.chest{font-size:5rem}.chest.open{animation:pop2 .8s}@keyframes pop2{50%{transform:scale(1.4) rotate(8deg)}}
+/* مكوّنات الألعاب */
+.grp{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;justify-items:center;max-width:340px;margin:8px auto}
+.grp .it{font-size:2.4rem;line-height:1.15}
+.grp.sm .it{font-size:1.5rem}
+.grp .empty{grid-column:1/-1;color:#b9ad87;font-size:1.2rem;border:3px dashed #d9cfae;border-radius:16px;padding:18px;width:100%;text-align:center}
+.it{font-size:2.5rem;line-height:1.15;display:inline-block;background:none;border:0;padding:2px;transition:transform .35s,opacity .35s}
+.it.gone{transform:translateY(-70px) scale(.4);opacity:0}
+.it.tapped{opacity:.9;transform:scale(1.15);position:relative}
+.it.dec{opacity:.9}
+.bdg{position:absolute;top:-6px;left:-6px;background:var(--g);color:#fff;border-radius:50%;width:24px;height:24px;font-size:.85rem;display:grid;place-items:center;font-weight:700}
+.it.tapped{position:relative}
+.field{display:flex;flex-wrap:wrap;gap:12px 8px;justify-content:center;padding:14px;min-height:200px;background:linear-gradient(#e8f5e9,#f1f8e9);border-radius:20px;border:2px solid var(--bd)}
+.fly{animation:flt 2.4s ease-in-out infinite alternate;position:relative}
+@keyframes flt{to{transform:translateY(-10px) rotate(6deg)}}
+.opts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.tile{min-width:74px;height:74px;padding:0 14px;border-radius:20px;background:#fff;border:3px solid var(--bd);font-size:2.2rem;font-weight:700;box-shadow:0 5px 0 var(--bd);color:var(--ink);display:inline-grid;place-items:center}
+.tile.wide{min-width:130px;font-size:1.4rem;height:64px}
+.tile.ok{background:#c8f5d8;border-color:var(--ok);box-shadow:0 5px 0 #1a8a4a}
+.tile.no{background:#ffd9d6;border-color:var(--bad);box-shadow:none;opacity:.6}
+.tile.symb svg{width:46px;height:46px}.opts.sym .tile{min-width:92px;height:84px}
+.tray{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff8e1;border:2px dashed #e6d9a8;border-radius:18px;margin:10px 0;min-height:64px;align-items:center}
+.tray.row{gap:12px}.tray.mid{background:#f3fbf5}
+.zwrap{display:flex;flex-direction:column;align-items:center;gap:6px}
+.zone{position:relative;min-height:130px;width:min(100%,360px);margin:6px auto;border:3px solid #bf8a4b;border-radius:10px 10px 30px 30px;background:#fff3e0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:6px 6px 26px}
+.zone.tall{min-height:190px}
+.zone .zl{position:absolute;bottom:-6px;font-size:2rem;opacity:.9;line-height:1}
+.zin{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;min-height:48px}
+.zone.ov,.slot.ov,.bx.ov,.mt.ov,.bin.ov{outline:4px dashed var(--g);background-color:#e3f9ea}
+.zone .zl{z-index:1}
+.cnt{font-size:2rem;font-weight:700;color:var(--g);min-height:44px;text-align:center}
+.slots{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.slot{width:76px;height:76px;border:3px dashed #bda877;border-radius:18px;display:grid;place-items:center;background:#fffdf4;position:relative}
+.slot .ph{color:#d4c79d;font-size:2rem}.slot .it{font-size:2.4rem}
+.slot .tile{box-shadow:none;border-color:var(--ok);background:#c8f5d8;width:100%;height:100%;min-width:0}
+.scene{font-size:4.6rem;text-align:center;line-height:1.1}.scene.sm{font-size:3rem}
+.cards{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.card.basket,.cards .card{background:#fff;border:3px solid var(--bd);border-radius:20px;padding:10px;min-width:130px;flex:1;max-width:260px;text-align:center;box-shadow:0 5px 0 var(--bd)}
+.cards .card.ok{background:#c8f5d8;border-color:var(--ok)}.cards .card.no{background:#ffd9d6;border-color:var(--bad);opacity:.7}
+.cards .zl{font-size:2.2rem}
+.card.house{display:flex;flex-direction:column;align-items:center;min-width:96px}.hs{font-size:3.4rem;line-height:1}.hn{font-size:2rem;font-weight:700}
+.wordbig{font-size:2.4rem;font-weight:700;text-align:center;margin:8px 0;color:#d63c00}
+.cmprow{display:flex;align-items:center;justify-content:center;gap:18px;margin:12px 0}.cmprow.sm{margin:0}
+.bign{font-size:4.2rem;font-weight:700;text-align:center;min-width:90px}
+.symslot{width:92px;height:92px;border:3px dashed #bda877;border-radius:20px;display:grid;place-items:center;font-size:2.4rem;color:#bda877}.symslot.on{border-style:solid;color:var(--g);border-color:var(--g)}.symslot svg{width:62px;height:62px}.symslot.ghost{border:0}
+.stairs{display:flex;gap:6px;justify-content:center;align-items:flex-end;margin:12px 0 4px;position:relative;min-height:110px;padding-top:42px}
+.stairs .slot{width:72px;height:72px}
+.stairs.th-stairs .slot{border-radius:10px;background:#ffe9b0}
+.stairs.th-puzzle .slot{background:#e3f2fd;border-style:solid;border-color:#90caf9}
+.stairs.th-balloons .slot{background:#fff;border-style:dotted}
+.goal{font-size:3rem;position:absolute;left:4px;top:-4px}
+.walker{position:absolute;top:0;font-size:2.2rem;right:calc(4% + var(--p,0) * 78%);transition:right .6s;pointer-events:none}
+.stairs .walker{top:2px}
+.drgt{cursor:grab}
+.tile.balloon{border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--bc,#ff5252);color:#fff;border-color:rgba(0,0,0,.15);box-shadow:none;position:relative}
+.won .tile.balloon{animation:flt 1.4s infinite alternate}
+.ghost{opacity:.9;transform:scale(1.15) rotate(-4deg);filter:drop-shadow(0 6px 6px rgba(0,0,0,.3))}
+.sel{outline:4px solid var(--y);transform:scale(1.08)}
+.locked{pointer-events:none}
+.seq{display:flex;gap:8px;justify-content:center;align-items:center;margin:14px 0;flex-wrap:wrap}
+.cell{min-width:64px;height:64px;border-radius:16px;background:#fff;border:3px solid var(--bd);display:grid;place-items:center;font-size:1.9rem;font-weight:700;padding:0 6px}
+.cell.blank{border-style:dashed;background:#fff8e1;color:#e0a400}.cell.filled{background:#c8f5d8;border-color:var(--ok)}
+.th-train .cell{border-radius:8px;border-color:#6d4c41;background:#ffe0b2}
+.th-stations .cell{border-radius:50%;min-width:76px;height:76px;background:#e1f5fe;border-color:#0288d1;position:relative}
+.loco{font-size:2.6rem;line-height:1}
+.th-road .cell{border-radius:50%;background:#fff3c4}
+.race{display:flex;gap:6px;justify-content:center;align-items:flex-end;margin:10px 0;padding:10px;background:#e8f5e9;border-radius:18px;flex-wrap:wrap}
+.flag{font-size:2.4rem}
+.racer{display:flex;flex-direction:column;align-items:center;background:#fff;border:3px solid var(--bd);border-radius:16px;padding:6px 8px;min-width:58px}
+.racer.ok{background:#c8f5d8;border-color:var(--ok)}.racer.no{background:#ffd9d6;opacity:.7}
+.racer.mark{background:#fff1b8;border-color:var(--y)}
+.ra{font-size:2.2rem;line-height:1.1}.rk{font-size:1rem;color:var(--mut);font-weight:700}
+.bxrow{display:flex;gap:12px;justify-content:center}.bxw{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1;max-width:210px}
+.bx{width:100%;min-height:120px;border:3px solid #7ab07a;border-radius:16px;background:#f1faf1;padding:6px;display:flex;align-items:flex-end;justify-content:center}
+.bx.tens{border-color:#4a8bd6;background:#eaf3fd}.bx.ones{border-color:#e08a2f;background:#fff4e5}
+.bl{font-weight:700;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}.chip{background:#e3f9ea;border:2px solid var(--ok);border-radius:999px;padding:3px 12px;font-weight:700}
+.eqrow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.eqrow .tk{min-width:56px;height:56px;border-radius:14px;background:#fff;border:3px solid var(--bd);font-size:1.7rem;font-weight:700;display:grid;place-items:center;padding:0 8px}
+.eqrow .tk.op{border:0;background:none;font-size:2rem;min-width:30px;padding:0}
+.eqrow .tk.lbl{border:0;background:none;font-size:1.1rem;min-width:0}
+.eqrow .tk.q{border-style:dashed;color:#e0a400}
+.eqrow.big .tk{min-width:66px;height:66px;font-size:2rem}
+.eqrow .slot.tk{width:66px;height:66px;border:3px dashed #bda877;border-radius:14px;color:#e0a400}.eqrow .slot.full{border:3px solid var(--ok);background:#c8f5d8;color:var(--ink)}
+.fam,.vis{text-align:center;font-size:1.6rem;font-weight:700;margin:6px 0}
+.blocks{display:flex;gap:6px;justify-content:center;align-items:flex-end;flex-wrap:wrap;margin:8px 0}
+.blocks.big{transform:scale(1.2);margin:18px 0}
+.rod{display:inline-flex;flex-direction:column;gap:1px;width:20px;padding:1px;background:#1e63c6;border-radius:3px}.rod i{display:block;height:5px;background:#8cc1ff}
+.cube{display:inline-block;width:20px;height:20px;background:#ff9a2e;border:2px solid #c46a00;border-radius:3px}
+.tray .rod,.tens .rod{cursor:grab}.tray .cube,.ones .cube{cursor:grab}
+.stk{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;max-width:46%;align-items:flex-end}
+.cur{font-size:2.2rem;font-weight:700;color:var(--g);text-align:center}
+.q2{margin-top:8px}
+.mtargets{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.mt{width:128px;min-height:128px;border:3px dashed #bda877;border-radius:18px;background:#fffdf4;text-align:center;padding:6px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.mt.full{border:3px solid var(--ok);background:#e9fbef}
+.mv{min-height:70px;display:grid;place-items:center;color:#cbbf93;font-size:2rem}.mv svg{width:64px;height:64px}.ml{font-weight:700;font-size:1.1rem}
+.mi{display:grid;place-items:center;font-size:2.8rem;background:#fff;border:2px solid var(--bd);border-radius:14px;padding:6px 8px;min-width:68px;min-height:68px}.mi svg{width:56px;height:56px}
+.mt .mv .mi,.mt .mv{font-size:2.6rem}
+.bins{display:flex;gap:10px;justify-content:center}.bin{flex:1;min-height:150px;border:3px dashed #bda877;border-radius:18px;background:#fffdf4;padding:6px;text-align:center}.bin .bl{display:block;margin-bottom:4px;font-size:1.05rem;color:var(--ink)}
+.bin .zin{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.trace{background:#fff;border:3px solid var(--bd);border-radius:18px;padding:6px;margin:6px 0}
+.trace svg{width:100%;height:auto;display:block;touch-action:none}
+.tl{fill:none;stroke:#d9cfae;stroke-width:14;stroke-linecap:round;stroke-dasharray:1 16}
+.tp{fill:none;stroke:var(--g);stroke-width:12;stroke-linecap:round}
+.th{fill:var(--y);stroke:#a07800;stroke-width:3}
+.pscene{background:#fff;border:3px solid var(--bd);border-radius:18px;padding:6px;max-width:320px;margin:6px auto}.ps{width:100%;display:block}
+.mi.pc{padding:4px}
+.cityw{background:#e1f5fe;border:3px solid var(--bd);border-radius:18px;padding:6px;margin:6px 0}.city{width:100%;display:block}
+.frac{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1;font-weight:700;margin:0 4px;vertical-align:middle}.frac u{display:block;border-top:3px solid currentColor;width:100%;text-decoration:none;text-align:center}.frac span{display:block;text-align:center;padding:0 6px}
+.fshape{display:block;margin:6px auto;width:min(80%,260px)}.fp{cursor:pointer;transition:fill .2s}
+.learn{text-align:center}.learn .lbig{font-size:6rem;font-weight:700;color:var(--g);line-height:1.1}.learn .lw{font-size:2rem;font-weight:700;color:#d63c00;margin-bottom:4px}
+.infob{background:#fff;border:3px solid var(--bd);border-radius:20px;padding:16px;margin:10px 0;text-align:center;font-size:1.4rem;font-weight:700;line-height:1.8}
+.infob .mark{color:#d63c00}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../../shared/durra.js"></script>
+<script src="../../shared/wisdom.js"></script>
+<script src="../../shared/intro.js"></script>
+<script>
+window.M1={"cfg":{"dir":"math/1","name":"الرياضيات","gradeName":"الصف الأول","key":"math1:st","wid":"math","kxid":"math1"},"units":[{"title":"الأعداد من ١ إلى ٩","icon":"🔢","c":["#00c853","#009624","#00701a"],"lessons":[{"t":"العدد ١","acts":[{"g":"learn","n":1,"e":"🍎","say":"هذه تفاحةٌ واحدة، وهذا هو العدد واحد. اضغط عليها لنعدّ."},{"g":"pick","n":1,"e":"🍎","lo":0,"hi":3,"say":"هذه تفاحةٌ واحدة. اختر الرقم الذي يناسبها."},{"g":"fill","n":1,"e":"🍎","extra":2,"say":"اسحب تفاحةً واحدة إلى السلّة."},{"g":"pick","min":1,"max":3,"pool":"animal","lo":0,"hi":3,"r":2}]},{"t":"العدد ٢","acts":[{"g":"learn","n":2,"e":"🐰","say":"أرنبان اثنان، وهذا هو العدد اثنان. اضغط عليهما لنعدّ."},{"g":"pick","n":2,"e":"🐰","lo":0,"hi":4,"say":"أرنبان يريدان جزراً. كم أرنباً ترى؟"},{"g":"fill","n":2,"e":"🥕","zone":"🐰🐰","extra":2,"say":"أعطِ الأرنبين جزرتين: اسحب جزرتين."},{"g":"pick","min":1,"max":3,"lo":0,"hi":4,"r":2}]},{"t":"العدد ٣","acts":[{"g":"learn","n":3,"e":"🦋"},{"g":"tapcount","n":3,"e":"🦋","then":"pick","hi":5,"say":"فراشاتٌ تطير في الحديقة. اضغط على كلّ فراشةٍ وعُدّها."},{"g":"fill","n":3,"e":"⭐","zone":"🌙","say":"اجمع ثلاث نجومٍ في اللعبة."},{"g":"groups","n":3,"hi":5}]},{"t":"العدد ٤","acts":[{"g":"learn","n":4,"e":"🛞"},{"g":"fill","n":4,"e":"🛞","slots":true,"scene":"🚗","extra":1,"say":"السيارة ناقصها أربع عجلات. ضع كلّ عجلةٍ في مكانها."},{"g":"pick","n":4,"e":"🛞","lo":1,"hi":6,"say":"كم عجلةً وضعت؟ اختر الرقم الصحيح."},{"g":"pick","min":1,"max":4,"lo":1,"hi":6,"r":2}]},{"t":"العدد ٥","acts":[{"g":"learn","n":5,"e":"☝️","say":"لكلّ يدٍ خمسة أصابع. هذا هو العدد خمسة. اضغط على الأصابع لنعدّ."},{"g":"tapcount","n":5,"e":"☝️","then":"pick","hi":7,"say":"عُدّ أصابع اليد: اضغط على كلّ إصبع."},{"g":"groups","n":5,"hi":9,"r":2}]},{"t":"العدد ٦","acts":[{"g":"learn","n":6,"e":"🐟"},{"g":"fill","n":6,"e":"🐟","zone":"🐠","extra":2,"say":"ضع ستّ سمكاتٍ في الحوض."},{"g":"pick","n":6,"e":"🐟","lo":3,"hi":9,"say":"كم سمكةً في الحوض؟ اختر الرقم."},{"g":"pick","min":4,"max":6,"pool":"animal","lo":2,"hi":9,"r":2}]},{"t":"العدد ٧","acts":[{"g":"learn","n":7,"e":"🦋"},{"g":"tapcount","n":7,"e":"🦋","decoy":4,"decoyE":"🌸","then":"pick","hi":9,"say":"اكتشف سبع فراشاتٍ بين الزهور، واضغط عليها واحدةً واحدة."},{"g":"groups","n":7,"hi":9,"r":2}]},{"t":"العدد ٨","acts":[{"g":"learn","n":8,"e":"⚽"},{"g":"fill","n":8,"e":"⚽","zone":"🧰","extra":2,"say":"ضع ثماني كراتٍ في صندوق الألعاب."},{"g":"groups","n":8,"hi":9,"r":2},{"g":"pick","n":8,"e":"🎾","lo":5,"hi":9}]},{"t":"العدد ٩","acts":[{"g":"learn","n":9,"e":"⭐"},{"g":"tapcount","n":9,"e":"⭐","then":"pick","hi":9,"say":"اجمع النجوم في السماء: اضغط عليها واحدةً واحدة."},{"g":"groups","n":9,"hi":9},{"g":"pick","min":7,"max":9,"lo":5,"hi":9,"r":2}],"chest":true},{"t":"مقارنة عددين","acts":[{"g":"compare","ask":"more","r":2},{"g":"compare","ask":"less","r":2},{"g":"cmpsym","min":1,"max":9,"items":true,"r":2},{"g":"cmpsym","min":1,"max":9,"eq":true,"items":true,"r":2}]},{"t":"الترتيب التصاعدي","acts":[{"g":"info","html":"ترتيب الأعداد من الأصغر إلى الأكبر يُسمّى <span class=\"mark\">الترتيب التصاعدي</span>","vis":"١ ، ٢ ، ٣ ، ٤ ، ٥"},{"g":"order","dir":"asc","count":4,"min":1,"max":9,"theme":"stairs","goal":"🏰","walker":"🚶","r":3},{"g":"order","dir":"asc","count":5,"min":1,"max":9,"theme":"stairs","goal":"🏰","walker":"🚶"}]},{"t":"الترتيب التنازلي","acts":[{"g":"info","html":"ترتيب الأعداد من الأكبر إلى الأصغر يُسمّى <span class=\"mark\">الترتيب التنازلي</span>","vis":"٩ ، ٨ ، ٧ ، ٦ ، ٥"},{"g":"order","dir":"desc","count":4,"min":1,"max":9,"theme":"plain","walker":"🐿️","r":3},{"g":"order","dir":"desc","count":5,"min":1,"max":9,"theme":"plain","walker":"🐿️","r":2}]},{"t":"العدد التالي","acts":[{"g":"seq","dir":"next","min":1,"max":8,"len":4,"r":5}]},{"t":"العدد السابق","acts":[{"g":"seq","dir":"prev","theme":"train","min":1,"max":9,"len":4,"r":5}]},{"t":"العدد الترتيبي","acts":[{"g":"ordinal","k":3,"mode":"both"},{"g":"ordinal","k":4,"mode":"both"},{"g":"ordinal","k":5,"mode":"both","r":2},{"g":"ordinal","k":6,"mode":"both"}]}]},{"title":"الأعداد والعمليات","icon":"➕","c":["#ff6d00","#e65100","#a63c00"],"lessons":[{"t":"العدد صفر ٠","acts":[{"g":"info","html":"عدد حبّات الفاصولياء في المغلّف الفارغ يساوي <span class=\"mark\">صفراً</span> ويُكتب بالرمز ( ٠ )","vis":"✉️ = ٠"},{"g":"zero","n":3,"e":"🍎","noun":"تفاحة"},{"g":"zero","n":2,"e":"🍌","noun":"موزة"},{"g":"pick","min":0,"max":3,"lo":0,"hi":4,"r":2}]},{"t":"مكوّنات الأعداد (١)","acts":[{"g":"split","n":3,"goal":2,"zero":true,"e":"🧱"},{"g":"split","n":4,"goal":3,"zero":true,"e":"🧱"},{"g":"eq","gen":"sum10","n":3},{"g":"eq","gen":"sum10","n":4}]},{"t":"مكوّنات الأعداد (٢)","acts":[{"g":"split","n":5,"goal":2,"e":"⚽"},{"g":"split","n":6,"goal":3,"e":"🧱"},{"g":"eq","gen":"sum10","n":7},{"g":"eq","gen":"sum10","n":8,"e":"🔴"},{"g":"eq","gen":"sum10","n":9}]},{"t":"الجمع ضمن ٩","acts":[{"g":"info","html":"نجمع مجموعتين فنجد المجموع. نكتب بالرموز: ٢ + ٣ = ٥","vis":"🍎🍎 + 🍎🍎🍎 = ٥"},{"g":"add","x":2,"y":3,"e":"🍎","say":"في السلّة تفاحتان، ونضيف ثلاث تفاحات. اضغط على ما أُضيف ليدخل السلّة ونعدّ معاً."},{"g":"add","max":9,"r":3}]},{"t":"الطرح ضمن ٩","acts":[{"g":"sub","a":7,"b":3,"story":"birds"},{"g":"sub","max":9,"story":"rand","r":3}]},{"t":"العلاقة بين الجمع والطرح","acts":[{"g":"info","html":"الجمع والطرح عمليتان <span class=\"mark\">عكسيتان</span>: ٣ + ٤ = ٧ ، ٧ − ٣ = ٤ ، ٧ − ٤ = ٣"},{"g":"add","x":5,"y":2,"e":"⚽"},{"g":"sub","a":7,"b":2,"story":"ball"},{"g":"eq","gen":"family","max":9,"r":3}]},{"t":"العدد ١٠ ومكوّناته","acts":[{"g":"split","n":10,"goal":4,"e":"⭐"},{"g":"eq","gen":"sum10","n":10,"e":"⭐","r":2},{"g":"pick","n":10,"e":"⭐","lo":7,"hi":13},{"g":"fill","n":10,"e":"⭐","zone":"🧺","extra":2,"say":"ضع عشر نجومٍ في السلّة."}]},{"t":"الأعداد من ١١ إلى ١٩","acts":[{"g":"compose","min":11,"max":19,"mode":"build","r":3},{"g":"compose","min":11,"max":19,"mode":"read","r":2},{"g":"compose","min":11,"max":19,"mode":"digits"}]},{"t":"العدد ٢٠ ومكوّناته","acts":[{"g":"info","html":"١٩ + ١ = ٢ عشرات = <span class=\"mark\">٢٠</span> ويُقرأ: عشرون"},{"g":"split","n":20,"need":[10,10],"e":"🧱","say":"وزّع العشرين مكعّباً على الصندوقين: عشرةً في كلّ صندوق."},{"g":"compose","min":20,"max":20,"mode":"build"},{"g":"compose","min":18,"max":20,"mode":"read","r":2}]}]},{"title":"الأعداد والجمع","icon":"🧮","c":["#2979ff","#1c54b2","#123a80"],"lessons":[{"t":"العدد التالي","acts":[{"g":"seq","dir":"next","min":1,"max":20,"len":4,"theme":"road","walker":"🚶","r":5}]},{"t":"العدد السابق","acts":[{"g":"seq","dir":"prev","min":1,"max":20,"len":4,"theme":"road","walker":"🚶","r":5}]},{"t":"المقارنة بين عددين","acts":[{"g":"cmpsym","min":5,"max":15,"eq":true,"r":4},{"g":"compare","min":8,"max":15,"ask":"more"}]},{"t":"الترتيب التصاعدي","acts":[{"g":"order","dir":"asc","count":4,"min":5,"max":20,"theme":"puzzle","r":3}]},{"t":"الترتيب التنازلي","acts":[{"g":"order","dir":"desc","count":4,"min":5,"max":20,"theme":"balloons","r":3}]},{"t":"القيمة المنزلية","acts":[{"g":"info","html":"تُسمّى قيمة الرقم في المنزلة <span class=\"mark\">القيمة المنزلية</span> للرقم. في ١٤: عشرة واحدة و٤ آحاد."},{"g":"compose","min":11,"max":19,"mode":"build","r":2},{"g":"eq","gen":"tensones","min":11,"max":19,"r":2},{"g":"compose","min":11,"max":19,"mode":"digits"}]},{"t":"الصورة الموسّعة","acts":[{"g":"info","html":"١٠ + ٧ تسمّى <span class=\"mark\">الصورة الموسّعة</span> للعدد ١٧"},{"g":"eq","gen":"expand","min":11,"max":19,"r":4}]},{"t":"الجمع ضمن ١٠","acts":[{"g":"add","x":4,"y":3,"e":"📦","zone":"🚢","say":"على السفينة ٤ صناديق وعلى الثانية ٣. اضغط على صناديق الثانية لننقلها ونعدّ."},{"g":"add","max":10,"r":3},{"g":"eq","gen":"sum10","n":10,"r":2}]},{"t":"الجمع ضمن ١٨ (١)","acts":[{"g":"add","max":18,"amin":6,"amax":9,"bmin":3,"bmax":9,"e":"🌸","zone":"🪴","r":4}]},{"t":"الجمع ضمن ١٨ (٢)","acts":[{"g":"add","max":18,"amin":6,"amax":9,"bmin":4,"bmax":9,"e":"🍎"},{"g":"add","max":18,"amin":6,"amax":9,"bmin":4,"bmax":9,"e":"⚽"},{"g":"add","max":18,"amin":6,"amax":9,"bmin":4,"bmax":9,"e":"🚗"},{"g":"add","max":18,"amin":3,"amax":9,"bmin":3,"bmax":9,"r":2}],"chest":true}]},{"title":"الطرح والأعداد والهندسة","icon":"🔷","c":["#e91e63","#ad1457","#7a0e40"],"lessons":[{"t":"الطرح ضمن ١٠","acts":[{"g":"sub","a":9,"b":4,"story":"orange"},{"g":"sub","max":10,"amin":5,"amax":10,"story":"rand","r":3}]},{"t":"الطرح ضمن ١٨ (١)","acts":[{"g":"sub","a":15,"b":3,"story":"chickens"},{"g":"sub","amin":11,"amax":18,"bmin":1,"bmax":6,"story":"rand","r":3}]},{"t":"الطرح ضمن ١٨ (٢)","acts":[{"g":"sub","a":14,"b":6,"story":"tower"},{"g":"sub","amin":11,"amax":17,"bmin":5,"bmax":9,"story":"tower","r":3}]},{"t":"الطرح ضمن ١٨ (٣)","acts":[{"g":"sub","a":13,"b":5,"story":"shop"},{"g":"sub","amin":12,"amax":18,"bmin":3,"bmax":9,"story":"shop","r":2},{"g":"eq","gen":"family","max":18,"r":2}]},{"t":"الأعداد من ٢١ إلى ٢٩","acts":[{"g":"info","html":"٢٠ = ٢ عشرات. العدد ٢٣ = ٢ عشرات و٣ آحاد، ونقرؤه: ثلاثة وعشرون"},{"g":"compose","min":21,"max":29,"mode":"build","r":2},{"g":"compose","min":21,"max":29,"mode":"read","r":2},{"g":"eq","gen":"tensones","min":21,"max":29}]},{"t":"تمثيل الأعداد","acts":[{"g":"compose","min":11,"max":29,"mode":"build","r":2},{"g":"compose","min":11,"max":29,"mode":"read","r":3},{"g":"eq","gen":"tensones","min":11,"max":29}]},{"t":"الأعداد من ٣٠ إلى ٩٩","acts":[{"g":"readnum","min":30,"max":99,"r":3},{"g":"compose","min":30,"max":99,"mode":"digits","r":2},{"g":"seq","dir":"next","min":30,"max":99,"len":4,"theme":"train","r":2},{"g":"compose","min":30,"max":59,"mode":"build"}]},{"t":"مضاعفات العشرة","acts":[{"g":"info","html":"مضاعفات العشرة هي الأعداد التي آحادها صفر: <span class=\"mark\">١٠ ، ٢٠ ، ٣٠ ، ٤٠ …</span>"},{"g":"seq","dir":"next","step":10,"min":10,"max":90,"len":4,"theme":"stations","r":3},{"g":"seq","dir":"mid","step":10,"min":10,"max":90,"len":4,"theme":"stations","r":2}]},{"t":"الاستقامة والانحناء","acts":[{"g":"info","html":"<span class=\"mark\">قطعة مستقيمة</span> و<span class=\"mark\">مُنحنى</span>"},{"g":"trace","r":2},{"g":"classify","set":"lines"}]},{"t":"المربع والمستطيل والمثلث والدائرة","acts":[{"g":"info","html":"<span class=\"mark\">مُرَبَّع</span> ، <span class=\"mark\">مُستطيل</span> ، <span class=\"mark\">مُثلَّث</span> ، <span class=\"mark\">دائرة</span>"},{"g":"find","shape":"circ"},{"g":"find","shape":"tri"},{"g":"find","shape":"rect"},{"g":"match","set":"shapes2d"}]},{"t":"المجسّمات","acts":[{"g":"match","set":"solids"},{"g":"classify","set":"roll"},{"g":"match","set":"solids"}]},{"t":"أجزاء الشكل","acts":[{"g":"info","html":"<span class=\"mark\">النصف</span> ½ و<span class=\"mark\">الرُّبع</span> ¼"},{"g":"parts","scene":"house"},{"g":"parts","scene":"car"},{"g":"frac","mode":"color","r":2},{"g":"frac","mode":"name","r":2}]}]}]};
+</script>
+<script>
+(function(){
+"use strict";
+var M = window.M1, CFG = M.cfg, $ = function (s, r) { return (r || document).querySelector(s); };
+/* ---------- أدوات ---------- */
+function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+function ar(n) { return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; }); }
+function rnd(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+function pick(a) { return a[rnd(0, a.length - 1)]; }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = rnd(0, i), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (m, k) { return o && o[k] != null ? o[k] : m; }); }
+var W1 = ["صفر", "واحد", "اثنان", "ثلاثة", "أربعة", "خمسة", "ستة", "سبعة", "ثمانية", "تسعة", "عشرة"], T1 = ["", "", "عشرون", "ثلاثون", "أربعون", "خمسون", "ستون", "سبعون", "ثمانون", "تسعون"], TEEN = ["عشرة", "أحد عشر", "اثنا عشر", "ثلاثة عشر", "أربعة عشر", "خمسة عشر", "ستة عشر", "سبعة عشر", "ثمانية عشر", "تسعة عشر"];
+function words(n) { if (n <= 10) return W1[n]; if (n < 20) return TEEN[n - 10]; var t = Math.floor(n / 10), o = n % 10; return o ? W1[o] + " و" + T1[t] : T1[t]; }
+var ORD = ["الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن", "التاسع", "العاشر"];
+var POOL = { fruit: ["🍎", "🍊", "🍌", "🍇", "🍓", "🍐"], animal: ["🐰", "🐥", "🐟", "🐢", "🐱", "🐶"], toy: ["⚽", "🚗", "⭐", "🎈", "🧱", "🪁"], flower: ["🌸", "🌼", "🌷", "🌻"], bug: ["🦋", "🐞", "🐝"] };
+function grpHTML(e, n) { var h = ""; for (var i = 0; i < n; i++) h += '<span class="it">' + e + "</span>"; return h; }
+function grp(e, n, small) { var g = el("div", "grp" + (small ? " sm" : "")); if (!n) g.appendChild(el("div", "empty", "لا شيء")); else g.innerHTML = grpHTML(e, n); return g; }
+function rodInner() { var h = ""; for (var i = 0; i < 10; i++) h += "<i></i>"; return h; }
+function rods(t) { var h = ""; for (var i = 0; i < t; i++) h += '<span class="rod">' + rodInner() + "</span>"; return h; }
+function cubes(o) { var h = ""; for (var i = 0; i < o; i++) h += '<span class="cube"></span>'; return h; }
+function fracHTML(a, b) { return '<span class="frac"><span>' + ar(a) + "</span><u>" + "" + "</u><span>" + ar(b) + "</span></span>"; }
+/* ---------- السحب واللمس ---------- */
+var SEL = null;
+function zoneAt(x, y) { var els = document.elementsFromPoint(x, y); for (var i = 0; i < els.length; i++) { var z = els[i].closest && els[i].closest(".dz"); if (z && z._drop) return z; } return null; }
+function select(n) { if (SEL) SEL.classList.remove("sel"); if (SEL === n) { SEL = null; return; } SEL = n; n.classList.add("sel"); }
+document.addEventListener("click", function (e) {
+  if (!SEL) return; if (!SEL.isConnected) { SEL = null; return; }
+  if (SEL.contains(e.target)) return;
+  var z = e.target.closest && e.target.closest(".dz"); if (z && z._drop) { var n = SEL; SEL = null; n.classList.remove("sel"); if (!n._lock) z._drop(z, n); }
+});
+function dragify(node, o) {
+  o = o || {}; node.classList.add("drg"); node.style.touchAction = "none";
+  node.addEventListener("pointerdown", function (ev) {
+    if (node._lock || (ev.button && ev.button > 0)) return;
+    ev.preventDefault();
+    var r = node.getBoundingClientRect(), sx = ev.clientX, sy = ev.clientY, moved = false, g = null, hov = null, id = ev.pointerId;
+    try { node.setPointerCapture(id); } catch (x) { }
+    function mv(e) {
+      if (e.pointerId !== id) return;
+      if (!moved && Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) > 8) { moved = true; g = node.cloneNode(true); g.classList.add("ghost"); g.style.cssText += ";position:fixed;width:" + r.width + "px;height:" + r.height + "px;margin:0;z-index:9999;pointer-events:none"; document.body.appendChild(g); node.style.opacity = ".3"; if (SEL) { SEL.classList.remove("sel"); SEL = null; } }
+      if (g) { g.style.left = (e.clientX - r.width / 2) + "px"; g.style.top = (e.clientY - r.height / 2) + "px"; var z = zoneAt(e.clientX, e.clientY); if (z !== hov) { if (hov) hov.classList.remove("ov"); hov = z; if (hov) hov.classList.add("ov"); } }
+    }
+    function up(e) {
+      if (e.pointerId !== id) return;
+      node.removeEventListener("pointermove", mv); node.removeEventListener("pointerup", up); node.removeEventListener("pointercancel", up);
+      if (hov) hov.classList.remove("ov"); node.style.opacity = "";
+      if (!moved) { if (o.tap) o.tap(node); else select(node); return; }
+      var z = zoneAt(e.clientX, e.clientY), ok = z && z._drop(z, node);
+      if (g) g.parentNode && g.parentNode.removeChild(g);
+      if (!ok) { node.classList.add("shake"); setTimeout(function () { node.classList.remove("shake"); }, 400); }
+    }
+    node.addEventListener("pointermove", mv); node.addEventListener("pointerup", up); node.addEventListener("pointercancel", up);
+  });
+}
+/* ---------- الصوت والنطق ---------- */
+var SND = (function () { try { return localStorage.getItem("math1:snd") !== "0"; } catch (e) { return true; } })();
+var AC = null;
+function beep(f, d, type) { if (!SND) return; try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); var o = AC.createOscillator(), g = AC.createGain(); o.type = type || "sine"; o.frequency.value = f; g.gain.value = .08; o.connect(g); g.connect(AC.destination); o.start(); o.stop(AC.currentTime + d); } catch (e) { } }
+function okSound() { beep(660, .12); setTimeout(function () { beep(880, .18); }, 120); }
+function badSound() { beep(200, .25, "triangle"); }
+function speak(t) { if (!SND || !window.speechSynthesis) return; try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = "ar-SA"; u.rate = .85; var vs = speechSynthesis.getVoices(), v = vs.filter(function (x) { return /^ar/i.test(x.lang); })[0]; if (v) u.voice = v; speechSynthesis.speak(u); } catch (e) { } }
+/* ===== محرّكات ألعاب رياضيات الصف الأول (أ): العدّ والمقارنة والترتيب ===== */
+/* كلّ محرّكٍ: E.<اسم>(box, a, ctx) — a إعدادات الفعالية، وctx: say/num/good/bad وتضبط hint/solve للتلميح والاختبار الآلي. */
+var E = {};
+
+/* صفٌّ من بلاطات الأرقام للاختيار. يعيد المصفوفة. */
+function optRow(parent, correct, lo, hi, ctx, k, cb, step) {
+  var vals = [correct], g = 0, st = step || 1;
+  while (vals.length < (k || 3) && g++ < 50) { var v = correct + pick([-2, -1, 1, 2, 3, -3]) * st; if (v >= lo && v <= hi && vals.indexOf(v) < 0) vals.push(v); }
+  g = 0; while (vals.length < (k || 3) && g++ < 80) { var w = lo + rnd(0, Math.floor((hi - lo) / st)) * st; if (vals.indexOf(w) < 0) vals.push(w); }
+  var row = el("div", "opts"), tiles = [], done = false;
+  shuffle(vals).forEach(function (v) {
+    var b = el("button", "tile", ar(v)); b.dataset.v = v; b.type = "button";
+    b.onclick = function () {
+      if (done || b.disabled) return;
+      if (v === correct) { done = true; b.classList.add("ok"); if (cb) cb(); else ctx.good(); }
+      else { b.classList.add("no"); b.disabled = true; ctx.bad(); }
+    };
+    tiles.push(b); row.appendChild(b);
+  });
+  parent.appendChild(row);
+  ctx.hint = function () { tiles.forEach(function (t) { if (+t.dataset.v === correct) t.classList.add("hint"); }); };
+  ctx.solve = function () { tiles.forEach(function (t) { if (+t.dataset.v === correct) t.click(); }); };
+  return tiles;
+}
+
+/* ---- عدّ واختيار الرقم ---- */
+E.pick = function (box, a, ctx) {
+  var n = a.n != null ? a.n : rnd(a.min, a.max), e = a.e || pick(POOL[a.pool || "fruit"]);
+  ctx.say(fmt(a.say || "كم عدد ما تراه؟ اختر الرقم المناسب.", { n: ar(n), nw: words(n) }));
+  box.appendChild(grp(e, n));
+  optRow(box, n, a.lo != null ? a.lo : Math.max(0, (a.min || 1) - 1), a.hi != null ? a.hi : Math.max(9, a.max || 9), ctx);
+};
+
+/* ---- اضغط وعُدّ ---- */
+E.tapcount = function (box, a, ctx) {
+  var n = a.n != null ? a.n : rnd(a.min, a.max), e = a.e || pick(POOL[a.pool || "bug"]), dn = a.decoy || 0, de = a.decoyE || pick(POOL.flower);
+  ctx.say(fmt(a.say || "اضغط على كلّ واحدةٍ وعُدّها.", { n: ar(n), nw: words(n) }));
+  var f = el("div", "field"), list = [], k = 0, fin = false;
+  for (var i = 0; i < n; i++) list.push({ e: e, r: 1 });
+  for (var j = 0; j < dn; j++) list.push({ e: de, r: 0 });
+  shuffle(list).forEach(function (o, i) {
+    var s = el("button", "it fly" + (o.r ? "" : " dec"), o.e); s.type = "button";
+    s.style.animationDelay = (i * 0.17) + "s"; s.style.marginTop = rnd(0, 14) + "px";
+    s.onclick = function () {
+      if (fin || s.classList.contains("tapped")) return;
+      if (!o.r) { ctx.bad(); s.classList.add("shake"); return; }
+      k++; s.classList.add("tapped"); s.appendChild(el("b", "bdg", ar(k))); ctx.num(k);
+      if (k === n) { fin = true; if (a.then === "pick") { ctx.say("كم عددها؟ اختر الرقم."); optRow(box, n, a.lo != null ? a.lo : 0, a.hi || 9, ctx); } else ctx.good(); }
+    }; o.node = s; f.appendChild(s);
+  });
+  box.appendChild(f);
+  ctx.hint = function () { list.forEach(function (o) { if (o.r && !o.node.classList.contains("tapped")) o.node.classList.add("hint"); }); };
+  ctx.solve = function () {
+    var t = box.querySelectorAll(".opts .tile"); if (t.length) { for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === n) t[i].click(); return; }
+    list.forEach(function (o) { if (o.r && !o.node.classList.contains("tapped")) o.node.click(); });
+  };
+};
+
+/* ---- اسحب n إلى السلة ---- */
+E.fill = function (box, a, ctx) {
+  var n = a.n != null ? a.n : rnd(a.min, a.max), e = a.e || pick(POOL.fruit), extra = a.extra != null ? a.extra : 2, fin = false;
+  ctx.say(fmt(a.say || "ضع {nw} في السلّة.", { n: ar(n), nw: words(n) }));
+  var tray = el("div", "tray"), zones = [], cnt = el("div", "cnt", ar(0)), z;
+  if (a.slots) {
+    z = el("div", "slots");
+    for (var q = 0; q < n; q++) { var sl = el("div", "slot dz"); sl.appendChild(el("span", "ph", "﹖")); zones.push(sl); z.appendChild(sl); }
+  } else {
+    z = el("div", "zone dz"); z._box = el("div", "zin"); z.appendChild(z._box); z.appendChild(el("div", "zl", a.zone || "🧺")); zones.push(z);
+  }
+  if (a.scene) box.appendChild(el("div", "scene", a.scene));
+  var wrap = el("div", "zwrap"); wrap.appendChild(z); wrap.appendChild(cnt); box.appendChild(wrap); box.appendChild(tray);
+  function total() { return box.querySelectorAll(".zone .it, .slot .it").length; }
+  function place(node, zone) {
+    if (fin) return false;
+    if (a.slots && zone.querySelector(".it")) return false;
+    (zone._box || zone).appendChild(node); node.classList.add("placed");
+    var c = total(); cnt.textContent = ar(c); ctx.num(c);
+    if (c === n) { fin = true; ctx.good(); }
+    return true;
+  }
+  function back(node) { if (fin) return; tray.appendChild(node); node.classList.remove("placed"); cnt.textContent = ar(total()); }
+  function freeZone() { for (var i = 0; i < zones.length; i++) if (!a.slots || !zones[i].querySelector(".it")) return zones[i]; return null; }
+  zones.forEach(function (zz) { zz._drop = function (zn, node) { return place(node, zn); }; });
+  for (var i = 0; i < n + extra; i++) {
+    var it = el("span", "it", e); tray.appendChild(it);
+    dragify(it, { tap: function (nd) { if (nd.classList.contains("placed")) back(nd); else { var fz = freeZone(); if (fz) place(nd, fz); } } });
+  }
+  ctx.solve = function () { var s = tray.querySelectorAll(".it"); for (var i = 0; i < s.length && !fin; i++) { var fz = freeZone(); if (fz) place(s[i], fz); } };
+};
+
+/* ---- اختر المجموعة التي فيها n ---- */
+E.groups = function (box, a, ctx) {
+  var n = a.n != null ? a.n : rnd(a.min, a.max), k = a.k || 3, e = a.e || pick(POOL[a.pool || "toy"]), cs = [n], fin = false;
+  ctx.say(fmt(a.say || "اختر المجموعة التي فيها {nw}.", { n: ar(n), nw: words(n) }));
+  var g = 0; while (cs.length < k && g++ < 60) { var v = rnd(Math.max(1, n - 3), Math.min(a.hi || 9, n + 3)); if (cs.indexOf(v) < 0) cs.push(v); }
+  var row = el("div", "cards"), cards = [];
+  shuffle(cs).forEach(function (c) {
+    var b = el("button", "card"); b.type = "button"; b.dataset.v = c; b.appendChild(grp(e, c, 1));
+    b.onclick = function () { if (fin) return; if (c === n) { fin = true; b.classList.add("ok"); ctx.good(); } else { b.classList.add("no"); ctx.bad(); } };
+    cards.push(b); row.appendChild(b);
+  });
+  box.appendChild(row);
+  ctx.hint = function () { cards.forEach(function (c) { if (+c.dataset.v === n) c.classList.add("hint"); }); };
+  ctx.solve = function () { cards.forEach(function (c) { if (+c.dataset.v === n) c.click(); }); };
+};
+
+/* ---- أيّ سلّةٍ فيها أكثر/أقلّ ---- */
+E.compare = function (box, a, ctx) {
+  var lo = a.min || 1, hi = a.max || 9, x = rnd(lo, hi), y = rnd(lo, hi), g = 0, fin = false;
+  while (y === x && g++ < 30) y = rnd(lo, hi);
+  var ask = a.ask === "less" ? "less" : a.ask === "more" ? "more" : pick(["more", "less"]), e = a.e || pick(POOL.fruit);
+  ctx.say(ask === "more" ? "أيّ سلّةٍ فيها أكثر؟ اضغط عليها." : "أيّ سلّةٍ فيها أقلّ؟ اضغط عليها.");
+  var row = el("div", "cards"), cards = [];
+  [x, y].forEach(function (c) {
+    var b = el("button", "card basket"); b.type = "button"; b.dataset.v = c; b.appendChild(grp(e, c, 1)); b.appendChild(el("div", "zl", a.zone || "🧺"));
+    var right = ask === "more" ? c === Math.max(x, y) : c === Math.min(x, y);
+    b.onclick = function () { if (fin) return; if (right) { fin = true; b.classList.add("ok"); ctx.good(); } else { b.classList.add("no"); ctx.bad(); } };
+    b._r = right; cards.push(b); row.appendChild(b);
+  });
+  box.appendChild(row);
+  ctx.hint = function () { cards.forEach(function (c) { if (c._r) c.classList.add("hint"); }); };
+  ctx.solve = function () { cards.forEach(function (c) { if (c._r) c.click(); }); };
+};
+
+/* ---- المقارنة بالرموز > < = ---- */
+var SYMS = { left: '<svg viewBox="0 0 100 100"><path d="M72 16 L28 50 L72 84" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>', right: '<svg viewBox="0 0 100 100"><path d="M28 16 L72 50 L28 84" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>', eq: '<svg viewBox="0 0 100 100"><path d="M24 36 H76 M24 64 H76" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/></svg>' };
+E.cmpsym = function (box, a, ctx) {
+  var lo = a.min || 0, hi = a.max || 9, x = rnd(lo, hi), y = rnd(lo, hi), g = 0, fin = false;
+  if (!a.eq) while (y === x && g++ < 30) y = rnd(lo, hi); else if (Math.random() < .25) y = x;
+  ctx.say(a.say || "ضع العلامة الصحيحة بين العددين: افتح الفمّ نحو العدد الأكبر.");
+  var row = el("div", "cmprow");
+  var nr = el("div", "bign", ar(x)), nl = el("div", "bign", ar(y)), slot = el("div", "symslot", "؟");
+  row.appendChild(nr); row.appendChild(slot); row.appendChild(nl); box.appendChild(row);
+  if (a.items) { var r2 = el("div", "cmprow sm"); r2.appendChild(grp(a.e || "🍎", x, 1)); r2.appendChild(el("div", "symslot ghost")); r2.appendChild(grp(a.e || "🍎", y, 1)); box.appendChild(r2); }
+  /* الأوّل (x) على اليمين والثاني (y) على اليسار: الأكبر إلى اليسار → الفم يفتح يساراً */
+  var want = x === y ? "eq" : (y > x ? "leftopen" : "rightopen"), btns = [];
+  var ops = el("div", "opts sym");
+  [["leftopen", SYMS.right], ["rightopen", SYMS.left]].concat(a.eq ? [["eq", SYMS.eq]] : []).forEach(function (o) {
+    var b = el("button", "tile symb", o[1]); b.type = "button"; b.dataset.k = o[0];
+    b.onclick = function () { if (fin) return; if (o[0] === want) { fin = true; b.classList.add("ok"); slot.innerHTML = o[1]; slot.classList.add("on"); ctx.good(); } else { b.classList.add("no"); ctx.bad(); } };
+    btns.push(b); ops.appendChild(b);
+  });
+  box.appendChild(ops);
+  ctx.hint = function () { btns.forEach(function (b) { if (b.dataset.k === want) b.classList.add("hint"); }); };
+  ctx.solve = function () { btns.forEach(function (b) { if (b.dataset.k === want) b.click(); }); };
+};
+
+/* ---- ترتيب الأرقام بالسحب (تصاعدي/تنازلي) ---- */
+E.order = function (box, a, ctx) {
+  var cnt = a.count || 4, lo = a.min != null ? a.min : 1, hi = a.max || 9, dir = a.dir || "asc", vals = [], fin = false;
+  while (vals.length < cnt) { var v = rnd(lo, hi); if (vals.indexOf(v) < 0) vals.push(v); }
+  var sorted = vals.slice().sort(function (p, q) { return dir === "asc" ? p - q : q - p; });
+  ctx.say(a.say || (dir === "asc" ? "رتّب الأرقام من الأصغر إلى الأكبر." : "رتّب الأرقام من الأكبر إلى الأصغر."));
+  var th = a.theme || "plain", st = el("div", "stairs th-" + th), slots = [], placed = 0;
+  var walker = a.walker ? el("div", "walker", a.walker) : null;
+  sorted.forEach(function (v, i) {
+    var s = el("div", "slot dz"); s.dataset.v = v; s.style.marginBottom = (th === "stairs" ? i * 16 : 0) + "px";
+    s._drop = function (zn, node) {
+      if (fin || zn.querySelector(".tile")) return false;
+      if (+node.dataset.v !== v) { ctx.bad(); return false; }
+      zn.appendChild(node); node.classList.add("locked"); node._lock = true; placed++;
+      if (walker) walker.style.setProperty("--p", placed / cnt);
+      if (placed === cnt) { fin = true; box.classList.add("won"); ctx.good(); }
+      return true;
+    };
+    slots.push(s); st.appendChild(s);
+  });
+  if (walker) st.appendChild(walker);
+  if (a.goal) st.appendChild(el("div", "goal", a.goal));
+  var tray = el("div", "tray row");
+  shuffle(vals).forEach(function (v) {
+    var t = el("div", "tile drgt" + (th === "balloons" ? " balloon" : ""), ar(v)); t.dataset.v = v; if (th === "balloons") t.style.setProperty("--bc", pick(["#ff5252", "#ffb300", "#29b6f6", "#66bb6a", "#ab47bc"]));
+    tray.appendChild(t); dragify(t, {});
+  });
+  box.appendChild(st); box.appendChild(tray);
+  ctx.hint = function () { var t = tray.querySelectorAll(".tile:not(.locked)"); var nx = slots.filter(function (s) { return !s.querySelector(".tile"); })[0]; if (nx) for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === +nx.dataset.v) t[i].classList.add("hint"); };
+  ctx.solve = function () { slots.forEach(function (s) { if (!s.querySelector(".tile")) { var t = tray.querySelectorAll(".tile:not(.locked)"); for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === +s.dataset.v) { s._drop(s, t[i]); break; } } }); };
+};
+
+/* ---- التالي/السابق/الناقص في المتتالية ---- */
+E.seq = function (box, a, ctx) {
+  var s = a.step || 1, len = a.len || 4, dir = a.dir || "next", lo = a.min != null ? a.min : 1, hi = a.max || 9, step = s;
+  var maxStart = hi - step * (len - 1); if (maxStart < lo) maxStart = lo;
+  var v0 = lo + rnd(0, Math.max(0, Math.floor((maxStart - lo) / step))) * step;
+  var vals = []; for (var i = 0; i < len; i++) vals.push(v0 + i * step);
+  var bi = dir === "next" ? len - 1 : dir === "prev" ? 0 : rnd(1, len - 2), ans = vals[bi];
+  var before = vals[bi - 1], after = vals[bi + 1];
+  ctx.say(a.say ? fmt(a.say, { x: ar(before != null ? before : after), xw: words(before != null ? before : after) }) : dir === "next" ? "ما العدد الذي يأتي بعد " + words(before) + "؟" : dir === "prev" ? "ما العدد الذي يأتي قبل " + words(after) + "؟" : "ما العدد الناقص؟");
+  var th = a.theme || "plain", row = el("div", "seq th-" + th);
+  if (th === "train") row.appendChild(el("div", "loco", "🚂"));
+  if (th === "road") row.appendChild(el("div", "loco", a.walker || "🚶"));
+  var blank;
+  vals.forEach(function (v, i) {
+    var c = el("div", "cell", i === bi ? "؟" : ar(v)); if (i === bi) { c.classList.add("blank"); blank = c; }
+    if (th === "stations") c.classList.add("stn");
+    row.appendChild(c);
+  });
+  box.appendChild(row);
+  optRow(box, ans, Math.max(0, ans - 4 * step), ans + 4 * step, ctx, 3, function () { blank.textContent = ar(ans); blank.classList.remove("blank"); blank.classList.add("filled"); ctx.good(); }, step);
+};
+
+/* ---- العدد الترتيبي: سباق ---- */
+var ANIM = ["🐢", "🐰", "🐻", "🐘", "🦊", "🐯", "🐼", "🦁"];
+E.ordinal = function (box, a, ctx) {
+  var k = a.k || 4, who = a.mode === "rank" ? 0 : a.mode === "who" ? 1 : rnd(0, 1), fin = false;
+  var an = shuffle(ANIM).slice(0, k), target = rnd(0, k - 1);
+  var line = el("div", "race"); line.appendChild(el("div", "flag", "🏁"));
+  var cards = [];
+  an.forEach(function (x, i) {
+    var c = el("button", "racer"); c.type = "button"; c.dataset.i = i; c.innerHTML = '<span class="ra">' + x + '</span><span class="rk">' + ar(i + 1) + "</span>"; if (who === 0 && i === target) c.classList.add("mark");
+    cards.push(c); line.appendChild(c);
+  });
+  box.appendChild(line);
+  if (who) {
+    ctx.say("وصلت الحيوانات بهذا الترتيب. مَن " + ORD[target] + "؟ اضغط عليه.");
+    cards.forEach(function (c, i) { c.onclick = function () { if (fin) return; if (i === target) { fin = true; c.classList.add("ok"); ctx.good(); } else { c.classList.add("no"); ctx.bad(); } }; });
+    ctx.hint = function () { cards[target].classList.add("hint"); };
+    ctx.solve = function () { cards[target].click(); };
+  } else {
+    ctx.say("ما ترتيب الحيوان المُلوَّن؟ اختر الجواب.");
+    var row = el("div", "opts ord"), btns = [], opts = [target]; var g = 0; while (opts.length < 3 && g++ < 40) { var v = rnd(0, k - 1); if (opts.indexOf(v) < 0) opts.push(v); }
+    shuffle(opts).forEach(function (v) { var b = el("button", "tile wide", ORD[v]); b.type = "button"; b.dataset.v = v; b.onclick = function () { if (fin) return; if (v === target) { fin = true; b.classList.add("ok"); ctx.good(); } else { b.classList.add("no"); b.disabled = true; ctx.bad(); } }; btns.push(b); row.appendChild(b); });
+    box.appendChild(row);
+    ctx.hint = function () { btns.forEach(function (b) { if (+b.dataset.v === target) b.classList.add("hint"); }); };
+    ctx.solve = function () { btns.forEach(function (b) { if (+b.dataset.v === target) b.click(); }); };
+  }
+};
+
+/* ---- الصفر: تفرغ السلّة ---- */
+E.zero = function (box, a, ctx) {
+  var n = a.n || rnd(2, 4), e = a.e || pick(POOL.fruit), left = n, fin = false;
+  ctx.say(a.say || "اضغط على كلّ " + (a.noun || "قطعة") + " لتخرج من السلّة.");
+  var z = el("div", "zone"); var inn = el("div", "zin"); z.appendChild(inn); z.appendChild(el("div", "zl", a.zone || "🧺")); box.appendChild(z);
+  var items = [];
+  for (var i = 0; i < n; i++) {
+    var it = el("button", "it", e); it.type = "button";
+    it.onclick = function () {
+      var me = this; if (me.classList.contains("gone")) return; me.classList.add("gone"); left--; ctx.num(n - left);
+      setTimeout(function () { if (me.parentNode) me.parentNode.removeChild(me); }, 450);
+      if (left === 0 && !fin) { fin = true; setTimeout(function () { ctx.say("كم " + (a.noun || "قطعة") + " بقيت في السلّة؟"); optRow(box, 0, 0, 3, ctx); }, 520); }
+    };
+    items.push(it); inn.appendChild(it);
+  }
+  ctx.hint = function () { items.forEach(function (it) { if (!it.classList.contains("gone")) it.classList.add("hint"); }); };
+  ctx.solve = function () { var t = box.querySelectorAll(".opts .tile"); if (t.length) { for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === 0) t[i].click(); return; } items.forEach(function (it) { if (!it.classList.contains("gone")) it.click(); }); };
+};
+
+/* ===== محرّكات ألعاب رياضيات الصف الأول (ب): العمليات والقيمة المنزلية والهندسة ===== */
+
+/* ---- تقسيم عددٍ إلى مجموعتين (مكوّنات العدد) ---- */
+E.split = function (box, a, ctx) {
+  var n = a.n || 5, e = a.e || pick(POOL.toy), goal = a.goal || 3, need = a.need || null, fin = false, combos = [];
+  ctx.say(fmt(a.say || (need ? "وزّع العناصر على الصندوقين لتكوّن في كلٍّ منهما {x}." : "وزّع العناصر على الصندوقين بطريقةٍ جديدة، ثم اضغط «سجّل»."), { n: ar(n), nw: words(n), x: need ? words(need[0]) : "" }));
+  var tray = el("div", "tray mid"), bA = el("div", "bx dz"), bB = el("div", "bx dz"), cA = el("div", "cnt", ar(0)), cB = el("div", "cnt", ar(0));
+  bA._in = el("div", "zin"); bB._in = el("div", "zin"); bA.appendChild(bA._in); bB.appendChild(bB._in);
+  var wA = el("div", "bxw"), wB = el("div", "bxw"); wA.appendChild(cA); wA.appendChild(bA); wB.appendChild(cB); wB.appendChild(bB);
+  var row = el("div", "bxrow"); row.appendChild(wA); row.appendChild(wB);
+  var rec = el("button", "btn big", "✔ سجّل"); rec.type = "button"; rec.disabled = true;
+  var list = el("div", "chips");
+  function cnt(b) { return b._in.querySelectorAll(".it").length; }
+  function upd() { cA.textContent = ar(cnt(bA)); cB.textContent = ar(cnt(bB)); var t = tray.querySelectorAll(".it").length; rec.disabled = !(t === 0 && (a.zero || (cnt(bA) > 0 && cnt(bB) > 0))); }
+  function put(nd, b) { if (fin) return false; b._in.appendChild(nd); nd.classList.add("placed"); ctx.num(cnt(b)); upd(); return true; }
+  bA._drop = function (z, nd) { return put(nd, bA); }; bB._drop = function (z, nd) { return put(nd, bB); };
+  for (var i = 0; i < n; i++) {
+    var it = el("span", "it", e); tray.appendChild(it);
+    dragify(it, { tap: function (nd) { if (fin) return; var p = nd.parentNode; if (p === tray) put(nd, bA); else if (p === bA._in) put(nd, bB); else { tray.appendChild(nd); nd.classList.remove("placed"); upd(); } } });
+  }
+  rec.onclick = function () {
+    if (fin) return; var x = cnt(bA), y = cnt(bB);
+    if (need) { if ((x === need[0] && y === need[1]) || (x === need[1] && y === need[0])) { fin = true; ctx.good(); } else { ctx.bad(); } return; }
+    var key = Math.min(x, y) + "+" + Math.max(x, y);
+    if (combos.indexOf(key) >= 0) { ctx.say("هذه الطريقة سجّلتها من قبل، جرّب توزيعاً آخر."); ctx.bad(); return; }
+    combos.push(key); list.appendChild(el("span", "chip", ar(Math.max(x, y)) + " + " + ar(Math.min(x, y)) + " = " + ar(n)));
+    Array.prototype.slice.call(box.querySelectorAll(".bx .it")).forEach(function (nd) { tray.appendChild(nd); nd.classList.remove("placed"); }); upd();
+    if (combos.length >= goal) { fin = true; ctx.good(); } else ctx.say("أحسنت! جرّب طريقةً أخرى (" + ar(combos.length) + " من " + ar(goal) + ").");
+  };
+  box.appendChild(tray); box.appendChild(row); box.appendChild(rec); if (!need) box.appendChild(list);
+  ctx.hint = function () { rec.classList.add("hint"); };
+  ctx.solve = function () {
+    if (need) { var its = Array.prototype.slice.call(tray.querySelectorAll(".it")); its.forEach(function (nd, i) { put(nd, i < need[0] ? bA : bB); }); rec.click(); return; }
+    for (var k = a.zero ? 0 : 1; k <= Math.floor(n / 2); k++) { var its2 = Array.prototype.slice.call(tray.querySelectorAll(".it")); its2.forEach(function (nd, i) { put(nd, i < k ? bA : bB); }); rec.click(); }
+  };
+};
+
+/* ---- الجمع: أضف المجموعة الثانية وعُدّ ---- */
+E.add = function (box, a, ctx) {
+  var mx = a.max || 9, x = rnd(a.amin || 1, a.amax || Math.max(1, mx - 1)), y = rnd(a.bmin || 1, Math.max(a.bmin || 1, Math.min(a.bmax || mx, mx - x)));
+  if (a.x != null) { x = a.x; y = a.y; }
+  var e1 = a.e || pick(POOL.fruit), e2 = a.e2 || e1, s = x + y, moved = 0, fin = false;
+  ctx.say(fmt(a.say || "في السلّة {xw}، وأضفنا {yw}. اضغط على ما أُضيف ليدخل السلّة ونعدّ معاً.", { x: ar(x), y: ar(y), xw: words(x), yw: words(y) }));
+  var z = el("div", "zone"); z._in = el("div", "zin"); z.appendChild(z._in); z.appendChild(el("div", "zl", a.zone || "🧺"));
+  for (var i = 0; i < x; i++) z._in.appendChild(el("span", "it", e1));
+  var eq = el("div", "eqrow"); eq.innerHTML = '<span class="tk">' + ar(x) + '</span><span class="tk op">+</span><span class="tk">' + ar(y) + '</span><span class="tk op">=</span><span class="tk q">؟</span>';
+  var more = el("div", "tray mid"), add = [];
+  for (var j = 0; j < y; j++) {
+    var it = el("button", "it new", e2); it.type = "button";
+    it.onclick = function () { var me = this; if (me.classList.contains("in") || fin) return; me.classList.add("in"); z._in.appendChild(me); moved++; ctx.num(x + moved); if (moved === y) { fin = true; ctx.say("كم صار المجموع؟ اختر الرقم."); optRow(box, s, 0, Math.max(9, s + 2), ctx, 3, function () { eq.lastChild.textContent = ar(s); eq.lastChild.classList.remove("q"); ctx.good(); }); ctx.solve = function () { var t = box.querySelectorAll(".opts .tile"); for (var q = 0; q < t.length; q++) if (+t[q].dataset.v === s) t[q].click(); }; } };
+    add.push(it); more.appendChild(it);
+  }
+  box.appendChild(eq); box.appendChild(z); box.appendChild(more);
+  ctx.hint = function () { add.forEach(function (it) { if (!it.classList.contains("in")) it.classList.add("hint"); }); };
+  ctx.solve = function () { add.forEach(function (it) { it.click(); }); };
+};
+
+/* ---- الطرح: أبعد ما ذُكر وعُدّ الباقي ---- */
+var STORY = {
+  birds: { e: "🐦", sc: "🌳", w: "على الشجرة {a} من العصافير. طار منها {b}. اضغط على ما طار ثم اختر ما بقي.", z: "" },
+  chickens: { e: "🐔", sc: "🏡", w: "في المزرعة {a} من الدجاج. خرج منها {b}. اضغط على ما خرج ثم اختر ما بقي.", z: "" },
+  orange: { e: "🍊", sc: "🧺", w: "في السلّة {a} من البرتقال. أخذت الشخصية {b}. اضغط على ما أُخذ ثم اختر ما بقي.", z: "" },
+  tower: { e: "🧱", sc: "🏗️", w: "في البرج {a} من المكعّبات. أزلنا منه {b}. اضغط على ما أُزيل ثم اختر ما بقي.", z: "" },
+  shop: { e: "🍬", sc: "🏪", w: "في المتجر {a} من الحلوى. باع البائع {b}. اضغط على ما بيع ثم اختر ما بقي.", z: "" },
+  ball: { e: "⚽", sc: "🥅", w: "عندنا {a} من الكرات. أخذ الأولاد {b}. اضغط على ما أُخذ ثم اختر ما بقي.", z: "" }
+};
+E.sub = function (box, a, ctx) {
+  var mx = a.max || 9, na = rnd(a.amin || 2, a.amax || mx), nb = rnd(a.bmin || 1, Math.max(a.bmin || 1, Math.min(a.bmax || na - 1, na - 1)));
+  if (a.a != null) { na = a.a; nb = a.b; }
+  if (a.story === "rand") a.story = pick(Object.keys(STORY));
+  var st = STORY[a.story || "birds"], rest = na - nb, rem = 0, fin = false;
+  ctx.say(fmt(a.say || st.w, { a: ar(na), b: ar(nb), aw: words(na), bw: words(nb) }));
+  var eq = el("div", "eqrow"); eq.innerHTML = '<span class="tk">' + ar(na) + '</span><span class="tk op">−</span><span class="tk">' + ar(nb) + '</span><span class="tk op">=</span><span class="tk q">؟</span>';
+  var sc = el("div", "scene sm", st.sc), z = el("div", "zone tall" + (a.story === "tower" ? " tw" : "")); z._in = el("div", "zin"); z.appendChild(z._in);
+  var its = [];
+  for (var i = 0; i < na; i++) {
+    var it = el("button", "it", st.e); it.type = "button";
+    it.onclick = function () {
+      var me = this; if (me.classList.contains("gone") || fin) return;
+      if (rem >= nb) { ctx.bad(); return; }
+      me.classList.add("gone"); rem++; ctx.num(rem); setTimeout(function () { me.style.visibility = "hidden"; }, 450);
+      if (rem === nb) { fin = true; ctx.say("كم بقي؟ اختر الرقم."); optRow(box, rest, 0, Math.max(9, na), ctx, 3, function () { eq.lastChild.textContent = ar(rest); eq.lastChild.classList.remove("q"); ctx.good(); }); ctx.solve = function () { var t = box.querySelectorAll(".opts .tile"); for (var q = 0; q < t.length; q++) if (+t[q].dataset.v === rest) t[q].click(); }; }
+    };
+    its.push(it); z._in.appendChild(it);
+  }
+  box.appendChild(eq); box.appendChild(sc); box.appendChild(z);
+  ctx.hint = function () { var c = 0; its.forEach(function (it) { if (!it.classList.contains("gone") && c < nb - rem) { it.classList.add("hint"); c++; } }); };
+  ctx.solve = function () { var c = 0; its.forEach(function (it) { if (!it.classList.contains("gone") && c < nb - rem) { it.click(); c++; } }); };
+  ctx.solveOpt = function () { var t = box.querySelectorAll(".opts .tile"); for (var q = 0; q < t.length; q++) if (+t[q].dataset.v === rest) t[q].click(); };
+};
+
+/* ---- معادلاتٌ بفراغات تُملأ بالبلاطات ---- */
+E.eq = function (box, a, ctx) {
+  var toks = [], blanks = [], vis = "", pool = [], gen = a.gen || "family", fin = false;
+  if (gen === "family") { /* العلاقة بين الجمع والطرح */
+    var mx = a.max || 9, p = rnd(1, mx - 1), q = rnd(1, mx - p), c = p + q, ask = pick(["p", "q"]);
+    vis = '<div class="fam">' + ar(p) + " + " + ar(q) + " = " + ar(c) + "</div>";
+    toks = [c, "−", ask === "p" ? q : p, "=", null]; blanks = [ask === "p" ? p : q];
+    ctx.say("إذا كان " + words(p) + " + " + words(q) + " = " + words(c) + "، فما ناتج الطرح التالي؟ اسحب الرقم إلى الفراغ.");
+    pool = blanks.concat([blanks[0] + 1, Math.max(0, blanks[0] - 1), c - 1]);
+  } else if (gen === "expand") { /* الصورة الموسّعة */
+    var lo = a.min || 11, hi = a.max || 19, n = rnd(lo, hi), t = Math.floor(n / 10) * 10, o = n % 10;
+    vis = '<div class="blocks">' + rods(Math.floor(n / 10)) + cubes(o) + "</div>";
+    toks = [n, "=", null, "+", null]; blanks = [t, o];
+    ctx.say("فكّك العدد " + words(n) + " إلى عشراتٍ وآحاد. اسحب الرقمين إلى مكانيهما.");
+    pool = [t, o, t === 10 ? 20 : 10, o + 1 > 9 ? o - 1 : o + 1];
+  } else if (gen === "tensones") { /* كم عشرة وكم آحاد */
+    var n2 = rnd(a.min || 11, a.max || 29), t2 = Math.floor(n2 / 10), o2 = n2 % 10;
+    vis = '<div class="blocks">' + rods(t2) + cubes(o2) + "</div>";
+    toks = [n2, "=", null, "عشرات", "+", null, "آحاد"]; blanks = [t2, o2];
+    ctx.say("في العدد " + words(n2) + ": كم عشرة وكم آحاد؟ اسحب الرقمين.");
+    pool = [t2, o2, t2 + 1, o2 === 9 ? 8 : o2 + 1];
+  } else if (gen === "sum10") { /* مكوّنات العدد */
+    var tot = a.n || 10, u = rnd(1, tot - 1);
+    vis = '<div class="fam">' + grpHTML(a.e || "⭐", tot) + "</div>";
+    toks = [tot, "=", u, "+", null]; blanks = [tot - u];
+    ctx.say("كم يلزم ليصير المجموع " + words(tot) + "؟ اسحب الرقم الصحيح.");
+    pool = [tot - u, tot - u + 1, Math.max(0, tot - u - 1), tot - u + 2];
+  }
+  pool = shuffle(pool.filter(function (v, i, ar2) { return ar2.indexOf(v) === i && v >= 0; })).slice(0, Math.max(4, blanks.length + 2));
+  blanks.forEach(function (b) { if (pool.indexOf(b) < 0) pool[0] = b; });
+  pool = pool.filter(function (v, i, ar2) { return ar2.indexOf(v) === i; });
+  if (blanks.length === 2 && blanks[0] === blanks[1]) pool.push(blanks[0]); /* رقمان متماثلان (مثل ١١) يحتاجان نسختين */
+  var row = el("div", "eqrow big"), slots = [], filled = 0;
+  if (vis) box.appendChild(el("div", "vis", vis));
+  var bi = 0;
+  toks.forEach(function (t) {
+    if (t === null) {
+      var want = blanks[bi++], s = el("div", "slot dz tk"); s.dataset.v = want; s.innerHTML = "؟";
+      s._drop = function (zn, nd) { if (fin || zn.classList.contains("full")) return false; if (+nd.dataset.v !== want) { ctx.bad(); return false; } zn.innerHTML = ar(want); zn.classList.add("full"); nd.classList.add("locked"); nd._lock = true; nd.style.visibility = "hidden"; filled++; if (filled === blanks.length) { fin = true; ctx.good(); } return true; };
+      slots.push(s); row.appendChild(s);
+    } else row.appendChild(el("span", "tk" + (typeof t === "string" && t.length < 3 ? " op" : typeof t === "string" ? " lbl" : ""), typeof t === "number" ? ar(t) : t));
+  });
+  var tray = el("div", "tray row");
+  pool.forEach(function (v) { var t = el("div", "tile drgt", ar(v)); t.dataset.v = v; tray.appendChild(t); dragify(t, {}); });
+  box.appendChild(row); box.appendChild(tray);
+  ctx.hint = function () { slots.forEach(function (s) { if (!s.classList.contains("full")) { var t = tray.querySelectorAll(".tile"); for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === +s.dataset.v && !t[i]._lock) t[i].classList.add("hint"); } }); };
+  ctx.solve = function () { slots.forEach(function (s) { if (!s.classList.contains("full")) { var t = tray.querySelectorAll(".tile"); for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === +s.dataset.v && !t[i]._lock) { s._drop(s, t[i]); break; } } }); };
+};
+
+/* ---- تكوين العدد من عشراتٍ وآحاد ---- */
+E.compose = function (box, a, ctx) {
+  var lo = a.min || 11, hi = a.max || 19, n = rnd(lo, hi), mode = a.mode || "build", fin = false, T = Math.floor(n / 10), O = n % 10;
+  if (mode === "read") {
+    ctx.say(a.say || "كم عدد المكعّبات؟ اختر الرقم.");
+    box.appendChild(el("div", "blocks big", rods(T) + cubes(O)));
+    optRow(box, n, Math.max(0, lo - 2), hi + 2, ctx); return;
+  }
+  if (mode === "digits") {
+    ctx.say(fmt("في العدد {nw}: كم عشرة؟", { nw: words(n) }));
+    box.appendChild(el("div", "bign", ar(n))); box.appendChild(el("div", "blocks big", rods(T) + cubes(O)));
+    var holder = el("div", "q2"); box.appendChild(holder);
+    var step2 = function () { holder.innerHTML = ""; ctx.say("وكم آحاد في العدد " + words(n) + "؟"); var s0 = ctx.solve; optRow(holder, O, 0, 9, ctx); ctx.solve0 = s0; };
+    var phase = 0;
+    optRow(holder, T, 0, Math.max(5, T + 2), ctx, 3, function () { phase = 1; step2(); });
+    var base = ctx.solve;
+    ctx.solve = function () { var t = holder.querySelectorAll(".tile"), want = phase ? O : T; for (var i = 0; i < t.length; i++) if (+t[i].dataset.v === want) { t[i].click(); break; } };
+    void base;
+    return;
+  }
+  ctx.say(fmt(a.say || "كوّن العدد {nw}: ضع العشرات في صندوقها والآحاد في صندوقها.", { n: ar(n), nw: words(n) }));
+  var tg = el("div", "bign", ar(n)), cur = el("div", "cur", ar(0));
+  var tz = el("div", "bx dz tens"), oz = el("div", "bx dz ones"); tz._in = el("div", "zin"); oz._in = el("div", "zin"); tz.appendChild(tz._in); oz.appendChild(oz._in);
+  var lt = el("div", "bl", "العشرات"), lo2 = el("div", "bl", "الآحاد");
+  var wt = el("div", "bxw"), wo = el("div", "bxw"); wt.appendChild(lt); wt.appendChild(tz); wo.appendChild(lo2); wo.appendChild(oz);
+  var row = el("div", "bxrow"); row.appendChild(wt); row.appendChild(wo);
+  var tray = el("div", "tray mid"), sr = el("div", "stk"), sc = el("div", "stk");
+  function val() { return tz._in.querySelectorAll(".rod").length * 10 + oz._in.querySelectorAll(".cube").length; }
+  function chk() { var v = val(); cur.textContent = ar(v); if (!fin && v === n && tz._in.querySelectorAll(".rod").length === T) { fin = true; ctx.good(); } }
+  tz._drop = function (z, nd) { if (fin || !nd.classList.contains("rod")) { if (!fin) ctx.bad(); return false; } tz._in.appendChild(nd); nd.classList.add("placed"); ctx.num(val()); chk(); return true; };
+  oz._drop = function (z, nd) { if (fin || !nd.classList.contains("cube")) { if (!fin) ctx.bad(); return false; } oz._in.appendChild(nd); nd.classList.add("placed"); ctx.num(val()); chk(); return true; };
+  function mk(cls, parent, dest) { var nd = el("div", cls); parent.appendChild(nd); dragify(nd, { tap: function (x) { if (fin) return; if (x.parentNode === parent) dest._drop(dest, x); else { parent.appendChild(x); x.classList.remove("placed"); chk(); } } }); return nd; }
+  var rs = [], cs = [];
+  for (var i = 0; i < Math.min(9, T + 2); i++) { var r = mk("rod", sr, tz); r.innerHTML = rodInner(); rs.push(r); }
+  for (var j = 0; j < Math.min(14, O + 4); j++) cs.push(mk("cube", sc, oz));
+  tray.appendChild(sr); tray.appendChild(sc);
+  box.appendChild(tg); box.appendChild(row); box.appendChild(cur); box.appendChild(tray);
+  ctx.hint = function () { (sr.querySelectorAll(".rod").length ? sr.querySelectorAll(".rod")[0] : tz).classList.add("hint"); };
+  ctx.solve = function () { for (var i = 0; i < T; i++) tz._drop(tz, rs[i]); for (var j = 0; j < O; j++) oz._drop(oz, cs[j]); };
+};
+
+/* ---- قراءة العدد: بيوتٌ مرقّمة ---- */
+E.readnum = function (box, a, ctx) {
+  var lo = a.min || 30, hi = a.max || 99, n = rnd(lo, hi), vals = [n], g = 0, fin = false;
+  while (vals.length < 3 && g++ < 60) { var v = pick([n + 1, n - 1, n + 10, n - 10, (n % 10) * 10 + Math.floor(n / 10)]); if (v >= lo && v <= hi && vals.indexOf(v) < 0) vals.push(v); }
+  g = 0; while (vals.length < 3 && g++ < 60) { var w = rnd(lo, hi); if (vals.indexOf(w) < 0) vals.push(w); }
+  ctx.say(fmt("أين البيت الذي رقمه {nw}؟ اضغط عليه.", { nw: words(n) }));
+  box.appendChild(el("div", "wordbig", words(n)));
+  var row = el("div", "cards"), cards = [];
+  shuffle(vals).forEach(function (v) {
+    var b = el("button", "card house"); b.type = "button"; b.dataset.v = v; b.innerHTML = '<span class="hs">🏠</span><span class="hn">' + ar(v) + "</span>";
+    b.onclick = function () { if (fin) return; if (v === n) { fin = true; b.classList.add("ok"); ctx.good(); } else { b.classList.add("no"); ctx.bad(); } };
+    cards.push(b); row.appendChild(b);
+  });
+  box.appendChild(row);
+  ctx.hint = function () { cards.forEach(function (c) { if (+c.dataset.v === n) c.classList.add("hint"); }); };
+  ctx.solve = function () { cards.forEach(function (c) { if (+c.dataset.v === n) c.click(); }); };
+};
+
+/* ---- مطابقة بالسحب: العنصر إلى اسمه ---- */
+E.match = function (box, a, ctx) {
+  var set = (SETS[a.set || "shapes2d"])(a), fin = false, done = 0;
+  ctx.say(a.say || set.say);
+  var tg = el("div", "mtargets"), tray = el("div", "tray row"), tgs = [];
+  shuffle(set.pairs).forEach(function (p) {
+    var t = el("div", "mt dz"); t.dataset.id = p.id; t.innerHTML = '<div class="mv">' + p.tv + '</div><div class="ml">' + p.label + "</div>";
+    t._drop = function (zn, nd) { if (fin || zn.classList.contains("full")) return false; if (nd.dataset.id !== p.id) { ctx.bad(); return false; } zn.classList.add("full"); if (set.keep) zn.querySelector(".mv").innerHTML += nd.innerHTML; else zn.querySelector(".mv").innerHTML = nd.innerHTML; nd.style.visibility = "hidden"; nd._lock = true; done++; if (done === set.pairs.length) { fin = true; ctx.good(); } return true; };
+    tgs.push(t); tg.appendChild(t);
+  });
+  shuffle(set.pairs).forEach(function (p) { var d = el("div", "mi drgt"); d.dataset.id = p.id; d.innerHTML = p.iv; tray.appendChild(d); dragify(d, {}); });
+  box.appendChild(tg); box.appendChild(tray);
+  ctx.hint = function () { tgs.forEach(function (t) { if (!t.classList.contains("full")) t.classList.add("hint"); }); };
+  ctx.solve = function () { tgs.forEach(function (t) { if (!t.classList.contains("full")) { var it = tray.querySelectorAll(".mi"); for (var i = 0; i < it.length; i++) if (it[i].dataset.id === t.dataset.id && !it[i]._lock) { t._drop(t, it[i]); break; } } }); };
+};
+
+/* ---- تصنيف بالسحب إلى صندوقين ---- */
+E.classify = function (box, a, ctx) {
+  var set = (CSETS[a.set || "lines"])(a), fin = false, done = 0;
+  ctx.say(a.say || set.say);
+  var bins = el("div", "bins"), tray = el("div", "tray row"), bs = [];
+  set.bins.forEach(function (b) {
+    var z = el("div", "bin dz"); z.dataset.k = b.k; z.innerHTML = '<div class="bl">' + b.label + '</div><div class="zin"></div>';
+    z._drop = function (zn, nd) { if (fin) return false; if (nd.dataset.k !== b.k) { ctx.bad(); return false; } zn.querySelector(".zin").appendChild(nd); nd._lock = true; nd.classList.add("placed"); done++; if (done === set.items.length) { fin = true; ctx.good(); } return true; };
+    bs.push(z); bins.appendChild(z);
+  });
+  set.items.forEach(function (o) { var d = el("div", "mi drgt"); d.dataset.k = o.k; d.innerHTML = o.v; tray.appendChild(d); dragify(d, {}); });
+  box.appendChild(bins); box.appendChild(tray);
+  ctx.hint = function () { bs.forEach(function (b) { b.classList.add("hint"); }); };
+  ctx.solve = function () { Array.prototype.slice.call(tray.querySelectorAll(".mi")).forEach(function (d) { bs.forEach(function (b) { if (b.dataset.k === d.dataset.k && !d._lock) b._drop(b, d); }); }); };
+};
+
+/* ---- تتبّع الخط بالإصبع ثم تصنيفه ---- */
+var LINES = [
+  { k: "s", d: "M15 70 L285 70" }, { k: "s", d: "M20 105 L280 25" }, { k: "s", d: "M30 20 L250 120" },
+  { k: "c", d: "M15 100 Q150 -20 285 100" }, { k: "c", d: "M20 40 C90 130 210 -30 280 80" }, { k: "c", d: "M20 90 Q80 10 150 70 T280 50" }
+];
+E.trace = function (box, a, ctx) {
+  var ln = pick(LINES), fin = false, tracedOK = false;
+  ctx.say("تتبّع الخطّ بإصبعك من أوّله إلى آخره.");
+  var wrap = el("div", "trace"); wrap.innerHTML = '<svg viewBox="0 0 300 140"><path class="tl" d="' + ln.d + '"/><path class="tp" d="' + ln.d + '"/><circle class="th" r="9"/></svg>';
+  var svg = wrap.firstChild, path = svg.querySelector(".tl"), pr = svg.querySelector(".tp"), head = svg.querySelector(".th");
+  var L = path.getTotalLength(), N = 36, vis = [], cnt = 0;
+  for (var i = 0; i <= N; i++) vis.push(0);
+  var p0 = path.getPointAtLength(0); head.setAttribute("cx", p0.x); head.setAttribute("cy", p0.y);
+  pr.style.strokeDasharray = L; pr.style.strokeDashoffset = L;
+  var drawing = false;
+  function pt(e) { var r = svg.getBoundingClientRect(), s = 300 / r.width; return { x: (e.clientX - r.left) * s, y: (e.clientY - r.top) * s }; }
+  function mark(e) {
+    var p = pt(e), best = -1, bd = 1e9;
+    for (var i = 0; i <= N; i++) { var q = path.getPointAtLength(L * i / N), d = (q.x - p.x) * (q.x - p.x) + (q.y - p.y) * (q.y - p.y); if (d < bd) { bd = d; best = i; } }
+    if (bd < 26 * 26) { /* الإصبع قريب من الخط */
+      if (best <= cnt + 2 && best > cnt) { /* يتقدّم بالتسلسل */
+        for (var j = cnt + 1; j <= best; j++) vis[j] = 1; cnt = best;
+        pr.style.strokeDashoffset = L * (1 - cnt / N); var q2 = path.getPointAtLength(L * cnt / N); head.setAttribute("cx", q2.x); head.setAttribute("cy", q2.y);
+        if (cnt >= N - 1 && !tracedOK) { tracedOK = true; ask(); }
+      }
+    }
+  }
+  svg.addEventListener("pointerdown", function (e) { drawing = true; try { svg.setPointerCapture(e.pointerId); } catch (x) { } mark(e); e.preventDefault(); });
+  svg.addEventListener("pointermove", function (e) { if (drawing) mark(e); });
+  svg.addEventListener("pointerup", function () { drawing = false; });
+  svg.style.touchAction = "none";
+  box.appendChild(wrap);
+  var q = el("div", "q2"); box.appendChild(q);
+  function ask() { ctx.say("هذا الخطّ مستقيم أم منحنٍ؟"); var row = el("div", "opts"); [["s", "مستقيم"], ["c", "منحنٍ"]].forEach(function (o) { var b = el("button", "tile wide", o[1]); b.type = "button"; b.dataset.k = o[0]; b.onclick = function () { if (fin) return; if (o[0] === ln.k) { fin = true; b.classList.add("ok"); ctx.good(); } else { b.classList.add("no"); ctx.bad(); } }; row.appendChild(b); }); q.appendChild(row); }
+  ctx.hint = function () { head.classList.add("hint"); };
+  ctx.solve = function () { cnt = N; pr.style.strokeDashoffset = 0; if (!tracedOK) { tracedOK = true; ask(); } setTimeout(function () { var t = q.querySelectorAll(".tile"); for (var i = 0; i < t.length; i++) if (t[i].dataset.k === ln.k) t[i].click(); }, 0); };
+};
+
+/* ---- أجزاء الشكل: ركّب الصورة ---- */
+var SCENES = {
+  house: { e: "🏠", parts: [
+    { id: "wall", x: 30, y: 85, w: 140, h: 95, fill: "#ffd180", sh: '<rect x="30" y="85" width="140" height="95" rx="3"/>' },
+    { id: "roof", x: 15, y: 30, w: 170, h: 58, fill: "#e57373", sh: '<polygon points="15,88 100,30 185,88"/>' },
+    { id: "door", x: 85, y: 125, w: 32, h: 55, fill: "#8d6e63", sh: '<rect x="85" y="125" width="32" height="55" rx="3"/>' },
+    { id: "win", x: 45, y: 105, w: 30, h: 30, fill: "#81d4fa", sh: '<rect x="45" y="105" width="30" height="30" rx="3"/>' }] },
+  car: { e: "🚗", parts: [
+    { id: "body", x: 10, y: 95, w: 180, h: 55, fill: "#ef5350", sh: '<rect x="10" y="95" width="180" height="55" rx="10"/>' },
+    { id: "top", x: 45, y: 55, w: 100, h: 45, fill: "#ff8a80", sh: '<polygon points="45,98 70,55 125,55 150,98"/>' },
+    { id: "w1", x: 30, y: 135, w: 40, h: 40, fill: "#37474f", sh: '<circle cx="50" cy="155" r="20"/>' },
+    { id: "w2", x: 130, y: 135, w: 40, h: 40, fill: "#37474f", sh: '<circle cx="150" cy="155" r="20"/>' }] },
+  flower: { e: "🌼", parts: [
+    { id: "pet", x: 50, y: 20, w: 100, h: 100, fill: "#ffee58", sh: '<circle cx="100" cy="70" r="50"/>' },
+    { id: "ctr", x: 80, y: 50, w: 40, h: 40, fill: "#ff9800", sh: '<circle cx="100" cy="70" r="20"/>' },
+    { id: "stem", x: 92, y: 118, w: 16, h: 70, fill: "#66bb6a", sh: '<rect x="92" y="118" width="16" height="70" rx="3"/>' },
+    { id: "leaf", x: 108, y: 140, w: 48, h: 28, fill: "#43a047", sh: '<ellipse cx="132" cy="154" rx="24" ry="13"/>' }] }
+};
+E.parts = function (box, a, ctx) {
+  var key = a.scene || pick(Object.keys(SCENES)), sc = SCENES[key], fin = false, done = 0;
+  ctx.say("ركّب الصورة: اسحب كل قطعةٍ إلى مكانها الصحيح.");
+  var stage = el("div", "pscene"); var svg = '<svg viewBox="0 0 200 200" class="ps">';
+  sc.parts.forEach(function (p) { svg += '<g class="pslot dz" data-id="' + p.id + '" fill="rgba(0,0,0,.08)" stroke="#999" stroke-dasharray="4 3" stroke-width="1.5">' + p.sh + "</g>"; });
+  svg += "</svg>"; stage.innerHTML = svg; box.appendChild(stage);
+  var tray = el("div", "tray row"); var slots = {};
+  Array.prototype.forEach.call(stage.querySelectorAll(".pslot"), function (g) {
+    var id = g.dataset.id, p = sc.parts.filter(function (q) { return q.id === id; })[0];
+    g._drop = function (zn, nd) { if (fin || zn._f) return false; if (nd.dataset.id !== id) { ctx.bad(); return false; } zn._f = 1; zn.setAttribute("fill", p.fill); zn.setAttribute("stroke", "#444"); zn.setAttribute("stroke-dasharray", "none"); nd.style.visibility = "hidden"; nd._lock = true; done++; if (done === sc.parts.length) { fin = true; ctx.good(); } return true; };
+    slots[id] = g;
+  });
+  shuffle(sc.parts).forEach(function (p) {
+    var pad = 6, d = el("div", "mi pc drgt"); d.dataset.id = p.id;
+    d.innerHTML = '<svg viewBox="' + (p.x - pad) + " " + (p.y - pad) + " " + (p.w + 2 * pad) + " " + (p.h + 2 * pad) + '" style="width:' + Math.max(54, Math.min(96, p.w * .8)) + 'px;height:' + Math.max(48, Math.min(90, p.h * .8)) + 'px" fill="' + p.fill + '" stroke="#444" stroke-width="1.5">' + p.sh + "</svg>";
+    tray.appendChild(d); dragify(d, {});
+  });
+  box.appendChild(tray);
+  ctx.hint = function () { Object.keys(slots).forEach(function (k) { if (!slots[k]._f) slots[k].classList.add("hintsvg"); }); };
+  ctx.solve = function () { Object.keys(slots).forEach(function (k) { var it = tray.querySelectorAll(".mi"); for (var i = 0; i < it.length; i++) if (it[i].dataset.id === k && !it[i]._lock) { slots[k]._drop(slots[k], it[i]); break; } }); };
+};
+
+/* ---- ابحث عن الأشكال في المدينة ---- */
+E.find = function (box, a, ctx) {
+  var shapes = ["sq", "rect", "tri", "circ"], want = a.shape || pick(shapes), names = { sq: "المربّعات", rect: "المستطيلات", tri: "المثلّثات", circ: "الدوائر" }, fin = false;
+  ctx.say("اضغط على كلّ " + names[want].replace("ات", "") .replace("المربّع", "المربّع") + " في المدينة. (" + names[want] + ")");
+  var city = '<svg viewBox="0 0 320 170" class="city"><rect x="0" y="140" width="320" height="30" fill="#a5d6a7"/>' +
+    '<g data-s="sq" fill="#ffcc80"><rect x="20" y="85" width="70" height="55"/></g><g data-s="tri" fill="#e57373"><polygon points="12,85 55,45 98,85"/></g><g data-s="rect" fill="#8d6e63"><rect x="45" y="108" width="20" height="32"/></g><g data-s="sq" fill="#81d4fa"><rect x="26" y="95" width="14" height="14"/></g>' +
+    '<g data-s="rect" fill="#fff59d"><rect x="115" y="60" width="60" height="80"/></g><g data-s="rect" fill="#81d4fa"><rect x="125" y="75" width="14" height="24"/></g><g data-s="rect" fill="#81d4fa"><rect x="150" y="75" width="14" height="24"/></g><g data-s="tri" fill="#7e57c2"><polygon points="108,60 145,28 182,60"/></g>' +
+    '<g data-s="rect" fill="#ef5350"><rect x="205" y="105" width="100" height="32" rx="6"/></g><g data-s="rect" fill="#ff8a80"><rect x="228" y="85" width="50" height="22"/></g><g data-s="circ" fill="#37474f"><circle cx="228" cy="140" r="13"/></g><g data-s="circ" fill="#37474f"><circle cx="285" cy="140" r="13"/></g>' +
+    '<g data-s="circ" fill="#ffee58"><circle cx="290" cy="30" r="16"/></g></svg>';
+  var wrap = el("div", "cityw"); wrap.innerHTML = city; box.appendChild(wrap);
+  var gs = Array.prototype.slice.call(wrap.querySelectorAll("g[data-s]")), total = gs.filter(function (g) { return g.dataset.s === want; }).length, got = 0;
+  box.appendChild(el("div", "cnt", ar(0) + " / " + ar(total)));
+  gs.forEach(function (g) {
+    g.style.cursor = "pointer";
+    g.addEventListener("click", function () {
+      if (fin || g._d) return; if (g.dataset.s !== want) { ctx.bad(); g.classList.add("shakesvg"); setTimeout(function () { g.classList.remove("shakesvg"); }, 400); return; }
+      g._d = 1; got++; g.setAttribute("stroke", "#00a152"); g.setAttribute("stroke-width", "4"); box.querySelector(".cnt").textContent = ar(got) + " / " + ar(total); ctx.num(got); if (got === total) { fin = true; ctx.good(); }
+    });
+  });
+  ctx.hint = function () { gs.forEach(function (g) { if (g.dataset.s === want && !g._d) g.classList.add("hintsvg"); }); };
+  ctx.solve = function () { gs.forEach(function (g) { if (g.dataset.s === want) { var ev = document.createEvent("MouseEvents"); ev.initEvent("click", true, true); g.dispatchEvent(ev); } }); };
+};
+
+/* ===== محرّكات ألعاب رياضيات الصف الأول (ج): التعريف والكسور ومجموعات الأشكال ===== */
+
+/* ---- بطاقة تعريف بعددٍ: اضغط على العناصر لتُعدّ ثم «فهمت» ---- */
+E.learn = function (box, a, ctx) {
+  var n = a.n, e = a.e || "🍎", k = 0;
+  ctx.say(fmt(a.say || "هذا هو العدد {nw}. اضغط على كلّ واحدةٍ لنعدّ معاً.", { n: ar(n), nw: words(n) }));
+  var c = el("div", "learn"); c.appendChild(el("div", "lbig", ar(n))); c.appendChild(el("div", "lw", words(n)));
+  var g = el("div", "grp"), its = [];
+  for (var i = 0; i < n; i++) { var it = el("button", "it", e); it.type = "button"; it.onclick = function () { var me = this; k = k >= n ? 1 : k + 1; me.classList.add("shake"); setTimeout(function () { me.classList.remove("shake"); }, 400); ctx.num(k); }; its.push(it); g.appendChild(it); }
+  c.appendChild(g); box.appendChild(c);
+  var b = el("button", "btn big", "✔ فهمت"); b.type = "button"; b.onclick = function () { ctx.good(); }; var w = el("div"); w.style.textAlign = "center"; w.appendChild(b); box.appendChild(w);
+  ctx.hint = function () { b.classList.add("hint"); }; ctx.solve = function () { b.click(); };
+};
+
+/* ---- بطاقة معلومة قصيرة ---- */
+E.info = function (box, a, ctx) {
+  ctx.say(a.say || "اقرأ معي.");
+  var d = el("div", "infob", a.html || ""); box.appendChild(d);
+  if (a.vis) box.appendChild(el("div", "vis", a.vis));
+  var b = el("button", "btn big", a.btn || "✔ فهمت"); b.type = "button"; b.onclick = function () { ctx.good(); }; var w = el("div"); w.style.textAlign = "center"; w.appendChild(b); box.appendChild(w);
+  ctx.hint = function () { b.classList.add("hint"); }; ctx.solve = function () { b.click(); };
+};
+
+/* ---- النصف والرُّبع: لوّن أو سمِّ الجزء ---- */
+E.frac = function (box, a, ctx) {
+  var mode = a.mode || pick(["color", "name"]), parts = a.parts || pick([2, 4]), shape = a.shape || pick(["circ", "sq"]), fin = false;
+  var P = {
+    circ: { 2: ["M50 10 A40 40 0 0 1 50 90 Z", "M50 10 A40 40 0 0 0 50 90 Z"], 4: ["M50 50 L50 10 A40 40 0 0 1 90 50 Z", "M50 50 L90 50 A40 40 0 0 1 50 90 Z", "M50 50 L50 90 A40 40 0 0 1 10 50 Z", "M50 50 L10 50 A40 40 0 0 1 50 10 Z"] },
+    sq: { 2: ["M10 10 H50 V90 H10 Z", "M50 10 H90 V90 H50 Z"], 4: ["M10 10 H50 V50 H10 Z", "M50 10 H90 V50 H50 Z", "M10 50 H50 V90 H10 Z", "M50 50 H90 V90 H50 Z"] }
+  };
+  var ps = P[shape][parts], name = parts === 2 ? "النصف" : "الرُّبع";
+  var svg = '<svg viewBox="0 0 100 100" class="fshape">';
+  ps.forEach(function (d, i) { svg += '<path class="fp" data-i="' + i + '" d="' + d + '" fill="' + (mode === "name" && i === 0 ? "#ffca28" : "#fff") + '" stroke="#5d4037" stroke-width="3" stroke-linejoin="round"/>'; });
+  svg += "</svg>";
+  box.appendChild(el("div", "vis", svg)); var paths = Array.prototype.slice.call(box.querySelectorAll(".fp"));
+  if (mode === "color") {
+    ctx.say("لوّن " + name + " الشكل: اضغط على جزءٍ واحد، ثم «تم».");
+    paths.forEach(function (p) { p.addEventListener("click", function () { if (fin) return; var on = p.getAttribute("fill") !== "#ffca28"; p.setAttribute("fill", on ? "#ffca28" : "#fff"); }); });
+    var b = el("button", "btn big", "✔ تم"); b.type = "button";
+    b.onclick = function () { if (fin) return; var c = paths.filter(function (p) { return p.getAttribute("fill") === "#ffca28"; }).length; if (c === 1) { fin = true; ctx.good(); } else { ctx.say(c === 0 ? "لوّن جزءاً واحداً من أجزاء الشكل المتساوية." : "جزءٌ واحدٌ فقط يمثّل " + name + "."); ctx.bad(); } };
+    var w = el("div"); w.style.textAlign = "center"; w.appendChild(b); box.appendChild(w);
+    ctx.hint = function () { paths[0].classList.add("hintsvg"); };
+    ctx.solve = function () { paths[0].setAttribute("fill", "#ffca28"); b.click(); };
+  } else {
+    ctx.say("الشكل مقسومٌ إلى " + words(parts) + " أجزاءٍ متساوية. ما الجزء الملوّن؟");
+    var row = el("div", "opts"), btns = [];
+    [[2, "النصف"], [4, "الرُّبع"]].forEach(function (o) {
+      var t = el("button", "tile wide", fracHTML(1, o[0]) + ' <span style="font-size:1.1rem">' + o[1] + "</span>"); t.type = "button"; t.dataset.v = o[0];
+      t.onclick = function () { if (fin) return; if (o[0] === parts) { fin = true; t.classList.add("ok"); ctx.good(); } else { t.classList.add("no"); ctx.bad(); } };
+      btns.push(t); row.appendChild(t);
+    });
+    box.appendChild(row);
+    ctx.hint = function () { btns.forEach(function (t) { if (+t.dataset.v === parts) t.classList.add("hint"); }); };
+    ctx.solve = function () { btns.forEach(function (t) { if (+t.dataset.v === parts) t.click(); }); };
+  }
+};
+
+/* ---- مجموعات المطابقة ---- */
+function shp(k) {
+  var s = {
+    sq: '<rect x="18" y="18" width="64" height="64" rx="4" fill="#ef5350"/>',
+    rect: '<rect x="6" y="28" width="88" height="44" rx="4" fill="#42a5f5"/>',
+    tri: '<polygon points="50,10 92,88 8,88" fill="#66bb6a"/>',
+    circ: '<circle cx="50" cy="50" r="40" fill="#ffca28"/>'
+  }[k];
+  return '<svg viewBox="0 0 100 100" stroke="#3e2723" stroke-width="4" stroke-linejoin="round">' + s + "</svg>";
+}
+var SOLID = {
+  cube: '<svg viewBox="0 0 100 100" stroke="#1e3a5f" stroke-width="3" stroke-linejoin="round"><polygon points="20,38 60,38 60,86 20,86" fill="#90caf9"/><polygon points="20,38 40,16 80,16 60,38" fill="#bbdefb"/><polygon points="60,38 80,16 80,64 60,86" fill="#64b5f6"/></svg>',
+  cuboid: '<svg viewBox="0 0 100 100" stroke="#5d3a00" stroke-width="3" stroke-linejoin="round"><polygon points="6,44 66,44 66,84 6,84" fill="#ffcc80"/><polygon points="6,44 26,24 86,24 66,44" fill="#ffe0b2"/><polygon points="66,44 86,24 86,64 66,84" fill="#ffb74d"/></svg>',
+  sphere: '<svg viewBox="0 0 100 100"><defs><radialGradient id="rg" cx=".35" cy=".35"><stop offset="0" stop-color="#fff59d"/><stop offset="1" stop-color="#ef6c00"/></radialGradient></defs><circle cx="50" cy="52" r="38" fill="url(#rg)" stroke="#7a4a00" stroke-width="3"/></svg>'
+};
+var SETS = {
+  shapes2d: function () { return { say: "اسحب كلّ شكلٍ إلى اسمه.", pairs: [["sq", "مُرَبَّع"], ["rect", "مُستطيل"], ["tri", "مُثلَّث"], ["circ", "دائرة"]].map(function (p) { return { id: p[0], label: p[1], tv: "؟", iv: shp(p[0]) }; }) }; },
+  solids: function () { return { keep: true, say: "اسحب كلّ شيءٍ إلى المجسّم الذي يشبهه.", pairs: [{ id: "cube", label: "المكعّب", tv: SOLID.cube, iv: pick(["🎲", "🧊"]) }, { id: "cuboid", label: "متوازي المستطيلات", tv: SOLID.cuboid, iv: pick(["📦", "🧃", "📚"]) }, { id: "sphere", label: "الكرة", tv: SOLID.sphere, iv: pick(["⚽", "🏀", "🌍"]) }] }; }
+};
+function lineSvg(k) {
+  var d;
+  if (k === "s") { var y1 = rnd(10, 50), y2 = rnd(10, 50); d = "M8 " + y1 + " L92 " + y2; }
+  else { var cy = pick([-15, 75]), y = rnd(25, 35); d = "M8 " + y + " Q50 " + cy + " 92 " + y; if (Math.random() < .4) d = "M8 45 C30 -10 70 110 92 15"; }
+  return '<svg viewBox="0 0 100 60" fill="none" stroke="#1565c0" stroke-width="6" stroke-linecap="round"><path d="' + d + '"/></svg>';
+}
+var CSETS = {
+  lines: function () { var it = []; for (var i = 0; i < 3; i++) { it.push({ k: "s", v: lineSvg("s") }); it.push({ k: "c", v: lineSvg("c") }); } return { say: "اسحب كلّ خطٍّ إلى صندوقه: قطعة مستقيمة أو مُنحنى.", bins: [{ k: "s", label: "قطعة مستقيمة" }, { k: "c", label: "مُنحنى" }], items: shuffle(it) }; },
+  roll: function () { return { say: "أيّ الأشياء يتدحرج؟ اسحب كلّ شيءٍ إلى صندوقه.", bins: [{ k: "r", label: "يتدحرج" }, { k: "f", label: "لا يتدحرج" }], items: shuffle(shuffle(["⚽", "🏀", "🌍"]).slice(0, 2).map(function (x) { return { k: "r", v: x }; }).concat(shuffle(["🎲", "📦", "🧊", "🧃"]).slice(0, 2).map(function (x) { return { k: "f", v: x }; }))) }; }
+};
+
+/* ---------- الحالة ---------- */
+var KEY = CFG.key, S;
+function load() { var d = { xp: 0, p: {}, days: [], cert: 0 }, o = {}; try { o = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { } for (var k in d) if (o[k] == null) o[k] = d[k]; return o; }
+S = load();
+function today() { var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+if (S.days.indexOf(today()) < 0) { S.days.push(today()); S.days = S.days.slice(-60); }
+function P(u, l) { var k = u + "-" + l; return S.p[k] || (S.p[k] = { st: 0 }); }
+function done(u, l) { return P(u, l).st > 0; }
+function totals() { var t = 0, d = 0, un = 0; M.units.forEach(function (x, u) { var c = 0; x.lessons.forEach(function (_, l) { t++; if (done(u, l)) { d++; c++; } }); if (c === x.lessons.length) un++; }); return { t: t, d: d, u: un }; }
+function unitDone(u) { var c = 0; M.units[u].lessons.forEach(function (_, l) { if (done(u, l)) c++; }); return c; }
+function streak() { var n = 0, d = new Date(); for (; ;) { var k = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); if (S.days.indexOf(k) < 0) break; n++; d.setDate(d.getDate() - 1); } return n; }
+function level() { return Math.floor(S.xp / 100) + 1; }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } publish(); }
+function publish() {
+  try {
+    var t = totals(), b = [], c = [];
+    M.units.forEach(function (x, u) { x.lessons.forEach(function (l, i) { if (done(u, i)) b.push({ i: "🏅", t: l.t }); }); });
+    if (t.d === t.t && t.t) { if (!S.cert) S.cert = Date.now(); c.push({ t: "إتمام مادة " + CFG.name + " — " + CFG.gradeName, d: new Date(S.cert).toLocaleDateString("ar") }); }
+    localStorage.setItem("sahaba-ach:" + CFG.dir, JSON.stringify({ pct: t.t ? Math.round(t.d * 100 / t.t) : 0, units: { done: t.u, total: M.units.length }, certs: c, badges: b, extra: ["⭐ " + ar(S.xp) + " نقطة • المستوى " + ar(level()), "🔥 أيام متتالية: " + ar(streak())], updated: new Date().toISOString() }));
+  } catch (e) { }
+}
+function profile() { try { return JSON.parse(localStorage.getItem("sahaba-portal-profile") || "null") || {}; } catch (e) { return {}; } }
+function avatar() { var p = profile(); return p.photo ? '<img src="' + esc(p.photo) + '" alt="">' : esc((p.first || "ط").charAt(0)); }
+function nextLesson() { for (var u = 0; u < M.units.length; u++) for (var l = 0; l < M.units[u].lessons.length; l++) if (!done(u, l)) return [u, l]; return null; }
+/* ---------- الشاشات ---------- */
+function nav(on) { var n = [["home", "الرئيسية", "🏠"], ["points", "إنجازاتي", "🏆"], ["me", "حسابي", "👤"]]; return '<nav class="nav">' + n.map(function (x) { return '<a href="#' + x[0] + '"' + (on === x[0] ? ' class="on"' : "") + "><i>" + x[2] + "</i>" + x[1] + "</a>"; }).join("") + "</nav>"; }
+function topbar(t, back) { return '<div class="top"><a class="ib" href="' + (back || "#home") + '" aria-label="رجوع">›</a><h1>' + esc(t) + '</h1><a class="ib" href="../../index.html" aria-label="بوابة الصحابة التعليمية">🏠</a></div>'; }
+function mountChip() { var c = $("#chip"); if (c && window.Durra) { c.innerHTML = ""; c.appendChild(Durra.chip()); } }
+function home() {
+  var p = profile(), t = totals(), nx = nextLesson(), first = p.first || "";
+  var h = '<div class="hdr"><div class="row1"><div class="av">' + avatar() + '</div><div class="hi"><b>مرحباً يا ' + esc(first || "بطل") + ' 👋</b><div class="pts"><span>⭐ ' + ar(S.xp) + '</span><span id="chip"></span></div></div><a class="portal" href="../../index.html">🏠 البوابة</a></div></div><div class="sheet">';
+  var w = window.SahabaWisdom && window.SahabaWisdom.today(CFG.wid);
+  if (nx) { var L = M.units[nx[0]].lessons[nx[1]]; h += '<a class="cont" href="#lesson/' + nx[0] + "/" + nx[1] + '"><i>▶️</i><div><b>' + (t.d ? "تابع اللعب" : "ابدأ اللعب") + "</b><small>" + esc(L.t) + "</small></div></a>"; }
+  else h += '<div class="card" style="text-align:center"><b>🎉 أنهيت كل الدروس! أنت بطل الرياضيات</b></div>';
+  h += '<div class="sec">🧩 الوحدات</div><div class="units">';
+  M.units.forEach(function (u, i) { var c = unitDone(i), n = u.lessons.length; h += '<a class="uc" href="#unit/' + i + '" style="--c1:' + u.c[0] + ";--c2:" + u.c[1] + ";--s:" + u.c[2] + '"><i>' + u.icon + "</i><b>" + esc(u.title) + "</b><small>" + ar(c) + " / " + ar(n) + '</small><div class="bar"><u style="width:' + Math.round(c * 100 / n) + '%"></u></div></a>'; });
+  h += "</div>";
+  if (w) h += '<div class="card wis"><small>💡 حكمة اليوم</small><p dir="auto">' + esc(w[0]) + "</p><small>— " + esc(w[1]) + "</small></div>";
+  h += '<div style="text-align:center"><button class="btn alt" id="st" type="button">🛍 متجر دُرّة</button></div></div>' + nav("home");
+  $("#app").innerHTML = h; mountChip(); var st = $("#st"); if (st) st.onclick = function () { window.Durra && Durra.store(); };
+}
+function unit(u) {
+  var U = M.units[u]; if (!U) return home();
+  var h = topbar(U.title, "#home") + '<div class="body"><div class="ls">';
+  U.lessons.forEach(function (L, l) { var st = P(u, l).st, s = ""; for (var i = 0; i < 3; i++) s += i < st ? "⭐" : "☆"; h += '<a class="lt' + (st ? " done" : "") + '" style="--c1:' + U.c[0] + '" href="#lesson/' + u + "/" + l + '"><span class="no">' + ar(l + 1) + "</span><b>" + esc(L.t) + '</b><span class="st">' + s + "</span></a>"; });
+  $("#app").innerHTML = h + "</div></div>" + nav("home");
+}
+function pointsPage() {
+  var t = totals(), h = topbar("إنجازاتي", "#home") + '<div class="body"><div class="card" style="text-align:center"><div style="font-size:3rem">⭐</div><b style="font-size:1.4rem">' + ar(S.xp) + ' نقطة</b><div>المستوى ' + ar(level()) + "</div></div>";
+  h += '<div class="card"><b>الدروس المنجزة</b><div class="bar" style="width:100%;background:#e9dfc8;margin:8px 0"><u style="width:' + (t.t ? Math.round(t.d * 100 / t.t) : 0) + '%;background:var(--g)"></u></div>' + ar(t.d) + " من " + ar(t.t) + "</div>";
+  h += '<div class="card">🔥 أيام متتالية: <b>' + ar(streak()) + "</b></div>";
+  M.units.forEach(function (u, i) { h += '<div class="card"><b>' + u.icon + " " + esc(u.title) + "</b><br>" + ar(unitDone(i)) + " / " + ar(u.lessons.length) + "</div>"; });
+  $("#app").innerHTML = h + "</div>" + nav("points");
+}
+function mePage() {
+  var p = profile(), name = [p.first, p.father, p.family].filter(Boolean).join(" ") || "طالب الرياضيات";
+  var h = topbar("حسابي", "#home") + '<div class="body"><div class="card" style="text-align:center"><div class="av" style="margin:0 auto 8px;width:84px;height:84px;font-size:2rem">' + avatar() + "</div><b style=\"font-size:1.2rem\">" + esc(name) + "</b><div style=\"color:var(--mut)\">" + CFG.gradeName + " — " + CFG.name + "</div></div>";
+  h += '<div style="text-align:center"><a class="btn" href="../../index.html">🏠 العودة إلى البوابة</a><br><button class="btn alt" id="snd" type="button">' + (SND ? "🔊 الصوت يعمل" : "🔇 الصوت متوقّف") + '</button><br><button class="btn alt" id="tr" type="button">🧭 جولة كينيكس</button><br><button class="btn alt" id="rs" type="button">🗑 مسح تقدّمي</button></div></div>' + nav("me");
+  $("#app").innerHTML = h;
+  $("#snd").onclick = function () { SND = !SND; try { localStorage.setItem("math1:snd", SND ? "1" : "0"); } catch (e) { } mePage(); };
+  $("#tr").onclick = function () { window.SahabaIntro && SahabaIntro.tour(KX); };
+  $("#rs").onclick = function () { if (confirm("سيُمحى تقدّمك ونقاطك في هذه المادة. متأكد؟")) { S = { xp: 0, p: {}, days: [today()], cert: 0 }; save(); route(); } };
+}
+/* ---------- شاشة الدرس ---------- */
+var PRAISE = ["أحسنت!", "ممتاز!", "رائع!", "برافو!", "يا بطل!", "عمل جميل!"];
+function burst() { var f = ["⭐", "🎉", "✨", "🌟", "🎈"]; for (var i = 0; i < 14; i++) { var c = el("div", "conf", pick(f)); c.style.left = rnd(4, 92) + "%"; c.style.animationDelay = (i * 0.05) + "s"; document.body.appendChild(c); (function (n) { setTimeout(function () { n.remove(); }, 1700); })(c); } }
+function toast(t) { var d = $("#toast"); if (!d) { d = el("div", "toast"); d.id = "toast"; document.body.appendChild(d); } d.textContent = t; d.classList.remove("go"); void d.offsetWidth; d.classList.add("go"); }
+var CUR = null;
+function lesson(u, l) {
+  var U = M.units[u], L = U && U.lessons[l]; if (!L) return home();
+  var rounds = []; L.acts.forEach(function (a) { for (var i = 0; i < (a.r || 1); i++) rounds.push(a); });
+  var st = { i: 0, mist: 0, rm: 0, lock: false, tm: null };
+  CUR = st;
+  var h = topbar((l + 1 < 10 ? "" : "") + "الدرس " + ar(l + 1) + ": " + L.t, "#unit/" + u) + '<div class="body"><div class="bubw"><img src="../../shared/kinex.jpg" alt=""><div class="bub" id="bub" role="button" tabindex="0">…</div></div><div class="dots" id="dots"></div><div class="stage" id="stage"></div><div class="foot"><button class="fb" id="hintb" type="button">💡 تلميح</button><button class="fb" id="sndb" type="button">' + (SND ? "🔊" : "🔇") + "</button></div></div>";
+  $("#app").innerHTML = h;
+  var bub = $("#bub"), stage = $("#stage"), dots = $("#dots"), last = "";
+  function dotsR() { var s = ""; for (var i = 0; i < rounds.length; i++) s += '<i class="' + (i < st.i ? "dn" : i === st.i ? "on" : "") + '"></i>'; dots.innerHTML = s; }
+  var ctx;
+  function round() {
+    if (st.i >= rounds.length) return finish();
+    dotsR(); stage.innerHTML = ""; st.lock = false; st.rm = 0; if (SEL) { SEL.classList.remove("sel"); SEL = null; }
+    var a = rounds[st.i];
+    ctx = {
+      say: function (t) { last = t; bub.textContent = t; speak(t); },
+      num: function (n) { speak(words(n)); },
+      good: function () { if (st.lock) return; st.lock = true; okSound(); burst(); toast(pick(PRAISE)); setTimeout(function () { st.i++; round(); }, 1250); },
+      bad: function () { st.mist++; st.rm++; badSound(); stage.classList.add("shake"); setTimeout(function () { stage.classList.remove("shake"); }, 400); if (st.rm >= 2 && ctx.hint) ctx.hint(); },
+      hint: null, solve: null
+    };
+    try { var a2 = JSON.parse(JSON.stringify(a)); if (!E[a.g]) throw new Error("engine " + a.g); E[a.g](stage, a2, ctx); } catch (e) { try { console.error(e); } catch (x) { } ctx.good = ctx.good; stage.innerHTML = '<div class="card">تعذّر عرض هذا النشاط.</div>'; setTimeout(function () { st.i++; round(); }, 600); }
+    window.__m1 = { solve: function () { ctx.solve && ctx.solve(); }, ctx: ctx, state: st };
+  }
+  bub.onclick = function () { speak(last); };
+  $("#hintb").onclick = function () { if (ctx && ctx.hint) ctx.hint(); };
+  $("#sndb").onclick = function () { SND = !SND; try { localStorage.setItem("math1:snd", SND ? "1" : "0"); } catch (e) { } this.textContent = SND ? "🔊" : "🔇"; if (!SND && window.speechSynthesis) speechSynthesis.cancel(); };
+  function finish() {
+    window.__m1 = { solve: function () { }, state: st };
+    var stars = st.mist <= 1 ? 3 : st.mist <= 3 ? 2 : 1, pr = P(u, l), gain = stars > pr.st ? (stars - pr.st) * 10 + (pr.st ? 0 : 10) : 0;
+    pr.st = Math.max(pr.st, stars); S.xp += gain; save();
+    var nx = (l + 1 < U.lessons.length) ? ["#lesson/" + u + "/" + (l + 1), "الدرس التالي ▶"] : (u + 1 < M.units.length ? ["#unit/" + (u + 1), "الوحدة التالية ▶"] : ["#home", "الرئيسية"]);
+    var s = ""; for (var i = 0; i < 3; i++) s += i < stars ? "⭐" : "☆";
+    var chest = L.chest ? '<div class="chest" id="chest" role="button">🎁</div><div id="cm">اضغط لتفتح صندوق الكنز!</div>' : "";
+    stage.innerHTML = '<div class="res"><div class="big">' + s + "</div><h2>" + (stars === 3 ? "أنت رائع!" : stars === 2 ? "أحسنت!" : "جيّد، حاول مرة أخرى لنجومٍ أكثر") + "</h2><div>+" + ar(gain) + " نقطة</div>" + chest + '<div><a class="btn" href="' + nx[0] + '">' + nx[1] + '</a><a class="btn alt" href="#lesson/' + u + "/" + l + '" id="again">🔁 أعد اللعب</a><a class="btn alt" href="#unit/' + u + '">📋 الدروس</a></div></div>';
+    dots.innerHTML = ""; bub.textContent = "انتهى الدرس! 🎉"; speak("انتهى الدرس. أحسنت"); okSound(); burst();
+    var c = $("#chest"); if (c) c.onclick = function () { c.textContent = "💰"; c.classList.add("open"); $("#cm").textContent = "وجدت الكنز! 🪙🪙🪙"; okSound(); burst(); c.onclick = null; };
+    $("#again").onclick = function (e) { e.preventDefault(); lesson(u, l); };
+    $("#hintb").style.display = "none";
+  }
+  round();
+}
+/* ---------- المسارات ---------- */
+function route() {
+  var h = (location.hash || "#home").slice(1).split("/"), a = h[0]; window.scrollTo(0, 0); if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) { }
+  try { if (a === "unit") unit(+h[1]); else if (a === "lesson") lesson(+h[1], +h[2]); else if (a === "points") pointsPage(); else if (a === "me") mePage(); else home(); } catch (e) { try { console.error(e); } catch (x) { } home(); }
+  if (window.Durra) Durra.apply();
+}
+window.addEventListener("hashchange", route);
+var KX = { id: CFG.kxid, kinex: "../../shared/kinex.jpg", steps: [
+  { t: "أهلاً بك، أنا كينيكس", x: "أهلاً بك يا {name}! أنا مرشدك في بوابة الصحابة التعليمية. هنا ستلعب وتتعلّم الأعداد في الرياضيات للصف الأول.", s: null, i: 1 },
+  { t: "🧩 الوحدات", x: "اختر وحدةً ثم درساً. كل درس ألعاب صغيرة: اضغط، واسحب، وعُدّ.", s: ".units" },
+  { t: "▶️ تابع اللعب", x: "هذا الزر يأخذك إلى درسك التالي مباشرة.", s: ".cont" },
+  { t: "🧭 التنقّل", x: "من هنا تصل إلى إنجازاتك وحسابك.", s: ".nav" },
+  { t: "جاهز للانطلاق؟ 🚀", x: "اضغط على 💡 إن احتجت تلميحاً. بالتوفيق دائماً! ✨", s: null }
+], ready: function () { return !!$(".units") && !document.getElementById("shc"); } };
+if (window.Durra) Durra.init({ dir: CFG.dir, frames: ".av", vars: function (t) { var v = t.v; return { "--hd": v.pri, "--hd2": v.pri2, "--bg": v.bg, "--ink": v.ink, "--mut": v.mut, "--card": v.card, "--bd": v.bd || "#e9dfc8" }; } });
+save(); route();
+if (window.SahabaWisdom) window.SahabaWisdom.gate(CFG.wid, function () { window.SahabaIntro && SahabaIntro.run(KX); }); else window.SahabaIntro && SahabaIntro.run(KX);
+})();
+</script>
+<script src="../../shared/offline.js" defer></script>
+<script src="../../shared/motion.js" defer></script>
+<script src="../../shared/update-notify.js" data-app="الرياضيات" data-icon="../../shared/icons/portal-192.png" defer></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(function(){});</script>
+</body>
+</html>

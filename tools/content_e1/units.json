@@ -1,0 +1,3232 @@
+{
+ "vocab": {
+  "hello": {
+   "en": "Hello",
+   "ar": "مرحباً",
+   "ic": "👋",
+   "s": "Hello!"
+  },
+  "hi": {
+   "en": "Hi",
+   "ar": "أهلاً",
+   "ic": "🙋",
+   "s": "Hi!"
+  },
+  "gmorning": {
+   "en": "Good morning",
+   "ar": "صباح الخير",
+   "ic": "🌞",
+   "s": "Good morning!"
+  },
+  "gafternoon": {
+   "en": "Good afternoon",
+   "ar": "مساء الخير",
+   "ic": "🌤️",
+   "s": "Good afternoon!"
+  },
+  "amir": {
+   "en": "Amir",
+   "ar": "أمير",
+   "ic": "svg:amir",
+   "s": "I'm Amir."
+  },
+  "sami": {
+   "en": "Sami",
+   "ar": "سامي",
+   "ic": "svg:sami",
+   "s": "I'm Sami."
+  },
+  "tala": {
+   "en": "Tala",
+   "ar": "تالا",
+   "ic": "svg:tala",
+   "s": "I'm Tala."
+  },
+  "salwa": {
+   "en": "Salwa",
+   "ar": "سلوى",
+   "ic": "svg:salwa",
+   "s": "I'm Salwa."
+  },
+  "pip": {
+   "en": "Pip",
+   "ar": "بِب (الدلفين)",
+   "ic": "🐬",
+   "s": "Hi, Pip!"
+  },
+  "melon": {
+   "en": "melon",
+   "ar": "بطيخ",
+   "ic": "🍉",
+   "s": "It's a melon."
+  },
+  "egg": {
+   "en": "egg",
+   "ar": "بيضة",
+   "ic": "🥚",
+   "s": "It's an egg."
+  },
+  "date": {
+   "en": "date",
+   "ar": "تمر",
+   "ic": "svg:date",
+   "s": "It's a date."
+  },
+  "olive": {
+   "en": "olive",
+   "ar": "زيتون",
+   "ic": "🫒",
+   "s": "It's an olive."
+  },
+  "nut": {
+   "en": "nut",
+   "ar": "مكسّرات",
+   "ic": "🥜",
+   "s": "It's a nut."
+  },
+  "cheese": {
+   "en": "cheese",
+   "ar": "جبنة",
+   "ic": "🧀",
+   "s": "It's cheese."
+  },
+  "insect": {
+   "en": "insect",
+   "ar": "حشرة",
+   "ic": "🐜",
+   "s": "It's an insect."
+  },
+  "rabbit": {
+   "en": "rabbit",
+   "ar": "أرنب",
+   "ic": "🐰",
+   "s": "It's a rabbit."
+  },
+  "goat": {
+   "en": "goat",
+   "ar": "ماعز",
+   "ic": "🐐",
+   "s": "It's a goat."
+  },
+  "cat": {
+   "en": "cat",
+   "ar": "قطة",
+   "ic": "🐱",
+   "s": "It's a cat."
+  },
+  "zebra": {
+   "en": "zebra",
+   "ar": "حمار وحشي",
+   "ic": "🦓",
+   "s": "It's a zebra."
+  },
+  "lion": {
+   "en": "lion",
+   "ar": "أسد",
+   "ic": "🦁",
+   "s": "It's a lion."
+  },
+  "dog": {
+   "en": "dog",
+   "ar": "كلب",
+   "ic": "🐶",
+   "s": "It's a dog."
+  },
+  "head": {
+   "en": "head",
+   "ar": "رأس",
+   "ic": "svg:head",
+   "s": "This is my head."
+  },
+  "face": {
+   "en": "face",
+   "ar": "وجه",
+   "ic": "🙂",
+   "s": "This is my face."
+  },
+  "eye": {
+   "en": "eye",
+   "ar": "عين",
+   "ic": "👁️",
+   "s": "This is my eye."
+  },
+  "nose": {
+   "en": "nose",
+   "ar": "أنف",
+   "ic": "👃",
+   "s": "This is my nose."
+  },
+  "mouth": {
+   "en": "mouth",
+   "ar": "فم",
+   "ic": "👄",
+   "s": "This is my mouth."
+  },
+  "ear": {
+   "en": "ear",
+   "ar": "أذن",
+   "ic": "👂",
+   "s": "This is my ear."
+  },
+  "hand": {
+   "en": "hand",
+   "ar": "يد",
+   "ic": "🖐️",
+   "s": "This is my hand."
+  },
+  "finger": {
+   "en": "finger",
+   "ar": "إصبع",
+   "ic": "👆",
+   "s": "This is my finger."
+  },
+  "leg": {
+   "en": "leg",
+   "ar": "ساق",
+   "ic": "🦵",
+   "s": "This is my leg."
+  },
+  "board": {
+   "en": "board",
+   "ar": "سبورة",
+   "ic": "svg:board",
+   "s": "It's a board."
+  },
+  "teacher": {
+   "en": "teacher",
+   "ar": "معلّمة",
+   "ic": "👩‍🏫",
+   "s": "This is my teacher."
+  },
+  "pencil": {
+   "en": "pencil",
+   "ar": "قلم رصاص",
+   "ic": "✏️",
+   "s": "It's a pencil."
+  },
+  "book": {
+   "en": "book",
+   "ar": "كتاب",
+   "ic": "📖",
+   "s": "It's a book."
+  },
+  "bag": {
+   "en": "bag",
+   "ar": "حقيبة",
+   "ic": "🎒",
+   "s": "It's a bag."
+  },
+  "desk": {
+   "en": "desk",
+   "ar": "طاولة الطالب",
+   "ic": "svg:desk",
+   "s": "It's a desk."
+  },
+  "mum": {
+   "en": "mum",
+   "ar": "ماما",
+   "ic": "👩",
+   "s": "This is my mum."
+  },
+  "dad": {
+   "en": "dad",
+   "ar": "بابا",
+   "ic": "👨",
+   "s": "This is my dad."
+  },
+  "baby": {
+   "en": "baby",
+   "ar": "طفل رضيع",
+   "ic": "👶",
+   "s": "This is my baby brother."
+  },
+  "brother": {
+   "en": "brother",
+   "ar": "أخ",
+   "ic": "👦",
+   "s": "This is my brother."
+  },
+  "sister": {
+   "en": "sister",
+   "ar": "أخت",
+   "ic": "👧",
+   "s": "This is my sister."
+  },
+  "tea": {
+   "en": "tea",
+   "ar": "شاي",
+   "ic": "🍵",
+   "s": "It's tea."
+  },
+  "juice": {
+   "en": "juice",
+   "ar": "عصير",
+   "ic": "🧃",
+   "s": "It's juice."
+  },
+  "milk": {
+   "en": "milk",
+   "ar": "حليب",
+   "ic": "🥛",
+   "s": "It's milk."
+  },
+  "water": {
+   "en": "water",
+   "ar": "ماء",
+   "ic": "💧",
+   "s": "It's water."
+  },
+  "kite": {
+   "en": "kite",
+   "ar": "طائرة ورقية",
+   "ic": "🪁",
+   "s": "It's a kite."
+  },
+  "ball": {
+   "en": "ball",
+   "ar": "كرة",
+   "ic": "⚽",
+   "s": "It's a ball."
+  },
+  "doll": {
+   "en": "doll",
+   "ar": "دمية",
+   "ic": "🪆",
+   "s": "It's a doll."
+  },
+  "balloon": {
+   "en": "balloon",
+   "ar": "بالون",
+   "ic": "🎈",
+   "s": "It's a balloon."
+  },
+  "skate": {
+   "en": "skate",
+   "ar": "حذاء تزلّج",
+   "ic": "🛼",
+   "s": "It's a skate."
+  },
+  "yoyo": {
+   "en": "yo-yo",
+   "ar": "يويو",
+   "ic": "🪀",
+   "s": "It's a yo-yo."
+  },
+  "car": {
+   "en": "car",
+   "ar": "سيارة",
+   "ic": "🚗",
+   "s": "It's a car."
+  },
+  "bus": {
+   "en": "bus",
+   "ar": "حافلة",
+   "ic": "🚌",
+   "s": "It's a bus."
+  },
+  "taxi": {
+   "en": "taxi",
+   "ar": "تاكسي",
+   "ic": "🚕",
+   "s": "It's a taxi."
+  },
+  "van": {
+   "en": "van",
+   "ar": "شاحنة صغيرة",
+   "ic": "🚐",
+   "s": "It's a van."
+  },
+  "bike": {
+   "en": "bike",
+   "ar": "دراجة",
+   "ic": "🚲",
+   "s": "It's a bike."
+  },
+  "red": {
+   "en": "red",
+   "ar": "أحمر",
+   "ic": "svg:blob",
+   "s": "It's red."
+  },
+  "blue": {
+   "en": "blue",
+   "ar": "أزرق",
+   "ic": "svg:blob",
+   "s": "It's blue."
+  },
+  "green": {
+   "en": "green",
+   "ar": "أخضر",
+   "ic": "svg:blob",
+   "s": "It's green."
+  },
+  "yellow": {
+   "en": "yellow",
+   "ar": "أصفر",
+   "ic": "svg:blob",
+   "s": "It's yellow."
+  },
+  "white": {
+   "en": "white",
+   "ar": "أبيض",
+   "ic": "svg:blob",
+   "s": "It's white."
+  },
+  "black": {
+   "en": "black",
+   "ar": "أسود",
+   "ic": "svg:blob",
+   "s": "It's black."
+  },
+  "tshirt": {
+   "en": "T-shirt",
+   "ar": "تي شيرت",
+   "ic": "👕",
+   "s": "It's a T-shirt."
+  },
+  "skirt": {
+   "en": "skirt",
+   "ar": "تنّورة",
+   "ic": "svg:skirt",
+   "s": "It's a skirt."
+  },
+  "jeans": {
+   "en": "jeans",
+   "ar": "بنطال جينز",
+   "ic": "👖",
+   "s": "They're jeans."
+  },
+  "dress": {
+   "en": "dress",
+   "ar": "فستان",
+   "ic": "👗",
+   "s": "It's a dress."
+  },
+  "shorts": {
+   "en": "shorts",
+   "ar": "شورت",
+   "ic": "🩳",
+   "s": "They're shorts."
+  },
+  "shoes": {
+   "en": "shoes",
+   "ar": "حذاء",
+   "ic": "👟",
+   "s": "They're shoes."
+  },
+  "bed": {
+   "en": "bed",
+   "ar": "سرير",
+   "ic": "🛏️",
+   "s": "It's a bed."
+  },
+  "box": {
+   "en": "box",
+   "ar": "صندوق",
+   "ic": "📦",
+   "s": "It's a box."
+  },
+  "window": {
+   "en": "window",
+   "ar": "نافذة",
+   "ic": "🪟",
+   "s": "It's a window."
+  },
+  "chair": {
+   "en": "chair",
+   "ar": "كرسي",
+   "ic": "🪑",
+   "s": "It's a chair."
+  },
+  "door": {
+   "en": "door",
+   "ar": "باب",
+   "ic": "🚪",
+   "s": "It's a door."
+  },
+  "table": {
+   "en": "table",
+   "ar": "طاولة",
+   "ic": "svg:table",
+   "s": "It's a table."
+  },
+  "fig": {
+   "en": "fig",
+   "ar": "تين",
+   "ic": "svg:fig",
+   "s": "It's a fig."
+  },
+  "lemon": {
+   "en": "lemon",
+   "ar": "ليمون",
+   "ic": "🍋",
+   "s": "It's a lemon."
+  },
+  "banana": {
+   "en": "banana",
+   "ar": "موز",
+   "ic": "🍌",
+   "s": "It's a banana."
+  },
+  "apple": {
+   "en": "apple",
+   "ar": "تفاحة",
+   "ic": "🍎",
+   "s": "It's an apple."
+  },
+  "orange": {
+   "en": "orange",
+   "ar": "برتقال",
+   "ic": "🍊",
+   "s": "It's an orange."
+  },
+  "tall": {
+   "en": "tall",
+   "ar": "طويل",
+   "ic": "📏",
+   "s": "He's tall."
+  },
+  "short": {
+   "en": "short",
+   "ar": "قصير",
+   "ic": "🤏",
+   "s": "He's short."
+  },
+  "stand": {
+   "en": "Stand up",
+   "ar": "قِف",
+   "ic": "🧍",
+   "s": "Stand up."
+  },
+  "sit": {
+   "en": "Sit down",
+   "ar": "اجلس",
+   "ic": "🪑",
+   "s": "Sit down."
+  },
+  "jump": {
+   "en": "Jump up and down",
+   "ar": "اقفز",
+   "ic": "🤸",
+   "s": "Jump up and down."
+  }
+ },
+ "units": [
+  {
+   "n": 1,
+   "ch": 1,
+   "en": "Hello",
+   "ar": "مرحباً",
+   "icon": "👋",
+   "c": [
+    "#00a152",
+    "#2e7d32",
+    "#006d38"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "amir",
+        "sami",
+        "tala",
+        "salwa",
+        "pip"
+       ],
+       "bg": "p"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "hello",
+        "hi",
+        "gmorning",
+        "gafternoon",
+        "amir",
+        "sami",
+        "tala",
+        "salwa"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "amir",
+        "sami",
+        "tala",
+        "salwa",
+        "pip"
+       ],
+       "q": "Hello! I'm {en}.",
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "amir",
+        "sami",
+        "tala",
+        "salwa",
+        "pip"
+       ],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "amir",
+        "sami",
+        "tala",
+        "salwa"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "qa",
+       "gen": "greet",
+       "type": "hello",
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "greet",
+       "type": "reply",
+       "r": 3
+      },
+      {
+       "g": "qa",
+       "gen": "greet",
+       "type": "daytime",
+       "r": 2
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "amir",
+        "sami",
+        "tala",
+        "salwa"
+       ],
+       "q": "Hello! I'm {en}.",
+       "r": 3
+      },
+      {
+       "g": "qa",
+       "gen": "greet",
+       "r": 5
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "ch": 1,
+   "en": "Let's Eat",
+   "ar": "هيا نأكل",
+   "icon": "🍉",
+   "c": [
+    "#ff9800",
+    "#f57c00",
+    "#b35900"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "bg": "food"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "melon",
+        "egg",
+        "date"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "olive",
+        "nut",
+        "cheese"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "serve",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "target": "plate",
+       "k": 2,
+       "line": "I'm hungry! I want {list}.",
+       "r": 2
+      },
+      {
+       "g": "serve",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "target": "plate",
+       "k": 3,
+       "line": "I want {list}, please.",
+       "r": 1
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "r": 2
+      },
+      {
+       "g": "count",
+       "w": [
+        "melon",
+        "egg",
+        "date",
+        "olive",
+        "nut",
+        "cheese"
+       ],
+       "min": 1,
+       "max": 3,
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "ch": 1,
+   "en": "Animals",
+   "ar": "الحيوانات",
+   "icon": "🦁",
+   "c": [
+    "#1e88e5",
+    "#1565c0",
+    "#0d47a1"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "bg": "zoo"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "rabbit",
+        "cat",
+        "lion"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "goat",
+        "zebra",
+        "dog",
+        "insect"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "classify",
+       "bins": [
+        {
+         "k": "f",
+         "en": "Farm",
+         "ar": "المزرعة"
+        },
+        {
+         "k": "h",
+         "en": "Home",
+         "ar": "البيت"
+        },
+        {
+         "k": "w",
+         "en": "Zoo",
+         "ar": "الحديقة"
+        }
+       ],
+       "items": [
+        {
+         "id": "goat",
+         "k": "f"
+        },
+        {
+         "id": "rabbit",
+         "k": "f"
+        },
+        {
+         "id": "cat",
+         "k": "h"
+        },
+        {
+         "id": "dog",
+         "k": "h"
+        },
+        {
+         "id": "lion",
+         "k": "w"
+        },
+        {
+         "id": "zebra",
+         "k": "w"
+        }
+       ],
+       "say": "ساعد الحارس: اسحب كلّ حيوانٍ إلى مكانه. 🐾"
+      },
+      {
+       "g": "seek",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion"
+       ],
+       "bg": "zoo",
+       "k": 3
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "insect",
+        "rabbit",
+        "goat",
+        "cat",
+        "zebra",
+        "lion",
+        "dog"
+       ],
+       "r": 2
+      },
+      {
+       "g": "count",
+       "w": [
+        "rabbit",
+        "cat",
+        "dog",
+        "goat"
+       ],
+       "min": 4,
+       "max": 6,
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "ch": 1,
+   "en": "My Body",
+   "ar": "جسمي",
+   "icon": "🧍",
+   "c": [
+    "#e53935",
+    "#c62828",
+    "#8e0000"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ],
+       "bg": "class"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "head",
+        "eye",
+        "nose",
+        "mouth"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "hot",
+       "w": [
+        "head",
+        "eye",
+        "ear",
+        "nose",
+        "mouth",
+        "hand",
+        "leg"
+       ],
+       "r": 5
+      },
+      {
+       "g": "label",
+       "w": [
+        "head",
+        "ear",
+        "hand",
+        "leg"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "hot",
+       "w": [
+        "head",
+        "eye",
+        "ear",
+        "nose",
+        "mouth",
+        "hand",
+        "leg"
+       ],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "head",
+        "face",
+        "eye",
+        "nose",
+        "mouth",
+        "ear",
+        "hand",
+        "finger",
+        "leg"
+       ],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "count",
+       "w": [
+        "hand",
+        "eye",
+        "nose",
+        "leg"
+       ],
+       "min": 7,
+       "max": 10,
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "ch": 1,
+   "en": "My Classroom",
+   "ar": "صفّي",
+   "icon": "🏫",
+   "c": [
+    "#8e24aa",
+    "#6a1b9a",
+    "#4a148c"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "bg": "class"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "board",
+        "teacher",
+        "pencil"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "book",
+        "bag",
+        "desk"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "seek",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "bg": "class",
+       "k": 3
+      },
+      {
+       "g": "classify",
+       "bins": [
+        {
+         "k": "b",
+         "en": "In my bag",
+         "ar": "في حقيبتي"
+        },
+        {
+         "g": "x",
+         "k": "c",
+         "en": "In the classroom",
+         "ar": "في الصف"
+        }
+       ],
+       "items": [
+        {
+         "id": "pencil",
+         "k": "b"
+        },
+        {
+         "id": "book",
+         "k": "b"
+        },
+        {
+         "id": "board",
+         "k": "c"
+        },
+        {
+         "id": "desk",
+         "k": "c"
+        }
+       ],
+       "say": "رتّب الأغراض: اسحب كلّ غرضٍ إلى مكانه. 🎒"
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "what",
+       "w": [
+        "board",
+        "teacher",
+        "pencil",
+        "book",
+        "bag",
+        "desk"
+       ],
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "ch": 1,
+   "en": "My Family",
+   "ar": "عائلتي",
+   "icon": "👨‍👩‍👧‍👦",
+   "c": [
+    "#00acc1",
+    "#00838f",
+    "#005662"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "bg": "home"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "qa",
+       "gen": "who",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "r": 4
+      },
+      {
+       "g": "seek",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "bg": "home",
+       "k": 3,
+       "x": [
+        "cat",
+        "dog",
+        "ball"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "who",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "r": 3
+      },
+      {
+       "g": "spell",
+       "w": [
+        "mum",
+        "dad",
+        "baby",
+        "brother",
+        "sister"
+       ],
+       "r": 2
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "ch": 1,
+   "en": "Let's Drink",
+   "ar": "هيا نشرب",
+   "icon": "🧃",
+   "c": [
+    "#f4511e",
+    "#d84315",
+    "#9f2d0a"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "bg": "food"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "serve",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "target": "tray",
+       "k": 1,
+       "line": "I'm thirsty! {list}, please.",
+       "r": 3,
+       "x": [
+        "cheese",
+        "egg"
+       ]
+      },
+      {
+       "g": "serve",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "target": "tray",
+       "k": 2,
+       "line": "{list}, please.",
+       "r": 2,
+       "x": [
+        "melon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "what",
+       "w": [
+        "tea",
+        "juice",
+        "milk",
+        "water"
+       ],
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "ch": 2,
+   "en": "Let's Play",
+   "ar": "هيا نلعب",
+   "icon": "🪁",
+   "c": [
+    "#00a152",
+    "#2e7d32",
+    "#006d38"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "bg": "toys"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "kite",
+        "ball",
+        "doll"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "balloon",
+        "skate",
+        "yoyo"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "hide",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "r": 4
+      },
+      {
+       "g": "seek",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "bg": "toys",
+       "k": 3
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "r": 2
+      },
+      {
+       "g": "hide",
+       "w": [
+        "kite",
+        "ball",
+        "doll",
+        "balloon",
+        "skate",
+        "yoyo"
+       ],
+       "r": 2
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "ch": 2,
+   "en": "Transport",
+   "ar": "المواصلات",
+   "icon": "🚌",
+   "c": [
+    "#ff9800",
+    "#f57c00",
+    "#b35900"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "bg": "road"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "count",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "min": 1,
+       "max": 10,
+       "r": 4
+      },
+      {
+       "g": "seek",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "bg": "road",
+       "k": 3,
+       "x": [
+        "ball",
+        "dog"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "r": 2
+      },
+      {
+       "g": "count",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "min": 1,
+       "max": 10,
+       "r": 3
+      },
+      {
+       "g": "qa",
+       "gen": "what",
+       "w": [
+        "car",
+        "bus",
+        "taxi",
+        "van",
+        "bike"
+       ],
+       "r": 2
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "ch": 2,
+   "en": "Colours",
+   "ar": "الألوان",
+   "icon": "🎨",
+   "c": [
+    "#1e88e5",
+    "#1565c0",
+    "#0d47a1"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ],
+       "bg": "color"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "red",
+        "blue",
+        "green"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "yellow",
+        "white",
+        "black"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "paint",
+       "r": 4
+      },
+      {
+       "g": "qa",
+       "gen": "colorq",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "white",
+        "black"
+       ],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "paint",
+       "r": 3
+      },
+      {
+       "g": "qa",
+       "gen": "colorq",
+       "r": 2
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "ch": 2,
+   "en": "My Clothes",
+   "ar": "ملابسي",
+   "icon": "👗",
+   "c": [
+    "#e53935",
+    "#c62828",
+    "#8e0000"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "bg": "cloth"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "dress",
+        "shorts",
+        "shoes"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "serve",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "target": "kid",
+       "k": 2,
+       "line": "I want {list}.",
+       "r": 3
+      },
+      {
+       "g": "serve",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "target": "kid",
+       "k": 3,
+       "line": "I want {list}.",
+       "r": 1
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "tshirt",
+        "skirt",
+        "jeans",
+        "dress",
+        "shorts",
+        "shoes"
+       ],
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "what",
+       "w": [
+        "tshirt",
+        "skirt",
+        "dress",
+        "shoes"
+       ],
+       "r": 2
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "ch": 2,
+   "en": "My Bedroom",
+   "ar": "غرفة نومي",
+   "icon": "🛏️",
+   "c": [
+    "#8e24aa",
+    "#6a1b9a",
+    "#4a148c"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "bg": "home"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "bed",
+        "box",
+        "window"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "chair",
+        "door",
+        "table"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "qa",
+       "gen": "prep",
+       "r": 4
+      },
+      {
+       "g": "seek",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "bg": "home",
+       "k": 3
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "bed",
+        "box",
+        "window",
+        "chair",
+        "door",
+        "table"
+       ],
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "prep",
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "ch": 2,
+   "en": "In My Country",
+   "ar": "في بلدي",
+   "icon": "🫒",
+   "c": [
+    "#00acc1",
+    "#00838f",
+    "#005662"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "bg": "land"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "x": [],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "fig",
+        "olive",
+        "lemon"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "banana",
+        "apple",
+        "orange"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "serve",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "target": "basket",
+       "k": 3,
+       "line": "I want {list}.",
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "size",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "r": 4
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "x": [],
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "x": [],
+       "mode": "word",
+       "r": 2
+      },
+      {
+       "g": "spell",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "r": 2
+      },
+      {
+       "g": "qa",
+       "gen": "size",
+       "w": [
+        "fig",
+        "olive",
+        "lemon",
+        "banana",
+        "apple",
+        "orange"
+       ],
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "ch": 2,
+   "en": "My Friends",
+   "ar": "أصدقائي",
+   "icon": "🧑‍🤝‍🧑",
+   "c": [
+    "#f4511e",
+    "#d84315",
+    "#9f2d0a"
+   ],
+   "lessons": [
+    {
+     "t": "🎧 Listen",
+     "a": "استمع",
+     "i": "🎧",
+     "acts": [
+      {
+       "g": "hear",
+       "w": [
+        "tall",
+        "short",
+        "stand",
+        "sit",
+        "jump"
+       ],
+       "bg": "p"
+      }
+     ]
+    },
+    {
+     "t": "📖 Learn",
+     "a": "تعلّم",
+     "i": "📖",
+     "acts": [
+      {
+       "g": "flash",
+       "w": [
+        "tall",
+        "short",
+        "stand",
+        "sit",
+        "jump"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "👆 Choose",
+     "a": "اختر",
+     "i": "👆",
+     "acts": [
+      {
+       "g": "choose",
+       "w": [
+        "stand",
+        "sit",
+        "jump"
+       ],
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "tall",
+        "short",
+        "stand",
+        "sit",
+        "jump"
+       ],
+       "mode": "word",
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🔗 Match",
+     "a": "صِل",
+     "i": "🔗",
+     "acts": [
+      {
+       "g": "match",
+       "w": [
+        "stand",
+        "sit",
+        "jump"
+       ]
+      },
+      {
+       "g": "match",
+       "w": [
+        "tall",
+        "short",
+        "jump"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "🎮 Play",
+     "a": "العب",
+     "i": "🎮",
+     "acts": [
+      {
+       "g": "qa",
+       "gen": "attr",
+       "type": "pron",
+       "r": 3
+      },
+      {
+       "g": "qa",
+       "gen": "attr",
+       "type": "pick",
+       "r": 3
+      },
+      {
+       "g": "choose",
+       "w": [
+        "stand",
+        "sit",
+        "jump"
+       ],
+       "r": 3
+      }
+     ]
+    },
+    {
+     "t": "🏆 Challenge",
+     "a": "تحدَّ",
+     "i": "🏆",
+     "acts": [
+      {
+       "g": "qa",
+       "gen": "attr",
+       "r": 4
+      },
+      {
+       "g": "choose",
+       "w": [
+        "stand",
+        "sit",
+        "jump"
+       ],
+       "r": 3
+      }
+     ],
+     "chest": true
+    }
+   ]
+  }
+ ]
+}
