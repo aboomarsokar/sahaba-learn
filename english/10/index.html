@@ -1392,6 +1392,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script src="../../shared/durra.js"></script>
 <script src="../../shared/activities_en.js"></script>
 <script src="../../shared/mistakes_en.js"></script>
+<script src="../../shared/speech_en.js"></script>
 <script>Durra.init({dir:"english/10",frames:".avatar,.av",vars:function(t){var r=document.documentElement;if(r.dataset.mode==="dark"&&!t.dark)return{};var v=t.v;return {"--bg1":v.bg2,"--bg2":v.bg,"--bg3":t.dark?v.soft:"#ffffff","--gold":v.gold,"--gold2":v.gold2,"--g3":v.pri2,"--btn1":v.gold2,"--btn2":v.gold,"--btnText":"#ffffff","--text":v.ink,"--muted":v.mut,"--word":v.pri,"--cardBd":v.bd,"--fieldBd":v.bd};}});</script>
 <script src="data/lessons.js"></script>
 <script src="data/practice.js"></script>
@@ -1587,7 +1588,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){set.lang=b.dataset.langBtn;save(K.set,set);applyLang();show()})});
   [['optSpeak','speak'],['optRec','rec'],['optSlow','slow'],['optFx','fx'],['optUpd','nUpd'],['optPlan','nPlan']].forEach(function(x){
     var c=$(x[0]);c.checked=!!set[x[1]];
-    c.addEventListener('change',function(){set[x[1]]=c.checked;save(K.set,set);badges()});
+    c.addEventListener('change',function(){set[x[1]]=c.checked;save(K.set,set);badges();if(window.SpeechEn)SpeechEn.refresh()});
   });
   function voiceBtns(){document.querySelectorAll('[data-voice-btn]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.voiceBtn===(set.voice||'m'))})}
   document.querySelectorAll('[data-voice-btn]').forEach(function(b){b.addEventListener('click',function(){set.voice=b.dataset.voiceBtn;save(K.set,set);voiceBtns();$('voiceTest').click()})});
@@ -1645,7 +1646,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   function unlockAudio(){if(auOk)return;auOk=true;try{AU.src=silentWav();var pr=AU.play();if(pr&&pr.catch)pr.catch(function(){auOk=false})}catch(e){auOk=false}}
   document.addEventListener('pointerdown',function f(){unlockAudio();document.removeEventListener('pointerdown',f)},{passive:true});
   function recFile(){return null}
-  function stopVoice(){playTok++;try{AU.pause()}catch(e){}try{if('speechSynthesis' in window)speechSynthesis.cancel()}catch(e){}}
+  function stopVoice(){playTok++;if(window.SpeechEn)SpeechEn.stop();try{AU.pause()}catch(e){}try{if('speechSynthesis' in window)speechSynthesis.cancel()}catch(e){}}
   function playFile(url,cb,rate){
     var done=false;function fin(ok){if(done)return;done=true;AU.onended=AU.onerror=null;cb(ok)}
     AU.onended=function(){fin(true)};AU.onerror=function(){fin(false)};
@@ -1653,6 +1654,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     var pr=AU.play();if(pr&&pr.catch)pr.catch(function(){fin(false)});
   }
   function deviceSpeak(text,l,cb,rate){
+    if(l==='en'&&window.SpeechEn&&SpeechEn.ok()){SpeechEn.say(text,{rate:rate,onend:cb,onnovoice:checkEn});return}   /* shared/speech_en.js: أفضل صوت + تقسيم جمل */
     if(!('speechSynthesis' in window)){toast(T('جهازك لا يدعم النطق','Your device does not support speech'));cb();return}
     var u=new SpeechSynthesisUtterance(text),v=pickVoice(l);
     if(l==='ar'&&!v&&voices().length){toast(T('لا يوجد صوت عربي على جهازك','No Arabic voice on this device'));cb();return}
@@ -1684,6 +1686,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     }
     next();
   }
+  if(window.SpeechEn)SpeechEn.init({T:T,toast:toast,slow:function(){return !!set.slow},voice:function(){return set.voiceEn||''},gender:function(){return set.voice||'m'},
+    setSlow:function(v){set.slow=v;save(K.set,set);var c=$('optSlow');if(c)c.checked=v}});
   var actx;function beep(ok){
     if(!set.fx)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();
       var o=actx.createOscillator(),g=actx.createGain();o.connect(g);g.connect(actx.destination);
@@ -2315,7 +2319,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     else{notify('🔖 '+T('تمّ حفظ الدرس في <b>ذاكرة المحفوظات</b>','Lesson saved to <b>Saved memory</b>')+'<br><small>'+T('لديك '+prog.saved.length+' درس محفوظ','You have '+prog.saved.length+' saved lesson(s)')+'</small>',T('افتح','Open'),'saved');beep(true)}
   });
   function renderSteps(){}
-  function head(i){var s=STATIONS[i];return '<div class="st-head"><small>'+s.en.toUpperCase()+'</small><b>'+s.ic+' '+T(s.ar,s.en)+'</b><p>'+T(s.subAr,s.subEn)+'</p></div>'}
+  function head(i){var s=STATIONS[i];return '<div class="st-head">'+(window.SpeechEn&&i!==5?SpeechEn.slowHtml():'')+'<small>'+s.en.toUpperCase()+'</small><b>'+s.ic+' '+T(s.ar,s.en)+'</b><p>'+T(s.subAr,s.subEn)+'</p></div>'}
   function renderStation(){
     renderSteps();window.scrollTo(0,0);
     var r=lp(L.id);r.last=STATIONS[cur].ar;r.cur=cur;if(r.sub&&r.sub.s!==cur)r.sub=null;saveProg();
@@ -2366,6 +2370,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       box.innerHTML='<div class="card qbox"><div class="qtop"><span>'+T('سؤال ','Question ')+'<bdi dir="ltr">'+(i+1)+' / '+qs.length+'</bdi></span>'+
         (q.lv?'<span class="lvp '+q.lv+'">'+({easy:T('سهل','Easy'),medium:T('متوسط','Medium'),hard:T('صعب','Hard')})[q.lv]+'</span>':'')+'</div>'+
         '<div class="qtext">'+esc(q.q).replace(/___/g,'<span class="blank"></span>')+'</div>'+
+        (/[A-Za-z]/.test(q.q)&&!/[\u0600-\u06FF]/.test(q.q)?'<div class="se-row" style="justify-content:flex-start">'+sayBtn(q.q.replace(/___/g,' blank '),1)+'</div>':'')+
         '<div class="qopts">'+o.map(function(x,k){return '<button type="button" data-k="'+k+'"'+(arOpts?' class="ar"':'')+'>'+esc(x)+'</button>'}).join('')+'</div><div class="why" hidden></div></div>';
       var c=box.querySelector('.qbox');
       c.querySelectorAll('[data-k]').forEach(function(b){b.addEventListener('click',function(){
@@ -2569,8 +2574,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       return out;
     }
     var gaps=buildGaps(),orderItems=buildOrder(),dictItems=buildDict();
-    var MODES=[['read','📖','قراءة','Read'],['fill','✍️','أكمل','Fill in'],['order','🔀','رتّب','Order']];
-    var avail={read:true,listen:sents.length>0,fill:gaps.length>=3,order:orderItems.length>=3,dict:dictItems.length>=3};
+    var MODES=[['read','📖','قراءة','Read'],['listen','🎧','استمع','Listen'],['fill','✍️','أكمل','Fill in'],['order','🔀','رتّب','Order'],['dict','📝','إملاء','Dictate'],['lch','👂','اختر','Pick'],['say','🎤','انطق','Say']];
+    var avail={read:true,listen:sents.length>0,fill:gaps.length>=3,order:orderItems.length>=3,dict:dictItems.length>=3,lch:!!window.SpeechEn&&vocab.length>=4,say:!!window.SpeechEn&&SpeechEn.canListen()&&SpeechEn.ok()&&vocab.length>=3};
     st.innerHTML=head(2)+(R.title?'<div class="story-t">'+esc(R.title)+'</div>':'')+
       '<div class="seg modes" id="lmodes">'+MODES.filter(function(m){return avail[m[0]]}).map(function(m){
         return '<button type="button" data-lm="'+m[0]+'" aria-pressed="'+(m[0]==='read')+'"><span>'+m[1]+'</span>'+T(m[2],m[3])+'</button>'}).join('')+'</div><div id="lmode"></div>';
@@ -2589,9 +2594,16 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       d.innerHTML='<img class="pimg" src="images/reading/'+L.unit+'-'+(shown+1)+'.webp" alt="" loading="lazy" onerror="this.remove()">'+'<div class="en">'+sent.map(function(x){return '<span data-s="'+esc(x.trim())+'">'+markVocab(esc(x))+'</span>'}).join('')+'</div>'+
         '<div class="ar" hidden>'+esc(p.ar||'')+'</div>'+
         '<div class="tools"><button class="btn" type="button" data-tr>'+T('الترجمة','Translation')+'</button>'+
-        '</div>';
+        '<button class="btn" type="button" data-pl>🔊 '+T('اسمع الفقرة','Listen')+'</button></div>';
       box.appendChild(d);shown++;if(shown>seenN)seenN=shown;
       d.querySelector('[data-tr]').addEventListener('click',function(){var a=d.querySelector('.ar');a.hidden=!a.hidden});
+      var plb=d.querySelector('[data-pl]'),plSp=d.querySelectorAll('[data-s]');
+      function plClear(){plSp.forEach(function(y){y.classList.remove('say')});plb.textContent='🔊 '+T('اسمع الفقرة','Listen')}
+      plb.addEventListener('click',function(){
+        if(plb.dataset.on){delete plb.dataset.on;stopVoice();plClear();return}
+        plb.dataset.on=1;plb.textContent='⏹ '+T('إيقاف','Stop');
+        speak(Array.prototype.map.call(plSp,function(x){return [x.dataset.s,'en']}),null,{part:function(k){plSp.forEach(function(y,j){y.classList.toggle('say',j===k)})},done:function(){delete plb.dataset.on;plClear()}});
+      });
       d.querySelectorAll('[data-s]').forEach(function(x){x.addEventListener('click',function(e){
         var m=e.target.closest('mark');if(m){tapWord(m);return}
         d.querySelectorAll('.say').forEach(function(y){y.classList.remove('say')});x.classList.add('say');speak(x.dataset.s);
@@ -2621,12 +2633,16 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       root.innerHTML='<div class="card para rd"><div class="btns"><button class="btn gold" type="button" id="lPlay"><svg><use href="#i-play"/></svg><span>'+T('شغّل القصّة','Play the story')+'</span></button>'+
         '<button class="btn" type="button" id="lStop">⏹ '+T('إيقاف','Stop')+'</button></div><div class="rdtext" dir="ltr">'+html+'</div>'+
         '<p class="qhint">'+T('اضغط أيّ جملة لتبدأ منها، أو كلمة مظلّلة لتعرف معناها','Tap any sentence to start there, or a highlighted word for its meaning')+'</p></div>';
-      var card=root.querySelector('.rd'),spans=card.querySelectorAll('.rs');
+      var card=root.querySelector('.rd'),spans=card.querySelectorAll('.rs'),curI=0,state=0,pb=card.querySelector('#lPlay');   /* state: 0 متوقّف، 1 يعمل، 2 إيقاف مؤقّت */
+      function lab(){pb.querySelector('span').textContent=state===1?T('إيقاف مؤقّت','Pause'):state===2?T('تابع','Resume'):T('شغّل القصّة','Play the story')}
       function hl(i){spans.forEach(function(x,k){x.classList.toggle('cur',k===i)});if(spans[i])spans[i].scrollIntoView({behavior:'smooth',block:'center'})}
-      function playFrom(i){speak(sents.slice(i).map(function(x){return [x.t,'en']}),null,{part:function(k){hl(i+k)},done:function(){
-        hl(-1);if(i===0){var got=bonusXP('listen');toast(T('🎧 أحسنت! استمعتَ إلى القصّة كاملة'+(got?' +10 XP':''),'🎧 Well done! You listened to the whole story'+(got?' +10 XP':'')));if(got)confetti(24)}}})}
-      card.querySelector('#lPlay').addEventListener('click',function(){playFrom(0)});
-      card.querySelector('#lStop').addEventListener('click',function(){stopVoice();hl(-1)});
+      function playFrom(i){state=1;lab();speak(sents.slice(i).map(function(x){return [x.t,'en']}),null,{part:function(k){curI=i+k;hl(curI)},done:function(){
+        state=0;lab();hl(-1);if(i===0){var got=bonusXP('listen');toast(T('🎧 أحسنت! استمعتَ إلى القصّة كاملة'+(got?' +10 XP':''),'🎧 Well done! You listened to the whole story'+(got?' +10 XP':'')));if(got)confetti(24)}}})}
+      pb.addEventListener('click',function(){
+        if(state===1){state=2;stopVoice();lab()}          /* إيقاف مؤقّت: نتذكّر الجملة الجارية ونتابع منها */
+        else if(state===2)playFrom(curI);
+        else playFrom(0)});
+      card.querySelector('#lStop').addEventListener('click',function(){stopVoice();state=0;curI=0;lab();hl(-1)});
       card.addEventListener('click',function(e){var m=e.target.closest('mark');if(m){tapWord(m);return}var sp=e.target.closest('.rs');if(sp)playFrom(+sp.dataset.i)});
     }
 
@@ -2741,7 +2757,9 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     }
 
     /* ----- تبديل الأنماط ----- */
-    var RENDER={read:readMode,listen:listenMode,fill:fillMode,order:orderMode,dict:dictMode};
+    var SEC={items:vocab,esc:esc,T:T,shuffle:shuffle,beep:beep,confetti:confetti,speak:speak,nextBtn:nextBtn,xp:function(){return bonusXP(SEC.mode)},rec:function(q){if(window.EnMis)EnMis.rec(q)}};
+    function seMode(m){return function(root){SEC.mode=m;SpeechEn.activity(m,root,SEC)}}
+    var RENDER={read:readMode,listen:listenMode,fill:fillMode,order:orderMode,dict:dictMode,lch:seMode('lch'),say:seMode('say')};
     function setMode(m){
       stopVoice();
       st.querySelectorAll('[data-lm]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lm===m)});

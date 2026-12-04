@@ -200,6 +200,7 @@
 "../../shared/offline.js",
 "../../shared/motion.js",
 "../../shared/activities_en.js",
-"../../shared/mistakes_en.js"
+"../../shared/mistakes_en.js",
+"../../shared/speech_en.js"
 ]
 }
