@@ -81,3 +81,5 @@
 
 
 - **الخطوط (woff2):** كلّ التطبيقات تحمّل `shared/fonts/IBMPlexSansArabic-{Regular,Bold}.woff2` (≈٤٧ ك.ب لكلّ وزن بدل ٢٣٠ ك.ب للـttf، مقسَّمَين بـfonttools مع بقاء كلّ الحروف العربية واللاتينية والرموز). ملفّات الـttf تبقى في المستودع مصدراً لـ`math/10` ولحزم الملف الواحد (`make_math_bundle.py` و`make_arabic_bundle.py`) فقط؛ لا تُشِر إليها من تطبيقٍ جديد. لإعادة التوليد: `fontTools.subset` مع `flavor=woff2` والنطاقات `U+0000-024F,0600-06FF,0750-077F,08A0-08FF,2000-21FF,2200-22FF,25A0-26FF,FB50-FDFF,FE70-FEFF` (يلزم `pip install fonttools brotli`). رُفع `V` لكلّ التطبيقات.
+
+- **أُزيل زرّ «🔊 اسمع» العربي من كلّ المواد والصفوف عدا الإنجليزية** (رياضيات وعلوم ٥–٩): المولّدات (`make_pack8.py` و`make_sci6.py` و`make_math6.py` و`content_math7/build.py`) لم تعد تحقن `tools/tts.js` ولا تكتب `tts-map.js`، وحُذفت ملفّات `tts-map.js` من التطبيقات. مرحلة `tts` في `tools/qa/run.js` معطّلة إلا بـ`QA_TTS=1`. ملفّات `tools/tts.js` و`tools/tts_data/` تبقى مرجعاً لا أكثر؛ الأقسام أعلاه عن القراءة الصوتية «الابتدائي/lite» تاريخيةٌ ولا تُطبَّق. الإنجليزية تحتفظ بنطقها الخاص (`speak` داخل `english/*/index.html`).

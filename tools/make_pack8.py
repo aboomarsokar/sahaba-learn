@@ -283,7 +283,7 @@ def primary_js(sid):
     """شيفرة «الأسلوب الابتدائي» (صور SVG + تفاعل + قراءة تدريجية + ألعاب) تُحقن مكان /*PRIMARY*/."""
     T = ROOT / "tools"
     rd = lambda n: (T / n).read_text(encoding="utf-8") + "\n"
-    return rd("primary_art.js") + (rd("primary_bio.js") if sid == "science5" else "") + rd("primary_fx.js") + rd("tts.js") + rd("primary.js")
+    return rd("primary_art.js") + (rd("primary_bio.js") if sid == "science5" else "") + rd("primary_fx.js") + rd("primary.js")   # القراءة الصوتية (tts.js) أُزيلت من العربية/العلوم/الرياضيات
 
 
 GLOSS_FILE = {"science7": "sci7", "science": "sci8", "science9": "sci9", "math": "math8", "math9": "math9"}
@@ -300,7 +300,7 @@ def gloss_js(sid: str) -> str:
 
 def tts_js():
     """القراءة الصوتية وحدها (الصفوف ٧–٩): tools/tts.js بوضع lite حين CFG.tts دون CFG.primary."""
-    return (ROOT / "tools" / "tts.js").read_text(encoding="utf-8") + "\n"
+    return ""   # أُزيل زرّ «اسمع» من هذه التطبيقات (يبقى للإنجليزية بمحرّكها الخاص)
 
 
 def build(sid: str) -> None:
@@ -333,14 +333,10 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v15", "science": "v16", "science9": "v16", "science5": "v16", "math5": "v14", "math": "v15", "math9": "v14"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
-    if c.get("primary") or c.get("tts"):
-        sys.path.insert(0, str(ROOT / "tools"))
-        import tts_gen
-        tts_gen.write_map(out, sid)
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v16", "science": "v17", "science9": "v17", "science5": "v17", "math5": "v15", "math": "v16", "math9": "v15"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
-             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + (["./tts-map.js"] if c.get("primary") or c.get("tts") else []) + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
+             "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
     (out / "precache.json").write_text(json.dumps({"files": files}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     n = sum(len(u["lessons"]) for u in units)
     print(f"▶ {c['name']} ({c.get('grade', 8)}): {len(units)} وحدات، {n} دروس، {(out / 'index.html').stat().st_size // 1024} ك.ب")
