@@ -113,7 +113,13 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
   function count(k) { return (mist()[k] || []).length; }
   function countAll() { var n = 0, m = mist(); for (var k in m) n += m[k].length; return n; }
   function countUnit(uid) { var n = 0, m = mist(), p = uid + "|"; for (var k in m) if (k.indexOf(p) === 0) n += m[k].length; return n; }
-  function locked(uid) { return countUnit(uid) > 0; }
+  function granted(uid) { return !!(S().mg && S().mg[uid]); }
+  function locked(uid) { return countUnit(uid) > 0 && !granted(uid); }   /* من نال الشهادة سابقاً لا تُسحب منه */
+  function award(uid) {   /* هل تُمنح شهادة/وسام الوحدة الآن؟ (يُستدعى بعد التحقّق من بلوغ النتيجة) ويحفظ المنح نهائياً */
+    if (granted(uid)) return true;
+    if (countUnit(uid) > 0) return false;
+    var s = S(); (s.mg = s.mg || {})[uid] = 1; save(); return true;
+  }
   function dueList() { var d = day(); return rev().filter(function (x) { return x.due <= d; }); }
 
   function record(wrong) {
@@ -267,7 +273,11 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
     var kids = [h("div", { cls: "ma-card" }, [stuEl("wink", 140), h("h3", { t: "أحسنت! صحّحتَ كلّ أخطائك 🎉" }),
       h("p", { t: "أتقنتَ " + ar(f.total) + (f.total === 1 ? " سؤالاً" : " أسئلةً") + " كنتَ تخطئ فيها، وستعود إليك في «مراجعة اليوم» لتثبت 🔁" }),
       h("div", { cls: "ma-stat" }, [h("div", null, [h("b", { t: ar(f.total) }), document.createTextNode("صُحّح")]), h("div", null, [h("b", { t: ar(S().fx || 0) }), document.createTextNode("مجموع ما صحّحتَه")])])])];
-    opened.forEach(function (uid) { var u = C.findUnit(uid); if (u) kids.push(h("div", { cls: "ma-ok", t: "🏅 فُتحت شهادة «" + u.n + "» ووسامها بعد تصحيح الأخطاء!" })); });
+    opened.forEach(function (uid) {
+      var u = C.findUnit(uid), b = (S().q || {})["uq" + uid]; if (!u) return;
+      kids.push(h("div", { cls: "ma-ok", t: b != null && b >= 10 ? "🏅 فُتحت شهادة «" + u.n + "» ووسامها بعد تصحيح الأخطاء!" : "✅ أنهيتَ تصحيح أخطاء «" + u.n + "». انجح في اختبار الوحدة (١٠ فأكثر) لتنال شهادتها." }));
+    });
+    publish();
     var more = countAll();
     kids.push(h("button", { cls: "btn", t: "العودة", on: { click: function () { fx = null; history.length > 1 ? history.back() : (location.hash = "home"); } } }));
     if (more) kids.push(h("button", { cls: "btn alt ma-alt", t: "📒 دفتر أخطائي (" + ar(more) + ")", on: { click: function () { fx = null; location.hash = "mist"; } } }));
@@ -378,7 +388,9 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
 
   /* ---------- نشر الإنجاز للبوابة (للتطبيقات التي ليس فيها pubAch خاصّ) ---------- */
   function publish() {
-    if (!C || !C.ach) return;
+    if (!C) return;
+    if (C.pubAch) { try { C.pubAch(); } catch (e) {} return; }
+    if (!C.ach) return;
     try {
       var s = S(), all = [], items = [], exTotal = 0, done = 0, certs = [], badges = [], EX = C.EX ? C.EX() : {};
       C.ARA.semesters.forEach(function (sm) { exTotal += EX[sm.id] || 0; sm.units.forEach(function (u) { all.push(u); u.items.forEach(function (it, n) { if (it.k === "poem") items.push(u.id + ":" + n); }); }); });
@@ -387,8 +399,8 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
       var tot = all.length + items.length + exTotal, pct = tot ? Math.round((seen + memd + Math.min(exd, exTotal)) * 100 / tot) : 0;
       all.forEach(function (u) {
         var b = (s.q || {})["uq" + u.id];
-        if (b != null && b >= 10 && !locked(u.id)) { done++; certs.push({ t: "اللغة العربية (" + C.label + ") — إتمام وحدة: " + u.n, d: "" }); }
-        if (b != null && b >= 14 && !locked(u.id)) badges.push({ i: "🏅", t: u.n });
+        if (b != null && b >= 10 && award(u.id)) { done++; certs.push({ t: "اللغة العربية (" + C.label + ") — إتمام وحدة: " + u.n, d: "" }); }
+        if (b != null && b >= 14 && award(u.id)) badges.push({ i: "🏅", t: u.n });
       });
       localStorage.setItem("sahaba-ach:" + C.dir, JSON.stringify({ pct: pct, units: { done: done, total: all.length }, certs: certs, badges: badges, extra: ["📖 وحدات فتحتَها: " + seen + " من " + all.length, "⭐ محفوظات: " + memd + " من " + items.length, "🛠️ أخطاء صحّحتُها: " + (s.fx || 0)], updated: new Date().toISOString() }));
     } catch (e) {}
@@ -399,8 +411,13 @@ function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152
       C = ctx;
       if (!document.getElementById("ma-css")) { var st = document.createElement("style"); st.id = "ma-css"; st.textContent = CSS; document.head.appendChild(st); }
       if (!C.S.mist) C.S.mist = {};
+      if (!C.S.mg) {   /* أول تشغيل للميزة: من لهم شهادات سابقة تُثبَّت لهم ولا تُقفل */
+        C.S.mg = {};
+        try { C.ARA.semesters.forEach(function (sm) { sm.units.forEach(function (u) { var b = (C.S.q || {})["uq" + u.id]; if (b != null && b >= 10) C.S.mg[u.id] = 1; }); }); } catch (e) {}
+        C.save();
+      }
     },
-    afterQuiz: afterQuiz, route: route, afterRoute: afterRoute, locked: locked, countUnit: countUnit, countAll: countAll, publish: publish,
+    afterQuiz: afterQuiz, route: route, afterRoute: afterRoute, locked: locked, award: award, countUnit: countUnit, countAll: countAll, publish: publish,
     dueCount: function () { return dueList().length; }
   };
 })();

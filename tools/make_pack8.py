@@ -320,7 +320,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v12", "science": "v13", "science9": "v13", "science5": "v14", "math5": "v12", "math": "v12", "math9": "v11"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v13", "science": "v14", "science9": "v14", "science5": "v15", "math5": "v13", "math": "v13", "math9": "v12"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     if c.get("primary") or c.get("tts"):
         sys.path.insert(0, str(ROOT / "tools"))
         import tts_gen

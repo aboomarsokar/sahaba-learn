@@ -8,7 +8,7 @@
   • كتلة /*mist-ar*/ تستدعي MistAr.init({...}) (الدليل والوسم من الصف)
   • runQuiz: يسجّل الأخطاء في الدفتر ويعرض بطاقة التصحيح مكان «مراجعة الأخطاء»
   • route: صفحات #mist و#review و#fix، وMistAr.afterRoute (بطاقات الرئيسية وشريط القفل في الوحدة)
-  • عربي 6 (له pubAch خاصّ): تُقفل الشهادة والوسام بـ MistAr.locked؛ وبقية الصفوف تنشر MistAr.publish الإنجاز.
+  • عربي 6 (له pubAch خاصّ): تُقفل الشهادة والوسام بـ MistAr.award؛ وبقية الصفوف تنشر MistAr.publish الإنجاز.
 لا يحذف شيئاً من الأنشطة. يُستدعى من make_arabic5.py بعد wire.py.
 """
 import json
@@ -24,7 +24,7 @@ ACT_END = "/*act-ar-end*/"
 
 def block(g):
     return (MARK + "\n  if (window.MistAr) MistAr.init({ S: S, save: save, h: h, toast: toast, app: app, top: top, nav: nav, findUnit: findUnit, "
-            "DICT: window.DICT, ARA: window.ARA, EX: function () { return EX; }, dir: \"arabic/%s\", label: \"%s\", ach: %s });\n  " % (g, GRADES[g], "false" if g == "6" else "true")
+            "DICT: window.DICT, ARA: window.ARA, EX: function () { return EX; }, dir: \"arabic/%s\", label: \"%s\", ach: %s%s });\n  " % (g, GRADES[g], "false" if g == "6" else "true", ", pubAch: function () { pubAch(); }" if g == "6" else "")
             + MARK_END)
 
 
@@ -54,9 +54,11 @@ def patch_html(g):
         s = rep1(s, 'if (p[0] === "unit") unit(p[1], p[2]);', 'if (window.MistAr && MistAr.route(p)) { } else if (p[0] === "unit") unit(p[1], p[2]);', "route")
     if "MistAr.afterRoute" not in s:
         s = _multi(s)
-    if g == "6" and "MistAr.locked" not in s:
-        s = rep1(s, "if (b != null && b >= 10) { done++;", "if (b != null && b >= 10 && !(window.MistAr && MistAr.locked(u.id))) { done++;", "ach-cert")
-        s = rep1(s, "if (b != null && b >= 14) badges.push", "if (b != null && b >= 14 && !(window.MistAr && MistAr.locked(u.id))) badges.push", "ach-badge")
+    if g == "6":
+        s = s.replace("&& !(window.MistAr && MistAr.locked(u.id))", "&& (!window.MistAr || MistAr.award(u.id))")   # ترحيل من الصيغة الأولى
+        if "MistAr.award" not in s:
+            s = rep1(s, "if (b != null && b >= 10) { done++;", "if (b != null && b >= 10 && (!window.MistAr || MistAr.award(u.id))) { done++;", "ach-cert")
+            s = rep1(s, "if (b != null && b >= 14) badges.push", "if (b != null && b >= 14 && (!window.MistAr || MistAr.award(u.id))) badges.push", "ach-badge")
     if s != s0:
         p.write_text(s, encoding="utf-8")
     return s != s0

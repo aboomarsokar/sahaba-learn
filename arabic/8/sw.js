@@ -1,6 +1,6 @@
 /* عامل خدمة اللغة العربية (الثامن): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (ara8-). */
 const P = "ara8-";
-const V = P + "v14";
+const V = P + "v15";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js", "./data/act.js", "../../shared/activities_ar.js", "../../shared/mistakes_ar.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
@@ -32,4 +32,4 @@ async function precacheAll() {
   }));
 }
 self.addEventListener("message", e => { if (e.data && e.data.type === "precache") e.waitUntil(precacheAll()); });
-/*mist:c83cd3d3e0*/
+/*mist:8d2bb73f43*/

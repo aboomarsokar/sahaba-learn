@@ -739,7 +739,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
   }
 /*act-ar-end*/
 /*mist-ar*/
-  if (window.MistAr) MistAr.init({ S: S, save: save, h: h, toast: toast, app: app, top: top, nav: nav, findUnit: findUnit, DICT: window.DICT, ARA: window.ARA, EX: function () { return EX; }, dir: "arabic/6", label: "السادس", ach: false });
+  if (window.MistAr) MistAr.init({ S: S, save: save, h: h, toast: toast, app: app, top: top, nav: nav, findUnit: findUnit, DICT: window.DICT, ARA: window.ARA, EX: function () { return EX; }, dir: "arabic/6", label: "السادس", ach: false, pubAch: function () { pubAch(); } });
   /*mist-ar-end*/
   function unit(id, tab) {
     var u = findUnit(id); if (!u) return home(); var sem = semOf(id);
@@ -937,7 +937,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
       var seen = all.filter(function (u) { return S.seen && S.seen[u.id]; }).length, memd = items.filter(function (k) { return S.mem[k]; }).length;
       var exd = Object.keys(S.q || {}).filter(function (k) { return /^ex\d/.test(k) && S.q[k] > 0; }).length;
       var totalAll = all.length + items.length + exTotal, pct = totalAll ? Math.round((seen + memd + Math.min(exd, exTotal)) * 100 / totalAll) : 0;
-      all.forEach(function (u) { var b = S.q["uq" + u.id]; if (b != null && b >= 10 && !(window.MistAr && MistAr.locked(u.id))) { done++; certs.push({ t: "اللغة العربية (السادس) — إتمام وحدة: " + u.n, d: "" }); } if (b != null && b >= 14 && !(window.MistAr && MistAr.locked(u.id))) badges.push({ i: "🏅", t: u.n }); });
+      all.forEach(function (u) { var b = S.q["uq" + u.id]; if (b != null && b >= 10 && (!window.MistAr || MistAr.award(u.id))) { done++; certs.push({ t: "اللغة العربية (السادس) — إتمام وحدة: " + u.n, d: "" }); } if (b != null && b >= 14 && (!window.MistAr || MistAr.award(u.id))) badges.push({ i: "🏅", t: u.n }); });
       localStorage.setItem("sahaba-ach:arabic/6", JSON.stringify({ pct: pct, units: { done: done, total: all.length }, certs: certs, badges: badges, extra: ["📖 وحدات فتحتَها: " + seen + " من " + all.length, "⭐ محفوظات: " + memd + " من " + items.length], updated: new Date().toISOString() }));
     } catch (e) {}
   }

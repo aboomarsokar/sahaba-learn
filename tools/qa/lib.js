@@ -1,5 +1,5 @@
 /* أدوات مشتركة لحزمة الفحص: خادم ثابت، تحميل Playwright، قائمة التطبيقات. */
-const http = require('http'), fs = require('fs'), path = require('path');
+const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib');
 const ROOT = path.resolve(__dirname, '..', '..');
 let chromium;
 try { ({ chromium } = require('playwright')); }
@@ -9,7 +9,8 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; cha
 
 /** خادم ثابت على مجلّد (الجذر أو _site). الاستجابة بلا ترويسات تخزين فيتحقّق الفحص من عامل الخدمة وحده. */
 function serve(dir, opts = {}) {
-  const delay = opts.delay || 0;
+  const delay = opts.delay || 0, gz = !!opts.gzip, gzc = new Map();   /* gzip يحاكي GitHub Pages (يضغط النصوص فقط) */
+  const TEXT = new Set(['.html', '.js', '.json', '.css', '.svg', '.webmanifest']);
   return new Promise(res => {
     const srv = http.createServer((req, rsp) => {
       let p = decodeURIComponent(req.url.split('?')[0]);
@@ -18,7 +19,14 @@ function serve(dir, opts = {}) {
       if (!f.startsWith(dir)) { rsp.writeHead(403); return rsp.end(); }
       fs.stat(f, (e, st) => {
         if (e || !st.isFile()) { rsp.writeHead(404); return rsp.end('not found'); }
-        const send = () => { rsp.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'content-length': st.size }); fs.createReadStream(f).pipe(rsp); };
+        const ext = path.extname(f), ct = MIME[ext] || 'application/octet-stream';
+        const send = () => {
+          if (gz && TEXT.has(ext) && /gzip/.test(req.headers['accept-encoding'] || '')) {
+            let buf = gzc.get(f); if (!buf) { buf = zlib.gzipSync(fs.readFileSync(f), { level: 6 }); gzc.set(f, buf); }
+            rsp.writeHead(200, { 'content-type': ct, 'content-encoding': 'gzip', 'content-length': buf.length }); return rsp.end(buf);
+          }
+          rsp.writeHead(200, { 'content-type': ct, 'content-length': st.size }); fs.createReadStream(f).pipe(rsp);
+        };
         delay ? setTimeout(send, delay) : send();
       });
     });

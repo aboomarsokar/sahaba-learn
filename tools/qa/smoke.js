@@ -28,12 +28,13 @@ const FAMILY = {
     await steps('دفتر الأخطاء', () => hash('#mist', null, 20));
   },
   english: async (p, steps) => {
-    await steps('الرئيسية', async () => { need((await textLen(p)) > 200, 'الرئيسية شبه فارغة'); });
+    await steps('الرئيسية', async () => { if (/#(lesson|units)/.test(p.url())) { await p.evaluate(() => { location.hash = '#home'; }); await sleep(p, 500); } need((await textLen(p)) > 200, 'الرئيسية شبه فارغة'); });
     await steps('قائمة الوحدات', async () => { await clickText(p, 'الفصل الأول'); need(/#units/.test(p.url()) || /UNIT/.test(await p.evaluate(() => document.body.innerText)), 'لا وحدات'); });
     await steps('أول وحدة', async () => { await clickText(p, /UNIT 1\b/); need(/lesson/.test(await p.evaluate(() => location.hash)), 'لم تُفتح الوحدة'); need((await textLen(p)) > 80, 'نصّ قليل'); });
   },
   arabic: async (p, steps) => {
     await steps('الدخول (الشعبة)', async () => {
+      if (!(await p.$('text=/^\\s*ادخل\\s*$/ >> visible=true'))) { await p.evaluate(() => { location.hash = '#home'; }); await sleep(p, 500); need((await textLen(p)) > 300, 'لا شاشة دخول ولا رئيسية'); return; }   /* دخل الطالب سابقاً */
       const sec = await p.$('.sec button, button.sec, #gA, .chip, [data-sec]');
       const b = await p.getByText(/^\s*(تاسع ١|عاشر ١|سادس ١|خامس ١|ثامن ١|[^\s]+ ١)\s*$/).first();
       try { await b.click({ timeout: 1500 }); } catch (e) { if (sec) await sec.click().catch(() => {}); }
@@ -111,7 +112,7 @@ async function runSmoke({ browser, origin, only, concurrency = 6 }) {
   return out;
 }
 
-module.exports = { runSmoke, smokeApp, familyOf };
+module.exports = { runSmoke, smokeApp, familyOf, FAMILY, clickText };
 if (require.main === module) (async () => {
   const s = await L.serve(L.ROOT), b = await L.launch();
   const only = process.argv.slice(2).filter(a => !a.startsWith('--'));

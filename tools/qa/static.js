@@ -77,6 +77,12 @@ function cacheIntegrity() {
         if (miss.length) issues.push('في index.html ولا في precache: ' + miss.slice(0, 4).join('، ') + (miss.length > 4 ? ` (+${miss.length - 4})` : ''));
       }
     }
+    // ملفّات في مجلّد التطبيق لم تدخل precache (لن تعمل بلا إنترنت إن طُلبت): ننبّه فقط
+    if (pc) {
+      const listedSet = new Set(pc.map(f => path.resolve(d, decodeURI(norm(f)))).concat(core.map(f => path.resolve(d, decodeURI(norm(f)))))), extra = [];
+      (function walk(x) { for (const e of fs.readdirSync(x, { withFileTypes: true })) { const f = path.join(x, e.name); if (e.isDirectory()) { if (!['_src', 'node_modules'].includes(e.name)) walk(f); } else if (!listedSet.has(f) && !/(^|\/)(sw\.js|precache\.json)$|\.(py|md|txt)$/.test(f)) extra.push(path.relative(d, f)); } })(d);
+      if (extra.length) notes.push(`${extra.length} ملفاً غير مخزَّن مسبقاً: ${extra.slice(0, 3).join('، ')}`);
+    }
     rows.push({ name, P, V: Vm ? Vm[1] : null, files: count || (pc ? pc.length : 0), mb: +(bytes / 1048576).toFixed(2), issues, notes });
   }
   // تضارب البادئات: متطابقة، أو إحداها بادئة الأخرى، أو تطابق قائمة DEAD في البوابة
