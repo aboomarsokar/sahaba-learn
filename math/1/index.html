@@ -545,7 +545,7 @@ E.split = function (box, a, ctx) {
   ctx.hint = function () { rec.classList.add("hint"); };
   ctx.solve = function () {
     if (need) { var its = Array.prototype.slice.call(tray.querySelectorAll(".it")); its.forEach(function (nd, i) { put(nd, i < need[0] ? bA : bB); }); rec.click(); return; }
-    for (var k = 1; k <= goal; k++) { var its2 = Array.prototype.slice.call(tray.querySelectorAll(".it")); its2.forEach(function (nd, i) { put(nd, i < k ? bA : bB); }); rec.click(); }
+    for (var k = a.zero ? 0 : 1; k <= Math.floor(n / 2); k++) { var its2 = Array.prototype.slice.call(tray.querySelectorAll(".it")); its2.forEach(function (nd, i) { put(nd, i < k ? bA : bB); }); rec.click(); }
   };
 };
 
@@ -634,6 +634,7 @@ E.eq = function (box, a, ctx) {
   pool = shuffle(pool.filter(function (v, i, ar2) { return ar2.indexOf(v) === i && v >= 0; })).slice(0, Math.max(4, blanks.length + 2));
   blanks.forEach(function (b) { if (pool.indexOf(b) < 0) pool[0] = b; });
   pool = pool.filter(function (v, i, ar2) { return ar2.indexOf(v) === i; });
+  if (blanks.length === 2 && blanks[0] === blanks[1]) pool.push(blanks[0]); /* رقمان متماثلان (مثل ١١) يحتاجان نسختين */
   var row = el("div", "eqrow big"), slots = [], filled = 0;
   if (vis) box.appendChild(el("div", "vis", vis));
   var bi = 0;
