@@ -26,7 +26,7 @@ async function measure(browser, origin, app, net, cpu, warm) {
   await cdp.send('Network.enable'); await cdp.send('Network.emulateNetworkConditions', net); await cdp.send('Emulation.setCPUThrottlingRate', { rate: cpu });
   let bytes = 0, reqs = 0; const sizes = [];
   const reqUrl = {}; cdp.on('Network.responseReceived', e => { reqUrl[e.requestId] = e.response.url; });
-  cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; reqs++; sizes.push([decodeURI((reqUrl[e.requestId] || '').replace(origin, '')), e.encodedDataLength || 0]); });
+  cdp.on('Network.loadingFinished', e => { bytes += e.encodedDataLength || 0; reqs++; if (!(reqUrl[e.requestId] || '').startsWith('data:')) sizes.push([decodeURI((reqUrl[e.requestId] || '').replace(origin, '')), e.encodedDataLength || 0]); });
   const t0 = Date.now();
   await p.goto(origin + app.url, { waitUntil: 'load', timeout: 180000 });
   p.setDefaultTimeout(20000);
