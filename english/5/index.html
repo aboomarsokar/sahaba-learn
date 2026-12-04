@@ -2562,8 +2562,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
       return out;
     }
     var gaps=buildGaps(),orderItems=buildOrder(),dictItems=buildDict();
-    var MODES=[['read','📖','قراءة','Read'],['listen','🎧','استمع','Listen'],['fill','✍️','أكمل','Fill in'],['order','🔀','رتّب','Order'],['dict','📝','إملاء','Dictate'],['lch','👂','اختر','Pick'],['say','🎤','انطق','Say']];
-    var avail={read:true,listen:sents.length>0,fill:gaps.length>=3,order:orderItems.length>=3,dict:(window.SpeechEn?vocab.length>=3:dictItems.length>=3),lch:!!window.SpeechEn&&vocab.length>=4,say:!!window.SpeechEn&&SpeechEn.canListen()&&SpeechEn.ok()&&vocab.length>=3};
+    var MODES=[['read','📖','قراءة','Read'],['listen','🎧','استمع','Listen'],['fill','✍️','أكمل','Fill in'],['order','🔀','رتّب','Order'],['dict','📝','إملاء','Dictate'],['say','🎤','انطق','Say']];
+    var avail={read:true,listen:sents.length>0,fill:gaps.length>=3,order:orderItems.length>=3,dict:(window.SpeechEn?vocab.length>=3:dictItems.length>=3),say:!!window.SpeechEn&&SpeechEn.canListen()&&SpeechEn.ok()&&vocab.length>=3};
     st.innerHTML=head(2)+(R.title?'<div class="story-t">'+esc(R.title)+'</div>':'')+
       '<div class="seg modes" id="lmodes">'+MODES.filter(function(m){return avail[m[0]]}).map(function(m){
         return '<button type="button" data-lm="'+m[0]+'" aria-pressed="'+(m[0]==='read')+'"><span>'+m[1]+'</span>'+T(m[2],m[3])+'</button>'}).join('')+'</div><div id="lmode"></div>';
@@ -2747,7 +2747,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     /* ----- تبديل الأنماط ----- */
     var SEC={items:vocab,esc:esc,T:T,shuffle:shuffle,beep:beep,confetti:confetti,speak:speak,nextBtn:nextBtn,xp:function(){return bonusXP(SEC.mode)},rec:function(q){if(window.EnMis)EnMis.rec(q)}};
     function seMode(m){return function(root){SEC.mode=m;SpeechEn.activity(m,root,SEC)}}
-    var RENDER={read:readMode,listen:listenMode,fill:fillMode,order:orderMode,dict:(window.SpeechEn?seMode('wdict'):dictMode),lch:seMode('lch'),say:seMode('say')};
+    var RENDER={read:readMode,listen:listenMode,fill:fillMode,order:orderMode,dict:(window.SpeechEn?seMode('wdict'):dictMode),say:seMode('say')};
     function setMode(m){
       stopVoice();
       st.querySelectorAll('[data-lm]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lm===m)});
