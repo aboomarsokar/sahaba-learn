@@ -15,7 +15,7 @@ a.uc,a.lt,a.cont,.nav a{text-decoration:none}a.lt{color:var(--ink)}a.uc{color:#f
 .fnav{display:flex;gap:8px;justify-content:center}.fdots{display:flex;gap:6px;justify-content:center}.fdots i{width:12px;height:12px;border-radius:50%;background:#d9cfae}.fdots i.on{background:var(--y)}.fdots i.dn{background:var(--g)}
 .ebub{display:block;margin:6px auto;background:#fff;border:3px solid var(--bd);border-radius:20px;padding:8px 16px;font-size:1.25rem;color:var(--ink)}
 .rep{margin:2px auto 0}
-.spellw{font-size:3rem;text-align:center;margin:6px 0;letter-spacing:4px}.spellw .blank{display:inline-block;min-width:.8em;color:#e0a400;border-bottom:5px dashed #e0a400;margin-inline-end:2px}.spellw.okw{color:var(--ok)}
+.spellw{font-size:3rem;text-align:center;margin:6px 0;letter-spacing:4px}.spellw .blank{display:inline-block;min-width:.8em;height:.8em;line-height:.8em;vertical-align:baseline;color:var(--ok);border-bottom:5px dashed #e0a400;margin-inline-end:4px;overflow:visible}.spellw.okw .blank{border-bottom-color:transparent}.spellw.okw{color:var(--ok)}
 .cgrp{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:360px;margin:8px auto}.cnti{position:relative;font-size:2.4rem}.cnti .em{font-size:2.6rem}.cnti.tapped{transform:scale(1.1)}.cnti .sv svg{width:54px;height:54px}
 .mi.wd{min-width:96px;font-size:1.25rem;min-height:56px;border-radius:14px}.mt .ml.en{font-size:1.1rem}
 .mi .em{font-size:2.4rem}.mv .em{font-size:3rem}.mv .sv svg{width:64px;height:64px}.mv .sv svg.kidsvg{width:auto;height:84px}.mi .sv svg{width:50px;height:50px}.mi .sv svg.kidsvg{width:auto;height:64px}

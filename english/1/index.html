@@ -210,7 +210,7 @@ a.uc,a.lt,a.cont,.nav a{text-decoration:none}a.lt{color:var(--ink)}a.uc{color:#f
 .fnav{display:flex;gap:8px;justify-content:center}.fdots{display:flex;gap:6px;justify-content:center}.fdots i{width:12px;height:12px;border-radius:50%;background:#d9cfae}.fdots i.on{background:var(--y)}.fdots i.dn{background:var(--g)}
 .ebub{display:block;margin:6px auto;background:#fff;border:3px solid var(--bd);border-radius:20px;padding:8px 16px;font-size:1.25rem;color:var(--ink)}
 .rep{margin:2px auto 0}
-.spellw{font-size:3rem;text-align:center;margin:6px 0;letter-spacing:4px}.spellw .blank{color:#e0a400;border-bottom:4px dashed #e0a400;padding:0 8px}.spellw.okw{color:var(--ok)}
+.spellw{font-size:3rem;text-align:center;margin:6px 0;letter-spacing:4px}.spellw .blank{display:inline-block;min-width:.8em;height:.8em;line-height:.8em;vertical-align:baseline;color:var(--ok);border-bottom:5px dashed #e0a400;margin-inline-end:4px;overflow:visible}.spellw.okw .blank{border-bottom-color:transparent}.spellw.okw{color:var(--ok)}
 .cgrp{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:360px;margin:8px auto}.cnti{position:relative;font-size:2.4rem}.cnti .em{font-size:2.6rem}.cnti.tapped{transform:scale(1.1)}.cnti .sv svg{width:54px;height:54px}
 .mi.wd{min-width:96px;font-size:1.25rem;min-height:56px;border-radius:14px}.mt .ml.en{font-size:1.1rem}
 .mi .em{font-size:2.4rem}.mv .em{font-size:3rem}.mv .sv svg{width:64px;height:64px}.mv .sv svg.kidsvg{width:auto;height:84px}.mi .sv svg{width:50px;height:50px}.mi .sv svg.kidsvg{width:auto;height:64px}
@@ -339,7 +339,7 @@ var IC = {
   desk: '<svg viewBox="0 0 80 64"><rect x="6" y="14" width="68" height="10" rx="3" fill="#ffb74d" stroke="#a1661a" stroke-width="3"/><rect x="12" y="24" width="6" height="32" fill="#a1661a"/><rect x="62" y="24" width="6" height="32" fill="#a1661a"/><rect x="20" y="28" width="40" height="14" rx="2" fill="#ffe0b2" stroke="#a1661a" stroke-width="2"/></svg>',
   table: '<svg viewBox="0 0 80 64"><rect x="6" y="18" width="68" height="8" rx="3" fill="#bc8a5f" stroke="#7a5230" stroke-width="3"/><rect x="12" y="26" width="6" height="30" fill="#7a5230"/><rect x="62" y="26" width="6" height="30" fill="#7a5230"/></svg>',
   skirt: '<svg viewBox="0 0 64 64"><path d="M20 12 H44 L56 52 H8 Z" fill="#ec407a" stroke="#ad1457" stroke-width="3" stroke-linejoin="round"/><rect x="20" y="9" width="24" height="6" fill="#ad1457"/></svg>',
-  fig: '<svg viewBox="0 0 64 64"><path d="M32 12 C14 28 14 52 32 56 C50 52 50 28 32 12 Z" fill="#5e3a6e" stroke="#3b2147" stroke-width="3"/><path d="M32 5 v9" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/><path d="M26 36 q6 8 12 0" stroke="#e1bee7" stroke-width="2" fill="none"/></svg>',
+  fig: '<svg viewBox="0 0 64 64"><path d="M32 14 C20 16 8 30 12 44 C16 56 48 56 52 44 C56 30 44 16 32 14 Z" fill="#6a3d7c" stroke="#3b2147" stroke-width="3"/><path d="M28 14 q4 -8 8 0" fill="#8bc34a" stroke="#4e7a1f" stroke-width="3" stroke-linejoin="round"/><path d="M22 28 q4 6 2 14 M34 26 q4 8 0 18 M44 30 q2 6 -2 12" stroke="#b58bc7" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>',
   head: '<svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" fill="#ffcc99" stroke="#c98d55" stroke-width="3"/><path d="M10 32 Q12 8 32 8 Q52 8 54 32 Q44 18 32 20 Q20 18 10 32Z" fill="#3e2723"/><circle cx="24" cy="36" r="2.5" fill="#222"/><circle cx="40" cy="36" r="2.5" fill="#222"/><path d="M25 46 Q32 52 39 46" stroke="#222" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>'
 };
 function ico(id) {
@@ -433,7 +433,7 @@ E.spell = function (box, a, ctx) {
   ctx.say("أيّ حرفٍ ناقص؟ اسمع الكلمة ثم أكملها.", en);
   var L = "abcdefghijklmnopqrstuvwxyz".split(""), ops = [first]; while (ops.length < 3) { var c = pick(L); if (ops.indexOf(c) < 0) ops.push(c); }
   box.appendChild(el("div", "big center", ico(t)));
-  var w = el("div", "spellw en", '<span class="blank">_</span>' + esc(en.slice(1))); box.appendChild(w);
+  var w = el("div", "spellw en", '<span class="blank">&nbsp;</span>' + esc(en.slice(1))); box.appendChild(w);
   replay(box, function () { return en; });
   var row = el("div", "opts");
   shuffle(ops).forEach(function (l) {
@@ -505,12 +505,13 @@ E.classify = function (box, a, ctx) {
 /* ---- قدِّم الطلب: طبق / صينية / سلّة / ألبِس الشخصية ---- */
 E.serve = function (box, a, ctx) {
   var pool = a.w.slice(), k = a.k || 2, need = shuffle(pool).slice(0, k), got = [], fin = false, tg = a.target || "plate";
-  var list = need.map(function (id) { return (a.det ? "the " : "") + enOf(id); }).join(" and ");
+  var names = need.map(function (id) { var m = /^It's (an? )/.exec(VOC[id].s || ""); return (m ? m[1] : "") + enOf(id); });
+  var list = names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names[0];
   var line = (a.line || "I want {list}.").replace("{list}", list);
   ctx.say(a.say || "اسمع الطلب ثم اسحب ما طلبه إلى مكانه.", line);
   var bub = el("button", "ebub en", esc(line) + " 🔊"); bub.type = "button"; bub.onclick = function () { speakEn(line); }; box.appendChild(bub);
   var zone = el("div", "szone dz " + tg);
-  var face = tg === "kid" ? '<div class="kidw">' + kidSvg({ sex: pick(["m", "f"]), shirt: "#bdbdbd", s: 1.5 }) + "</div>" : '<div class="szl">' + ({ plate: "🍽️", tray: "🧋", basket: "🧺", bag: "🎒" }[tg] || "🍽️") + "</div>";
+  var face = tg === "kid" ? '<div class="kidw">' + kidSvg({ sex: pick(["m", "f"]), shirt: "#bdbdbd", s: 1.5 }) + "</div>" : '<div class="szl">' + ({ plate: "🍽️", tray: "🥤", basket: "🧺", bag: "🎒" }[tg] || "🍽️") + "</div>";
   zone.innerHTML = face + '<div class="zin"></div>';
   zone._drop = function (zn, nd) {
     if (fin) return false; var id = nd.dataset.id;
@@ -538,8 +539,9 @@ E.seek = function (box, a, ctx) {
     };
     bs.push(b); f.appendChild(b);
   });
-  function prompt() { ctx.say("ابحث عن الصورة المطلوبة 🔎", "Find the " + enOf(tg[idx]) + "!"); }
-  box.appendChild(f); box.appendChild(cnt); replay(box, function () { return "Find the " + enOf(tg[idx]) + "!"; }); prompt();
+  var eb = el("button", "ebub en", ""); eb.type = "button"; eb.onclick = function () { speakEn("Find the " + enOf(tg[idx]) + "!"); };
+  function prompt() { eb.textContent = "Find the " + enOf(tg[idx]) + "! 🔊"; ctx.say("ابحث عن الصورة المطلوبة 🔎", "Find the " + enOf(tg[idx]) + "!"); }
+  box.appendChild(eb); box.appendChild(f); box.appendChild(cnt); prompt();
   ctx.hint = function () { bs.forEach(function (b) { if (b.dataset.id === tg[idx] && !b.classList.contains("found")) b.classList.add("hint"); }); };
   ctx.solve = function () { var g = 0; while (!fin && g++ < 12) { var b = bs.filter(function (x) { return x.dataset.id === tg[idx] && !x.classList.contains("found"); })[0]; if (!b) break; b.click(); } };
 };
