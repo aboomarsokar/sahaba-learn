@@ -150,7 +150,7 @@
     '.stu .thb{animation:mxT 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}' +
     '@keyframes mxB{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}' +
     '@keyframes mxT{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg) translateY(-2px)}}' +
-    '.mx-l{display:flex;align-items:center;gap:10px;margin-bottom:10px}' +
+    '.mx-card{padding:1rem}.mx-l{display:flex;align-items:center;gap:10px;margin-bottom:10px}' +
     '.mx-bub{flex:1;background:#fff6dc;color:#0a5230;border:2px solid #ffc107;border-radius:18px;padding:10px 14px;font-weight:700;line-height:1.7}' +
     '.mx-ans{background:#e5f6ec;color:#0a5230;border:2px solid #00a152;border-radius:16px;padding:10px 14px;margin:10px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}' +
     '.mx-ans small{display:block;width:100%;opacity:.8}.mx-ans b{flex:1;font-size:1.15rem;line-height:1.6;min-width:0;overflow-wrap:anywhere}' +
@@ -285,7 +285,7 @@
   function fxLearn(box, f, it) {
     var m = it.m, ty = typeOf(m), tr = trans(m), say = speakText(m);
     box.innerHTML = '<div class="mx-l">' + stu('think', 92) + '<div class="mx-bub">' + (f.why ? 'لنفهم معاً لماذا لا يصلح اختيارك 🤔' : 'لنتعلّم الصواب أولاً 🎓') + '</div></div>' +
-      '<div class="card"><div class="qtext" dir="auto">' + (ty === 'order' || ty === 'match' ? esc(m.q || (ty === 'order' ? 'رتّب الكلمات لتكوّن جملة صحيحة' : 'صِل كلّ كلمة بمعناها')) : qHtml(m, true)) + '</div>' +
+      '<div class="card mx-card"><div class="qtext" dir="auto">' + (ty === 'order' || ty === 'match' ? esc(m.q || (ty === 'order' ? 'رتّب الكلمات لتكوّن جملة صحيحة' : 'صِل كلّ كلمة بمعناها')) : qHtml(m, true)) + '</div>' +
       (f.why && it.w ? '<div class="mx-w">اخترتَ: «' + esc(it.w) + '»</div>' : '') +
       '<div class="mx-ans"><small>✅ الجواب الصحيح</small><b dir="auto">' + esc(ansText(m)) + '</b>' + sayBtn(say) + '</div>' +
       (tr ? '<div class="mx-tr">🌐 ' + esc(tr) + '</div>' : '') +
