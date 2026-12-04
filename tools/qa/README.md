@@ -5,7 +5,7 @@
 ```bash
 node tools/qa/run.js            # الفحص الكامل (~٢ دقيقة)
 node tools/qa/run.js --fast     # أسرع: يخفّف «بلا إنترنت» إلى ٥ تطبيقات ويتخطّى فحوص المحتوى الثقيلة (~١ دقيقة)
-node tools/qa/run.js --only smoke,cache      # مراحل محدّدة (build size cache tts content unit smoke func offline)
+node tools/qa/run.js --only smoke,cache      # مراحل محدّدة (build size cache tts content unit smoke func quizdata swupdate offline)
 node tools/qa/run.js --no-build --json out.json
 ```
 
@@ -21,6 +21,8 @@ node tools/qa/run.js --no-build --json out.json
 | `content`/`unit` | `run.js` | مدقّقات المحتوى الموجودة (`check_math5.py` و`check_e5.py` و`content_cell/check.py` و`content_i5/check.js` …) و`tts_data/test_fix.js` و`check_islamic.js` |
 | `smoke` | `smoke.js` | كلّ تطبيقات `subjects.json` (٢٦): ملفٌّ شخصيّ تجريبيّ، تجاوز الغلاف والجولة والحكمة، الرئيسية ← أول وحدة ← أول درس؛ يفشل عند `pageerror` أو `console.error` أو 404 لملفٍّ محلّي |
 | `func` | `func.js` | `math/5` و`science/8`: «التالي» مقفل في بطاقةٍ بعناصر تفاعلية ولا ينتقل عند الضغط؛ إجابة خاطئة في اختبار مستوى تُسجَّل في `S.mist` ولا يُمنح وسام الدرس |
+| `quizdata` | `quizdata.js` | بيانات الأسئلة في تطبيقات القالب العشرة: ٤ خيارات مختلفة وغير فارغة، رقم جوابٍ صحيح، لا سؤال مكرّر بخياراته، ٣ مستويات لكلّ درسٍ مكتمل |
+| `swupdate` | `swupdate.js` | رفع `V` في نسخة `sw.js` مؤقّتة (math5, english10, islamic10, physics10): العامل الجديد يتسلّم، تُحذف ذاكرة النسخة القديمة، وذاكرة مادةٍ أخرى بالبادئة المختلفة لا تُمسّ، وتُعاد الصفحة تلقائياً |
 | `offline` | `offline.js` | تسجيل عامل الخدمة، انتظار `precache.json`، ثم `setOffline(true)` وإعادة التحميل وفتح وحدة ودرس واختبار **من غير زيارةٍ مسبقة** (زيارة باردة) |
 
 ## أدوات منفردة

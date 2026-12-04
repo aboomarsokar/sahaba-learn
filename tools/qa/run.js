@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* حزمة فحص الجودة الآلية — أمر واحد:  node tools/qa/run.js [--fast] [--no-build] [--only a,b] [--json out.json]
-   المراحل: build · size · cache · tts · content · unit · smoke · func · offline
+   المراحل: build · size · cache · tts · content · unit · smoke · func · quizdata · swupdate · offline
    --fast: يختصر مرحلة «بلا إنترنت» إلى ٣ تطبيقات (تُشغَّل الباقي بلا اختصار) ويتخطّى فحص المحتوى الثقيل؛ الهدف ≤ دقيقتين.
    رمز الخروج: 0 كلّها نجحت، 1 فشلٌ واحدٌ على الأقل. */
 const { spawnSync } = require('child_process');
@@ -77,7 +77,7 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
     }
   }
   // ٥-٧) المتصفّح
-  const needBrowser = ['smoke', 'func', 'offline'].some(want);
+  const needBrowser = ['smoke', 'func', 'quizdata', 'swupdate', 'offline'].some(want);
   if (needBrowser) {
     const srv = await L.serve(L.ROOT), browser = await L.launch();
     try {
@@ -95,6 +95,16 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
         sec('دخان وظيفي: قفل التقدّم وحلقة التصحيح');
         const { runFunc } = require('./func.js');
         for (const r of await runFunc({ browser, origin: srv.origin })) { rec('func', `${r.id} ${r.test}`, r.ok, r.ok ? '' : r.msg); console.log((r.ok ? '✔' : '✘').padEnd(2), r.id.padEnd(9), r.test.padEnd(14), r.msg.slice(0, 160)); }
+      }
+      if (want('quizdata')) {
+        sec('سلامة بيانات الأسئلة (SCI) في تطبيقات القالب');
+        const { runQuizData } = require('./quizdata.js');
+        for (const r of await runQuizData({ browser, origin: srv.origin })) { rec('quizdata', r.id, r.ok, r.bad.slice(0, 3).join(' ; ')); console.log((r.ok ? '✔' : '✘').padEnd(2), r.id.padEnd(9), `${r.nl} درساً، ${r.nq} سؤالاً، ${r.unitQ} سؤال وحدة`, r.bad.length ? r.bad.slice(0, 3).join(' ; ') : ''); }
+      }
+      if (want('swupdate')) {
+        sec('وصول التحديث: رفع V يحذف الذاكرة القديمة وحدها');
+        const { runSwUpdate } = require('./swupdate.js');
+        for (const r of await runSwUpdate({ browser })) { rec('swupdate', r.id, r.ok, r.ok ? '' : r.msg); console.log((r.ok ? '✔' : '✘').padEnd(2), r.id.padEnd(10), r.msg); }
       }
       if (want('offline')) {
         sec('العمل بلا إنترنت فعلياً (setOffline) — زيارةٌ باردة بلا تسخين');
