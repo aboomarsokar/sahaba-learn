@@ -354,8 +354,113 @@
     start();
   }
 
+  /*WDICT*/
+  /* إملاء الكلمات: استمع واكتب، بتلميحات متدرّجة (المعنى ← اختيارات ← الحروف الأولى)، ثم إعادة للكلمات التي تعثّر بها الطالب */
+  function wordDictation(root, ctx) {
+    var base = [], round = 1, queue = [], idx = 0, firstClean = 0, struggled = {}, order = [];
+    var MAXR = 4;
+    function start() {
+      base = pickItems(ctx, 8, function (w) { return w.en.length >= 2 && w.en.length <= 18; });
+      round = 1; queue = base.slice(); idx = 0; firstClean = 0; struggled = {}; order = []; show();
+    }
+    function mask(w, n) {                                   /* أوّل n حرفاً ظاهرة، والباقي شُرطات */
+      var shown = 0, out = '';
+      for (var i = 0; i < w.length; i++) {
+        var ch = w.charAt(i);
+        if (/[a-z0-9]/i.test(ch)) { out += (shown < n ? ch : '_') + ' '; shown++; } else out += (ch === ' ' ? '  ' : ch + ' ');
+      }
+      return out.trim();
+    }
+    function finish() {
+      var pct = Math.round(firstClean / base.length * 100), hard = order.filter(function (k) { return struggled[k]; });
+      var list = hard.length ? '<div class="card" style="margin:.6rem 0"><b>' + T('كلمات تعثّرتَ بها:', 'Words you struggled with:') + '</b><div dir="ltr" style="margin-top:.3rem">' +
+        hard.map(function (k) { var w = struggled[k]; return '<div><bdi>' + ctx.esc(w.en) + '</bdi> — ' + ctx.esc(w.ar || '') + '</div>'; }).join('') + '</div></div>' : '';
+      var msg = (pct >= 80 ? T('إملاء ممتاز! 🌟', 'Excellent spelling! 🌟') : pct >= 50 ? T('جيّد، وراجعتَ كلماتك الصعبة 💪', 'Good — and you reviewed your tricky words 💪') : T('كرّر النشاط لتتقن كلماتك 🔁', 'Do it again to master your words 🔁')) + list;
+      result(root, ctx, pct, msg, start);
+    }
+    function nextRound() {
+      var again = order.filter(function (k) { return struggled[k] && !struggled[k].done; }).map(function (k) { return struggled[k]; });
+      if (!again.length || round >= MAXR) { finish(); return; }
+      round++; queue = ctx.shuffle(again.slice()); idx = 0; show(true);
+    }
+    function show(retryBanner) {
+      if (base.length < 3) { root.innerHTML = '<div class="card empty">' + T('لا كلمات كافية لهذا النشاط.', 'Not enough words for this activity.') + '</div>'; return; }
+      if (idx >= queue.length) { nextRound(); return; }
+      var w = queue[idx], key = w.en.toLowerCase(), wrong = 0, hint = 0, letters = 0, helped = false, locked = false;
+      var head = '<div class="card qbox se-q"><div class="qtop"><span>' + (round > 1 ? '🔁 ' + T('إعادة ' + (round - 1), 'Retry ' + (round - 1)) : T('إملاء ', 'Spelling ')) +
+        ' <bdi dir="ltr">' + (idx + 1) + ' / ' + queue.length + '</bdi></span></div>' +
+        (round > 1 && idx === 0 ? '<div class="qhint">' + T('نعيد الكلمات التي تعثّرتَ بها حتى تتقنها', 'Replaying the words you struggled with until you master them') + '</div>' : '') +
+        '<div class="qhint">' + T('استمع ثم اكتب الكلمة. اطلب تلميحاً إن احتجت', 'Listen, then type the word. Ask for a hint if you need one') + '</div>' +
+        '<div class="se-row"><button class="btn gold" type="button" id="wdPlay">🔊 ' + T('استمع', 'Listen') + '</button><button class="btn" type="button" id="wdSlow">🐢 ' + T('أبطأ', 'Slower') + '</button></div>' +
+        '<div id="wdClue" class="se-ar" style="min-height:1.6em"></div><div id="wdOpts"></div>' +
+        '<input class="field tin" id="wdIn" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + T('اكتب هنا…', 'Type here…') + '" style="text-align:center">' +
+        '<div id="wdFb"></div><div class="btns"><button class="btn gold" type="button" id="wdChk">' + T('تحقّق', 'Check') + '</button><button class="btn" type="button" id="wdHint">💡 ' + T('تلميح', 'Hint') + '</button></div></div>';
+      root.innerHTML = head; S.refresh();
+      var c = root.querySelector('.qbox'), fb = c.querySelector('#wdFb'), clue = c.querySelector('#wdClue'), opts = c.querySelector('#wdOpts'),
+          inp = c.querySelector('#wdIn'), hb = c.querySelector('#wdHint');
+      function play(r) { ctx.speak([[w.en, 'en']], null, r ? { rate: r } : undefined); }
+      c.querySelector('#wdPlay').addEventListener('click', function () { play(); });
+      c.querySelector('#wdSlow').addEventListener('click', function () { play(.65); });
+      function hintLabel() {
+        hb.textContent = '💡 ' + (hint === 0 ? T('تلميح: المعنى', 'Hint: meaning') : hint === 1 ? T('تلميح: اختيارات', 'Hint: choices') : letters === 0 ? T('تلميح: أوّل حرف', 'Hint: first letter') : T('حرف آخر', 'One more letter'));
+      }
+      hintLabel();
+      function mark() { if (!struggled[key]) { struggled[key] = w; order.push(key); } }
+      function solved() {
+        locked = true; var clean = !helped && wrong === 0;
+        if (round === 1 && clean) firstClean++;
+        if (!clean) mark();
+        if (round > 1 && clean) w.done = true;               /* أتقنها بلا تلميح ولا خطأ في جولة الإعادة */
+        ctx.beep(true);
+        fb.innerHTML = '<div class="cheer ok">' + (clean ? T('صحيح من أوّل مرة! 🌟', 'Perfect first try! 🌟') : T('أحسنت! 👏', 'Well done! 👏')) + '</div><div class="dfb"><bdi dir="ltr">' + ctx.esc(w.en) + '</bdi> = ' + ctx.esc(w.ar || '') + '</div>';
+        opts.innerHTML = ''; clue.textContent = ''; inp.disabled = true; c.querySelector('#wdChk').disabled = true; hb.disabled = true;
+        c.appendChild(ctx.nextBtn(idx + 1 < queue.length ? T('التالي', 'Next') : T('التالي ▸', 'Next ▸'), function () { idx++; show(); }));
+      }
+      function bad() {
+        ctx.beep(false); wrong++; mark();
+        if (wrong === 1 && ctx.rec && round === 1) ctx.rec({ q: 'Spell the word that means “' + (w.ar || w.en) + '”', o: [w.en], a: 0, why: w.en + ' = ' + (w.ar || '') });
+        if (wrong >= 4) {                                   /* لئلّا يعلق الطالب: تُكشف الكلمة بعد أربع محاولات خاطئة */
+          locked = true; fb.innerHTML = '<div class="cheer no">' + T('الكلمة الصحيحة:', 'The correct word:') + '</div><div class="dfb"><bdi dir="ltr">' + ctx.esc(w.en) + '</bdi> = ' + ctx.esc(w.ar || '') + '</div>';
+          play(); opts.innerHTML = ''; inp.disabled = true; c.querySelector('#wdChk').disabled = true; hb.disabled = true;
+          c.appendChild(ctx.nextBtn(T('التالي', 'Next'), function () { idx++; show(); }));
+        } else fb.innerHTML = '<div class="cheer no">' + T('حاول مرة أخرى 💪 — جرّب تلميحاً', 'Try again 💪 — try a hint') + '</div>';
+      }
+      function chk() {
+        if (locked) return; var v = norm(inp.value);
+        if (!v) { if (cfg.toast) cfg.toast(T('اكتب ما سمعته أولاً', 'Type what you heard first')); return; }
+        if (v === norm(w.en)) solved(); else bad();
+      }
+      c.querySelector('#wdChk').addEventListener('click', chk);
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') chk(); });
+      hb.addEventListener('click', function () {
+        if (locked) return; helped = true; mark();
+        if (hint === 0) { hint = 1; clue.innerHTML = '💡 ' + T('المعنى: ', 'Meaning: ') + '<b>' + ctx.esc(w.ar || '—') + '</b>'; }
+        else if (hint === 1) {
+          hint = 2;
+          var dis = misspell(w.en).slice(0, 2), others = ctx.shuffle((ctx.items || []).filter(function (x) { return x.en.toLowerCase() !== key; }));
+          for (var k = 0; dis.length < 3 && k < others.length; k++) if (dis.indexOf(others[k].en) < 0) dis.push(others[k].en);
+          var os = ctx.shuffle([w.en].concat(dis.slice(0, 3)));
+          opts.innerHTML = '<div class="qopts" dir="ltr">' + os.map(function (x, i) { return '<button type="button" data-k="' + i + '">' + ctx.esc(x) + '</button>'; }).join('') + '</div>';
+          opts.querySelectorAll('button').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (locked) return;
+              if (b.textContent === w.en) { b.classList.add('ok'); inp.value = w.en; solved(); } else { b.classList.add('no'); b.disabled = true; ctx.beep(false); wrong++; mark(); }
+            });
+          });
+        } else {
+          letters = Math.min(letters + 1, w.en.replace(/[^a-z0-9]/ig, '').length);
+          clue.innerHTML = '💡 ' + T('المعنى: ', 'Meaning: ') + '<b>' + ctx.esc(w.ar || '—') + '</b><div class="se-big" dir="ltr" style="font-size:1.35rem;letter-spacing:.08em;white-space:nowrap;overflow-x:auto">' + ctx.esc(mask(w.en, letters)) + '</div>';
+        }
+        hintLabel(); inp.focus();
+      });
+      setTimeout(function () { play(); }, 120);
+    }
+    start();
+  }
+
   S.activity = function (name, root, ctx) {
-    if (name === 'lch') listenChoose(root, ctx);
+    if (name === 'wdict') wordDictation(root, ctx);
+    else if (name === 'lch') listenChoose(root, ctx);
     else if (name === 'say') sayIt(root, ctx);
   };
 })();
