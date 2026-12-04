@@ -41,27 +41,27 @@ def split(d: str) -> bool:
     out = ROOT / d / "10"
     f = out / "index.html"
     s = f.read_text(encoding="utf-8")
-    if "lib/app.js" in s:
-        print(f"   {d}/10: مفصول أصلاً")
-        return False
     (out / "lib").mkdir(exist_ok=True)
+    changed = False
 
     # 1) القاموس
     m = re.search(r"<script>(window\.EN_DICT=Object\.assign.*?)</script>", s, re.S)
-    assert m, "لم أجد سكربت EN_DICT"
-    (out / "lib" / "en_dict.js").write_text(m.group(1).rstrip() + "\nwindow.__dictOK=1;\n", encoding="utf-8")
-    s = s[: m.start()] + LOADER + s[m.end():]
+    if m:
+        (out / "lib" / "en_dict.js").write_text(m.group(1).rstrip() + "\nwindow.__dictOK=1;\n", encoding="utf-8")
+        s = s[: m.start()] + LOADER + s[m.end():]
+        changed = True
 
-    # 2) سكربت التطبيق وما بعده من السكربتات المضمَّنة
-    app = None
-    for m in SCRIPT.finditer(s):
-        if not m.group(1) and len(m.group(2)) > 300000:
-            app = m
-            break
-    assert app, "لم أجد سكربت التطبيق"
-    assert "function LG(" in app.group(2)[:200]
+    # 2) سكربت التطبيق وما بعده من السكربتات المضمَّنة (إن كان التطبيق مفصولاً أصلاً: ما أُعيد حقنه بعده فقط، مثل أدوات الطالب)
+    TAG = '<script src="lib/app.js" defer></script>'
+    if TAG in s:
+        start = s.index(TAG) + len(TAG)
+    else:
+        app = next((m for m in SCRIPT.finditer(s) if not m.group(1) and len(m.group(2)) > 300000), None)
+        assert app, "لم أجد سكربت التطبيق"
+        assert "function LG(" in app.group(2)[:200]
+        start = app.start()
     end = s.rindex("</body>")
-    head, tail = s[: app.start()], s[app.start():end]
+    head, tail = s[:start], s[start:end]
     files = {}
     used = set()
 
@@ -69,27 +69,27 @@ def split(d: str) -> bool:
         attrs, body = m.group(1), m.group(2)
         if attrs or not body.strip() or (len(body) < 2000 and "serviceWorker" in body):
             return m.group(0)                       # خارجية/JSON/تسجيل عامل الخدمة: كما هي
-        if m is app or m.group(0) == app_txt:
-            name = "app"
-        else:
-            name = next((n for k, n in NAMES if k in body), None)
-            if name is None or name in used:
-                name = f"post{len(used)}"
+        name = "app" if "function LG(" in body[:200] else next((n for k, n in NAMES if k in body), None)
+        if name is None or name in used:
+            name = f"post{len(used)}"
         used.add(name)
         files[name] = body
         return f'<script src="lib/{name}.js" defer></script>'
 
-    app_txt = app.group(0)
     tail = SCRIPT.sub(conv, tail)
     for n, body in files.items():
         (out / "lib" / f"{n}.js").write_text(body.strip("\n") + "\n", encoding="utf-8")
     s = head + tail + s[end:]
+    changed = changed or bool(files)
+    if not changed:
+        print(f"   {d}/10: مفصول أصلاً")
+        return False
     f.write_text(s, encoding="utf-8")
 
     # 3) precache.json وsw.js
     pj = out / "precache.json"
     pc = json.loads(pj.read_text(encoding="utf-8"))
-    for n in ["en_dict"] + sorted(files):
+    for n in ["en_dict"] + sorted(set(files) | {"app"}):
         p = f"./lib/{n}.js"
         if p not in pc["files"]:
             pc["files"].append(p)

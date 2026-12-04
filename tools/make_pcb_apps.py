@@ -278,12 +278,15 @@ def build(src: Path) -> None:
     subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'lazy_img.py')], check=True)   # صور كسولة
     # ضغط صور التطبيق بأمان (يتجاوز ما لا يوفّر ≥12% مع حفظ الجودة)
     subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'optimize_assets.py'), '--apply', f'{d}/10'], check=True)
+    # آخر خطوة: السكربتان الضخمان (قاموس الترجمة وسكربت التطبيق) إلى lib/*.js بـdefer لتسريع أول رسم (tools/pcb_split.py)
+    subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'pcb_split.py'), d], check=True)
 
 
 def inject_tools(out: Path, d: str) -> None:
     """أدوات الطالب (بحث/مفضّلة/ملاحظات/حاسبة) من tools/sci_tools.js؛ آمنة للتكرار."""
     f = out / "index.html"
     s = f.read_text(encoding="utf-8")
+    s = s.replace('<script src="lib/tools.js" defer></script>', '')   # بعد pcb_split.py: أعد الحقن مضمَّناً ثم أعد الفصل (--tools-only يفعل ذلك)
     a = s.find("<script>/* أدوات الطالب:")
     if a >= 0:                       # أعد الحقن بأحدث نسخة
         b = s.index("</script>", a) + len("</script>")
@@ -300,6 +303,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "--tools-only":
         for _d in ("physics", "chemistry", "biology"):
             inject_tools(ROOT / _d / "10", _d)
+            subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'pcb_split.py'), _d], check=True)   # يعيد tools.js إلى ملفٍّ خارجي
         sys.exit(0)
     for a in sys.argv[1:]:
         build(Path(a))
