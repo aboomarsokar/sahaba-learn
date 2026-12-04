@@ -48,7 +48,7 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
     console.log(`مجموع ما يملؤه precache: ${c.rows.reduce((a, x) => a + x.mb, 0).toFixed(1)} م.ب عبر ${c.rows.reduce((a, x) => a + x.files, 0)} ملفاً`);
   }
   // ٣) التشكيل
-  if (want('tts')) {
+  if (want('tts') && process.env.QA_TTS) {   // القراءة الصوتية أُزيلت من العربية/العلوم/الرياضيات؛ يُفعَّل بـ QA_TTS=1 إن أُعيدت
     sec('اتّساق التشكيل (tashkeel ↔ units ↔ tts-map)');
     const r = run('python3', ['-I', 'tools/qa/tts_consistency.py']);
     console.log((r.stdout || '').trim()); const ok = r.status === 0; rec('tts', 'tts_consistency.py', ok, lastLine(r));

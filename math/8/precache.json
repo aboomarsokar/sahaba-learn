@@ -12,7 +12,6 @@
 "../../shared/fonts/IBMPlexSansArabic-Regular.woff2",
 "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
 "../../shared/icons/portal-192.png",
-"../../shared/icons/portal-512.png",
-"./tts-map.js"
+"../../shared/icons/portal-512.png"
 ]
 }
