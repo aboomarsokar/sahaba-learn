@@ -25,7 +25,7 @@ def q(s: str) -> str:
 
 
 def main() -> None:
-    src, dst = ROOT / "islamic" / "9", ROOT / "islamic" / "5"
+    src, dst = ROOT / "islamic" / "9", ROOT / "islamic" / "8"
     S = json.load(open(C8 / "structure.json", encoding="utf-8"))
     L = json.load(open(ROOT / "tools" / "content8" / "links.json", encoding="utf-8"))
     _m = re.search(r'const V = P \+ "v(\d+)"', (dst / "sw.js").read_text(encoding="utf-8")) if (dst / "sw.js").exists() else None
