@@ -102,6 +102,7 @@ def main() -> None:
     h = h.replace(old_links.group(0), "var LINKS={\n    book:{1:'%s',2:'%s'},\n    pack:{all:'%s'}\n  };" % (LINKS["book1"], LINKS["book2"], LINKS["pack"]))
     assert h.count("var NU=12,TERMS={1:[1,6],2:[7,12]};") == 1
     h = h.replace("var NU=12,TERMS={1:[1,6],2:[7,12]};", "var NU=14,TERMS={1:[1,7],2:[8,14]};").replace("/* 12 وحدة: الفصل الأول 1–6، والفصل الثاني 7–12 */", "/* 14 وحدة: الفصل الأول 1–7، والفصل الثاني 8–14 */")
+    h = h.replace("الوحدات 1–6، والثاني 7–12", "الوحدات 1–7، والثاني 8–14")
     tag12 = '<script src="data/summaries-u12.js"></script>'
     assert h.count(tag12) == 1
     h = h.replace(tag12, tag12 + "\n" + "\n".join('<script src="data/summaries-u%d.js"></script>' % n for n in (13, 14)))
