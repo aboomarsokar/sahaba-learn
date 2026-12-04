@@ -2,9 +2,10 @@ const V='math10-b74a6cabe0',FILES=['./','./index.html','./manifest.json','./icon
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('math10-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 // من الذاكرة أولاً (يعمل بلا إنترنت)، وتُحدَّث النسخة في الخلفية كلّما وُجد اتصال
+const own=(q,o)=>caches.open(V).then(c=>c.match(q,o)); // ذاكرة هذا التطبيق وحدها: caches.match العامّة تبحث في ذواكر كل المواد فتعيد نسخاً قديمة من shared/
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||e.request.cache==='no-store')return;
-e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(hit=>{const net=fetch(e.request).then(r=>{if(r&&r.ok)caches.open(V).then(c=>c.put(e.request,r.clone()));return r}).catch(()=>hit);
-return hit||net||caches.match('./index.html')}))});
+e.respondWith(own(e.request,{ignoreSearch:true}).then(hit=>{const net=fetch(e.request).then(r=>{if(r&&r.ok)caches.open(V).then(c=>c.put(e.request,r.clone()));return r}).catch(()=>hit);
+return hit||net||own('./index.html')}))});
 
 /* إشعار التحديث وهو مغلق (أندرويد/كروم لتطبيقٍ مثبَّت على الشاشة الرئيسية): فحصٌ دوريّ لنسخة الصفحة */
 const UPD='upd-math10';
