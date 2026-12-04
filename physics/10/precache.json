@@ -126,6 +126,14 @@
 "../../shared/durra.js",
 "../../shared/wisdom.js",
 "../../shared/offline.js",
-"../../shared/motion.js"
+"../../shared/motion.js",
+"./lib/en_dict.js",
+"./lib/ach.js",
+"./lib/app.js",
+"./lib/cf.js",
+"./lib/fs.js",
+"./lib/l8.js",
+"./lib/libgo.js",
+"./lib/tools.js"
 ]
 }
