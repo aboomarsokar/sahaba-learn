@@ -194,10 +194,13 @@
 "../../shared/intro.js",
 "../../shared/kinex.jpg",
 "../../shared/covers/english.webp",
-"../../shared/fonts/IBMPlexSansArabic-Regular.ttf",
-"../../shared/fonts/IBMPlexSansArabic-Bold.ttf",
+"../../shared/fonts/IBMPlexSansArabic-Regular.woff2",
+"../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
 "../../shared/wisdom.js",
 "../../shared/offline.js",
-"../../shared/motion.js"
+"../../shared/motion.js",
+"../../shared/activities_en.js",
+"../../shared/mistakes_en.js",
+"../../shared/speech_en.js"
 ]
 }

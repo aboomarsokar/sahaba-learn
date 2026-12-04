@@ -17,8 +17,8 @@ MARK = "<style id=\"ident-v1\">"
 
 CSS = MARK + r"""
 /* هوية «الصحابة» النظيفة (كما في تطبيق العربية) */
-@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 :root{--c1:#00a152;--c2:#00a152;--c3:#00a152}
 :root:not([data-theme="dark"]){--bd:#e9dfc8;--pri:#00a152;--c1b:#d3f5de;--c2b:#d3f5de;--c3b:#d3f5de}
 body{font-family:"Plex Arabic","PCB Naskh","Noto Naskh Arabic",system-ui,sans-serif;font-weight:400}
@@ -71,7 +71,7 @@ def patch(d: Path) -> str:
     pj = d / "precache.json"
     if pj.exists():
         j = json.loads(pj.read_text(encoding="utf-8"))
-        for x in ("../../shared/fonts/IBMPlexSansArabic-Regular.ttf", "../../shared/fonts/IBMPlexSansArabic-Bold.ttf", "../../shared/wisdom.js"):
+        for x in ("../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2", "../../shared/wisdom.js"):
             if x not in j["files"]:
                 j["files"].append(x)
         pj.write_text(json.dumps(j, ensure_ascii=False, indent=1), encoding="utf-8")

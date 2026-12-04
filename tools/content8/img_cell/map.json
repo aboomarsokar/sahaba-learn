@@ -1,0 +1,13 @@
+{
+"cell-animal": "c8-animal",
+"cell-plant": "c8-plant",
+"o-mito": "o8-mito",
+"o-vac": "o8-vac",
+"o-ribo": "o8-ribo",
+"o-cent": "o8-cent",
+"o-mem": "../../content5/img/o-mem",
+"o-cyt": "../../content5/img/o-cyt",
+"o-nuc": "../../content5/img/o-nuc",
+"o-wall": "../../content5/img/o-wall",
+"o-chl": "../../content5/img/o-chl"
+}

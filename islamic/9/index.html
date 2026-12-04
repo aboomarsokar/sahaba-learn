@@ -9,8 +9,8 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("../../shared/fonts/IBMPlexSansArabic-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Ruqaa";src:url("../../shared/fonts/aref-ruqaa-arabic-700.woff2") format("woff2");font-weight:700;font-display:swap}
 :root{--pri:#0a5230;--pri2:#073d22;--bg:#FAF6EB;--card:#ffffff;--ink:#0a5230;--mut:#4b7a5f;--gold:#8B4200;--bd:#EEE4DB;--onpri:#ffffff;--ok:#1f9d5c;--bad:#c9443b;--soft:#d3f5de}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -104,6 +104,7 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
 <body>
 <script src="../../shared/durra.js"></script>
 <script src="../../shared/wisdom.js"></script>
+<script src="../../shared/mistakes_isl.js"></script>
 <script src="../../shared/intro.js"></script>
 <main id="app"></main>
 <nav id="nav" aria-label="التنقّل"></nav>
@@ -205,14 +206,15 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
   function publish() {
     try {
       var done = 0, units = UNITS;
-      units.forEach(function (u) { if (u.lessons.every(function (l) { return (S.L[l.id] || {}).msBest >= 70; })) done++; });
-      var badges = []; ALL.forEach(function (l) { var s = S.L[l.id]; if (s && s.msBest >= 90) badges.push({ i: "🏅", t: l.t }); });
+      units.forEach(function (u) { if (u.lessons.every(function (l) { return IslMist.eff(l.id) >= 70; })) done++; });
+      var badges = []; ALL.forEach(function (l) { var s = S.L[l.id]; if (s && IslMist.eff(l.id) >= 90) badges.push({ i: "🏅", t: l.t }); });
       var certs = []; units.forEach(function (u) { if (S.unitDone[u.id]) certs.push({ t: "إتمام وحدة: " + u.t, d: "" }); });
-      localStorage.setItem("sahaba-ach:islamic/9", JSON.stringify({ pct: overallPct(), units: { done: done, total: units.length }, certs: certs, badges: badges, extra: ["💎 رصيد دُرّة: " + S.coins, "🛍️ عناصر مفتوحة: " + (S.owned.length + S.own.bg.length + S.own.card.length + S.own.frame.length + S.own.ach.length - 5)], updated: new Date().toISOString() }));
+      localStorage.setItem("sahaba-ach:islamic/9", JSON.stringify({ pct: overallPct(), units: { done: done, total: units.length }, certs: certs, badges: badges, extra: ["💎 رصيد دُرّة: " + S.coins, "🛠️ أخطاء صحّحتُها: " + (S.fxn || 0), "🛍️ عناصر مفتوحة: " + (S.owned.length + S.own.bg.length + S.own.card.length + S.own.frame.length + S.own.ach.length - 5)], updated: new Date().toISOString() }));
     } catch (e) {}
   }
 
   /* ---------------- التوجيه ---------------- */
+  /*isl-mist*/ IslMist.init({ getS: function () { return S; }, save: save, gain: gain, esc: esc, toAr: toAr, shuffle: shuffle, lessonMeta: lessonMeta, UNITS: UNITS });
   var R = { v: "home", term: 1, tab: "colors", prev: null };
   function route() {
     var h = decodeURIComponent(location.hash.slice(1)), p = {}; h.split("&").forEach(function (x) { var i = x.indexOf("="); if (i > 0) p[x.slice(0, i)] = x.slice(i + 1); else if (x) p.v = x; });
@@ -225,7 +227,7 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
 
   var NAV = [["home", "🏠", "الرئيسية"], ["books", "📕", "الكتب"], ["store", "💎", "المتجر"], ["progress", "📊", "تقدّمي"], ["settings", "⚙️", "الإعدادات"]];
   function drawNav() {
-    var inLesson = R.v === "lesson", nav = $("#nav"); nav.hidden = inLesson;
+    var inLesson = R.v === "lesson" || R.v === "fix" || R.v === "review", nav = $("#nav"); nav.hidden = inLesson;
     var cur = R.v === "unit" ? "home" : R.v;
     nav.innerHTML = NAV.map(function (n) { return '<button type="button" data-g="' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + "><span>" + n[1] + "</span>" + n[2] + "</button>"; }).join("");
     nav.querySelectorAll("[data-g]").forEach(function (b) { b.addEventListener("click", function () { go(b.dataset.g); }); });
@@ -241,7 +243,7 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
 
   function render() {
     var app = $("#app"); window.scrollTo(0, 0); var pb = $(".pbar"); if (pb) pb.remove();
-    var f = { home: vHome, unit: vUnit, lesson: vLesson, books: vBooks, store: vStore, progress: vProgress, settings: vSettings }[R.v] || vHome;
+    var f = { home: vHome, unit: vUnit, lesson: vLesson, books: vBooks, store: vStore, progress: vProgress, settings: vSettings, mist: IslMist.vMist, fix: IslMist.vFix, review: IslMist.vReview }[R.v] || vHome;
     f(app); drawNav();
   }
 
@@ -259,11 +261,12 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
     var h = top("التربية الإسلامية • الصف التاسع");
     h += helloCard(pct, nm);
     h += wisdomCard();
+    h += IslMist.cards();
     h += '<div class="tabs">' + D.terms.map(function (t) { return '<button class="tab" type="button" data-t="' + t.id + '" aria-pressed="' + (t.id === R.term) + '">' + t.name + "</button>"; }).join("") + "</div>";
     h += '<a class="card book" href="' + esc(term.book) + '" target="_blank" rel="noopener"><span class="bi">📕</span><span><b>الكتاب المدرسي — ' + term.name + "</b><small>افتح الكتاب (يحتاج إنترنت)</small></span></a>";
     if (term.units.length) {
       h += '<div class="units">' + term.units.map(function (u) {
-        var p = unitPct(u), c = u.lessons.filter(function (l) { return (S.L[l.id] || {}).msBest >= 70; }).length;
+        var p = unitPct(u), c = u.lessons.filter(function (l) { return IslMist.eff(l.id) >= 70; }).length;
         return '<button class="uc" type="button" data-u="' + u.id + '"><span class="ic">' + u.ic + '</span><span class="tx"><b>الوحدة ' + toAr(unitNo(u)) + ": " + esc(u.t) + "</b><small>" + toAr(c) + " من " + toAr(u.lessons.length) + ' دروس متقنة • ' + toAr(p) + '٪</small><div class="bar"><i style="width:' + p + '%"></i></div></span><span class="chev">‹</span></button>';
       }).join("") + "</div>";
     } else h += '<div class="card empty">المحتوى التفاعلي لهذا الفصل سيُضاف قريباً، ويمكنك الآن فتح كتابه من الزرّ أعلاه.</div>';
@@ -387,7 +390,7 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
     show();
   }
   function prep(arr, lid, mode) { return arr.map(function (q, k) { return { q0: q, id: lid + ":" + mode + ":" + k }; }); }
-  function recordMistakes(qs, mist) { mist.forEach(function (k) { var q = qs[k], m = S.mis[q.id] || (S.mis[q.id] = { n: 0, q: q.q0.q, l: q.id.split(":")[0] }); m.n++; }); }
+  function recordMistakes(qs, mist) { mist.forEach(function (k) { var q = qs[k], m = S.mis[q.id] || (S.mis[q.id] = { n: 0, q: q.q0.q, l: q.id.split(":")[0] }); m.n++; }); IslMist.record(qs, mist); }
 
   /* ---- وضع التحدّي ---- */
   function challenge(body, id, data) {
@@ -399,7 +402,7 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
         var pct = Math.round(r.score / r.total * 100), s = st(id), msg = "", first = !s.chDone;
         s.chBest = Math.max(s.chBest || 0, pct); if (pct >= 70) { if (first) { s.chDone = 1; gain(10, "نجاح في التحدّي"); msg = ""; } else msg = "<p>سبق أن ربحتَ مكافأة هذا التحدّي.</p>"; } save();
         body.innerHTML = '<div class="card res"><div class="big">' + toAr(pct) + "٪</div><h3>" + (pct >= 70 ? "أحسنت! نجحتَ في التحدّي 🎉" : "قريب جداً! حاول مرة أخرى 💪") + "</h3><p>" + toAr(Math.round(r.score * 10) / 10) + " من " + toAr(r.total) + " صحيحة</p>" + msg + '<div class="row"><button class="btn ghost" type="button" id="ag">أعد التحدّي</button><button class="btn gold" type="button" id="gm">🏆 إلى وضع الإتقان</button></div></div>';
-        $("#ag").addEventListener("click", function () { challenge(body, id, data); }); $("#gm").addEventListener("click", function () { go("lesson=" + id + "&m=ms"); });
+        IslMist.attach(body, id); $("#ag").addEventListener("click", function () { challenge(body, id, data); }); $("#gm").addEventListener("click", function () { go("lesson=" + id + "&m=ms"); });
       });
     });
   }
@@ -415,15 +418,12 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
         recordMistakes(qs, r.mist);
         var pct = Math.round(r.score / r.total * 100), s = st(id), prev = s.msBest || 0, g = [];
         s.msBest = Math.max(prev, pct); s.msTries = (s.msTries || 0) + 1;
-        if (pct >= 70 && !s.m70) { s.m70 = 1; gain(15, "إتقان الدرس (٧٠٪+)"); g.push("+١٥"); }
-        if (pct >= 90 && !s.m90) { s.m90 = 1; gain(10, "تفوّق في الإتقان (٩٠٪+)"); g.push("+١٠"); }
-        var u = UNITS.filter(function (x) { return x.id === lessonMeta(id).unit; })[0];
-        if (u && !S.unitDone[u.id] && u.lessons.every(function (l) { return (S.L[l.id] || {}).msBest >= 70; })) { S.unitDone[u.id] = 1; gain(50, "إنهاء وحدة: " + u.t); }
+        IslMist.award(id);
         save();
         var rev = r.mist.map(function (k) { var q = qs[k].q0, ans = q.t === "tf" ? (q.a ? "صحيحة" : "خاطئة") : q.t === "match" ? q.pairs.map(function (p) { return p[0] + " ← " + p[1]; }).join("، ") : q.t === "order" ? q.items.join(" ← ") : q.o[q.a];
           return '<div class="rev"><b>' + esc(q.q) + "</b>✔ " + esc(ans) + (q.why ? "<br><small>" + esc(q.why) + "</small>" : "") + "</div>"; }).join("");
         body.innerHTML = '<div class="card res"><div class="big">' + toAr(pct) + "٪</div><h3>" + level(pct) + "</h3><p>مستوى الإتقان لهذا الدرس: " + toAr(s.msBest) + "٪ (أفضل نتيجة)</p>" + (r.mist.length ? '<h3 style="margin-top:8px">راجع أخطاءك</h3><div style="text-align:start">' + rev + "</div>" : "<p>🌟 لا أخطاء! إجابات كاملة.</p>") + '<div class="row"><button class="btn ghost" type="button" id="ag">أعد الاختبار</button><button class="btn" type="button" id="bk">العودة للوحدة</button></div></div>';
-        $("#ag").addEventListener("click", function () { mastery(body, id, data); }); $("#bk").addEventListener("click", function () { go("unit=" + lessonMeta(id).unit); });
+        IslMist.attach(body, id); $("#ag").addEventListener("click", function () { mastery(body, id, data); }); $("#bk").addEventListener("click", function () { go("unit=" + lessonMeta(id).unit); });
       });
     });
   }
@@ -505,12 +505,13 @@ h1,h2,h3{margin:0;font-family:"Ruqaa","Plex Arabic",serif;color:var(--pri2)}
 
   /* ---------------- تقدّمي ---------------- */
   function vProgress(app) {
-    var mastered = ALL.filter(function (l) { return (S.L[l.id] || {}).msBest >= 70; }).length, learned = ALL.filter(function (l) { return (S.L[l.id] || {}).learn; }).length;
+    var mastered = ALL.filter(function (l) { return IslMist.eff(l.id) >= 70; }).length, learned = ALL.filter(function (l) { return (S.L[l.id] || {}).learn; }).length;
     var tried = ALL.filter(function (l) { return (S.L[l.id] || {}).msBest; }), avg = tried.length ? Math.round(tried.reduce(function (a, l) { return a + S.L[l.id].msBest; }, 0) / tried.length) : 0;
     var h = top("تقدّمي").replace('data-back', 'data-back');
     h += '<div class="stat"><div class="card"><b>' + toAr(overallPct()) + '٪</b><small>التقدّم الكلّي</small></div><div class="card"><b>' + toAr(learned) + "/" + toAr(ALL.length) + "</b><small>دروس أتممتُ تعلّمها</small></div><div class=\"card\"><b>" + toAr(mastered) + '</b><small>دروس متقنة (٧٠٪+)</small></div><div class="card"><b>' + toAr(avg) + "٪</b><small>متوسط نتائج الإتقان</small></div></div>";
     h += helloCard(overallPct(), userName(), "margin-top:12px;");
-    if (S.sel.ach === "medals") h += '<div class="card"><h3>لوحة الأوسمة 🏅</h3><div class="medals">' + ALL.map(function (l, n) { var m = (S.L[l.id] || {}).msBest || 0; return '<div class="medal ' + (m >= 90 ? "g" : m >= 70 ? "s" : "") + '" title="' + esc(l.t) + '">' + toAr(n + 1) + "</div>"; }).join("") + '</div><p class="empty" style="padding:8px 0 0">ذهبي ≥٩٠٪ • فضّي ≥٧٠٪</p></div>';
+    h += IslMist.cards();
+    if (S.sel.ach === "medals") h += '<div class="card"><h3>لوحة الأوسمة 🏅</h3><div class="medals">' + ALL.map(function (l, n) { var m = IslMist.eff(l.id); return '<div class="medal ' + (m >= 90 ? "g" : m >= 70 ? "s" : "") + '" title="' + esc(l.t) + '">' + toAr(n + 1) + "</div>"; }).join("") + '</div><p class="empty" style="padding:8px 0 0">ذهبي ≥٩٠٪ • فضّي ≥٧٠٪</p></div>';
     else if (S.sel.ach === "path") h += '<div class="card"><h3>مسار الرحلة 🧭</h3><div class="path">' + UNITS.map(function (u) { var p = unitPct(u); return '<div class="pn' + (p >= 70 ? " on" : "") + '"><b>' + (u.id > 6 ? "ف٢ " : "") + toAr(unitNo(u)) + ". " + esc(u.t) + '</b> <small style="color:var(--mut)">' + toAr(p) + '٪</small></div>'; }).join("") + "</div></div>";
     else     h += '<div class="card" style="margin-top:12px"><h3>الوحدات</h3>' + UNITS.map(function (u) { var p = unitPct(u); return "<p style=\"margin:8px 0 0\"><b>" + (u.id > 6 ? "ف٢ " : "") + toAr(unitNo(u)) + ". " + esc(u.t) + '</b> <small style="color:var(--mut)">' + toAr(p) + '٪</small><span class="bar"><i style="width:' + p + '%"></i></span></p>'; }).join("") + "</div>";
     var ms = Object.keys(S.mis).map(function (k) { return S.mis[k]; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 6);

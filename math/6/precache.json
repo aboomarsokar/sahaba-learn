@@ -1,0 +1,17 @@
+{
+"files": [
+"./index.html",
+"./manifest.webmanifest",
+"../../shared/durra.js",
+"../../shared/wisdom.js",
+"../../shared/intro.js",
+"../../shared/kinex.jpg",
+"../../shared/update-notify.js",
+"../../shared/offline.js",
+"../../shared/motion.js",
+"../../shared/fonts/IBMPlexSansArabic-Regular.woff2",
+"../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
+"../../shared/icons/portal-192.png",
+"../../shared/icons/portal-512.png"
+]
+}

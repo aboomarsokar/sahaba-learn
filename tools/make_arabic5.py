@@ -78,6 +78,9 @@ def main() -> None:
     (dst / "sw.js").write_text(sw, encoding="utf-8")
     m = dst / "manifest.webmanifest"
     m.write_text(m.read_text(encoding="utf-8").replace("التاسع", "الخامس"), encoding="utf-8")
+    import subprocess   # الأنشطة التفاعلية: تُنسخ مع قالب التاسع ثم تُستبدل ببيانات الخامس (tools/arabic_act/act-5.json)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "arabic_act" / "wire.py"), "5"], check=True)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "arabic_act" / "wire_mist.py"), "5"], check=True)   # هيا نصحّح أخطاءنا (shared/mistakes_ar.js)
     nq = sum(len(v) for v in quiz.values())
     print(f"▶ arabic/5: {len(units)} وحدات، {sum(len(d['items']) for d in units)} درساً، {nq} سؤالاً")
 
