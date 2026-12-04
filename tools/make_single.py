@@ -46,7 +46,7 @@ def render(app: str, fonts: bool = True) -> str:
     if fonts:
         s = re.sub(r'url\("(\.\./\.\./shared/fonts/[^"]+\.ttf)"\)', lambda m: f'url("{b64((d / m.group(1)).resolve(), "font/ttf")}")', s)
     else:
-        s = s.replace('url("../../shared/fonts/IBMPlexSansArabic-Regular.ttf")', 'url("@@FONT_REG@@")').replace('url("../../shared/fonts/IBMPlexSansArabic-Bold.ttf")', 'url("@@FONT_BOLD@@")')
+        s = s.replace('url("../../shared/fonts/IBMPlexSansArabic-Regular.woff2")', 'url("@@FONT_REG@@")').replace('url("../../shared/fonts/IBMPlexSansArabic-Bold.woff2")', 'url("@@FONT_BOLD@@")')
     s = re.sub(r'(["\'])\.\./\.\./shared/kinex\.jpg\1', lambda m: m.group(1) + b64(ROOT / "shared" / "kinex.jpg", "image/jpeg") + m.group(1), s)
     s = re.sub(r'<link rel="(?:manifest|icon|apple-touch-icon)"[^>]*>', "", s)
     s = "\n".join(("" if ("serviceWorker" in ln and "register(" in ln and len(ln) < 400) else ln) for ln in s.split("\n"))
