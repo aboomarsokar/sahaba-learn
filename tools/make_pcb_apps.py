@@ -280,6 +280,7 @@ def build(src: Path) -> None:
     subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'optimize_assets.py'), '--apply', f'{d}/10'], check=True)
     # آخر خطوة: السكربتان الضخمان (قاموس الترجمة وسكربت التطبيق) إلى lib/*.js بـdefer لتسريع أول رسم (tools/pcb_split.py)
     subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'pcb_split.py'), d], check=True)
+    subprocess.run([sys.executable, '-I', str(ROOT / 'tools' / 'pcb_rename.py'), d], check=True)   # اسم المادة بدل PCB للطالب
 
 
 def inject_tools(out: Path, d: str) -> None:
