@@ -20,6 +20,8 @@
 "../../shared/motion.js",
 "./data/act.js",
 "../../shared/activities_ar.js",
-"../../shared/mistakes_ar.js"
+"../../shared/mistakes_ar.js",
+"./glossary.js",
+"../../shared/glossary.js"
 ]
 }

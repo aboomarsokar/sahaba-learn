@@ -20,6 +20,7 @@
 "./data/summaries-u9.js",
 "./fonts/aref-ruqaa-arabic-700.woff2",
 "./fonts/cinzel-latin-700.woff2",
+"./glossary.js",
 "./icons/apple-touch-icon.png",
 "./icons/icon-192.png",
 "./icons/icon-512.png",
@@ -201,6 +202,7 @@
 "../../shared/motion.js",
 "../../shared/activities_en.js",
 "../../shared/mistakes_en.js",
-"../../shared/speech_en.js"
+"../../shared/speech_en.js",
+"../../shared/glossary.js"
 ]
 }

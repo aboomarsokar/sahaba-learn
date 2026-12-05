@@ -5,6 +5,7 @@
 "./data/dict.js",
 "./data/quiz.js",
 "./data/wisdom.js",
+"./glossary.js",
 "./icon-192.png",
 "./icon-512.png",
 "./index.html",
@@ -20,6 +21,6 @@
 "../../shared/wisdom.js",
 "../../shared/offline.js",
 "../../shared/motion.js",
-"../../shared/mistakes_ar.js"
+"../../shared/glossary.js"
 ]
 }

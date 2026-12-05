@@ -41,6 +41,8 @@ def gen(app: str) -> None:
             continue
         files.append("./" + rel.as_posix())
     files += EXTRAS.get(app, [])
+    if (d / "glossary.js").is_file() and "../../shared/glossary.js" not in files:
+        files.append("../../shared/glossary.js")   # قاموس المصطلحات المشترك
     for f in EXTRAS.get(app, []):
         assert (d / f).resolve().is_file(), f"ملف مشترك مفقود: {f}"
     total = sum((d / f).stat().st_size for f in files)
