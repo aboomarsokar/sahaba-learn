@@ -89,6 +89,7 @@ def build(units):
     html = (ROOT / "tools" / "pack8_app.html").read_text(encoding="utf-8")
     assert html.count("/*DATA*/") == 1
     html = html.replace("/*PRIMARY*/", mp.primary_js("science6"))
+    html = html.replace("/*GLOSS*/", mp.gloss_js("science6"))
     html = html.replace("/*W3MORE*/", mp.cell_js(c))
     html = html.replace("/*W3GRADE*/", mp.w3grade(c["dir"]))
     html = html.replace("/*DATA*/", "window.SCI=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";").replace("__NAME__", c["name"]).replace("__GRADE__", c["gradeName"])
@@ -102,7 +103,7 @@ def build(units):
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v14"'), encoding="utf-8")
+    (out / "sw.js").write_text(mp.SW.replace("sci8-", c["pre"]).replace("العلوم العامة (الثامن)", c["name"] + " (السادس)").replace('P + "v4"', 'P + "v15"'), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
