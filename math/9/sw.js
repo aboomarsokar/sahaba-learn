@@ -1,6 +1,6 @@
 /* عامل خدمة الرياضيات (الثامن): يعمل بعد أول زيارة بلا إنترنت. يحذف ذاكرته وحدها (math9-). */
 const P = "math9-";
-const V = P + "v16";
+const V = P + "v17";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
