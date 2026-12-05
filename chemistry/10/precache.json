@@ -140,6 +140,8 @@
 "./lib/fs.js",
 "./lib/l8.js",
 "./lib/libgo.js",
-"./lib/tools.js"
+"./lib/tools.js",
+"./glossary.js",
+"../../shared/glossary.js"
 ]
 }

@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 MARK = "<!--gloss-->"
 TAGS = MARK + '<script src="glossary.js" defer></script><script src="../../shared/glossary.js" defer></script>'
 APPS = ["islamic/5", "islamic/7", "islamic/8", "islamic/9", "islamic/10", "arabic/5", "arabic/6", "arabic/8", "arabic/9", "arabic/10",
-        "english/5", "english/8", "english/9", "english/10"]
+        "english/5", "english/8", "english/9", "english/10", "physics/10", "chemistry/10", "biology/10"]
 AR = re.compile(r"[ً-ٰۖ-ۭـ]")
 
 
@@ -56,6 +56,31 @@ def english(d):
     return "Words & Grammar", "en", items
 
 
+PCB_DROP = ("تطبيقاته", "المساحة (", "الحجم (", "مواصفات", "تحضّر", "حوّل", "يتفاعل", "يكوّن", "بعبارة", "تعتمد", "للتمييز", "الحاجة", "المقصود", "الغرض",
+            "المكونات الأساسية", "الوظيفة", "التركيب", "وظائفها", "العلاقة", "علاقته", "أهميته", "تركيبها", "مراحلها", "الشكلي", "الجيني", "التسمية", "التشكل",
+            "الخصائص", "التفاعلات", "الخشنة", "كيميائياً", "العامل المؤثر", "موقعه", "توزيعه", "الحالة واللون", "متطابقة", "غير متطابقة", "المعلومات الوراثية",
+            "السلسلتان", "مواقع الارتباط", "النظام cgs", "النظام الأمريكي", "مكونات السيتوسول")
+
+
+def pcb(app):
+    sys.path.insert(0, str(ROOT / "tools" / "glossary"))
+    import make_primary as MP
+    nm = {"physics": "PHYS", "chemistry": "CHEM", "biology": "BIO"}[app.split("/")[0]]
+    r = subprocess.run(["node", str(ROOT / "tools" / "glossary" / "ex_pcb.js"), str(ROOT / app), nm], capture_output=True, text=True, check=True)
+    d = json.loads(r.stdout)
+    items = []
+    for un in d["data"]:
+        for ls in un:
+            for ln in ls["e"]:
+                if ln[:2] in ("? ", "# ") or ln.startswith("|"):
+                    continue
+                m = re.match(r"^(?:[-!]\s*)?([^:：]{2,40})[:：]\s*(.{14,})$", ln)
+                t = MP.ok_term(m.group(1)) if m else None
+                if t and not any(t.startswith(x) for x in PCB_DROP):
+                    items.append({"t": t, "d": MP.clip(m.group(2)), "r": ls["t"]})
+    return "مصطلحاتي", "ar", items
+
+
 def dedupe(items):
     seen, out = set(), []
     for e in items:
@@ -69,7 +94,7 @@ def dedupe(items):
 
 def wire(app):
     fam = app.split("/")[0]
-    title, lang, items = {"islamic": islamic, "arabic": arabic, "english": english}[fam](load(app))
+    title, lang, items = {"islamic": islamic, "arabic": arabic, "english": english, "physics": pcb, "chemistry": pcb, "biology": pcb}[fam](app if fam in ("physics", "chemistry", "biology") else load(app))
     items = dedupe(items)
     if not items:
         print("— %s: لا مصطلحات" % app); return

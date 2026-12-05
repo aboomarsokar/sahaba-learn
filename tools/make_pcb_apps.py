@@ -307,3 +307,5 @@ if __name__ == "__main__":
         sys.exit(0)
     for a in sys.argv[1:]:
         build(Path(a))
+    # قاموس المصطلحات (زرّ 📖 وglossary.js): يُعاد ربطه بعد كلّ توليد
+    subprocess.run([sys.executable, str(ROOT / "tools" / "glossary" / "wire_c.py"), "physics/10", "chemistry/10", "biology/10"], check=True)
