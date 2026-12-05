@@ -278,7 +278,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .dc h3{margin:0 0 8px;font-size:1.15rem;color:var(--g);display:flex;align-items:center;gap:8px}.dc h3 em{font-style:normal;background:var(--y);color:#3b2a08;border-radius:99px;font-size:.75rem;padding:0 9px}
 .dc h3 svg{width:34px;height:34px;flex:none}
 .dc p{margin:8px 0}.dc ul{margin:8px 0;padding-inline-start:20px}.dc li{margin:4px 0}
-/*FS-LESSON*/html:not(.prim) .dc{font-size:1.2rem;line-height:1.95}html:not(.prim) .dc h3{font-size:1.32rem}html:not(.prim) .dc h3 em{font-size:.8rem}html:not(.prim) .dc .tbl{font-size:1.08rem}html:not(.prim) .dc .ck-q{font-size:1.2rem;line-height:1.8}html:not(.prim) .dc .ck-o{font-size:1.1rem;line-height:1.7;padding:10px 12px}html:not(.prim) .dc .rq,html:not(.prim) .dc .fc{font-size:1.1rem}html:not(.prim) .dc .ck-h{font-size:1.05rem}
+.sqh{display:none!important}.sqi{animation:sqin .45s cubic-bezier(.2,.9,.3,1) both}@keyframes sqin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.sqn{display:block;margin:14px auto 4px;border:0;border-radius:99px;background:var(--g);color:#fff;font-weight:700;font-size:1.1rem;padding:11px 30px;box-shadow:0 5px 14px rgba(0,100,50,.35)}.sqn[disabled]{opacity:.4;box-shadow:none}@media(prefers-reduced-motion:reduce){.sqi{animation:none}}/*FS-LESSON*/html:not(.prim) .dc{font-size:1.2rem;line-height:1.95}html:not(.prim) .dc h3{font-size:1.32rem}html:not(.prim) .dc h3 em{font-size:.8rem}html:not(.prim) .dc .tbl{font-size:1.08rem}html:not(.prim) .dc .ck-q{font-size:1.2rem;line-height:1.8}html:not(.prim) .dc .ck-o{font-size:1.1rem;line-height:1.7;padding:10px 12px}html:not(.prim) .dc .rq,html:not(.prim) .dc .fc{font-size:1.1rem}html:not(.prim) .dc .ck-h{font-size:1.05rem}
 .fcs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
 .fc{display:grid;perspective:700px;border:0;background:none;padding:0;text-align:center}.fc.wide{grid-column:1/-1}
 .fc>span{grid-area:1/1;backface-visibility:hidden;transition:transform .45s;border-radius:16px;padding:10px 8px;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:78px}
@@ -419,9 +419,21 @@ function blkI(b){
  if(b.t=="ex"){var sp=b.v.split("||");return '<button class="ex2" type="button" data-ia><span class="hd2">✍️ '+esc(sp[0].trim())+(sp.length>1?'<small style="display:block;color:var(--mut)">فكّر في الحلّ ثم اضغط لترى الخطوات</small>':'<small style="display:block;color:var(--mut)">اضغط لترى</small>')+'</span><span class="bd2">'+(sp.length>1?'<b style="display:block;color:var(--mut);font-weight:400">'+esc(sp[0].trim())+'</b>'+esc(sp.slice(1).join("||").trim()):esc(b.v))+'</span></button>'}
  if(b.t=="tb")return '<div class="tbw" data-ia><table class="tbl">'+b.v.map(function(r,i){return '<tr>'+r.map(function(c,j){return i&&j?'<td class="mk">'+esc(c)+'</td>':(i?'<td>':'<th>')+esc(c)+(i?'</td>':'</th>')}).join("")+'</tr>'}).join("")+'</table><button class="tbs" type="button">أظهر الكل</button></div>';
  return '<p class="ip">'+cloze(b.v)+'</p>'}
-function iaProg(c){if(!c)return;var all=c.querySelectorAll("[data-ia]"),d=c.querySelectorAll("[data-ia].done"),n=all.length,bar=c.querySelector(".ipb i"),t=c.querySelector(".ipt");if(!n)return;bar.style.width=Math.round(d.length*100/n)+"%";t.textContent=d.length==n?"✨ أحسنت! أكملتَ هذه البطاقة":"تفاعلتَ مع "+ar(d.length)+" من "+ar(n)+" — اضغط على العناصر";
+function iaProg(c){if(!c)return;var all=c.querySelectorAll("[data-ia]"),d=c.querySelectorAll("[data-ia].done"),n=all.length,bar=c.querySelector(".ipb i"),t=c.querySelector(".ipt");if(!n)return;bar.style.width=Math.round(d.length*100/n)+"%";t.textContent=d.length==n?"✨ أحسنت! أكملتَ هذه البطاقة":"أنجز ما أمامك ثم اضغط «تابع»";
  var k="s|"+c.dataset.k;if(d.length==n&&CFG.primary&&window.PRIM)PRIM.done(c);if(d.length==n&&c.dataset.k&&!S.chk[k]){S.chk[k]=1;S.xp+=3;save()}}
-function iaDone(el){if(!el.classList.contains("done")){el.classList.add("done");iaProg(el.closest(".dc"))}}
+var sqF=null;
+function iaDone(el){if(!el.classList.contains("done")){el.classList.add("done");iaProg(el.closest(".dc"));if(sqF)sqF()}}
+/* خطوات متتابعة داخل البطاقة (غير الابتدائي): كلّ خطوة نصّ قصير ثم نشاطه، و«تابع» لا تعمل قبل إنجازه */
+function seq(card){sqF=null;if(!card||!card.dataset.k)return;var kids=[].slice.call(card.children),st=0;kids.forEach(function(e,i){if(e.classList.contains("ipt"))st=i+1});var units=kids.slice(st);
+ function isG(u){return u.hasAttribute("data-ia")||!!u.querySelector("[data-ia]")}
+ var steps=[],cu=[];units.forEach(function(u){cu.push(u);if(isG(u)){steps.push(cu);cu=[]}});if(cu.length){if(steps.length)steps[steps.length-1]=steps[steps.length-1].concat(cu);else steps.push(cu)}
+ if(steps.length<2)return;
+ function sd(i){return steps[i].every(function(u){var a=u.hasAttribute("data-ia")?[u]:[].slice.call(u.querySelectorAll("[data-ia]"));return a.every(function(x){return x.classList.contains("done")})})}
+ steps.forEach(function(g,i){if(i)g.forEach(function(u){u.classList.add("sqh")})});
+ var btn=document.createElement("button");btn.type="button";btn.className="sqn";btn.textContent="تابع ▾";btn.disabled=true;card.appendChild(btn);var c=0;
+ function chk(){if(!btn.isConnected)return;btn.disabled=!sd(c)}
+ sqF=chk;
+ btn.onclick=function(){if(!sd(c))return;c++;steps[c].forEach(function(u){u.classList.remove("sqh");u.classList.add("sqi")});if(c>=steps.length-1){btn.remove();sqF=null}else{card.appendChild(btn);btn.disabled=true}try{steps[c][0].scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}}}
 function iaWire(){
  [].forEach.call(document.querySelectorAll("#deck .fc"),function(b){b.onclick=function(){b.classList.toggle("on");iaDone(b)}});
  [].forEach.call(document.querySelectorAll("#deck .pt"),function(b){b.onclick=function(){iaDone(b)}});
@@ -453,7 +465,7 @@ function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();
   [].forEach.call(document.querySelectorAll(".chk"),function(c){var q=chk[+c.dataset.i],key=u+"-"+l+"|"+q.q;[].forEach.call(c.querySelectorAll(".ck-o"),function(b){b.onclick=function(){if(c.dataset.done)return;c.dataset.done=1;iaDone(c);var j=+b.dataset.j,ok=j==q.a;
    [].forEach.call(c.querySelectorAll(".ck-o"),function(o,k){if(k==q.a)o.classList.add("ok");else if(k==j)o.classList.add("bad")});
    var f=c.querySelector(".ck-f");if(ok){var add=!S.chk[key];f.innerHTML=(CFG.primary&&window.PRIM?PRIM.kx(1):"✅ أحسنت!")+(add?" +٢ نقطة":"");if(add){S.chk[key]=1;S.xp+=2;save()}}else f.innerHTML=(CFG.primary&&window.PRIM?PRIM.kx(0):"")+"💡 "+esc((ls.hints||{})[q.q]||("الجواب الصحيح: «"+q.o[q.a]+"»"))}})});
-  iaWire();if(CFG.primary&&window.PRIM)PRIM.after(ls,$("#deck"));else if(CFG.tts&&window.TTS)try{TTS.decorate($("#deck"))}catch(e){}var wb=document.getElementById("wgbox");if(wb&&wk)WG[wk](wb,function(){wdone(wk+u+"-"+l,wb)});window.scrollTo(0,0)}
+  iaWire();if(!CFG.primary&&deckI>=unl)seq(document.querySelector("#deck .dc"));else sqF=null;if(CFG.primary&&window.PRIM)PRIM.after(ls,$("#deck"));else if(CFG.tts&&window.TTS)try{TTS.decorate($("#deck"))}catch(e){}var wb=document.getElementById("wgbox");if(wb&&wk)WG[wk](wb,function(){wdone(wk+u+"-"+l,wb)});window.scrollTo(0,0)}
  function go(i){if(i>deckI&&i>unl)i=unl;rev=i<deckI;deckI=Math.max(0,Math.min(n-1,i));paint();gateRefresh()}
  $("#pv").onclick=function(){go(deckI-1)};$("#nx2").onclick=function(){gateRefresh();if(deckI<unl)go(deckI+1)};
  /* لا انتقال بين البطاقات بالسحب يميناً ويساراً: التقدّم بزرّ «التالي» بعد إنجاز ما في البطاقة فقط */
