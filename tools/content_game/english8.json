@@ -1,26 +1,683 @@
 [
-{"lessons":["مرحباً أيها العالم","نكهة من الثقافة الفلسطينية","رحلة إلى متنزّه وطني"],"title":"ذاكرة الكلمات","icon":"🧠","type":"memory",
- "pairs":[["landline","هاتف أرضي"],["cheap","رخيص"],["documentary","فيلم وثائقي"],["folk song","أغنية شعبية"],["waterfall","شلّال"],["wildlife","الحياة البرّية"],["go camping","يذهب للتخييم"]]},
-{"lessons":["كيف تصبح صحّياً","أشخاص وألعاب","الأصدقاء"],"title":"سباق القواعد","icon":"🏁","type":"race",
- "qs":[
- {"q":"I ___ quite sick for several weeks.","o":["feel","'ve been feeling","felt","am feeling"],"a":1,"w":"فعل بدأ في الماضي ولا يزال مستمرّاً مع مدّة زمن: have been + V-ing."},
- {"q":"The team has been training ___ a week.","o":["since","at","for","from"],"a":2,"w":"نستعمل for مع مدّة الزمن مثل a week."},
- {"q":"I have been learning English ___ I was young.","o":["for","during","at","since"],"a":3,"w":"نستعمل since مع نقطة بداية في الزمن."},
- {"q":"You ___ read this book.","o":["had better","have better","better to","had better to"],"a":0,"w":"النصيحة القويّة: had better + V1."},
- {"q":"Is it ___, or is it Yasmeen's?","o":["your","you","yours","yourself"],"a":2,"w":"ضمير الملكية yours يقوم مقام الاسم فلا يأتي بعده اسم."},
- {"q":"A: I do not agree.  B: I do not agree, ___.","o":["too","either","so","also"],"a":1,"w":"نوافق على كلام منفيّ بـ either."},
- {"q":"Listen! There's ___ knocking at the door.","o":["everyone","something","everything","someone"],"a":3,"w":"someone لشخص غير محدّد في الجملة المثبتة."},
- {"q":"When people ___ embarrassed, they often go red.","o":["are","will be","would be","were"],"a":0,"w":"When + المضارع البسيط للحديث عن عادة تتكرّر."},
- {"q":"If he is a real friend, he ___ understand.","o":["is","would","will","has"],"a":2,"w":"If + المضارع البسيط ثم will + V1 لأمر ممكن في المستقبل."}
- ]},
-{"lessons":["أشخاص مختلفون وملابس مختلفة","عالم الطعام","العودة إلى الوطن فلسطين"],"title":"صنّف الكلمات","icon":"🗂️","type":"sort",
- "cats":[
- {"n":"Countable","v":["olives","tomatoes","kebabs"]},
- {"n":"Uncountable","v":["olive oil","milk","bread"]},
- {"n":"People nouns","v":["scientist","tourist","farmer"]},
- {"n":"Comparing","v":["cheaper than","as tall as"]}
- ]},
-{"lessons":["عرس فلسطيني","نكتشف الأسماء","حين جاء الإسلام إلى إسبانيا"],"title":"رتّب أحداث الفتح","icon":"🕌","type":"order",
- "q":"Put the events of the Muslims in Spain in the correct order.",
- "steps":["First, Tariq Ibn Ziyad sailed over from North Africa in 711.","Just two years after that, Musa Ibn Nusayr brought another 18,000.","In only three years, the Muslims were pushing north.","Soon, by 715, most of the south was in Muslim hands.","Then the Muslims set up a capital in 717."]}
+{
+"lessons": [
+"مرحباً أيها العالم",
+"نكهة من الثقافة الفلسطينية",
+"رحلة إلى متنزّه وطني"
+],
+"title": "ذاكرة الكلمات",
+"icon": "🧠",
+"type": "memory",
+"pairs": [
+[
+"landline",
+"هاتف أرضي"
+],
+[
+"cheap",
+"رخيص"
+],
+[
+"documentary",
+"فيلم وثائقي"
+],
+[
+"folk song",
+"أغنية شعبية"
+],
+[
+"waterfall",
+"شلّال"
+],
+[
+"wildlife",
+"الحياة البرّية"
+],
+[
+"go camping",
+"يذهب للتخييم"
+]
+]
+},
+{
+"lessons": [
+"مرحباً أيها العالم",
+"نكهة من الثقافة الفلسطينية",
+"رحلة إلى متنزّه وطني"
+],
+"title": "صواب أم خطأ؟ الأزمنة والحواس",
+"icon": "✅",
+"type": "tf",
+"items": [
+{
+"s": "We use the present continuous for things that happen now: Mum is using the phone.",
+"t": true,
+"why": "ورد في الدرس مع now وat the moment."
+},
+{
+"s": "At the moment goes with the present simple.",
+"t": false,
+"why": "at the moment / now مع المستمر، وalways / every week مع البسيط."
+},
+{
+"s": "Love, like and hate are feeling verbs, so we use the present simple with them.",
+"t": true,
+"why": "أفعال الشعور والتفضيل تأخذ المضارع البسيط."
+},
+{
+"s": "After could we say to: I could to play it.",
+"t": false,
+"why": "بعد could الفعل بصيغته الأولى بلا to."
+},
+{
+"s": "Used to talks about past habits that are not true now.",
+"t": true,
+"why": "عادات أو حالات كانت في الماضي ولم تعد."
+},
+{
+"s": "Rock music only developed in the 1950s.",
+"t": true,
+"why": "وردت الجملة في الدرس."
+},
+{
+"s": "After taste and smell we put an adverb: The kebabs smell deliciously.",
+"t": false,
+"why": "بعد أفعال الحواس نضع صفة: smell delicious."
+},
+{
+"s": "The present perfect is made with have / has + V3.",
+"t": true,
+"why": "مثل: I have just put my things in the car."
+},
+{
+"s": "Yet comes at the end of a question or a negative sentence.",
+"t": true,
+"why": "Has everyone put their things in the car yet؟"
+},
+{
+"s": "Already means «not yet».",
+"t": false,
+"why": "already تعني بالفعل، وyet تعني بعدُ."
+}
+]
+},
+{
+"lessons": [
+"مرحباً أيها العالم",
+"نكهة من الثقافة الفلسطينية",
+"رحلة إلى متنزّه وطني"
+],
+"title": "من أنا؟ الثقافة والمتنزّه",
+"icon": "🕵️",
+"type": "who",
+"cards": [
+{
+"clues": [
+"Modern guitars developed from it long ago.",
+"That ___ sounds like a guitar.",
+"A musician plays it and the tablah."
+],
+"o": [
+"the guitar",
+"the 'oud",
+"rock music",
+"a folk song"
+],
+"a": 1
+},
+{
+"clues": [
+"It is a beautiful national park.",
+"Millions of cars and heavy feet badly damage it.",
+"Thousands of young volunteers help it every summer."
+],
+"o": [
+"London",
+"Jenin",
+"Yosemite",
+"the 'oud"
+],
+"a": 2
+},
+{
+"clues": [
+"It talks about habits in the past that are not true now.",
+"In questions and negatives we say did / didn't + use to.",
+"People ___ sing folk songs."
+],
+"o": [
+"used to",
+"could",
+"just",
+"already"
+],
+"a": 0
+},
+{
+"clues": [
+"We form it with have / has + V3.",
+"Just, already and yet go with it.",
+"I have just put my things in the car."
+],
+"o": [
+"Present continuous",
+"can / could",
+"Present perfect",
+"Compound words"
+],
+"a": 2
+}
+]
+},
+{
+"lessons": [
+"كيف تصبح صحّياً",
+"أشخاص وألعاب",
+"الأصدقاء"
+],
+"title": "سباق القواعد",
+"icon": "🏁",
+"type": "race",
+"qs": [
+{
+"q": "I ___ quite sick for several weeks.",
+"o": [
+"feel",
+"'ve been feeling",
+"felt",
+"am feeling"
+],
+"a": 1,
+"w": "فعل بدأ في الماضي ولا يزال مستمرّاً مع مدّة زمن: have been + V-ing."
+},
+{
+"q": "The team has been training ___ a week.",
+"o": [
+"since",
+"at",
+"for",
+"from"
+],
+"a": 2,
+"w": "نستعمل for مع مدّة الزمن مثل a week."
+},
+{
+"q": "I have been learning English ___ I was young.",
+"o": [
+"for",
+"during",
+"at",
+"since"
+],
+"a": 3,
+"w": "نستعمل since مع نقطة بداية في الزمن."
+},
+{
+"q": "You ___ read this book.",
+"o": [
+"had better",
+"have better",
+"better to",
+"had better to"
+],
+"a": 0,
+"w": "النصيحة القويّة: had better + V1."
+},
+{
+"q": "Is it ___, or is it Yasmeen's?",
+"o": [
+"your",
+"you",
+"yours",
+"yourself"
+],
+"a": 2,
+"w": "ضمير الملكية yours يقوم مقام الاسم فلا يأتي بعده اسم."
+},
+{
+"q": "A: I do not agree.  B: I do not agree, ___.",
+"o": [
+"too",
+"either",
+"so",
+"also"
+],
+"a": 1,
+"w": "نوافق على كلام منفيّ بـ either."
+},
+{
+"q": "Listen! There's ___ knocking at the door.",
+"o": [
+"everyone",
+"something",
+"everything",
+"someone"
+],
+"a": 3,
+"w": "someone لشخص غير محدّد في الجملة المثبتة."
+},
+{
+"q": "When people ___ embarrassed, they often go red.",
+"o": [
+"are",
+"will be",
+"would be",
+"were"
+],
+"a": 0,
+"w": "When + المضارع البسيط للحديث عن عادة تتكرّر."
+},
+{
+"q": "If he is a real friend, he ___ understand.",
+"o": [
+"is",
+"would",
+"will",
+"has"
+],
+"a": 2,
+"w": "If + المضارع البسيط ثم will + V1 لأمر ممكن في المستقبل."
+}
+]
+},
+{
+"lessons": [
+"كيف تصبح صحّياً",
+"أشخاص وألعاب",
+"الأصدقاء"
+],
+"title": "أكمل مع الصحّة والصداقة",
+"icon": "✍️",
+"type": "cloze",
+"items": [
+{
+"s": "You'd better ___ this medicine.",
+"a": "take"
+},
+{
+"s": "Ours will be much better than ___.",
+"a": "theirs"
+},
+{
+"s": "When people are scared, they often go ___.",
+"a": "white"
+},
+{
+"s": "If I do that, I will ___ my best friend.",
+"a": "lose"
+},
+{
+"s": "I am very hungry; I need ___ to eat.",
+"a": "something"
+},
+{
+"s": "Othman sings ___.",
+"a": "beautifully"
+}
+],
+"bank": [
+"take",
+"theirs",
+"white",
+"lose",
+"something",
+"beautifully",
+"red",
+"ours",
+"taking"
+]
+},
+{
+"lessons": [
+"كيف تصبح صحّياً",
+"أشخاص وألعاب",
+"الأصدقاء"
+],
+"title": "صِل الصفة بظرفها",
+"icon": "🔗",
+"type": "match",
+"pairs": [
+[
+"dangerous",
+"dangerously"
+],
+[
+"recent",
+"recently"
+],
+[
+"immediate",
+"immediately"
+],
+[
+"clear",
+"clearly"
+],
+[
+"complete",
+"completely"
+],
+[
+"beautiful",
+"beautifully"
+]
+]
+},
+{
+"lessons": [
+"أشخاص مختلفون وملابس مختلفة",
+"عالم الطعام",
+"العودة إلى الوطن فلسطين"
+],
+"title": "صنّف الكلمات",
+"icon": "🗂️",
+"type": "sort",
+"cats": [
+{
+"n": "Countable",
+"v": [
+"olives",
+"tomatoes",
+"kebabs"
+]
+},
+{
+"n": "Uncountable",
+"v": [
+"olive oil",
+"milk",
+"bread"
+]
+},
+{
+"n": "People nouns",
+"v": [
+"scientist",
+"tourist",
+"farmer"
+]
+},
+{
+"n": "Comparing",
+"v": [
+"cheaper than",
+"as tall as"
+]
+}
+]
+},
+{
+"lessons": [
+"أشخاص مختلفون وملابس مختلفة",
+"عالم الطعام",
+"العودة إلى الوطن فلسطين"
+],
+"title": "سباق المقارنة والطعام",
+"icon": "🏁",
+"type": "race",
+"qs": [
+{
+"q": "The red ones are ___ the white ones.",
+"o": [
+"expensiver than",
+"more expensive than",
+"most expensive than",
+"as expensive"
+],
+"a": 1,
+"w": "الصفة الطويلة: more … than."
+},
+{
+"q": "The white trainers are ___ of all.",
+"o": [
+"more cheap",
+"cheaper",
+"the cheapest",
+"the most cheap"
+],
+"a": 2,
+"w": "التفضيل للصفة القصيرة: the …est."
+},
+{
+"q": "How ___ olive oil is there?",
+"o": [
+"many",
+"some",
+"long",
+"much"
+],
+"a": 3,
+"w": "زيت الزيتون غير معدود فنسأل بـ How much."
+},
+{
+"q": "There aren't ___ tomatoes.",
+"o": [
+"any",
+"some",
+"much",
+"a"
+],
+"a": 0,
+"w": "any في النفي."
+},
+{
+"q": "Jericho is a small city ___ stands in a deep valley.",
+"o": [
+"who",
+"which",
+"whom",
+"whose"
+],
+"a": 1,
+"w": "which للأشياء."
+},
+{
+"q": "There are a lot of people ___ work in tourism.",
+"o": [
+"which",
+"what",
+"who",
+"where"
+],
+"a": 2,
+"w": "who للأشخاص."
+},
+{
+"q": "bad → worse → ___",
+"o": [
+"badest",
+"most bad",
+"baddest",
+"worst"
+],
+"a": 3,
+"w": "التفضيل الشاذّ من bad هو worst."
+},
+{
+"q": "Perhaps you had ___ bread.",
+"o": [
+"a",
+"some",
+"an",
+"the"
+],
+"a": 1,
+"w": "bread غير معدود فنستعمل some في الإثبات."
+},
+{
+"q": "___ Dead Sea is very salty.",
+"o": [
+"A",
+"An",
+"The",
+"No article"
+],
+"a": 2,
+"w": "the مع الشيء المحدّد المعروف."
+}
+]
+},
+{
+"lessons": [
+"أشخاص مختلفون وملابس مختلفة",
+"عالم الطعام",
+"العودة إلى الوطن فلسطين"
+],
+"title": "ذاكرة الطعام والمظهر",
+"icon": "🃏",
+"type": "memory",
+"pairs": [
+[
+"jar",
+"برطمان"
+],
+[
+"carton",
+"علبة كرتون"
+],
+[
+"ground meat",
+"لحم مفروم"
+],
+[
+"tomato paste",
+"معجون الطماطم"
+],
+[
+"moustache",
+"شارب"
+],
+[
+"beard",
+"لحية"
+],
+[
+"curly",
+"مجعّد"
+],
+[
+"backpack",
+"حقيبة ظهر"
+]
+]
+},
+{
+"lessons": [
+"عرس فلسطيني",
+"نكتشف الأسماء",
+"حين جاء الإسلام إلى إسبانيا"
+],
+"title": "رتّب أحداث الفتح",
+"icon": "🕌",
+"type": "order",
+"q": "Put the events of the Muslims in Spain in the correct order.",
+"steps": [
+"First, Tariq Ibn Ziyad sailed over from North Africa in 711.",
+"Just two years after that, Musa Ibn Nusayr brought another 18,000.",
+"In only three years, the Muslims were pushing north.",
+"Soon, by 715, most of the south was in Muslim hands.",
+"Then the Muslims set up a capital in 717."
+]
+},
+{
+"lessons": [
+"عرس فلسطيني",
+"نكتشف الأسماء",
+"حين جاء الإسلام إلى إسبانيا"
+],
+"title": "صنّف الجموع والأفعال المركّبة",
+"icon": "🗂️",
+"type": "sort",
+"cats": [
+{
+"n": "Phrasal verbs",
+"v": [
+"put down",
+"pick up",
+"look up"
+]
+},
+{
+"n": "Plural + es",
+"v": [
+"boxes",
+"glasses",
+"sandwiches"
+]
+},
+{
+"n": "Plural y → ies",
+"v": [
+"countries",
+"babies",
+"parties"
+]
+},
+{
+"n": "Irregular plural",
+"v": [
+"men",
+"women",
+"children"
+]
+}
+]
+},
+{
+"lessons": [
+"عرس فلسطيني",
+"نكتشف الأسماء",
+"حين جاء الإسلام إلى إسبانيا"
+],
+"title": "صواب أم خطأ؟ العرس والأسماء",
+"icon": "✅",
+"type": "tf",
+"items": [
+{
+"s": "We say Would you like another cake? to make an offer.",
+"t": true,
+"why": "Would you like …؟ لتقديم عرض."
+},
+{
+"s": "The plural of box is boxs.",
+"t": false,
+"why": "بعد x نضيف es: boxes."
+},
+{
+"s": "The plural of country is countries.",
+"t": true,
+"why": "y بعد حرف ساكن تصبح ies."
+},
+{
+"s": "Wife becomes wives in the plural.",
+"t": true,
+"why": "f / fe تصبح ves في هذه الأسماء."
+},
+{
+"s": "In a reported question we keep do / does / did.",
+"t": false,
+"why": "ننقل السؤال بترتيب الجملة الخبرية بلا do / does / did."
+},
+{
+"s": "'What does my name mean?' becomes He asks what his name means.",
+"t": true,
+"why": "مثال الدرس على السؤال المنقول."
+},
+{
+"s": "A formal letter ends with Yours truly.",
+"t": true,
+"why": "هذه نهاية الرسالة الرسمية في الدرس."
+},
+{
+"s": "Look up means to search for something in a book.",
+"t": true,
+"why": "look up = يبحث عن (في كتاب)."
+},
+{
+"s": "We use because to show the result.",
+"t": false,
+"why": "because للسبب، وso للنتيجة."
+}
+]
+}
 ]
