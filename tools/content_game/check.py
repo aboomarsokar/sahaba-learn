@@ -7,7 +7,7 @@ sys.path.insert(0, str(ROOT / "tools")); sys.path.insert(0, str(ROOT / "tools" /
 import check as ca
 import make_pack8 as M
 
-MINPER = 3 if len(sys.argv) > 1 and sys.argv[1][:3] in ("isl", "ara", "eng") else 1
+MINPER = 3
 TYPES = {"memory", "match", "sort", "order", "race", "cloze", "tf", "who"}
 
 

@@ -14,7 +14,9 @@
   function open(x) {
     var ov = document.createElement("div"); ov.id = "pgm"; var cl = document.createElement("div"); cl.className = "pgx"; var b = document.createElement("button"); b.textContent = "‹ إغلاق"; b.type = "button"; b.onclick = function () { ov.remove(); }; cl.appendChild(b);
     var h = document.createElement("div"); ov.append(cl, h); document.body.appendChild(ov);
-    SGames.run(h, x.g, function (s) { var d = st(), first = !d[x.i]; if (s > (d[x.i] || 0)) d[x.i] = s; try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} if (first) try { Durra.earn(10, "لعبة المحطة"); } catch (e) {} });
+    SGames.run(h, x.g, function (s) { var d = st(), first = !d[x.i];
+      var ix = G.indexOf(x), nx = G[ix + 1], bn = document.createElement("button"); bn.type = "button"; bn.style.cssText = "display:block;width:100%;margin-top:12px;padding:14px;border:none;border-radius:16px;background:linear-gradient(135deg,#00c853,#00a152);color:#fff;font:700 1.1rem inherit;font-family:inherit;box-shadow:0 5px 0 #0a5230;cursor:pointer";
+      var okn = nx && nx.w.every(visited); bn.textContent = okn ? "التالي ‹ " + nx.g.title : "التالي ‹ العودة إلى الدروس"; bn.onclick = function () { ov.remove(); if (okn) open(nx); }; h.appendChild(bn); if (s > (d[x.i] || 0)) d[x.i] = s; try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} if (first) try { Durra.earn(10, "لعبة المحطة"); } catch (e) {} });
   }
   var _d = draw;
   draw = function () {
@@ -23,7 +25,7 @@
       if (V !== "unit") return; var col = document.querySelector("#app .col"); if (!col || col.querySelector(".pgr")) return;
       G.forEach(function (x) { var last = x.w[x.w.length - 1]; if (last[0] !== si || last[1] !== ui) return;
         var ok = x.w.every(visited), s = st()[x.i] || 0, r = document.createElement("div"); r.className = "pgr" + (ok ? "" : " lk");
-        r.innerHTML = '<div class="ib">' + (x.g.icon || "🎮") + '</div><div class="x"><b>لعبة: ' + x.g.title.replace(/[<>&]/g, "") + '</b><small>' + (ok ? "تجمع الدروس الثلاثة السابقة" : "افتح الدروس الثلاثة لتلعب") + '</small></div><span>' + (ok ? (s ? "⭐".repeat(s) : "‹") : "🔒") + '</span>';
+        r.innerHTML = '<div class="ib">' + (x.g.icon || "🎮") + '</div><div class="x"><b>🎮 لعبة: ' + x.g.title.replace(/[<>&]/g, "") + '</b><small>' + (ok ? "تجمع الدروس الثلاثة السابقة" : "افتح الدروس الثلاثة لتلعب") + '</small></div><span>' + (ok ? (s ? "⭐".repeat(s) : "‹") : "🔒") + '</span>';
         r.onclick = function () { if (ok) open(x); }; col.appendChild(r); });
     } catch (e) { try { console.error(e); } catch (z) {} }
   };

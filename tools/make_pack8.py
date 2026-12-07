@@ -338,10 +338,10 @@ def apply_games(key: str, units: list) -> list:
     fp = ROOT / "tools" / "content_game" / f"{key}.json"
     if not fp.exists():
         return units
-    gm = {tuple(g["lessons"]): g for g in json.load(open(fp, encoding="utf-8"))}
+    gm = {}
+    for g in json.load(open(fp, encoding="utf-8")): gm.setdefault(tuple(g["lessons"]), []).append(g)
     for u, ch in groups(units):
-        g = gm.get(tuple(units[u]["lessons"][i]["t"] for i in ch))
-        if g:
+        for g in gm.get(tuple(units[u]["lessons"][i]["t"] for i in ch), []):
             units[u].setdefault("games", []).append({**g, "id": len(units[u].get("games", [])), "ls": ch, "last": ch[-1]})
     return units
 
