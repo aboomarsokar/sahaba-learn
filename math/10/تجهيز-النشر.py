@@ -14,7 +14,7 @@ src = (HERE / 'دروس-الرياضيات-العاشر.html').read_text(encodin
 upd = (HERE.parent.parent / 'shared' / 'update-notify.js').read_text(encoding='utf-8')   # إشعار التحديث المشترك بين التطبيقات
 _R = HERE.parent.parent
 GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8') + ''.join(f.read_text(encoding='utf-8') for f in sorted((_R / 'tools' / 'content_game' / 'hubdone').glob('math10.js')))) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
-ver = hashlib.sha256(('r8' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'sfx10.js').read_text(encoding='utf-8') + 'sfxmap1' + (HERE.parent.parent / 'shared' / 'mistakes_math10.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'mistakes_math10_rec.js').read_text(encoding='utf-8') + 'mm10v1').encode()).hexdigest()[:10]
+ver = hashlib.sha256(('r8' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'sfx10.js').read_text(encoding='utf-8') + 'sfxmap1' + (HERE.parent.parent / 'shared' / 'mistakes_math10.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'mistakes_math10_rec.js').read_text(encoding='utf-8') + 'mm10v1' + (HERE.parent.parent / 'shared' / 'challenges.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'challenges_math10.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'challenges_config.js').read_text(encoding='utf-8')).encode()).hexdigest()[:10]
 
 head = ('<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#FAF6EB">'
         '<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">'
@@ -73,6 +73,9 @@ self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil
 '''
 # ألعاب المحطات (مركز الألعاب العائم 🎮): البيانات hub_games.js تُنسخ إلى «نشر» والمحرّك والمركز من shared/
 EXTRA = ",'./hub_games.js','../../../shared/games.js','../../../shared/games_hub.js'" if GAMES else ''
+# التحديات 🏆 (shared/challenges*.js): زرّ عائم + تحدَّ نفسك + سباق الأصدقاء؛ البنك من tools/challenges/make_math10_bank.js
+EXTRA += ",'../../../shared/challenges_config.js','../../../shared/challenges_math10.js','../../../shared/challenges.js'"
+reg += '<script src="../../../shared/challenges_config.js"></script><script src="../../../shared/challenges_math10.js"></script><script src="../../../shared/challenges.js" defer></script>'
 if GAMES:
     reg += '<script src="hub_games.js" defer></script><script src="../../../shared/games.js" defer></script><script src="../../../shared/games_hub.js" defer></script>'
 # مؤثرات الصوت (shared/sfx10.js مضمَّنة): «تك» تلقائي عند اللمس؛ ودالة sfx القديمة في صفحات الدروس والاختبارات تُحوَّل إلى النغمات الموحَّدة

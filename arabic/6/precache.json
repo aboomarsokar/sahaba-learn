@@ -25,6 +25,9 @@
 "../../shared/glossary.js",
 "./hub_games.js",
 "../../shared/games.js",
-"../../shared/games_hub.js"
+"../../shared/games_hub.js",
+"../../shared/challenges_config.js",
+"../../shared/ch_adapter_ar.js",
+"../../shared/challenges.js"
 ]
 }

@@ -1,8 +1,8 @@
 /* عامل خدمة اللغة العربية (التاسع): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (ara9-). */
 const P = "ara9-";
-const V = P + "v32";
+const V = P + "v33";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
-const CORE = ["./hub_games.js", "../../shared/games.js", "../../shared/games_hub.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js", "./data/act.js", "../../shared/activities_ar.js", "../../shared/mistakes_ar.js"];
+const CORE = ["../../shared/challenges_config.js", "../../shared/ch_adapter_ar.js", "../../shared/challenges.js", "./hub_games.js", "../../shared/games.js", "../../shared/games_hub.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./data/curriculum.js", "./data/dict.js", "./data/wisdom.js", "./data/quiz.js", "./data/act.js", "../../shared/activities_ar.js", "../../shared/mistakes_ar.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith(P) && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 

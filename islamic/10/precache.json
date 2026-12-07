@@ -36,6 +36,9 @@
 "../../shared/games.js",
 "../../shared/games_hub.js",
 "./sfx_cfg.js",
-"../../shared/sfx10.js"
+"../../shared/sfx10.js",
+"../../shared/challenges_config.js",
+"../../shared/ch_adapter_isl.js",
+"../../shared/challenges.js"
 ]
 }

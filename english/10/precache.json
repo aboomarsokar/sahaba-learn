@@ -17,6 +17,7 @@
 "./fonts/aref-ruqaa-arabic-700.woff2",
 "./fonts/cinzel-latin-700.woff2",
 "./glossary.js",
+"./hub_games.js",
 "./icons/apple-touch-icon.png",
 "./icons/icon-192.png",
 "./icons/icon-512.png",
@@ -198,6 +199,7 @@
 "./images/reading/3-4.webp",
 "./index.html",
 "./manifest.webmanifest",
+"./sfx_cfg.js",
 "../../shared/update-notify.js",
 "../../shared/durra.js",
 "../../shared/intro.js",
@@ -211,11 +213,9 @@
 "../../shared/activities_en.js",
 "../../shared/mistakes_en.js",
 "../../shared/speech_en.js",
-"../../shared/glossary.js",
-"./hub_games.js",
-"../../shared/games.js",
-"../../shared/games_hub.js",
-"./sfx_cfg.js",
-"../../shared/sfx10.js"
+"../../shared/challenges_config.js",
+"../../shared/challenges_en.js",
+"../../shared/challenges.js",
+"../../shared/glossary.js"
 ]
 }

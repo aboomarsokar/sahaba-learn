@@ -17,7 +17,7 @@ SKIP_FILES = {"sw.js", "precache.json", ".gitignore", ".DS_Store", "CLAUDE.md", 
 SKIP_EXT = {".md", ".py", ".txt"}
 # ملفّاتٌ مشتركة خارج مجلّد التطبيق تحتاجها صفحاته
 EXTRAS = {
-    "english/10": ["../../shared/update-notify.js", "../../shared/durra.js", "../../shared/intro.js", "../../shared/kinex.jpg", "../../shared/covers/english.webp", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2", "../../shared/wisdom.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/activities_en.js", "../../shared/mistakes_en.js", "../../shared/speech_en.js"],
+    "english/10": ["../../shared/update-notify.js", "../../shared/durra.js", "../../shared/intro.js", "../../shared/kinex.jpg", "../../shared/covers/english.webp", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2", "../../shared/wisdom.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/activities_en.js", "../../shared/mistakes_en.js", "../../shared/speech_en.js", "../../shared/challenges_config.js", "../../shared/challenges_en.js", "../../shared/challenges.js"],
     "arabic/10": ["../../shared/activities_ar.js", "../../shared/durra.js", "../../shared/intro.js", "../../shared/kinex.jpg", "../../shared/covers/arabic.webp", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2", "../../shared/fonts/aref-ruqaa-arabic-700.woff2", "../../shared/wisdom.js", "../../shared/offline.js", "../../shared/motion.js"],
     "islamic/10": ["../../shared/update-notify.js", "../../shared/durra.js", "../../shared/intro.js", "../../shared/kinex.jpg", "../../shared/covers/islamic.webp", "../../shared/mistakes_isl.js","../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2", "../../shared/fonts/aref-ruqaa-arabic-700.woff2", "../../shared/wisdom.js", "../../shared/offline.js", "../../shared/motion.js"],
 }
@@ -28,6 +28,10 @@ for _k in list(EXTRAS):                 # تطبيقات التاسع والثا
         EXTRAS[_k[:-3] + "/8"] = EXTRAS[_k]
         EXTRAS[_k[:-3] + "/7"] = EXTRAS[_k]
         EXTRAS[_k[:-3] + "/5"] = EXTRAS[_k]
+
+for _k in list(EXTRAS):                 # التحديات 🏆 (tools/challenges/wire_ia.py) للإسلامية والعربية
+    if _k.startswith(("islamic/", "arabic/")):
+        EXTRAS[_k] = EXTRAS[_k] + ["../../shared/challenges_config.js", "../../shared/challenges.js", "../../shared/ch_adapter_isl.js" if _k.startswith("islamic") else "../../shared/ch_adapter_ar.js"]
 
 
 def gen(app: str) -> None:

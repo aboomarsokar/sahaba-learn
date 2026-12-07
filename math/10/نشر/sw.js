@@ -1,4 +1,4 @@
-const V='math10-7233a64800',FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./cover.webp','./kinex.jpg','./lessons.js','./hub_games.js','../../../shared/games.js','../../../shared/games_hub.js'];
+const V='math10-a7e80f0dfb',FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./cover.webp','./kinex.jpg','./lessons.js','./hub_games.js','../../../shared/games.js','../../../shared/games_hub.js','../../../shared/challenges_config.js','../../../shared/challenges_math10.js','../../../shared/challenges.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('math10-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 // من الذاكرة أولاً (يعمل بلا إنترنت)، وتُحدَّث النسخة في الخلفية كلّما وُجد اتصال

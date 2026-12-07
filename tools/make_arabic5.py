@@ -81,6 +81,7 @@ def main() -> None:
     import subprocess   # الأنشطة التفاعلية: تُنسخ مع قالب التاسع ثم تُستبدل ببيانات الخامس (tools/arabic_act/act-5.json)
     subprocess.run([sys.executable, str(ROOT / "tools" / "arabic_act" / "wire.py"), "5"], check=True)
     subprocess.run([sys.executable, str(ROOT / "tools" / "arabic_act" / "wire_mist.py"), "5"], check=True)   # هيا نصحّح أخطاءنا (shared/mistakes_ar.js)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "challenges" / "wire_ia.py"), "arabic/5"], check=True)   # التحديات 🏆
     nq = sum(len(v) for v in quiz.values())
     print(f"▶ arabic/5: {len(units)} وحدات، {sum(len(d['items']) for d in units)} درساً، {nq} سؤالاً")
 

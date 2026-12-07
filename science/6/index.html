@@ -116,14 +116,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fxb{display:block;width:100%;background:#fff6dc;color:var(--hd);border:2px solid var(--y);border-radius:14px;padding:11px;font-weight:700;margin-top:10px;font-size:1rem}
 .fxbadge{text-align:center;border:2px solid var(--y)!important;background:#fff6dc!important;font-size:1.05rem}.fxbadge .em{font-size:2.2rem;display:block}.fxbadge b{display:block;font-size:1.1rem;color:var(--hd)}.fxbadge small{color:var(--mut)}
 /* تحدّي الأصدقاء */
-.chc{display:flex;align-items:center;gap:12px;border:2px solid var(--g)!important;background:#e9f7ef!important;text-decoration:none;color:inherit}.chc>span:first-child{font-size:1.8rem}.chc b{display:block}.chc small{color:var(--mut)}
-.chl{display:block;margin:10px 0 0;font-weight:700;color:var(--hd)}.chl[hidden]{display:none}
-.chsel,.chin{display:block;box-sizing:border-box;width:100%;max-width:100%;margin-top:6px;font:inherit;padding:11px 12px;border:2px solid var(--y);border-radius:14px;background:#fff;color:var(--ink)}
-.chin{font-size:1.3rem;font-weight:700;letter-spacing:.12em;text-align:center;text-transform:uppercase;direction:ltr;margin:10px 0 6px}
-.chcode{direction:ltr;unicode-bidi:isolate;font-weight:700;font-size:1.5rem;letter-spacing:.1em;background:#fff6dc;border:2px dashed var(--y);border-radius:14px;padding:10px;text-align:center;margin:8px 0;user-select:all;overflow-wrap:anywhere}
-.chmsg{margin-top:8px;color:var(--mut);font-weight:700;white-space:pre-wrap;overflow-wrap:anywhere}.chmsg:empty{display:none}
-.chh{display:flex;align-items:center;justify-content:space-between;gap:8px;text-decoration:none;color:inherit}.chh b{direction:ltr}
-.chres{text-align:center}.chres .stat{margin-top:8px}
 /* رحلتي اليومية والامتحان التجريبي وبطاقة الإنجاز */
 .fl{transform-origin:50% 100%;animation:flk 1.7s ease-in-out infinite}
 @keyframes flk{0%,100%{transform:scale(1,1) rotate(-1deg)}50%{transform:scale(1.05,1.09) rotate(1.5deg)}}
@@ -322,7 +314,7 @@ function profile(){try{return JSON.parse(localStorage.getItem("sahaba-portal-pro
 /* ---------- الحالة ---------- */
 var MPAL=[["#00c853","#009624","#00701a"],["#ff6d00","#e65100","#a63c00"],["#2979ff","#1c54b2","#123a80"],["#e91e63","#ad1457","#7a0e40"],["#00bfa5","#00897b","#005f54"],["#f44336","#c62828","#8a1c1c"],["#00b0ff","#0277bd","#014f86"]];
 var KEY=CFG.key, S;
-function load(){var d={xp:0,p:{},uq:{},daily:{},last:null,days:[],cert:0,chk:{},mist:{},rev:[],fx:0,streak:{n:0,best:0,last:0},jr:null,jd:[],exams:[],exb:{},legend:[],exbest:0,chal:{d:0,l:[]}},o={};try{o=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}for(var k in d)if(o[k]==null)o[k]=d[k];return o}
+function load(){var d={xp:0,p:{},uq:{},daily:{},last:null,days:[],cert:0,chk:{},mist:{},rev:[],fx:0,streak:{n:0,best:0,last:0},jr:null,jd:[],exams:[],exb:{},legend:[],exbest:0},o={};try{o=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}for(var k in d)if(o[k]==null)o[k]=d[k];return o}
 S=load();
 function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
 if(S.days.indexOf(today())<0){S.days.push(today());S.days=S.days.slice(-60)}
@@ -372,7 +364,7 @@ function head(){var p=profile(),first=p.first||"",av=p.photo?'<img loading="lazy
 function home(){if(CFG.theme=="math")return homeMath();var t=totals(),nl=nextLesson(),nu=D.units[nl[0]],pr=nu.lessons.filter(function(_,i){return lessonDone(nl[0],i)}).length,pc=Math.round(pr*100/nu.lessons.length);
  var h=head()+'<div class="sheet"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="ابحث عن درس..." value="'+esc(query)+'" autocomplete="off"></label><div id="res"></div></div>';
  $("#app").innerHTML=h+'<div style="padding:0 16px" id="rest"></div>'+nav("home");
- var rest=jrCard()+chCard()+fxCards()+glCard();
+ var rest=jrCard()+fxCards()+glCard();
  rest+='<div class="sec"><i>✦</i>'+esc(CFG.unitsTitle)+'</div><div class="grid">'+D.units.map(function(x,u){var c=x.lessons.filter(function(_,i){return lessonDone(u,i)}).length;return '<a class="uc" href="#unit/'+u+'" style="--c:'+MPAL[u%MPAL.length][0]+';--d:'+MPAL[u%MPAL.length][1]+';--s:'+MPAL[u%MPAL.length][2]+';text-decoration:none">'+(c==x.lessons.length?'<span class="dn">✓ مكتملة</span>':'')+svg(x.ic)+'<b>'+esc(x.title)+'</b><small>'+ar(c)+' / '+ar(x.lessons.length)+' دروس</small></a>'}).join("")+'</div>';
  rest+='<a class="card cont" href="#lesson/'+nl[0]+'/'+nl[1]+'" style="text-decoration:none;color:inherit"><span class="t"><b>'+(S.last?"تابع: ":"ابدأ: ")+esc(nu.lessons[nl[1]].t)+'</b><small>الدرس '+ar(nl[1]+1)+' من '+ar(nu.lessons.length)+' • '+esc(nu.title)+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></span><span class="ring" style="--p:'+pc+'"><span>'+ar(pc)+'٪</span></span></a>';
  rest+='<div class="sec"><i>✦</i>تحدّي اليوم</div><div class="daily"><span class="tr">🏆</span><div><b>تحدّي اليوم!</b><small>اختبر معلوماتك عن «'+esc(dailyUnit().title)+'»</small><button class="cta" id="dl">ابدأ التحدّي الآن ←</button></div></div>';
@@ -385,7 +377,7 @@ function weekCount(){var w=Date.now()-6048e5,c=0;Object.keys(S.p).forEach(functi
 function homeMath(){var p=profile(),first=p.first||"طالب",t=totals(),pc=t.t?Math.round(t.d*100/t.t):0,nl=nextLesson(),nu=D.units[nl[0]],av=p.photo?'<img loading="lazy" decoding="async" alt="" src="'+esc(p.photo)+'">':esc(first.charAt(0));
  var h='<div class="mh"><div class="mhi"><b>مرحباً، '+esc(first)+'</b><small>جاهز لمواصلة التعلّم اليوم؟</small><a class="mportal" href="../../index.html">🏠 بوابة الصحابة التعليمية</a></div><div class="av mav">'+av+'</div></div>'
  +'<div class="pc"><div class="pct"><b>بطاقة التقدّم</b><span class="chp">هذا الأسبوع: '+ar(weekCount())+'</span></div><div class="pcr"><span>'+ar(t.d)+' من '+ar(t.t)+' درس مكتمل</span><span>تقدّمك الكلّي: '+ar(pc)+'٪</span></div><div class="bar big"><i style="width:'+pc+'%"></i></div><div class="pcs"><span class="chp2">🏆 النقاط: '+ar(S.xp)+'</span><span class="chp2 g">🔥 سلسلتي: '+jNum(jLive())+'</span><span id="chip"></span></div></div>'
- +'<div style="padding:0 16px">'+jrCard()+chCard()+fxCards()+glCard()+'</div>'+'<div class="sec2"><b>'+esc(CFG.unitsTitle)+'</b><a href="#lessons">عرض الكل</a></div><div class="mg">'
+ +'<div style="padding:0 16px">'+jrCard()+fxCards()+glCard()+'</div>'+'<div class="sec2"><b>'+esc(CFG.unitsTitle)+'</b><a href="#lessons">عرض الكل</a></div><div class="mg">'
  +D.units.map(function(x,u){var c=x.lessons.filter(function(_,i){return lessonDone(u,i)}).length,odd=D.units.length%2&&u==D.units.length-1;var pc=MPAL[u%MPAL.length];return '<a class="mu'+(odd?" w":"")+'" style="--c:'+pc[0]+';--d:'+pc[1]+';--s:'+pc[2]+'" href="#unit/'+u+'">'+(c==x.lessons.length?'<span class="dn">✓</span>':'')+svg(x.ic)+'<b>'+esc(x.title)+'</b><small>'+ar(x.lessons.length)+' دروس'+(c?" • أنجزتَ "+ar(c):"")+'</small></a>'}).join("")
  +'<button class="mu" style="--c:#ffab00;--d:#ff8f00;--s:#b36400" id="qk" type="button">'+svg("quick")+'<b>اختبار سريع</b><small>اختبر نفسك</small></button><button class="mu" style="--c:#7c4dff;--d:#5e35b1;--s:#40257a" id="cc" type="button">'+svg("calc")+'<b>آلة حاسبة</b><small>أداة مساعدة</small></button></div>'
  +'<div style="padding:4px 16px"><a class="card cont" href="#lesson/'+nl[0]+'/'+nl[1]+'" style="text-decoration:none;color:inherit"><span class="t"><b>'+(S.last?"تابع: ":"ابدأ: ")+esc(nu.lessons[nl[1]].t)+'</b><small>'+esc(nu.title)+'</small></span><span class="go" style="font-size:1.4rem">‹</span></a>'
@@ -486,7 +478,7 @@ function lesson(u,l,t){var x=D.units[u],ls=x&&x.lessons[l];if(!ls)return home();
  paint()}
 /* ---------- محرّك الاختبار ---------- */
 var cur=null;
-function openQuiz(spec){if(spec.chal)spec.t0=Date.now();cur={spec:spec,i:0,sc:0,qs:spec.qs.map(function(q){var idx=spec.fixed?[0,1,2,3]:shuf([0,1,2,3]);return {q:q.q,k:q.k,h:q.h,lk:q.lk,o:idx.map(function(i){return q.o[i]}),a:idx.indexOf(q.a),o0:q.o,a0:q.a}}),ans:null};location.hash="#quiz";if(location.hash=="#quiz")quiz()}
+function openQuiz(spec){cur={spec:spec,i:0,sc:0,qs:spec.qs.map(function(q){var idx=shuf([0,1,2,3]);return {q:q.q,k:q.k,h:q.h,lk:q.lk,o:idx.map(function(i){return q.o[i]}),a:idx.indexOf(q.a),o0:q.o,a0:q.a}}),ans:null};location.hash="#quiz";if(location.hash=="#quiz")quiz()}
 function startLevel(u,l,lv){var ls=D.units[u].lessons[l],qs=shuf(ls.quiz.filter(function(q){return q.l==lv})).map(function(q){return {q:q.q,k:q.k,o:q.o,a:q.a,h:(ls.hints||{})[q.q]}});
  openQuiz({title:ls.t+" — "+LVN[lv].n,back:"#lesson/"+u+"/"+l,lk:u+"-"+l,qs:qs,need:need(),done:function(sc){var pr=P(u,l),best=pr.lv[lv],gain=Math.max(0,sc-best)*3,badge=false;if(sc>=need()&&best<need())gain+=10;pr.lv[lv]=Math.max(best,sc);if(pr.lv.every(function(v){return v>=need()})&&!pr.b&&!mc(u+"-"+l)){pr.b=Date.now();gain+=20;badge=true}S.xp+=gain;save();return {gain:gain,badge:badge}}})}
 function startUnitQuiz(u){var x=D.units[u],qs=shuf(x.uq).map(function(r){return {q:r[1],o:r[2],a:r[3]}}),nd=Math.ceil(qs.length*PASS);
@@ -508,10 +500,10 @@ function quiz(){if(!cur)return home();var c=cur,q=c.qs[c.i];if(!q)return finish(
   $("#fb").innerHTML=fb+'<button class="btn" id="nx">'+(c.i+1<c.qs.length?"التالي ←":"النتيجة")+'</button>';$("#nx").onclick=function(){c.i++;c.ans=null;quiz()}}})}
 function finish(){var c=cur;if(!c.rec){c.rec=1;mistRec(c)}var r=c.res||(c.res=c.spec.done(c.sc)||{}),n=c.qs.length,ok=c.sc>=c.spec.need,st=c.sc==n?3:ok?2:c.sc>=Math.ceil(n/2)?1:0,lk=c.spec.lk||"_g",mn=mc(lk),la=c.spec.lk?c.spec.lk.split("-"):null,hasB=la&&P(+la[0],+la[1]).b;
  $("#app").innerHTML=topbar("النتيجة",c.spec.back)+'<div class="body"><div class="res">'+(r.badge||(ok&&!mn)?stu("wink",125):'<div class="big">'+(ok?"🎉":"💪")+'</div>')+'<h2>'+(ok?"أحسنت!":"قاربت، حاول مرة أخرى")+'</h2><div class="stars">'+"★".repeat(st)+'<span style="color:#d9d2bd">'+"★".repeat(3-st)+'</span></div><div class="stat"><div><b>'+ar(c.sc)+' / '+ar(n)+'</b>الدرجة</div><div><b>+'+ar(r.gain||0)+'</b>نقطة</div></div>'+(r.badge?'<div class="card fxbadge"><span class="em">🏅</span><b>مبروك! نلتَ وسام الدرس</b><small>+٢٠ نقطة</small></div>':'')
- +(c.spec.xh?c.spec.xh(c):'')
+ 
  +(mn?'<div class="fxc">'+stu("cheer",110)+'<h3>هيا نصحّح أخطاءنا ونتعلّم بشكل صحيح 💪</h3><p>'+(la&&!hasB?"وسام الدرس ينتظرك بعد التصحيح 🏅":"نتعلّم من كل خطأ فنصير أقوى.")+'</p><button class="btn" id="fxgo">ابدأ التصحيح ('+ar(mn)+')</button></div>':'')
  +(c.spec.cont&&c.wrong&&c.wrong.length?'<div class="card" style="text-align:center">أضفنا '+ar(c.wrong.length)+(c.wrong.length==1?" سؤالاً":" أسئلة")+' إلى دفتر أخطائك لنصحّحها معاً 📒</div>':'')+(c.spec.cont?'<a class="btn" href="'+c.spec.cont+'">'+c.spec.contT+'</a>':'')+'<button class="btn out" id="again">إعادة المحاولة</button><a class="btn out" href="'+c.spec.back+'">رجوع</a></div></div>'+nav("");
- $("#again").onclick=function(){openQuiz(c.spec)};var g=$("#fxgo");if(g)g.onclick=function(){startFix(lk,c.spec.back)};if(c.spec.xw)c.spec.xw(c);if(r.badge)fxFx(true)}
+ $("#again").onclick=function(){openQuiz(c.spec)};var g=$("#fxgo");if(g)g.onclick=function(){startFix(lk,c.spec.back)};;if(r.badge)fxFx(true)}
 /* ---------- هيا نصحّح أخطاءنا: دفتر الأخطاء + حلقة التصحيح + مراجعة اليوم (S.mist / S.rev) ---------- */
 function stu(m,s){s=s||110;var SK="#f6c796",SD="#b9733f",DK="#2b2118",G="#00a152",Y="#ffc107",HR="#3b2a20",o="",
  fist=function(cx,cy,r){return '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="'+SK+'" stroke="'+SD+'" stroke-width="2"/>'},
@@ -772,84 +764,9 @@ function shareCard(){var m=document.createElement("div");m.id="cardm";m.innerHTM
   var blob=function(cb){fetch(url).then(function(r){return r.blob()}).then(cb).catch(function(){})},dl=function(){var a=document.createElement("a");a.href=url;a.download="my-achievement.png";document.body.appendChild(a);a.click();a.remove()};
   $("#csave").onclick=dl;$("#cclose").onclick=function(){m.remove()};
   $("#cshare").onclick=function(){blob(function(b){var f;try{f=new File([b],"my-achievement.png",{type:"image/png"})}catch(e){}if(f&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:"بطاقة إنجازي"}).catch(function(){});else dl()})}}).catch(function(){m.remove()})}
-/* ---------- تحدّي الأصدقاء 🤝 (برمز، بلا خادم): الأسئلة من بنك التطبيق نفسه بذرةٍ حتمية (S.chal) ---------- */
-var CH_AL="23456789ABCDEFGHJKMNPQRSTUVWXYZ",CH_N=10;
-function chAppId(){var d=String(CFG.dir||"").split("/");return (d[0]=="math"?"M":"S")+(d[1]||"")}
-function chAppName(a){return (a.charAt(0)=="M"?"الرياضيات":"العلوم")+" للصف "+ar(a.slice(1))}
-function chRng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-function chSum(app,body){var s=7,t=app+body;for(var i=0;i<t.length;i++)s=(s*17+(CH_AL.indexOf(t.charAt(i))+1||t.charCodeAt(i)))%31;return CH_AL.charAt(s)}
-function chMake(u,l,seed){var b=CH_AL.charAt(u+1)+CH_AL.charAt(l+1)+CH_AL.charAt(Math.floor(seed/961)%31)+CH_AL.charAt(Math.floor(seed/31)%31)+CH_AL.charAt(seed%31);return chAppId()+"-"+b+chSum(chAppId(),b)}
-function chParse(s){s=String(s||"").toUpperCase().replace(/[٠-٩]/g,function(d){return "٠١٢٣٤٥٦٧٨٩".indexOf(d)}).replace(/[\s_]+/g,"");
- var m=s.match(/^([A-Z]\d)-?([A-Z0-9]{6})(?:-?S(\d{1,2}))?$/);if(!m)return null;var b=m[2],i,v=[];for(i=0;i<6;i++){v[i]=CH_AL.indexOf(b.charAt(i));if(v[i]<0)return null}
- var p={app:m[1],body:b,code:m[1]+"-"+b,score:m[3]!=null?+m[3]:null,u:v[0]-1,l:v[1]-1,seed:v[2]*961+v[3]*31+v[4],ok:chSum(m[1],b.slice(0,5))==b.charAt(5)};return p}
-function chBank(u,l){var out=[],seen={};
- var add=function(o){if(!o.o||o.o.length!=4||seen[o.q])return;seen[o.q]=1;out.push(o)};
- D.units.forEach(function(x,ui){if(u>=0&&ui!=u)return;
-  x.lessons.forEach(function(ls,li){if(l>=0&&li!=l)return;(ls.quiz||[]).forEach(function(q){add(jQ(q,ui,li))})});
-  (x.uq||[]).forEach(function(r){var li=Math.min(+r[0]||0,x.lessons.length-1);if(l>=0&&li!=l)return;add({q:r[1],o:r[2],a:r[3],lk:ui+"-"+li})})});return out}
-function chBuild(p){if(p.u>=D.units.length||(p.u>=0&&p.l>=D.units[p.u].lessons.length)||(p.u<0&&p.l>=0))return null;var bk=chBank(p.u,p.l);if(bk.length<CH_N)return null;
- var r=chRng((p.u+2)*1000003+(p.l+2)*7919+p.seed+1),i,j,t;for(i=bk.length-1;i>0;i--){j=Math.floor(r()*(i+1));t=bk[i];bk[i]=bk[j];bk[j]=t}
- return bk.slice(0,CH_N).map(function(q){var pm=[0,1,2,3];for(i=3;i>0;i--){j=Math.floor(r()*(i+1));t=pm[i];pm[i]=pm[j];pm[j]=t}
-  return {q:q.q,k:q.k,h:q.h,lk:q.lk,o:pm.map(function(x){return q.o[x]}),a:pm.indexOf(q.a)}})}
-function chScope(p){return p.u<0?"أسئلة مختلطة من كل الوحدات":p.l<0?D.units[p.u].title:D.units[p.u].lessons[p.l].t}
-function chT(s){s=Math.max(0,s|0);var m=Math.floor(s/60),x=s%60;return ar((m<10?"0":"")+m+":"+(x<10?"0":"")+x)}
-function chCard(){return '<a class="card fxh chc" href="#chal"><span>🤝</span><span><b>تحدّي صديق</b><small>رمزٌ قصير وعشرة أسئلة… ومن يتفوّق؟</small></span></a>'}
-function chLink(code){return location.href.split("#")[0]+"#chal/"+code}
-function chMsg(t){var e=$("#chmsg");if(e)e.textContent=t}
-function chShare(text,url){if(navigator.share){navigator.share({title:"تحدّي الأصدقاء",text:text,url:url}).catch(function(){});return}chCopy(text+"\n"+url)}
-function chCopy(t){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){chMsg("✓ نُسخ الرمز والرابط")},function(){chMsg(t)});else chMsg(t)}
-function chalPage(x){if(x)chalIntro(x);else chalHub()}
-function chalHub(){var us=[],lessonsOf=function(u){var o=[];D.units[u].lessons.forEach(function(ls,li){if(li<30&&chBank(u,li).length>=CH_N)o.push([li,ls.t])});return o};
- D.units.forEach(function(x,u){if(u<30&&chBank(u,-1).length>=CH_N)us.push([u,x.title])});
- var hs=(S.chal.l||[]).slice(-5).reverse();
- $("#app").innerHTML=topbar("تحدّي الأصدقاء 🤝","#home")+'<div class="body">'+kxB("اختر ما تتحدّى به صديقك وأرسل له الرمز: الأسئلة هي نفسها عند الجميع!","cheer")
- +'<div class="card"><b>🎯 تحدَّ صديقاً</b><label class="chl">الوحدة<select id="chu" class="chsel"><option value="-1">أسئلة مختلطة من كل الوحدات</option>'+us.map(function(o){return '<option value="'+o[0]+'">'+esc(o[1])+'</option>'}).join("")+'</select></label><label class="chl" id="chlw" hidden>الدرس<select id="chl" class="chsel"></select></label><button class="btn" id="chgo" type="button">ولّد الرمز ←</button></div>'
- +'<div class="card"><b>🔑 لدي رمز</b><input id="chin" class="chin" dir="ltr" maxlength="24" placeholder="'+chAppId()+'-XXXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="رمز التحدّي"><div id="cher" class="fxw" role="alert"></div><button class="btn out" id="chok" type="button">افتح التحدّي</button></div>'
- +(hs.length?'<div class="sec" style="font-size:1.05rem"><i>✦</i>آخر تحدّياتي</div>'+hs.map(function(e){return '<a class="card chh" href="#chal/'+e.c+'"><b dir="ltr">'+e.c+'</b><span>'+ar(e.sc)+' / '+ar(CH_N)+' • '+chT(e.t)+'</span></a>'}).join(""):"")+'</div>'+nav("quizzes");
- var su=$("#chu"),sl=$("#chl"),lw=$("#chlw");su.onchange=function(){var u=+su.value;if(u<0){lw.hidden=true;return}var ls=lessonsOf(u);sl.innerHTML='<option value="-1">كل الوحدة</option>'+ls.map(function(o){return '<option value="'+o[0]+'">'+esc(o[1])+'</option>'}).join("");lw.hidden=false};
- $("#chgo").onclick=function(){var u=+su.value,l=u<0?-1:+sl.value;location.hash="#chal/"+chMake(u,l,Math.floor(Math.random()*29791))};
- var go=function(){var v=$("#chin").value;if(!chParse(v)){$("#cher").textContent="الرمز غير مفهوم، اكتبه كما وصلك مثل "+chAppId()+"-XXXXXX";return}location.hash="#chal/"+encodeURIComponent(v.trim())};
- $("#chok").onclick=go;$("#chin").onkeydown=function(e){if(e.key=="Enter")go()}}
-function chalIntro(raw){raw=decodeURIComponent(raw);var p=chParse(raw),bad=function(t,x){$("#app").innerHTML=topbar("تحدّي الأصدقاء 🤝","#chal")+'<div class="body"><div class="card" style="text-align:center">'+stu("think",110)+'<h2>'+t+'</h2>'+(x||"")+'</div><a class="btn out" href="#chal">رجوع</a></div>'+nav("quizzes")};
- if(!p||!p.ok)return bad("هذا الرمز غير صحيح","<p>راجع أحرفه كما وصلتك، مثل "+chAppId()+"-XXXXXX</p>");
- if(p.app!=chAppId()){var g=p.app.slice(1);return bad("هذا الرمز لتحدّي آخر 🙂","<p>هذا الرمز خاصّ بتطبيق «"+chAppName(p.app)+"»، وهذا تطبيق «"+chAppName(chAppId())+"».</p><a class=\"btn\" href=\"../../"+(p.app.charAt(0)=="M"?"math":"science")+"/"+encodeURIComponent(g)+"/#chal/"+p.code+(p.score!=null?"-s"+p.score:"")+"\">افتح التطبيق المناسب ←</a>")}
- if(!chBuild(p))return bad("هذا الرمز غير متاح في هذا التطبيق","<p>ربما أُنشئ من نسخةٍ أقدم. اطلب من صاحبك رمزاً جديداً.</p>");
- var last=(S.chal.l||[]).filter(function(e){return e.c==p.code}).pop(),code=p.code;
- $("#app").innerHTML=topbar("تحدّي الأصدقاء 🤝","#chal")+'<div class="body"><div class="card" style="text-align:center">'+stu("cheer",110)+'<h2>تحدّي الأصدقاء</h2><div class="chcode" dir="ltr">'+code+'</div><p>'+ar(CH_N)+' أسئلة • '+esc(chScope(p))+'</p>'
- +(p.score!=null?'<div class="fxa"><b>تحدّاك صاحبك بـ <bdi dir="ltr">'+ar(p.score)+' / '+ar(CH_N)+'</bdi></b>هل تتفوّق؟ 😎</div>':'')+(last?'<small>آخر نتيجة لك: '+ar(last.sc)+' / '+ar(CH_N)+' في '+chT(last.t)+'</small>':'')
- +'<button class="btn" id="chs" type="button">▶ ابدأ التحدّي</button><button class="btn out" id="chsh" type="button">📤 شارك الرمز</button><div id="chmsg" class="chmsg" aria-live="polite"></div></div></div>'+nav("quizzes");
- $("#chs").onclick=function(){chalStart(p)};
- $("#chsh").onclick=function(){chShare("تحدّيتك في «"+chAppName(chAppId())+"»! "+ar(CH_N)+" أسئلة. الرمز: "+code,chLink(code))}}
-function chalStart(p){var qs=chBuild(p);if(!qs)return;
- var spec={title:"تحدّي صديق 🤝",back:"#chal/"+p.code+(p.score!=null?"-s"+p.score:""),qs:qs,need:7,fixed:true,chal:p,
- done:function(sc){var t=Math.max(1,Math.round((Date.now()-spec.t0)/1000)),f=S.chal.d!==dayNum(),g=0;S.chal.l=(S.chal.l||[]).concat([{c:p.code,sc:sc,t:t,d:dayNum()}]).slice(-20);
-  if(f){g=5+sc;S.chal.d=dayNum();S.xp+=g;jDr(5,"تحدّي الأصدقاء")}save();return {gain:g,t:t,first:f}},xh:chRes,xw:chResW};
- jSfx("tap");openQuiz(spec)}
-function chRes(c){var p=c.spec.chal,r=c.res||{},n=c.qs.length,cmp="";
- if(p.score!=null)cmp=c.sc>p.score?"🎉 تفوّقتَ على صاحبك ("+ar(p.score)+" / "+ar(n)+")!":c.sc==p.score?"🤝 تعادلتما بـ "+ar(c.sc)+" / "+ar(n)+"!":"💪 صاحبك سبقك بـ "+ar(p.score)+" / "+ar(n)+" — جرّب مرة أخرى!";
- return '<div class="card chres"><b>🤝 بطاقة التحدّي</b><div class="chcode" dir="ltr">'+p.code+'</div><div class="stat"><div><b dir="ltr">'+ar(c.sc)+' / '+ar(n)+'</b>الدرجة</div><div><b dir="ltr">'+chT(r.t||0)+'</b>الوقت</div></div>'+(cmp?'<div class="fxa">'+cmp+'</div>':'')
- +'<button class="btn" id="chsr" type="button">📤 شارك نتيجتي</button><button class="btn out" id="chim" type="button">🖼️ بطاقة صورة</button><button class="btn out" id="chcp" type="button">📋 انسخ الرمز مع نتيجتي</button><div id="chmsg" class="chmsg" aria-live="polite"></div></div>'}
-function chResW(c){var p=c.spec.chal,r=c.res||{},n=c.qs.length,mine=p.code+"-s"+c.sc,tx="حصلتُ على "+ar(c.sc)+" / "+ar(n)+" في "+chT(r.t||0)+" في «"+chAppName(chAppId())+"»! هل تتفوّق؟ الرمز: "+mine;
- $("#chsr").onclick=function(){chShare(tx,chLink(mine))};$("#chcp").onclick=function(){chCopy(tx+"\n"+chLink(mine))};
- $("#chim").onclick=function(){var m=document.createElement("div");m.id="cardm";m.innerHTML='<div style="color:#fff;font-weight:700">جارٍ تجهيز البطاقة...</div>';document.body.appendChild(m);
-  chImg(c.sc,n,r.t||0,p.code,c.sc==n?3:c.sc>=c.spec.need?2:c.sc>=Math.ceil(n/2)?1:0).then(function(url){m.innerHTML='<img alt="بطاقة نتيجة التحدّي" src="'+url+'"><button class="btn" id="cs1" type="button">📤 شارك البطاقة</button><button class="btn out" id="cs2" type="button">⬇️ احفظ الصورة</button><button class="btn out" id="cs3" type="button">إغلاق</button>';
-   var dl=function(){var a=document.createElement("a");a.href=url;a.download="challenge.png";document.body.appendChild(a);a.click();a.remove()};$("#cs2").onclick=dl;$("#cs3").onclick=function(){m.remove()};
-   $("#cs1").onclick=function(){fetch(url).then(function(x){return x.blob()}).then(function(b){var f;try{f=new File([b],"challenge.png",{type:"image/png"})}catch(e){}if(f&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:"تحدّي الأصدقاء",text:tx}).catch(function(){});else dl()}).catch(dl)}}).catch(function(){m.remove()})}}
-function chImg(sc,n,t,code,st){var W=1080,H=1080,cv=document.createElement("canvas");cv.width=W;cv.height=H;var c=cv.getContext("2d"),FN='"Plex Arabic",Tahoma,Arial,sans-serif';
- var rr=function(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()};
- var T=function(s,x,y,sz,wt,col,dir){c.font=wt+" "+sz+"px "+FN;c.direction=dir||"rtl";c.textAlign="center";c.fillStyle=col;c.fillText(s,x,y)};
- var star=function(x,y,r,col){c.beginPath();for(var i=0;i<10;i++){var a=-Math.PI/2+i*Math.PI/5,rad=i%2?r*.45:r;c.lineTo(x+rad*Math.cos(a),y+rad*Math.sin(a))}c.closePath();c.fillStyle=col;c.fill()};
- var fonts=function(){try{return Promise.all([document.fonts.load('700 40px "Plex Arabic"'),document.fonts.load('400 30px "Plex Arabic"')]).catch(function(){})}catch(e){return Promise.resolve()}};
- return fonts().then(function(){c.fillStyle="#FAF6EB";c.fillRect(0,0,W,H);var g=c.createLinearGradient(0,0,W,300);g.addColorStop(0,"#0a5230");g.addColorStop(1,"#00a152");c.fillStyle=g;c.fillRect(0,0,W,300);c.fillStyle="#ffc107";c.fillRect(0,292,W,12);
-  T("بوابة الصحابة التعليمية",W/2,84,38,700,"#ffc107");T("تحدّي الأصدقاء",W/2,170,72,700,"#fff");T(chAppName(chAppId()),W/2,248,40,400,"#d9f5e5");
-  rr(90,350,900,330,40);c.fillStyle="#fff";c.fill();c.lineWidth=5;c.strokeStyle="#ffc107";c.stroke();
-  T(sc+" / "+n,W/2,540,170,700,"#0a5230","ltr");T("الوقت",W/2+95,634,40,700,"#4b7a5f");T(chT(t).replace(/[٠-٩]/g,function(d){return "٠١٢٣٤٥٦٧٨٩".indexOf(d)}),W/2-70,634,52,700,"#4b7a5f","ltr");
-  for(var i=0;i<3;i++)star(W/2+(1-i)*110,760,48,i<st?"#ffc107":"#e3dcc6");
-  rr(190,830,700,110,26);c.fillStyle="#fff6dc";c.fill();c.setLineDash([14,10]);c.lineWidth=4;c.strokeStyle="#ffc107";c.stroke();c.setLineDash([]);T(code+"-s"+sc,W/2,908,60,700,"#0a5230","ltr");
-  T("هل تتفوّق؟ اكتب الرمز في التطبيق",W/2,1010,38,700,"#0a5230");T("أتعلّم كل يوم مع بوابة الصحابة التعليمية",W/2,1058,26,400,"#4b7a5f");return cv.toDataURL("image/png")})}
 /* ---------- دروسي / الاختبارات / نقاطي / حسابي ---------- */
 function lessonsPage(){var h=topbar("دروسي","#home")+'<div class="body">'+D.units.map(function(x,u){return '<div class="sec" style="font-size:1.05rem">'+svg(x.ic,"")+esc(x.title)+'</div>'+x.lessons.map(function(_,i){return lessonRow(u,i)}).join("")}).join("")+'</div>'+nav("lessons");$("#app").innerHTML=h;[].forEach.call(document.querySelectorAll(".sec svg"),function(s){s.style.width="30px";s.style.height="30px"})}
-function quizzesPage(){var h=topbar("الاختبارات","#home")+'<div class="body">'+chCard()+'<button class="lv" style="border-color:#cfa23a" id="dl2"><i>🏆</i><span><b>تحدّي اليوم</b><small>'+esc(dailyUnit().title)+'</small></span><span class="st">'+(S.daily.d==today()&&S.daily.ok?"✓ أُنجز":"+١٥")+'</span></button><div class="sec" style="font-size:1.05rem"><i>✦</i>الامتحان التجريبي 🎓</div>'+exGroups().map(function(g){var inf=exInfo(g),hs=exHist(g.id),best=hs.reduce(function(m,e){return Math.max(m,e.pct)},0);return '<a class="exr" href="#exam/'+g.id+'"><i>🎓</i><span><b>'+esc(exLabel(g))+'</b><small>'+(inf.ok?ar(inf.N)+" سؤالاً • بمؤقّت وتقرير تشخيصي":"قريباً")+'</small></span><span class="st">'+(hs.length?"أفضل "+ar(best)+"٪":"ابدأ ←")+'</span></a>'}).join("")+'<div class="sec" style="font-size:1.05rem"><i>✦</i>اختبارات الوحدات</div>'+D.units.map(function(x,u){var b=S.uq[u]||0;return '<button class="lv" style="border-color:'+x.color+'" data-u="'+u+'"><i>📝</i><span><b>'+esc(x.title)+'</b><small>اختبار الوحدة — '+ar(x.uq.length)+' سؤالاً</small></span><span class="st">'+(b?ar(b)+" / "+ar(x.uq.length):"—")+'</span></button>'}).join("")+'</div>'+nav("quizzes");$("#app").innerHTML=h;$("#dl2").onclick=startDaily;[].forEach.call(document.querySelectorAll(".lv[data-u]"),function(b){b.onclick=function(){startUnitQuiz(+b.dataset.u)}})}
+function quizzesPage(){var h=topbar("الاختبارات","#home")+'<div class="body">'+'<button class="lv" style="border-color:#cfa23a" id="dl2"><i>🏆</i><span><b>تحدّي اليوم</b><small>'+esc(dailyUnit().title)+'</small></span><span class="st">'+(S.daily.d==today()&&S.daily.ok?"✓ أُنجز":"+١٥")+'</span></button><div class="sec" style="font-size:1.05rem"><i>✦</i>الامتحان التجريبي 🎓</div>'+exGroups().map(function(g){var inf=exInfo(g),hs=exHist(g.id),best=hs.reduce(function(m,e){return Math.max(m,e.pct)},0);return '<a class="exr" href="#exam/'+g.id+'"><i>🎓</i><span><b>'+esc(exLabel(g))+'</b><small>'+(inf.ok?ar(inf.N)+" سؤالاً • بمؤقّت وتقرير تشخيصي":"قريباً")+'</small></span><span class="st">'+(hs.length?"أفضل "+ar(best)+"٪":"ابدأ ←")+'</span></a>'}).join("")+'<div class="sec" style="font-size:1.05rem"><i>✦</i>اختبارات الوحدات</div>'+D.units.map(function(x,u){var b=S.uq[u]||0;return '<button class="lv" style="border-color:'+x.color+'" data-u="'+u+'"><i>📝</i><span><b>'+esc(x.title)+'</b><small>اختبار الوحدة — '+ar(x.uq.length)+' سؤالاً</small></span><span class="st">'+(b?ar(b)+" / "+ar(x.uq.length):"—")+'</span></button>'}).join("")+'</div>'+nav("quizzes");$("#app").innerHTML=h;$("#dl2").onclick=startDaily;[].forEach.call(document.querySelectorAll(".lv[data-u]"),function(b){b.onclick=function(){startUnitQuiz(+b.dataset.u)}})}
 function pointsPage(){var t=totals(),pc=S.xp%100,badges=[];D.units.forEach(function(x,u){x.lessons.forEach(function(l,i){if(lessonDone(u,i))badges.push('<div><i>🏅</i>'+esc(l.t)+'</div>')})});S.legend.forEach(function(m){badges.push('<div><i>'+LG[m][0]+'</i>'+LG[m][1]+'</div>')});Object.keys(S.exb||{}).forEach(function(k){badges.push('<div><i>🎓</i>اجتزتُ الامتحان: '+esc(S.exb[k].l)+'</div>')});
  var h=topbar("نقاطي","#home")+'<div class="body"><div class="stat"><div><b>'+ar(S.xp)+'</b>نقطة</div><div><b>'+ar(level())+'</b>المستوى</div><div><b>'+ar(t.d)+' / '+ar(t.t)+'</b>دروس منجزة</div><div><b>'+jNum(jLive())+'</b>أيام متتالية 🔥</div></div><div class="card"><small>'+ar(100-pc)+' نقطة للمستوى '+ar(level()+1)+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></div><a class="btn out" href="#journey">🔥 رحلتي اليومية</a><a class="btn out" href="#mist">📒 دفتر أخطائي ('+ar(mcAll())+')</a><button class="btn out" id="cb">🖼️ بطاقة إنجازي</button><button class="btn" id="st">🪙 متجر دُرّة</button><div class="sec" style="margin-top:16px;font-size:1.1rem"><i>✦</i>أوسمتي</div>'+(badges.length?'<div class="bd">'+badges.join("")+'</div>':'<div class="empty">أنجز اختبارات الدرس الثلاثة لتنال وسامه.</div>')+(t.d==t.t&&t.t?'<div class="card" style="margin-top:12px;text-align:center">🎓 شهادة إتمام '+esc(CFG.name)+' — الصف الثامن</div>':'')+'</div>'+nav("points");
  $("#app").innerHTML=h;$("#st").onclick=function(){window.Durra&&Durra.store()};$("#cb").onclick=shareCard}
@@ -2031,7 +1948,7 @@ function glossPage(u,l){if(!GL)return home();glInit();var one=u>=0&&D.units[u]&&
   [].forEach.call(document.querySelectorAll("#gli button"),function(b){b.onclick=function(){glL=glL==b.dataset.k?"":b.dataset.k;[].forEach.call(document.querySelectorAll("#gli button"),function(x){x.classList.toggle("on",x.dataset.k==glL)});draw()}})}
  draw()}
 function route(){var h=(location.hash||"#home").slice(1).split("/"),a=h[0];window.scrollTo(0,0);if(ex&&ex.tm){clearInterval(ex.tm);ex.tm=0}
- try{ if(a=="journey")journeyPage();else if(a=="chal")chalPage(h[1]);else if(a=="exam")exPage(h[1]);else if(a=="examgo")exRun();else if(a=="examrep")exReport();else if(a=="glossary")glossPage(h[1]!=null?+h[1]:-1,+h[2]);else if(a=="unit")unit(+h[1]);else if(a=="game")gamePage(+h[1],+h[2]);else if(a=="lesson")lesson(+h[1],+h[2],h[3]!=null?+h[3]:undefined);else if(a=="fix")fixRender();else if(a=="mist")mistPage();else if(a=="review")reviewStart();else if(a=="quiz")quiz();else if(a=="lessons")lessonsPage();else if(a=="quizzes")quizzesPage();else if(a=="points")pointsPage();else if(a=="me")mePage();else home() }catch(e){try{console.error(e)}catch(x){}home()}
+ try{ if(a=="journey")journeyPage();else if(a=="exam")exPage(h[1]);else if(a=="examgo")exRun();else if(a=="examrep")exReport();else if(a=="glossary")glossPage(h[1]!=null?+h[1]:-1,+h[2]);else if(a=="unit")unit(+h[1]);else if(a=="game")gamePage(+h[1],+h[2]);else if(a=="lesson")lesson(+h[1],+h[2],h[3]!=null?+h[3]:undefined);else if(a=="fix")fixRender();else if(a=="mist")mistPage();else if(a=="review")reviewStart();else if(a=="quiz")quiz();else if(a=="lessons")lessonsPage();else if(a=="quizzes")quizzesPage();else if(a=="points")pointsPage();else if(a=="me")mePage();else home() }catch(e){try{console.error(e)}catch(x){}home()}
  if(window.Durra)Durra.apply()}
 window.addEventListener("hashchange",route);
 var KX={id:CFG.kxid,kinex:"../../shared/kinex.jpg",steps:[
@@ -2043,11 +1960,19 @@ var KX={id:CFG.kxid,kinex:"../../shared/kinex.jpg",steps:[
  {t:"🧭 التنقّل",x:"من هنا تصل إلى دروسك واختباراتك ونقاطك وحسابك.",s:".nav"},
  {t:"جاهز للانطلاق؟ 🚀",x:"الدرس يُحسب منجزاً بعد أن تنال وسامه بحلّ مستوياته الثلاثة. بالتوفيق دائماً! ✨",s:null}
 ],ready:function(){return !!$(".grid")&&!document.getElementById("shc")}};
+/* مهايئ «التحديات 🏆» (shared/challenges.js): أسئلة من بنوك التطبيق نفسها، حتميّة بالبذرة (نفس الأسئلة وترتيب الخيارات على كل جهاز) */
+(function(){var pool=null,tx=function(s){return String(s).replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim()},rg=function(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+ function bank(){if(pool)return pool;var out=[],seen={};var add=function(q,o,a,h){if(!o||o.length!=4||seen[q])return;seen[q]=1;out.push({q:tx(q),o:o.map(tx),a:a,h:h?tx(h):""})};
+  D.units.forEach(function(x,ui){x.lessons.forEach(function(ls){(ls.quiz||[]).forEach(function(q){add(q.q,q.o,q.a,(ls.hints||{})[q.q])})});(x.uq||[]).forEach(function(r){add(r[1],r[2],r[3])})});return pool=out}
+ window.CH_ADAPTER={app:CFG.dir,questions:function(seed,n){var bk=bank().slice(),r=rg((seed>>>0)+1),i,j,t;for(i=bk.length-1;i>0;i--){j=Math.floor(r()*(i+1));t=bk[i];bk[i]=bk[j];bk[j]=t}
+  return bk.slice(0,n).map(function(q){var pm=[0,1,2,3];for(i=3;i>0;i--){j=Math.floor(r()*(i+1));t=pm[i];pm[i]=pm[j];pm[j]=t}return {q:q.q,o:pm.map(function(x){return q.o[x]}),a:pm.indexOf(q.a),h:q.h||undefined}})}}})();
 if(window.Durra)Durra.init({dir:CFG.dir,frames:".av",vars:function(t){var v=t.v;return {"--hd":v.pri,"--hd2":v.pri2,"--bg":v.bg,"--ink":v.ink,"--mut":v.mut,"--card":v.card,"--bd":v.bd||"#e9dfc8"}}});
 save();route();
 if(window.SahabaWisdom)window.SahabaWisdom.gate(CFG.wid,function(){window.SahabaIntro&&SahabaIntro.run(KX)});else window.SahabaIntro&&SahabaIntro.run(KX);
 })();
 </script>
+<script src="../../shared/challenges_config.js"></script>
+<script src="../../shared/challenges.js" defer></script>
 <script src="../../shared/offline.js" defer></script>
 <script src="../../shared/motion.js" defer></script>
 <script src="../../shared/games.js" defer></script>

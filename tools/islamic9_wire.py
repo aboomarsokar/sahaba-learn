@@ -58,6 +58,7 @@ def main() -> None:
     sw.write_text(t, encoding="utf-8")
     subprocess.run(["python3", str(ROOT / "tools" / "gen_precache.py"), "islamic/9"], check=True, cwd=ROOT)
     subprocess.run(["python3", str(ROOT / "tools" / "islamic_mist" / "wire.py"), "9"], check=True, cwd=ROOT)   # حلقة «هيا نصحّح أخطاءنا» (آمن للتكرار)
+    subprocess.run(["python3", str(ROOT / "tools" / "challenges" / "wire_ia.py"), "islamic/9"], check=True, cwd=ROOT)   # التحديات 🏆
     print("▶ التربية الإسلامية (9): الفصل الثاني —", sum(len(v) for v in UNITS.values()), "درساً في", len(UNITS), "وحدات")
 
 

@@ -60,6 +60,7 @@ def main() -> None:
     m.write_text(m.read_text(encoding="utf-8").replace("التاسع", "السابع"), encoding="utf-8")
     subprocess.run(["python3", str(ROOT / "tools" / "gen_precache.py"), "islamic/7"], check=True, cwd=ROOT)
     subprocess.run(["python3", str(ROOT / "tools" / "islamic_mist" / "wire.py"), "7", "--bump"], check=True, cwd=ROOT)   # حلقة «هيا نصحّح أخطاءنا» (shared/mistakes_isl.js)
+    subprocess.run(["python3", str(ROOT / "tools" / "challenges" / "wire_ia.py"), "islamic/7"], check=True, cwd=ROOT)   # التحديات 🏆
     nl = sum(len(u["lessons"]) for t in S["terms"] for u in t["units"])
     print(f"▶ islamic/7: {nl} درساً في {sum(len(t['units']) for t in S['terms'])} وحدات، المحتوى جاهز لـ{len(have)} وحدات")
 

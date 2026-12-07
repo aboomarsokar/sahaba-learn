@@ -7,6 +7,8 @@
 "../../shared/intro.js",
 "../../shared/kinex.jpg",
 "../../shared/update-notify.js",
+"../../shared/challenges_config.js",
+"../../shared/challenges.js",
 "../../shared/offline.js",
 "../../shared/motion.js",
 "../../shared/games.js",
