@@ -24,6 +24,8 @@
 "../../shared/glossary.js",
 "./hub_games.js",
 "../../shared/games.js",
-"../../shared/games_hub.js"
+"../../shared/games_hub.js",
+"./sfx_cfg.js",
+"../../shared/sfx10.js"
 ]
 }
