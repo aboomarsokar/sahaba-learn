@@ -13,7 +13,7 @@ OUT = HERE / 'نشر'
 src = (HERE / 'دروس-الرياضيات-العاشر.html').read_text(encoding='utf-8')
 upd = (HERE.parent.parent / 'shared' / 'update-notify.js').read_text(encoding='utf-8')   # إشعار التحديث المشترك بين التطبيقات
 _R = HERE.parent.parent
-GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8')) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
+GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8') + ''.join(f.read_text(encoding='utf-8') for f in sorted((_R / 'tools' / 'content_game' / 'hubdone').glob('math10.js')))) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
 ver = hashlib.sha256(('r7' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8')).encode()).hexdigest()[:10]
 
 head = ('<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#FAF6EB">'
@@ -89,7 +89,7 @@ OUT.mkdir(exist_ok=True)
 (OUT / 'index.html').write_text(html, encoding='utf-8')
 (OUT / 'lessons.js').write_text(lessons_js, encoding='utf-8')
 if GAMES:
-    (OUT / 'hub_games.js').write_text('window.HUB_GAMES=' + (_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8').strip() + ';\n', encoding='utf-8')
+    (OUT / 'hub_games.js').write_text('window.HUB_GAMES=' + (_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8').strip() + ';\n' + (((_R / 'tools' / 'content_game' / 'hubdone' / 'math10.js').read_text(encoding='utf-8') + '\n') if (_R / 'tools' / 'content_game' / 'hubdone' / 'math10.js').exists() else ''), encoding='utf-8')
 (OUT / 'manifest.json').write_text(json.dumps({
     'name': 'رياضيات الصف العاشر — مدرسة التابعين الشرعية (أ)', 'short_name': 'رياضيات العاشر',
     'lang': 'ar', 'dir': 'rtl', 'start_url': './index.html', 'scope': './', 'display': 'standalone',

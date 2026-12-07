@@ -15,6 +15,9 @@ def wire(key):
     if not src.exists(): return
     gm = json.load(open(src, encoding="utf-8"))
     js = "window.HUB_GAMES=" + json.dumps(gm, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    hd = ROOT / "tools" / "content_game" / "hubdone"   # قفل الأنشطة حتى تُنهى الدروس: window.HUB_DONE(عنوان) من <المفتاح>.js أو <المادة>.js
+    for nm in (key, m.group(1)):
+        if (hd / f"{nm}.js").exists(): js += (hd / f"{nm}.js").read_text(encoding="utf-8").strip() + "\n"; break
     gp = app / "hub_games.js"; changed = (not gp.exists()) or gp.read_text(encoding="utf-8") != js
     if changed: gp.write_text(js, encoding="utf-8")
     p = app / "index.html"; s = p.read_text(encoding="utf-8")

@@ -25,7 +25,7 @@
       if (V !== "unit") return; var col = document.querySelector("#app .col"); if (!col || col.querySelector(".pgr")) return;
       G.forEach(function (x) { var last = x.w[x.w.length - 1]; if (last[0] !== si || last[1] !== ui) return;
         var ok = x.w.every(visited), s = st()[x.i] || 0, r = document.createElement("div"); r.className = "pgr" + (ok ? "" : " lk");
-        r.innerHTML = '<div class="ib">' + (x.g.icon || "🎮") + '</div><div class="x"><b>🎮 لعبة: ' + x.g.title.replace(/[<>&]/g, "") + '</b><small>' + (ok ? "تجمع الدروس الثلاثة السابقة" : "افتح الدروس الثلاثة لتلعب") + '</small></div><span>' + (ok ? (s ? "⭐".repeat(s) : "‹") : "🔒") + '</span>';
+        r.innerHTML = '<div class="ib">' + (x.g.icon || "🎯") + '</div><div class="x"><b>🎯 نشاط تفاعلي: ' + x.g.title.replace(/[<>&]/g, "") + '</b><small>' + (ok ? "يجمع دروس المجموعة" : "أنهِ دروس المجموعة لتفتح النشاط") + '</small></div><span>' + (ok ? (s ? "⭐".repeat(s) : "‹") : "🔒") + '</span>';
         r.onclick = function () { if (ok) open(x); }; col.appendChild(r); });
     } catch (e) { try { console.error(e); } catch (z) {} }
   };

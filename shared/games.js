@@ -19,6 +19,22 @@
   function shk(x) { x.classList.remove("shk"); void x.offsetWidth; x.classList.add("shk"); }
   function ok() { return OKM[(z++) % OKM.length]; } function no() { return NOM[(z++) % NOM.length]; }
   function stars(m, lim) { return m <= lim[0] ? 3 : m <= lim[1] ? 2 : 1; }
+
+  /* صوت «تك» ومؤثرات حماسية في أنشطة الصف العاشر فقط (WebAudio بلا ملفات)، ويحترم كتم الصوت sahaba-fx-mute وتقليل الحركة */
+  var G10 = /\/10\//.test(location.pathname), AC = null;
+  function muted() { try { return localStorage.getItem("sahaba-fx-mute") == "1"; } catch (e) { return false; } }
+  function tone(f, t0, d, ty, v) { try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state == "suspended") AC.resume(); var o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + (t0 || 0); o.type = ty || "sine"; o.frequency.setValueAtTime(f, t); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v || 0.12, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02); } catch (e) {} }
+  var SFX = {
+    tick: function () { tone(1500, 0, 0.035, "square", 0.05); },
+    good: function () { tone(660, 0, 0.12, "triangle", 0.14); tone(990, 0.09, 0.2, "triangle", 0.14); },
+    bad: function () { tone(180, 0, 0.22, "sawtooth", 0.1); tone(140, 0.12, 0.25, "sawtooth", 0.08); },
+    win: function () { [523, 659, 784, 1047, 1319].forEach(function (f, i) { tone(f, i * 0.11, 0.28, "triangle", 0.15); }); tone(1568, 0.6, 0.5, "sine", 0.12); },
+    ok: function () { tone(523, 0, 0.15, "triangle", 0.13); tone(659, 0.13, 0.15, "triangle", 0.13); tone(784, 0.26, 0.3, "triangle", 0.13); }
+  };
+  function sfx(n) { if (G10 && !muted() && SFX[n]) SFX[n](); }
+  function confetti(host) { if (!G10 || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return; var w = E("div"); w.style.cssText = "position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:99999"; var cs = ["#00a152", "#ffc107", "#ff7043", "#42a5f5", "#ab47bc"];
+    for (var i = 0; i < 48; i++) { var p = E("i"); p.style.cssText = "position:absolute;top:-12px;left:" + Math.random() * 100 + "%;width:9px;height:14px;background:" + cs[i % 5] + ";border-radius:2px;transform:rotate(" + Math.random() * 360 + "deg);transition:transform " + (1.6 + Math.random() * 1.4) + "s ease-in,top " + (1.6 + Math.random() * 1.4) + "s ease-in,opacity 1s 1.6s"; w.appendChild(p); setTimeout(function (q) { return function () { q.style.top = "105%"; q.style.transform = "rotate(" + Math.random() * 900 + "deg) translateX(" + (Math.random() * 80 - 40) + "px)"; q.style.opacity = 0; }; }(p), 30 + i * 12); }
+    document.body.appendChild(w); setTimeout(function () { w.remove(); }, 3600); }
   var T = {
     memory: function (s, F) { var cards = []; s.pairs.forEach(function (p, i) { cards.push([p[0], i]); cards.push([p[1], i]); }); cards = sh(cards); var g = E("div", "gg"), op = [], mis = 0, left = s.pairs.length;
       cards.forEach(function (c) { var b = E("button", "gb cv", c[0]); b.type = "button"; b.onclick = function () { if (b.classList.contains("ok") || op.length > 1 || op.indexOf(b) > -1) return; b.classList.remove("cv"); op.push(b); b._k = c[1];
@@ -52,7 +68,8 @@
   };
   window.SGames = { types: Object.keys(T), run: function (host, spec, done) {
     host.innerHTML = ""; var box = E("div", "gm"), h = E("h3", "", (spec.icon || "🎮") + " " + spec.title), info = E("div", "gi"), bar = E("div", "gbar"), bi = E("i"), body = E("div"), fb = E("div", "gf"); bar.appendChild(bi); box.append(h, info, bar, body, fb); host.appendChild(box);
-    var F = { body: body, say: function (m) { fb.textContent = m; }, info: function (m) { info.textContent = m; }, bar: function (p) { bi.style.width = Math.round(p * 100) + "%"; },
-      end: function (st) { bi.style.width = "100%"; setTimeout(function () { body.innerHTML = ""; var r = E("div", "gs"); r.appendChild(E("b", "", "⭐".repeat(st) + "☆".repeat(3 - st))); r.appendChild(E("div", "", st == 3 ? "ممتاز! أتقنتَ الدروس الثلاثة" : st == 2 ? "جيد جداً، حاول مرة أخرى لنجمة إضافية" : "أحسنت! أعد اللعب لتحسّن نتيجتك")); body.appendChild(r); fb.textContent = ""; try { if (done) done(st); } catch (e) {} }, 500); } };
+    box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("button")) sfx("tick"); }, true);
+    var F = { body: body, say: function (m) { fb.textContent = m; if (G10 && m) { if (OKM.some(function (o) { return m.indexOf(o) === 0; })) sfx("good"); else if (/^(حاول|قريب|ليست|الصحيح|لا )/.test(m)) sfx("bad"); } }, info: function (m) { info.textContent = m; }, bar: function (p) { bi.style.width = Math.round(p * 100) + "%"; },
+      end: function (st) { bi.style.width = "100%"; sfx(st >= 2 ? "win" : "ok"); if (st >= 2) confetti(); setTimeout(function () { body.innerHTML = ""; var r = E("div", "gs"); r.appendChild(E("b", "", "⭐".repeat(st) + "☆".repeat(3 - st))); r.appendChild(E("div", "", st == 3 ? "ممتاز! أتقنتَ الدروس الثلاثة" : st == 2 ? "جيد جداً، حاول مرة أخرى لنجمة إضافية" : "أحسنت! أعد اللعب لتحسّن نتيجتك")); body.appendChild(r); fb.textContent = ""; try { if (done) done(st); } catch (e) {} }, 500); } };
     (T[spec.type] || T.race)(spec, F); } };
 })();
