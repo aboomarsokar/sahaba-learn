@@ -21,9 +21,9 @@
     var last = "";
     window.HUB_GAMES.forEach(function (g, i) { var k = g.lessons.join("|");
       if (k !== last) { last = k; inn.appendChild(E("div", "hgg", "📚 " + g.lessons.join(" • "))); }
-      var b = E("button", "hgr"); b.type = "button"; var s = d[i] || 0;
-      b.append(E("span", "i", g.icon || "🎯")); var x = E("span", "x"); x.append(E("b", "", g.title)); b.append(x, E("span", "", s ? "⭐".repeat(s) : "‹"));
-      b.onclick = function () { play(g, i); }; inn.appendChild(b); });
+      var o = opn(g), b = E("button", "hgr" + (o ? "" : " lk")); b.type = "button"; var s = d[i] || 0;
+      b.append(E("span", "i", g.icon || "🎯")); var x = E("span", "x"); x.append(E("b", "", g.title)); if (!o) x.append(E("small", "", "أنهِ دروس المجموعة لتفتح هذا النشاط")); b.append(x, E("span", "", !o ? "🔒" : s ? "⭐".repeat(s) : "‹"));
+      b.onclick = function () { if (o) play(g, i); }; inn.appendChild(b); });
     ov.appendChild(inn); document.body.appendChild(ov);
   }
   function play(g, i) {
