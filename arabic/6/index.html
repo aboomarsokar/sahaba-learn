@@ -725,7 +725,7 @@ window.addEventListener("appinstalled", function () { window.__dp = null; });
 /*act-ar*/
   var AS = S.act = S.act || {};
   function actBtn(u, i) {            /* زرّ «نشاط تفاعلي» بعد الدرس إن كانت له أنشطة */
-    var k = u.id + "|" + i.t, a = window.ACT && ACT[k]; if (!a || !window.ActAr) return null;
+    return null; /* أُزيلت بطاقة النشاط القديمة: الأنشطة من البطاقة الموحَّدة */ var k = u.id + "|" + i.t, a = window.ACT && ACT[k]; if (!a || !window.ActAr) return null;
     var d = a.filter(function (x, n) { return AS[k + "#" + n]; }).length;
     return h("button", { cls: "btn", style: "margin:12px 0", t: "🎮 نشاط تفاعلي" + (a.length > 1 ? " (" + a.length + " أنشطة)" : "") + (d >= a.length ? " ✓" : ""), on: { click: function () { location.hash = "act/" + encodeURIComponent(k); } } });
   }
