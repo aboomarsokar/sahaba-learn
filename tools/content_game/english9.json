@@ -1,0 +1,27 @@
+[
+{"lessons":["الوصول إلى فلسطين","أشعر وكأنني في بيتي","كن لائقاً ولكن كن آمناً"],"title":"ذاكرة الكلمات","icon":"🧠","type":"memory",
+ "pairs":[["airport","مطار"],["passport","جواز سفر"],["museum","متحف"],["mini-bus","حافلة صغيرة"],["curtain","ستارة"],["wardrobe","خزانة ملابس"],["pulse","النبض"],["fever","حمّى"]]},
+{"lessons":["قائد عظيم","يوم في إسطنبول","قصص نجاح فلسطينية"],"title":"أكمل الجملة","icon":"✏️","type":"cloze",
+ "items":[
+  {"s":"He was certainly a great ___.","a":"leader"},
+  {"s":"Hadeel took out her ___ to pay the bill.","a":"purse"},
+  {"s":"Go ___ the road and turn right.","a":"across"},
+  {"s":"Istanbul is a city on two ___.","a":"continents"},
+  {"s":"He wanted to ___ Jerusalem.","a":"free"}],
+ "bank":["leader","purse","across","continents","free","along","empire","coin"]},
+{"lessons":["ماذا لو؟","أيادٍ تساعد: كسب الأصدقاء","حياة البرية في خطر"],"title":"صنّف التراكيب","icon":"🗂️","type":"sort",
+ "cats":[
+  {"n":"Present continuous passive","v":["are being caught","is being done","am being taught"]},
+  {"n":"Past continuous passive","v":["were being caught","was being driven","was being made"]},
+  {"n":"Forms of look","v":["look after","look at","look up"]}]},
+{"lessons":["حديقة للجميع","كن سعيداً","أخبار جيّدة من المستشفى"],"title":"سباق القواعد","icon":"🏁","type":"race",
+ "qs":[
+  {"q":"We had an excellent discussion, ___?","o":["didn't we","did we","don't we","hadn't we"],"a":0,"w":"الماضي المثبت يأخذ ذيلاً منفياً بـ didn't."},
+  {"q":"We can't go alone, ___?","o":["don't we","can't we","can we","do we"],"a":2,"w":"الجملة منفية فالذيل مثبت، ونكرّر الفعل الناقص can."},
+  {"q":"A: I am really happy. B: ___ I.","o":["So do","So am","Neither am","So have"],"a":1,"w":"مع be نكرّر am بعد So."},
+  {"q":"A: I didn't do very well. B: I ___, either.","o":["do","didn't","did","don't"],"a":1,"w":"مع الكلام المنفي في الماضي نقول didn't, either."},
+  {"q":"I went to the supermarket and ___ some shopping.","o":["made","did","had","took"],"a":1,"w":"نقول do some shopping."},
+  {"q":"Were you nervous? → I ask ___ she was nervous.","o":["that","what","if","do"],"a":2,"w":"سؤال Yes / No المنقول يبدأ بـ if أو whether."},
+  {"q":"I don't say anything ___ I love them.","o":["so","because","either","too"],"a":1,"w":"because تذكر السبب، وso تذكر النتيجة."},
+  {"q":"___, the operation was successful.","o":["Lucky","Luck","Luckily","Lucked"],"a":2,"w":"الظرف luckily يصف الجملة كلها."}]}
+]

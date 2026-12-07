@@ -21,6 +21,9 @@
 "../../shared/wisdom.js",
 "../../shared/offline.js",
 "../../shared/motion.js",
-"../../shared/glossary.js"
+"../../shared/glossary.js",
+"./hub_games.js",
+"../../shared/games.js",
+"../../shared/games_hub.js"
 ]
 }

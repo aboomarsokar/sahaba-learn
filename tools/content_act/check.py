@@ -30,6 +30,10 @@ def units_of(key):
         nm = {"physics": "PHYS", "chemistry": "CHEM", "biology": "BIO"}[key]
         d = json.loads(subprocess.run(["node", str(ROOT / "tools" / "glossary" / "ex_pcb.js"), str(ROOT / key / "10"), nm], capture_output=True, text=True, check=True).stdout)
         return [{"title": str(i), "lessons": [{"t": l["t"], "e": l["e"], "quiz": []} for l in un]} for i, un in enumerate(d["data"])]
+    m = re.match(r"(islamic|arabic|english)(\d+)$", key)
+    if m:
+        import subprocess
+        return json.loads(subprocess.run(["node", str(ROOT / "tools" / "content_game" / "extract_hub.js"), m.group(1) + "/" + m.group(2)], capture_output=True, text=True, check=True).stdout)
     if key == "math7":
         import importlib
         sys.path.insert(0, str(ROOT / "tools" / "content_math7"))

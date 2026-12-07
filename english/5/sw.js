@@ -1,8 +1,8 @@
 /* عامل خدمة اللغة الإنجليزية (الخامس): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (lex5-). */
 const P = "lex5-";
-const V = P + "v10";
+const V = P + "v11";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
-const CORE = ["./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png",
+const CORE = ["./hub_games.js", "../../shared/games.js", "../../shared/games_hub.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png",
   "./images/logo.jpg", "./images/certificate.jpg", "./data/lessons.js", "./data/practice.js", "./data/rulecards.js", "./data/highlights.js", "./data/summaries-u1.js", "./data/summaries-u2.js", "./data/summaries-u3.js", "./data/summaries-u4.js", "./data/summaries-u5.js", "./data/summaries-u6.js", "./data/summaries-u7.js", "./data/summaries-u8.js", "./data/summaries-u9.js", "./data/summaries-u10.js", "./data/summaries-u11.js", "./data/summaries-u12.js",
   "../../shared/activities_en.js", "../../shared/mistakes_en.js", "../../shared/speech_en.js", "./fonts/aref-ruqaa-arabic-700.woff2", "./fonts/cinzel-latin-700.woff2"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });

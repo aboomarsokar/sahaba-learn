@@ -1,0 +1,20 @@
+[
+ {"lessons":["التواصل مع الآخرين","من هنا إلى هناك","أنشطة وقت الفراغ"],"title":"ذاكرة المفردات","icon":"🧠","type":"memory",
+  "pairs":[["apartment","شقّة"],["attach","يُرفِق"],["depart","يغادر"],["satellite","قمر صناعي"],["row","يجدّف"],["castle","قلعة"],["recycle","يعيد التدوير"]]},
+ {"lessons":["حالة طوارئ!","طقسٌ خطِر","العمل من أجل عالمٍ أفضل"],"title":"صنّف الكلمات","icon":"🗂️","type":"sort",
+  "cats":[{"n":"Adjective","v":["thick","dirty","exhausted","accurate"]},
+          {"n":"Adverb","v":["quickly","luckily","desperately","properly"]},
+          {"n":"Comparative","v":["higher","better","worse","more exciting"]}]},
+ {"lessons":["أخبار سارّة من الأطباء","أيّ طريقٍ في السادسة عشرة؟","غذاء صحي، جسم صحي","الحديث عن عالم الغد"],"title":"سباق القواعد","icon":"🏁","type":"race",
+  "qs":[
+  {"q":"\"Science is helping people,\" he said. He said that science ___ helping people.","o":["is","was","had been","will be"],"a":1,"w":"في الكلام المنقول يرجع المضارع خطوة إلى الماضي: is تصبح was."},
+  {"q":"\"Are you free?\" Samar asks me. → Samar asks ___ I am free.","o":["that","do","if","to"],"a":2,"w":"سؤال نعم/لا المنقول يأخذ if أو whether."},
+  {"q":"If I ___ you, I would choose the scientific stream.","o":["am","was","were","will be"],"a":2,"w":"في الشرط من النوع الثاني نستخدم were مع كل الضمائر."},
+  {"q":"If she had studied, she ___ the exam.","o":["would pass","will pass","would have passed","passed"],"a":2,"w":"النوع الثالث: If + had + V3 ثم would have + V3."},
+  {"q":"I bought a melon. ___ melon was sweet.","o":["A","The","Some","An"],"a":1,"w":"عند الذكر الثاني للشيء نستخدم the."},
+  {"q":"Junk food is food ___ contains lots of fat.","o":["who","which","whose","where"],"a":1,"w":"which للأشياء في جملة الوصل."},
+  {"q":"The UN ___ in 1945.","o":["set up","is set up","was set up","has been set up"],"a":2,"w":"الماضي المبني للمجهول: was + V3."},
+  {"q":"Millions ___ to leave.","o":["will force","will be forced","are forcing","forced"],"a":1,"w":"المستقبل المبني للمجهول: will be + V3."},
+  {"q":"\"Could you look after Deema?\" she asks me. → She asks me ___ after Deema.","o":["look","to look","looked","if look"],"a":1,"w":"الطلب المنقول: ask + شخص + to + فعل."}
+  ]}
+]

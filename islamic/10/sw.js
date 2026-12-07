@@ -1,8 +1,8 @@
 /* عامل خدمة التربية الإسلامية (العاشر): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (isl10-). */
 const P = "isl10-";
-const V = P + "v19";
+const V = P + "v20";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
-const CORE = ["./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./images/durra.webp", "../../shared/mistakes_isl.js",
+const CORE = ["./hub_games.js", "../../shared/games.js", "../../shared/games_hub.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./images/durra.webp", "../../shared/mistakes_isl.js",
   "./data/curriculum.js", "./data/u1.js", "./data/u2.js", "./data/u3.js", "./data/u4.js", "./data/u5.js", "./data/u6.js", "./data/u7.js", "./data/u8.js", "./data/u9.js", "./data/u10.js", "./data/u11.js", "./data/u12.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith(P) && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

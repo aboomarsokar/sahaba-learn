@@ -201,6 +201,9 @@
 "../../shared/activities_en.js",
 "../../shared/mistakes_en.js",
 "../../shared/speech_en.js",
-"../../shared/glossary.js"
+"../../shared/glossary.js",
+"./hub_games.js",
+"../../shared/games.js",
+"../../shared/games_hub.js"
 ]
 }

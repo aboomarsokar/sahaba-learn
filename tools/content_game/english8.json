@@ -1,0 +1,26 @@
+[
+{"lessons":["مرحباً أيها العالم","نكهة من الثقافة الفلسطينية","رحلة إلى متنزّه وطني"],"title":"ذاكرة الكلمات","icon":"🧠","type":"memory",
+ "pairs":[["landline","هاتف أرضي"],["cheap","رخيص"],["documentary","فيلم وثائقي"],["folk song","أغنية شعبية"],["waterfall","شلّال"],["wildlife","الحياة البرّية"],["go camping","يذهب للتخييم"]]},
+{"lessons":["كيف تصبح صحّياً","أشخاص وألعاب","الأصدقاء"],"title":"سباق القواعد","icon":"🏁","type":"race",
+ "qs":[
+ {"q":"I ___ quite sick for several weeks.","o":["feel","'ve been feeling","felt","am feeling"],"a":1,"w":"فعل بدأ في الماضي ولا يزال مستمرّاً مع مدّة زمن: have been + V-ing."},
+ {"q":"The team has been training ___ a week.","o":["since","at","for","from"],"a":2,"w":"نستعمل for مع مدّة الزمن مثل a week."},
+ {"q":"I have been learning English ___ I was young.","o":["for","during","at","since"],"a":3,"w":"نستعمل since مع نقطة بداية في الزمن."},
+ {"q":"You ___ read this book.","o":["had better","have better","better to","had better to"],"a":0,"w":"النصيحة القويّة: had better + V1."},
+ {"q":"Is it ___, or is it Yasmeen's?","o":["your","you","yours","yourself"],"a":2,"w":"ضمير الملكية yours يقوم مقام الاسم فلا يأتي بعده اسم."},
+ {"q":"A: I do not agree.  B: I do not agree, ___.","o":["too","either","so","also"],"a":1,"w":"نوافق على كلام منفيّ بـ either."},
+ {"q":"Listen! There's ___ knocking at the door.","o":["everyone","something","everything","someone"],"a":3,"w":"someone لشخص غير محدّد في الجملة المثبتة."},
+ {"q":"When people ___ embarrassed, they often go red.","o":["are","will be","would be","were"],"a":0,"w":"When + المضارع البسيط للحديث عن عادة تتكرّر."},
+ {"q":"If he is a real friend, he ___ understand.","o":["is","would","will","has"],"a":2,"w":"If + المضارع البسيط ثم will + V1 لأمر ممكن في المستقبل."}
+ ]},
+{"lessons":["أشخاص مختلفون وملابس مختلفة","عالم الطعام","العودة إلى الوطن فلسطين"],"title":"صنّف الكلمات","icon":"🗂️","type":"sort",
+ "cats":[
+ {"n":"Countable","v":["olives","tomatoes","kebabs"]},
+ {"n":"Uncountable","v":["olive oil","milk","bread"]},
+ {"n":"People nouns","v":["scientist","tourist","farmer"]},
+ {"n":"Comparing","v":["cheaper than","as tall as"]}
+ ]},
+{"lessons":["عرس فلسطيني","نكتشف الأسماء","حين جاء الإسلام إلى إسبانيا"],"title":"رتّب أحداث الفتح","icon":"🕌","type":"order",
+ "q":"Put the events of the Muslims in Spain in the correct order.",
+ "steps":["First, Tariq Ibn Ziyad sailed over from North Africa in 711.","Just two years after that, Musa Ibn Nusayr brought another 18,000.","In only three years, the Muslims were pushing north.","Soon, by 715, most of the south was in Muslim hands.","Then the Muslims set up a capital in 717."]}
+]

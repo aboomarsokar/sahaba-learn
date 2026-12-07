@@ -1,0 +1,31 @@
+[
+{"lessons":["أصدقاء جدد","وطننا","الألعاب الأولمبية المصغّرة"],"title":"ذاكرة الكلمات","icon":"🧠","type":"memory","pairs":[["twin","توأم"],["stadium","ملعب"],["mountain","جبل"],["river","نهر"],["engineer","مهندس"],["slow","بطيء"],["valley","وادٍ"],["boat","قارب"]]},
+{"lessons":["عطل في فلسطين","كرة السلة","أشياء من حولنا"],"title":"er أم more؟","icon":"⚖️","type":"sort","cats":[{"n":"نضيف er","v":["cheap","warm","strong","wide","light"]},{"n":"نضع more قبلها","v":["expensive","beautiful","exciting"]}]},
+{"lessons":["ما أحبّ فعله ولماذا","عطلة بن وإيمي","حذاء الذئب"],"title":"سباق القواعد","icon":"🏁","type":"race","qs":[
+{"q":"Basketball is ___ than tennis.","o":["faster","more fast","fastest","gooder"],"a":0,"w":"الصفة القصيرة fast نضيف إليها er ثم than."},
+{"q":"Coming first is ___.","o":["the goodest","the best","the most good","the better"],"a":1,"w":"good ← better ← best، والتفضيل بـ the best."},
+{"q":"Amy ___ a yellow dress.","o":["weared","wear","wore","wears"],"a":2,"w":"wear فعل شاذّ ماضيه wore."},
+{"q":"I didn't ___ you.","o":["heard","hearing","hears","hear"],"a":3,"w":"بعد didn't يرجع الفعل إلى صورته الأصلية."},
+{"q":"Which question is correct?","o":["Did the wolf take the goat?","Did the wolf took the goat?","Do the wolf take the goat?","Did the wolf taking the goat?"],"a":0,"w":"بعد Did يأتي الفعل الأصلي take."},
+{"q":"The weather is going to get ___.","o":["bad","badder","worse","worst"],"a":2,"w":"bad ← worse ← worst، وget worse = يصبح أسوأ."},
+{"q":"Both shoes ___ on the road.","o":["was","is","be","were"],"a":3,"w":"الفردتان جمع، فنستعمل were في الماضي."},
+{"q":"It's ___ weather to play football.","o":["the worse","the worst","the badder","the most bad"],"a":1,"w":"التفضيل من bad هو the worst."},
+{"q":"Ben ___ in his uncle's boat.","o":["went","goed","gone","going"],"a":0,"w":"go ← went في الماضي البسيط."}]},
+{"lessons":["زيارة عمر ورانيا إلى قلقيلية","مدوّنة بن","جولة أفضل ما في فلسطين"],"title":"أكمل الجملة","icon":"✏️","type":"cloze","items":[
+{"s":"Omar's family ___ to Qalqilya.","a":"drove"},
+{"s":"Ben ___ Omar about his leg.","a":"told"},
+{"s":"Look at the photos. Look at ___!","a":"them"},
+{"s":"We're going to ___ Ein Kenya.","a":"visit"},
+{"s":"___ lunch, visit the old ruins.","a":"Before"}],
+"bank":["drove","told","them","visit","Before","sat","him","visited"]},
+{"lessons":["هل أستطيع استعماله؟","ماذا سيحدث؟"],"title":"صواب أم خطأ؟","icon":"✅","type":"tf","items":[
+{"s":"We say Can I use it? to ask for permission.","t":true,"why":"نستعمل Can I ...؟ لطلب الإذن."},
+{"s":"After will we add s to the verb.","t":false,"why":"بعد will يأتي الفعل الأصلي بلا s."},
+{"s":"The short form of will not is won't.","t":true,"why":"won't اختصار will not كما في الدرس."},
+{"s":"We use will to talk about the future.","t":true,"why":"will للكلام عمّا سيحدث في المستقبل."},
+{"s":"In a question with will, we put will after the subject.","t":false,"why":"نضع will قبل الفاعل: Will robots help us؟"},
+{"s":"You choose things on the screen with the mouse.","t":true,"why":"ورد في الدرس أن الفأرة تُستعمل لاختيار الأشياء على الشاشة."},
+{"s":"A laptop is heavier than a computer.","t":false,"why":"الحاسوب المحمول أخفّ (lighter) من الحاسوب المكتبي."},
+{"s":"A short answer to Will everyone have a computer? can be Yes, they will.","t":true,"why":"جواب سؤال Will مختصر: Yes, they will. / No, they won't."},
+{"s":"Please makes the request rude.","t":false,"why":"نضيف please لنكون مهذّبين."}]}
+]

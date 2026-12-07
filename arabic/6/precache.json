@@ -22,6 +22,9 @@
 "../../shared/activities_ar.js",
 "../../shared/mistakes_ar.js",
 "./glossary.js",
-"../../shared/glossary.js"
+"../../shared/glossary.js",
+"./hub_games.js",
+"../../shared/games.js",
+"../../shared/games_hub.js"
 ]
 }
