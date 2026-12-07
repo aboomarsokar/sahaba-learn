@@ -18,7 +18,7 @@
       try {
         var v = window.V; lastV = v;
         if (v !== prev && (v === "res" || v === "lvr")) {
-          if (v === "lvr") { var h = document.querySelector(".lvr h2"); if (h && /^\s*أحسنت/.test(h.textContent)) Sfx.win(); else Sfx.ok(); }
+          if (v === "lvr") { var h = document.querySelector(".lvr h2"), L = window.LV, good = L && L.u && L.res && L.qs ? L.res.sc / L.qs.length >= 0.5 : !!(h && /^\s*أحسنت/.test(h.textContent)); if (good) Sfx.win(); else Sfx.ok(); }
           else Sfx.win();
         }
       } catch (e) {}

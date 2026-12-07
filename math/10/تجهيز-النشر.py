@@ -14,7 +14,7 @@ src = (HERE / 'دروس-الرياضيات-العاشر.html').read_text(encodin
 upd = (HERE.parent.parent / 'shared' / 'update-notify.js').read_text(encoding='utf-8')   # إشعار التحديث المشترك بين التطبيقات
 _R = HERE.parent.parent
 GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8') + ''.join(f.read_text(encoding='utf-8') for f in sorted((_R / 'tools' / 'content_game' / 'hubdone').glob('math10.js')))) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
-ver = hashlib.sha256(('r7' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8')).encode()).hexdigest()[:10]
+ver = hashlib.sha256(('r7' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'sfx10.js').read_text(encoding='utf-8') + 'sfxmap1').encode()).hexdigest()[:10]
 
 head = ('<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#FAF6EB">'
         '<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">'
@@ -71,11 +71,25 @@ self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil
 EXTRA = ",'./hub_games.js','../../../shared/games.js','../../../shared/games_hub.js'" if GAMES else ''
 if GAMES:
     reg += '<script src="hub_games.js" defer></script><script src="../../../shared/games.js" defer></script><script src="../../../shared/games_hub.js" defer></script>'
+# مؤثرات الصوت (shared/sfx10.js مضمَّنة): «تك» تلقائي عند اللمس؛ ودالة sfx القديمة في صفحات الدروس والاختبارات تُحوَّل إلى النغمات الموحَّدة
+# (ok→صواب، bad→خطأ، star→تشجيع، fan→فانفار+قصاصات، click/nav→لا شيء لأن «تك» تلقائي) فيُسمع صوتٌ واحد لكلّ حدث ولا يُطلق شيء عند فتح الصفحة.
+SFX_JS = (_R / 'shared' / 'sfx10.js').read_text(encoding='utf-8').replace('</script', '<\\/script')
+SFX_BASE = '<script>window.__SFX_ON=true;</script><script>' + SFX_JS + '</script>'
+SFX_MAP = ('<script>(function(){if(!window.Sfx)return;var M={ok:"good",bad:"bad",star:"ok",fan:"win"};'
+           'window.sfx=function(k){try{if(typeof ST!=="undefined"&&ST&&ST.mute)return;var f=M[k];if(f)Sfx[f]()}catch(e){}}})()</script>')
+reg += SFX_BASE
 assert '</head>' in src and '</body>' in src
 # الدروس (1.5 م.ب) في ملفٍ مستقلّ يُحمَّل بعد ظهور الرئيسية، فتفتح الصفحة فوراً
 k0 = src.index('<script>window.LESSONS=')
 k1 = src.index('</script>', k0)
 lessons_js = src[k0 + len('<script>'):k1]
+_L0 = 'window.LESSONS='
+_lj = lessons_js[len(_L0):].rstrip().rstrip(';')
+_LD = json.loads(_lj)
+for _k, _v in _LD.items():
+    _i = _v.rindex('</body>')
+    _LD[_k] = _v[:_i] + SFX_BASE + (SFX_MAP if 'function sfx' in _v else '') + _v[_i:]
+lessons_js = _L0 + json.dumps(_LD, ensure_ascii=False).replace('<', '\\u003c') + ';\n'
 src = src[:k0] + '<script src="lessons.js" defer></script>' + src[k1 + len('</script>'):]
 assert src.count('function openL(id){') == 1
 src = src.replace('function openL(id){', 'function openL(id){if(!window.LESSONS){setTimeout(()=>openL(id),120);return}', 1)

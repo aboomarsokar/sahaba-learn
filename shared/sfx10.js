@@ -5,7 +5,7 @@
    تُعدَّل الإعدادات الخاصّة بكلّ تطبيق في tools/sfx/<التطبيق>.js (ولا تُعدَّل التطبيقات يدوياً). */
 (function () {
   if (window.Sfx) return;
-  var ON = /\/10\//.test(location.pathname), AC = null, last = {};
+  var ON = window.__SFX_ON || /\/10\//.test(location.pathname), AC = null, last = {};
   function muted() { try { return localStorage.getItem("sahaba-fx-mute") == "1"; } catch (e) { return false; } }
   function tone(f, t0, d, ty, v) { try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state == "suspended") AC.resume(); var o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + (t0 || 0); o.type = ty || "sine"; o.frequency.setValueAtTime(f, t); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v || 0.12, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.02); } catch (e) {} }
   var S = {
