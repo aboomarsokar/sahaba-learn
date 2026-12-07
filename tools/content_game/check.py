@@ -66,8 +66,10 @@ def main(keys):
         fp = ROOT / "tools" / "content_game" / f"{k}.json"
         if not fp.exists(): print("—", k, "لا ملف"); continue
         games = json.load(open(fp, encoding="utf-8"))
-        units = ca.units_of(k); txt = {l["t"]: " ".join(l["e"]) for u in units for l in u["lessons"]}
-        grp = {tuple(units[u]["lessons"][i]["t"] for i in ch) for u, ch in M.groups(units)}
+        units = ca.units_of(k); fl = k in ("physics", "chemistry", "biology")
+        if fl: units = [{"lessons": [l for un in units for l in un["lessons"]]}]
+        txt = {l["t"]: " ".join(l["e"]) for u in units for l in u["lessons"]}
+        grp = {tuple(units[u]["lessons"][i]["t"] for i in ch) for u, ch in M.groups(units, fl)}
         have = {tuple(g["lessons"]) for g in games}
         errs, warns = [], []
         for m in grp - have:
@@ -90,4 +92,4 @@ def main(keys):
 
 
 if __name__ == "__main__":
-    sys.exit(1 if main(sys.argv[1:] or ["science5", "science6", "science7", "science", "science9"]) else 0)
+    sys.exit(1 if main(sys.argv[1:] or ["science5", "science6", "science7", "science", "science9", "physics", "chemistry", "biology", "math5", "math6", "math7", "math", "math9"]) else 0)

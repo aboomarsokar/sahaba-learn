@@ -1,8 +1,8 @@
 /* عامل خدمة الفيزياء: يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (phy10-). */
 const P = "phy10-";
-const V = P + "v42";
+const V = P + "v43";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
-const CORE = ["./act.js", "../../shared/pcb_act.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"];
+const CORE = ["./game.js", "../../shared/games.js", "../../shared/pcb_game.js", "./act.js", "../../shared/pcb_act.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith(P) && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

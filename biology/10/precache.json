@@ -180,6 +180,9 @@
 "./glossary.js",
 "../../shared/glossary.js",
 "./act.js",
-"../../shared/pcb_act.js"
+"../../shared/pcb_act.js",
+"./game.js",
+"../../shared/games.js",
+"../../shared/pcb_game.js"
 ]
 }

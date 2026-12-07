@@ -30,7 +30,16 @@ def units_of(key):
         nm = {"physics": "PHYS", "chemistry": "CHEM", "biology": "BIO"}[key]
         d = json.loads(subprocess.run(["node", str(ROOT / "tools" / "glossary" / "ex_pcb.js"), str(ROOT / key / "10"), nm], capture_output=True, text=True, check=True).stdout)
         return [{"title": str(i), "lessons": [{"t": l["t"], "e": l["e"], "quiz": []} for l in un]} for i, un in enumerate(d["data"])]
-    return {"science5": lambda: M.science5_units()[0], "science7": lambda: M.science7_units()[0], "science": M.science_units, "science9": lambda: M.science9_units()[0]}[key]()
+    if key == "math7":
+        import importlib
+        sys.path.insert(0, str(ROOT / "tools" / "content_math7"))
+        return [{"title": importlib.import_module(f"u{i}").TITLE, "lessons": importlib.import_module(f"u{i}").L} for i in range(1, 9)]
+    if key == "math6":
+        _o = M.math_units
+        import make_math6
+        M.math_units = _o   # make_math6 يستبدلها عند الاستيراد
+        return make_math6.math6_units()
+    return {"math5": M.math5_units, "math": M.math_units, "math9": M.math9_units, "science5": lambda: M.science5_units()[0], "science7": lambda: M.science7_units()[0], "science": M.science_units, "science9": lambda: M.science9_units()[0]}[key]()
 
 
 def stem(w):
