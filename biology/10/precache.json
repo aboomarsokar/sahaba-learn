@@ -181,6 +181,8 @@
 "../../shared/glossary.js",
 "./game.js",
 "../../shared/games.js",
-"../../shared/pcb_game.js"
+"../../shared/pcb_game.js",
+"./sfx_cfg.js",
+"../../shared/sfx10.js"
 ]
 }

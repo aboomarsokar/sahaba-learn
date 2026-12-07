@@ -142,6 +142,8 @@
 "../../shared/pcb_game.js",
 "./sims.js",
 "../../shared/sims.js",
-"../../shared/pcb_sims.js"
+"../../shared/pcb_sims.js",
+"./sfx_cfg.js",
+"../../shared/sfx10.js"
 ]
 }
