@@ -7,6 +7,7 @@ sys.path.insert(0, str(ROOT / "tools")); sys.path.insert(0, str(ROOT / "tools" /
 import check as ca
 import make_pack8 as M
 
+MINPER = 3 if len(sys.argv) > 1 and sys.argv[1][:3] in ("isl", "ara", "eng") else 1
 TYPES = {"memory", "match", "sort", "order", "race", "cloze", "tf", "who"}
 
 
@@ -82,8 +83,11 @@ def main(keys):
             for it in items_of(g):
                 if not any(ca.stem(w) in ws for w in ca.words(it)): warns.append(f"{g['title']}: «{it}» غير مبنيّ على النصّ")
         ty = [g["type"] for g in games]
-        for a, b in zip(ty, ty[1:]):
-            if a == b: warns.append("نوعان متتاليان متطابقان: " + a)
+        bykey = {}
+        for g in games: bykey.setdefault(tuple(g["lessons"]), []).append(g["type"])
+        for kk, v in bykey.items():
+            if len(set(v)) != len(v): errs.append("نوعٌ مكرّر داخل المجموعة: " + " | ".join(kk))
+            if len(v) < MINPER: warns.append("المجموعة فيها %d ألعاب فقط: %s" % (len(v), " | ".join(kk)))
         print(f"{k}: مجموعات {len(grp)} | ألعاب {len(games)} | أنواع {sorted(set(ty))} | أخطاء {len(errs)} | تحذيرات {len(warns)}")
         for e in errs: print("  ✘", e)
         for w in warns[:25]: print("  ⚠", w)
