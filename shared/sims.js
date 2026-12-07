@@ -19,7 +19,7 @@
     + ".sim button{font-family:inherit;cursor:pointer}.sim .bt{background:#fff;border:2px solid #00a152;color:#0a5230;border-radius:12px;padding:8px 14px;font-weight:700;margin:4px}.sim .bt:active{transform:scale(.97)}.sim .cu{margin:8px 0}";
   document.head.appendChild(css);
   var D = "٠١٢٣٤٥٦٧٨٩";
-  function ar(x, d) { if (typeof x === "number") { if (!isFinite(x)) return "—"; x = (d == null ? (Math.abs(x) >= 100 ? x.toFixed(0) : Math.abs(x) >= 10 ? x.toFixed(1) : x.toFixed(2)) : x.toFixed(d)).replace(/\.?0+$/, function (m) { return m.indexOf(".") === 0 && d != null ? m : ""; }); } return String(x).replace(/\d/g, function (c) { return D[+c]; }).replace(/\./g, "٫"); }
+  function ar(x, d) { if (typeof x === "number") { if (!isFinite(x)) return "—"; x = (d == null ? (Math.abs(x) >= 100 ? x.toFixed(0) : Math.abs(x) >= 10 ? x.toFixed(1) : x.toFixed(2)) : x.toFixed(d)); if (x.indexOf(".") >= 0 && d == null) x = x.replace(/\.?0+$/, ""); } return String(x).replace(/\d/g, function (c) { return D[+c]; }).replace(/\./g, "٫"); }
   function E(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   var API = { ar: ar, el: E,
     arrow: function (c, x1, y1, x2, y2, col, w) { c.strokeStyle = c.fillStyle = col || "#0a5230"; c.lineWidth = w || 3; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); var a = Math.atan2(y2 - y1, x2 - x1), h = 9 + (w || 3); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - h * Math.cos(a - .4), y2 - h * Math.sin(a - .4)); c.lineTo(x2 - h * Math.cos(a + .4), y2 - h * Math.sin(a + .4)); c.closePath(); c.fill(); },

@@ -147,6 +147,9 @@
 "../../shared/pcb_act.js",
 "./game.js",
 "../../shared/games.js",
-"../../shared/pcb_game.js"
+"../../shared/pcb_game.js",
+"./sims.js",
+"../../shared/sims.js",
+"../../shared/pcb_sims.js"
 ]
 }
