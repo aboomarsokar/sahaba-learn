@@ -20,12 +20,13 @@
   }
   /* بطاقة «🎯 نشاط تفاعلي» في أسفل صفحة كلّ درسٍ من المجموعة (لا آخر درسٍ فقط): مقفلةٌ حتى تُفتح دروس المجموعة الثلاثة وإلا تفتح اللعبة */
   function lessonCard(col) {
-    var done = 0; if (col.querySelector(".pgc")) return;
-    G.forEach(function (x) { if (!x.w.some(function (w) { return w[0] === si && w[1] === ui && w[2] === li; })) return;
-      var rem = x.w.filter(function (w) { return !visited(w); }).length, ok = !rem, s = st()[x.i] || 0, r = document.createElement(ok ? "button" : "div"); r.className = "pgr pgc" + (ok ? "" : " lk"); if (ok) r.type = "button";
+    var seen = {}; if (col.querySelector(".pgc")) return;
+    G.forEach(function (x) { var gk = x.g.lessons.join("|"); if (seen[gk]) return;
+      if (!x.w.some(function (w) { return w[0] === si && w[1] === ui && w[2] === li; })) return; seen[gk] = 1;
+      var stars = G.filter(function (y) { return y.g.lessons.join("|") === gk && st()[y.i]; }).length, rem = x.w.filter(function (w) { return !visited(w); }).length, ok = !rem, s = stars, r = document.createElement(ok ? "button" : "div"); r.className = "pgr pgc" + (ok ? "" : " lk"); if (ok) r.type = "button";
       r.style.cssText = "width:100%;box-sizing:border-box;text-align:right;font-family:inherit;color:#fff;border:3px solid #ffc107;border-radius:18px;margin:14px 0 4px;background:linear-gradient(135deg,#00c853,#00a152);box-shadow:0 5px 0 #0a5230" + (ok ? "" : ";background:linear-gradient(135deg,#7bbf94,#5aa578);box-shadow:0 5px 0 #3f7d58;opacity:1");
-      r.innerHTML = '<div class="ib">' + (ok ? "🎯" : "🔒") + '</div><div class="x"><b>🎯 نشاط تفاعلي</b><small style="color:#fff">' + (ok ? "لعبةٌ تجمع دروس المجموعة" + (s ? " • " + "⭐".repeat(s) : "") : "أنهِ " + (rem === 1 ? "درساً واحداً" : rem + " دروس") + " من المجموعة لتفتح النشاط") + '</small></div><span>' + (ok ? "‹" : "") + '</span>';
-      if (ok) r.onclick = function () { open(x); }; col.appendChild(r); done++; });
+      r.innerHTML = '<div class="ib">' + (ok ? "🎯" : "🔒") + '</div><div class="x"><b>🎯 نشاط تفاعلي</b><small style="color:#fff">' + (ok ? "لعبةٌ تجمع دروس المجموعة" + (s ? " • أنجزتَ " + s + " من 3" : "") : "أنهِ " + (rem === 1 ? "درساً واحداً" : rem + " دروس") + " من المجموعة لتفتح النشاط") + '</small></div><span>' + (ok ? "‹" : "") + '</span>';
+      if (ok) r.onclick = function () { open(x); }; col.appendChild(r); });
   }
   var _d = draw;
   draw = function () {
