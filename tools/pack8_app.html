@@ -394,8 +394,15 @@ function homeMath(){var p=profile(),first=p.first||"طالب",t=totals(),pc=t.t?
 function results(){var q=query.trim(),r=$("#res"),rest=$("#rest");if(!r)return;if(!q){r.innerHTML="";rest.style.display="";return}rest.style.display="none";var m=[];D.units.forEach(function(x,u){x.lessons.forEach(function(l,i){if((l.t+" "+x.title).indexOf(q)>=0)m.push(lessonRow(u,i))})});r.innerHTML=m.join("")||'<div class="empty">لا نتائج لـ «'+esc(q)+'»</div>'}
 function mountChip(){var c=$("#chip");if(c&&window.Durra){c.innerHTML="";c.appendChild(Durra.chip())}}
 /* ---------- وحدة ---------- */
-function unit(u){var x=D.units[u];if(!x)return home();var h=topbar(x.title)+'<div class="body">'+x.lessons.map(function(_,i){return lessonRow(u,i)}).join("");
+function unit(u){var x=D.units[u];if(!x)return home();var h=topbar(x.title)+'<div class="body">'+x.lessons.map(function(_,i){return lessonRow(u,i)+gameRow(u,i)}).join("");
  var b=(S.uq[u]||0);if(x.uq.length)h+='<button class="lv" style="border-color:#c2185b" id="uqb"><i>📝</i><span><b>اختبار الوحدة</b><small>'+ar(x.uq.length)+' سؤالاً شاملاً</small></span><span class="st">'+(b?ar(b)+" / "+ar(x.uq.length):"—")+'</span></button></div>'+nav("lessons");$("#app").innerHTML=h;if(x.uq.length)$("#uqb").onclick=function(){startUnitQuiz(u)};var eg=exOf(u);if(eg&&exInfo(eg).ok){var eb=document.createElement("a");eb.className="exr";eb.href="#exam/"+eg.id;eb.innerHTML='<i>🎓</i><span><b>امتحان تجريبي</b><small>'+esc(exLabel(eg))+' • بمؤقّت وتقرير تشخيصي</small></span><span class="st">ابدأ ←</span>';$(".body").appendChild(eb)}}
+/* ---------- ألعاب المحطات: لعبة لكلّ ثلاثة دروس (shared/games.js) ---------- */
+function gameAt(u,i){var g=(D.units[u].games||[]).filter(function(x){return x.last==i})[0];return g}
+function gameOpen(u,g){return g.ls.every(function(l){return lessonDone(u,l)})}
+function gameRow(u,i){var g=gameAt(u,i);if(!g)return "";var o=gameOpen(u,g),st=(S.games||{})[u+"-"+g.id]||0;return '<a class="row" href="'+(o?"#game/"+u+"/"+g.id:"#unit/"+u)+'" style="'+(o?"":"opacity:.6")+'"><span class="ic" style="background:#ffc107">'+(g.icon||"🎮")+'</span><span class="tx"><b>لعبة: '+esc(g.title)+'</b><small>'+(o?"تجمع الدروس الثلاثة السابقة":"أنهِ الدروس الثلاثة لتفتح اللعبة")+'</small></span><span class="go">'+(o?(st?"⭐".repeat(st):"‹"):"🔒")+'</span></a>'}
+function gamePage(u,id){var x=D.units[u],g=x&&(x.games||[]).filter(function(y){return y.id==id})[0];if(!g||!window.SGames||!gameOpen(u,g))return unit(u||0);
+ $("#app").innerHTML=topbar("لعبة المحطة","#unit/"+u)+'<div class="body"><div id="gmh"></div><div style="text-align:center;margin-top:10px"><a href="#unit/'+u+'" style="color:#0a5230;font-weight:700">‹ العودة إلى الدروس</a></div></div>'+nav("lessons");
+ SGames.run($("#gmh"),g,function(st){S.games=S.games||{};var k=u+"-"+id,first=!S.games[k];if(st>(S.games[k]||0))S.games[k]=st;if(first)jDr(10,"لعبة المحطة");save();try{if(window.Kx&&Kx.say)Kx.say("")}catch(e){}})}
 /* ---------- درس ---------- */
 function parse(e){var sec=[{h:"المقدّمة",b:[]}],cur=sec[0],last=null;e.forEach(function(l){if(l.indexOf("# ")==0){cur={h:l.slice(2),b:[]};sec.push(cur);last=null;return}if(l[0]=="@"){if(CFG.primary&&window.PRIM){var po=PRIM.line(l);if(po){cur.b.push(po);last=null}}return}var t="p",v=l;if(l.indexOf("- ")==0){t="li";v=l.slice(2)}else if(l.indexOf("! ")==0){t="note";v=l.slice(2)}else if(l.indexOf("? ")==0){t="ex";v=l.slice(2)}else if(l[0]=="|"){t="tr";v=l.slice(1).split("|")}
  if(t=="li"&&last&&last.t=="ul"){last.v.push(v);return}if(t=="tr"&&last&&last.t=="tb"){last.v.push(v);return}
@@ -1142,7 +1149,7 @@ function glossPage(u,l){if(!GL)return home();glInit();var one=u>=0&&D.units[u]&&
   [].forEach.call(document.querySelectorAll("#gli button"),function(b){b.onclick=function(){glL=glL==b.dataset.k?"":b.dataset.k;[].forEach.call(document.querySelectorAll("#gli button"),function(x){x.classList.toggle("on",x.dataset.k==glL)});draw()}})}
  draw()}
 function route(){var h=(location.hash||"#home").slice(1).split("/"),a=h[0];window.scrollTo(0,0);if(ex&&ex.tm){clearInterval(ex.tm);ex.tm=0}
- try{ if(a=="journey")journeyPage();else if(a=="chal")chalPage(h[1]);else if(a=="exam")exPage(h[1]);else if(a=="examgo")exRun();else if(a=="examrep")exReport();else if(a=="glossary")glossPage(h[1]!=null?+h[1]:-1,+h[2]);else if(a=="unit")unit(+h[1]);else if(a=="lesson")lesson(+h[1],+h[2],h[3]!=null?+h[3]:undefined);else if(a=="fix")fixRender();else if(a=="mist")mistPage();else if(a=="review")reviewStart();else if(a=="quiz")quiz();else if(a=="lessons")lessonsPage();else if(a=="quizzes")quizzesPage();else if(a=="points")pointsPage();else if(a=="me")mePage();else home() }catch(e){try{console.error(e)}catch(x){}home()}
+ try{ if(a=="journey")journeyPage();else if(a=="chal")chalPage(h[1]);else if(a=="exam")exPage(h[1]);else if(a=="examgo")exRun();else if(a=="examrep")exReport();else if(a=="glossary")glossPage(h[1]!=null?+h[1]:-1,+h[2]);else if(a=="unit")unit(+h[1]);else if(a=="game")gamePage(+h[1],+h[2]);else if(a=="lesson")lesson(+h[1],+h[2],h[3]!=null?+h[3]:undefined);else if(a=="fix")fixRender();else if(a=="mist")mistPage();else if(a=="review")reviewStart();else if(a=="quiz")quiz();else if(a=="lessons")lessonsPage();else if(a=="quizzes")quizzesPage();else if(a=="points")pointsPage();else if(a=="me")mePage();else home() }catch(e){try{console.error(e)}catch(x){}home()}
  if(window.Durra)Durra.apply()}
 window.addEventListener("hashchange",route);
 var KX={id:CFG.kxid,kinex:"../../shared/kinex.jpg",steps:[
@@ -1161,6 +1168,7 @@ if(window.SahabaWisdom)window.SahabaWisdom.gate(CFG.wid,function(){window.Sahaba
 </script>
 <script src="../../shared/offline.js" defer></script>
 <script src="../../shared/motion.js" defer></script>
+<script src="../../shared/games.js" defer></script>
 <script src="../../shared/update-notify.js" data-app="__NAME__" data-icon="../../shared/icons/portal-192.png" defer></script>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(function(){});</script>
 </body>

@@ -9,6 +9,7 @@
 "../../shared/update-notify.js",
 "../../shared/offline.js",
 "../../shared/motion.js",
+"../../shared/games.js",
 "../../shared/fonts/IBMPlexSansArabic-Regular.woff2",
 "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
 "../../shared/icons/portal-192.png",

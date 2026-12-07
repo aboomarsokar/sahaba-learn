@@ -318,11 +318,37 @@ def apply_acts(key: str, units: list) -> list:
     return units
 
 
+def groups(units):
+    """مجموعات الألعاب: كلّ ثلاثة دروس متتالية داخل الوحدة (الباقي درسٌ واحد يُضمّ إلى المجموعة الأخيرة، واثنان مجموعةٌ بذاتها). تُرجع [(u, [فهارس الدروس])]."""
+    out = []
+    for u, un in enumerate(units):
+        n = len(un["lessons"])
+        ch = [list(range(i, min(i + 3, n))) for i in range(0, n, 3)]
+        if len(ch) > 1 and len(ch[-1]) == 1:
+            last = ch.pop()
+            ch[-1] += last
+        out += [(u, c) for c in ch if len(c) >= 2]
+    return out
+
+
+def apply_games(key: str, units: list) -> list:
+    """ألعاب المحطات (tools/content_game/<التطبيق>.json: [{lessons:[عناوين الدروس], title, icon, type, …}]) تُربط بالمجموعات في units[u]["games"]."""
+    fp = ROOT / "tools" / "content_game" / f"{key}.json"
+    if not fp.exists():
+        return units
+    gm = {tuple(g["lessons"]): g for g in json.load(open(fp, encoding="utf-8"))}
+    for u, ch in groups(units):
+        g = gm.get(tuple(units[u]["lessons"][i]["t"] for i in ch))
+        if g:
+            units[u].setdefault("games", []).append({**g, "id": len(units[u].get("games", [])), "ls": ch, "last": ch[-1]})
+    return units
+
+
 def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary", "tts")}
-    units = apply_acts(sid, units)
+    units = apply_games(sid, apply_acts(sid, units))
     imgs, imgsrc = cell_imgs(c)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
@@ -349,9 +375,9 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v21", "science": "v22", "science9": "v22", "science5": "v21", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v22", "science": "v23", "science9": "v23", "science5": "v22", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
-             "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
+             "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/games.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
     (out / "precache.json").write_text(json.dumps({"files": files}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     n = sum(len(u["lessons"]) for u in units)
