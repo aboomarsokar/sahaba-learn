@@ -34,6 +34,8 @@ def units_of(key):
     if m:
         import subprocess
         return json.loads(subprocess.run(["node", str(ROOT / "tools" / "content_game" / "extract_hub.js"), m.group(1) + "/" + m.group(2)], capture_output=True, text=True, check=True).stdout)
+    if key == "math10":
+        return json.load(open(ROOT / "tools" / "content_game" / "math10_src.json", encoding="utf-8"))
     if key == "math7":
         import importlib
         sys.path.insert(0, str(ROOT / "tools" / "content_math7"))

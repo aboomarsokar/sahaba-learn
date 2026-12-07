@@ -12,7 +12,9 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / 'نشر'
 src = (HERE / 'دروس-الرياضيات-العاشر.html').read_text(encoding='utf-8')
 upd = (HERE.parent.parent / 'shared' / 'update-notify.js').read_text(encoding='utf-8')   # إشعار التحديث المشترك بين التطبيقات
-ver = hashlib.sha256(('r6' + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8')).encode()).hexdigest()[:10]
+_R = HERE.parent.parent
+GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8')) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
+ver = hashlib.sha256(('r7' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8')).encode()).hexdigest()[:10]
 
 head = ('<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#FAF6EB">'
         '<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">'
@@ -65,6 +67,10 @@ const c=await caches.open(UPD),old=await c.match('sig'),was=old?await old.text()
 if(was&&was!==sig)await self.registration.showNotification('تحديث جديد · الرياضيات',{body:'صدرت نسخة جديدة من التطبيق. افتحه لتحصل على آخر التعديلات.',icon:'./icon-192.png',tag:'app-update',dir:'rtl',lang:'ar'})}catch(e){}}
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if('focus' in c)return c.focus()}return self.clients.openWindow('./')}))});
 '''
+# ألعاب المحطات (مركز الألعاب العائم 🎮): البيانات hub_games.js تُنسخ إلى «نشر» والمحرّك والمركز من shared/
+EXTRA = ",'./hub_games.js','../../../shared/games.js','../../../shared/games_hub.js'" if GAMES else ''
+if GAMES:
+    reg += '<script src="hub_games.js" defer></script><script src="../../../shared/games.js" defer></script><script src="../../../shared/games_hub.js" defer></script>'
 assert '</head>' in src and '</body>' in src
 # الدروس (1.5 م.ب) في ملفٍ مستقلّ يُحمَّل بعد ظهور الرئيسية، فتفتح الصفحة فوراً
 k0 = src.index('<script>window.LESSONS=')
@@ -82,6 +88,8 @@ html = html[:j] + '<script>' + wis.replace('</script', '<\\/script') + '</script
 OUT.mkdir(exist_ok=True)
 (OUT / 'index.html').write_text(html, encoding='utf-8')
 (OUT / 'lessons.js').write_text(lessons_js, encoding='utf-8')
+if GAMES:
+    (OUT / 'hub_games.js').write_text('window.HUB_GAMES=' + (_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8').strip() + ';\n', encoding='utf-8')
 (OUT / 'manifest.json').write_text(json.dumps({
     'name': 'رياضيات الصف العاشر — مدرسة التابعين الشرعية (أ)', 'short_name': 'رياضيات العاشر',
     'lang': 'ar', 'dir': 'rtl', 'start_url': './index.html', 'scope': './', 'display': 'standalone',
@@ -89,7 +97,7 @@ OUT.mkdir(exist_ok=True)
     'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any maskable'},
               {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]},
     ensure_ascii=False, indent=2), encoding='utf-8')
-(OUT / 'sw.js').write_text(f"""const V='math10-{ver}',FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./cover.webp','./kinex.jpg','./lessons.js'];
+(OUT / 'sw.js').write_text(f"""const V='math10-{ver}',FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./cover.webp','./kinex.jpg','./lessons.js'{EXTRA}];
 self.addEventListener('install',e=>{{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))}});
 self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('math10-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))}});
 // من الذاكرة أولاً (يعمل بلا إنترنت)، وتُحدَّث النسخة في الخلفية كلّما وُجد اتصال
