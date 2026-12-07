@@ -28,11 +28,11 @@ MATH_TOC = [("الأعداد النسبية", ["العدد النسبي", "ال�
             ("القياس والأشكال", ["متوازي الأضلاع", "القطاع الدائري والقطعة الدائرية", "الأسطوانة", "المخروط"])]
 
 SUBJ = {
-    "science": {"tts": True, "dir": "science/8", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم", "theme": "sci", "key": "sci8:st", "wid": "science",
+    "science": {"tts": True, "dir": "science/8", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم", "theme": "sci", "primary": True, "key": "sci8:st", "wid": "science",
                 "kxid": "science8", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS["science"], "pre": "sci8-",
                 "unitsHint": "ثماني وحدات تغطّي الخلية والطاقة والذرّة والكيمياء والأمواج وتصنيف الكائنات. اضغط وحدة لترى دروسها."},
     "science9": {"tts": True, "dir": "science/9", "grade": "9", "gradeName": "الصف التاسع", "gradeFor": "للصف التاسع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
-                 "theme": "sci", "key": "sci9:st", "wid": "science", "kxid": "science9", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science9"), "pre": "sci9-",
+                 "theme": "sci", "primary": True, "key": "sci9:st", "wid": "science", "kxid": "science9", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science9"), "pre": "sci9-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science9_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science9_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: أجهزة الجسم، والكهرباء، والعناصر والتفاعلات، والضوء، والنبات الزهري. اضغط وحدة لترى دروسها."},
     "science5": {"dir": "science/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "العلوم والحياة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
@@ -40,7 +40,7 @@ SUBJ = {
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science5_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science5_b2")]],
                  "unitsHint": "أربع وحدات من رزمة العلوم والحياة: الخلية والمادة، والتغيّرات والطاقة، والجهاز الهيكلي والعضلي والجلد والتكهرب، والكهرباء السكونية والثروات الطبيعية. اضغط وحدة لترى دروسها."},
     "science7": {"tts": True, "dir": "science/7", "grade": "7", "gradeName": "الصف السابع", "gradeFor": "للصف السابع", "name": "العلوم العامة", "short": "العلوم", "hello": "أهلاً يا بطل العلوم!", "unitsTitle": "وحدات العلوم",
-                 "theme": "sci", "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
+                 "theme": "sci", "primary": True, "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: الكائنات الحية، والذرة والتفاعلات، والحركة وقوانين نيوتن، والكثافة والضغط والمحاليل، وأجهزة الجسم والحرارة. اضغط وحدة لترى دروسها."},
     "math5": {"dir": "math/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "primary": True,
@@ -333,7 +333,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v19", "science": "v20", "science9": "v20", "science5": "v20", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v20", "science": "v21", "science9": "v21", "science5": "v20", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]
