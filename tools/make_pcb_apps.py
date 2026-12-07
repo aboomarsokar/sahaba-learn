@@ -311,3 +311,4 @@ if __name__ == "__main__":
     # قاموس المصطلحات (زرّ 📖 وglossary.js): يُعاد ربطه بعد كلّ توليد
     subprocess.run([sys.executable, str(ROOT / "tools" / "glossary" / "wire_c.py"), "physics/10", "chemistry/10", "biology/10"], check=True)
     subprocess.run([sys.executable, str(ROOT / "tools" / "content_act" / "wire_pcb.py")], check=True)   # أنشطة الدروس
+    subprocess.run([sys.executable, str(ROOT / "tools" / "pcb_mist" / "wire.py")], check=True)   # «هيا نصحّح أخطاءنا» ودفتر أخطائي (shared/mistakes_pcb.js)

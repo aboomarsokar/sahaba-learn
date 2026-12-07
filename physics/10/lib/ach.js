@@ -5,5 +5,5 @@
     if(L[key]&&L[key].b){done++;c++;var ls=lessonOf(key);badges.push({i:"🏅",t:ls&&ls.t?ls.t:key})}});
     if((u||[]).length&&c==(u||[]).length)un++});
   if(L["S"+K]&&L["S"+K].b)certs.push({t:"إتمام مادة الفيزياء",d:new Date(L["S"+K].b).toLocaleDateString("ar")});
-  localStorage.setItem("sahaba-ach:physics/10",JSON.stringify({pct:tl?Math.round(done*100/tl):0,units:{done:un,total:U[K].length},certs:certs,badges:badges,extra:["👁️ دروس زرتَها: "+vis+" من "+tl],updated:new Date().toISOString()}))}catch(e){}}
+  localStorage.setItem("sahaba-ach:physics/10",JSON.stringify({pct:tl?Math.round(done*100/tl):0,units:{done:un,total:U[K].length},certs:certs,badges:badges,extra:["👁️ دروس زرتَها: "+vis+" من "+tl].concat(window.MistPcb&&MistPcb.fixedN()?["🛠️ أخطاء صحّحتُها: "+MistPcb.fixedN()]:[]),updated:new Date().toISOString()}))}catch(e){}}
  ac();var _d=draw;draw=function(){var r=_d.apply(this,arguments);ac();return r}})();

@@ -150,6 +150,7 @@
 "../../shared/sims.js",
 "../../shared/pcb_sims.js",
 "./sfx_cfg.js",
-"../../shared/sfx10.js"
+"../../shared/sfx10.js",
+"../../shared/mistakes_pcb.js"
 ]
 }

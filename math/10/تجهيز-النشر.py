@@ -14,7 +14,7 @@ src = (HERE / 'دروس-الرياضيات-العاشر.html').read_text(encodin
 upd = (HERE.parent.parent / 'shared' / 'update-notify.js').read_text(encoding='utf-8')   # إشعار التحديث المشترك بين التطبيقات
 _R = HERE.parent.parent
 GAMES = ((_R / 'tools' / 'content_game' / 'math10.json').read_text(encoding='utf-8') + (_R / 'shared' / 'games.js').read_text(encoding='utf-8') + (_R / 'shared' / 'games_hub.js').read_text(encoding='utf-8') + ''.join(f.read_text(encoding='utf-8') for f in sorted((_R / 'tools' / 'content_game' / 'hubdone').glob('math10.js')))) if (_R / 'tools' / 'content_game' / 'math10.json').exists() else ''
-ver = hashlib.sha256(('r7' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'sfx10.js').read_text(encoding='utf-8') + 'sfxmap1').encode()).hexdigest()[:10]
+ver = hashlib.sha256(('r8' + GAMES + src + upd + (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'intro.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'wisdom.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'sfx10.js').read_text(encoding='utf-8') + 'sfxmap1' + (HERE.parent.parent / 'shared' / 'mistakes_math10.js').read_text(encoding='utf-8') + (HERE.parent.parent / 'shared' / 'mistakes_math10_rec.js').read_text(encoding='utf-8') + 'mm10v1').encode()).hexdigest()[:10]
 
 head = ('<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#FAF6EB">'
         '<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">'
@@ -28,10 +28,14 @@ us.forEach(function(u,i){var rows=u.filter(function(r){return r[3]&&!L[r[3]].dec
  rows.forEach(function(r){var c=L[r[3]],p=0;
   if(c.quiz){var s=null;try{s=JSON.parse(localStorage.getItem(c.key))}catch(e){}p=s&&s.best!=null?Math.min(1,s.best/c.quiz):0}
   else p=c.req.length?prog(r[3])/c.req.length:0;
-  var fin=c.quiz?p>=.6:p>=1;tot++;sum+=Math.min(1,p);if(!fin)ok=false;else bd.push({i:"✅",t:r[1]})});
+  var fin=c.quiz?p>=.6:p>=1;if(fin&&window.MM10)fin=MM10.fin(r[3]);tot++;sum+=Math.min(1,p);if(!fin)ok=false;else bd.push({i:"✅",t:r[1]})});
  if(rows.length&&ok){done++;certs.push({t:"إتمام الوحدة "+nm[i]+" — رياضيات العاشر",d:""})}});
-localStorage.setItem("sahaba-ach:math/10",JSON.stringify({pct:tot?Math.round(sum/tot*100):0,units:{done:done,total:4},certs:certs,badges:bd,updated:new Date().toISOString()}))}catch(e){}}
+localStorage.setItem("sahaba-ach:math/10",JSON.stringify({pct:tot?Math.round(sum/tot*100):0,units:{done:done,total:4},certs:certs,badges:bd,extra:(window.MM10&&MM10.fx()?["📒 أخطاء صحّحتها: "+MM10.fx()]:[]),updated:new Date().toISOString()}))}catch(e){}}
 pub();var _r=window.render;if(typeof _r==="function")window.render=function(){_r.apply(this,arguments);pub()};addEventListener("pageshow",pub)})();"""
+# هيا نصحّح أخطاءنا: دفتر أخطائي (shared/mistakes_math10.js مضمَّن قبل ملخّص الإنجازات ليقفل الوسام ما دام دفتر الدرس غير فارغ)
+MM_JS = (_R / 'shared' / 'mistakes_math10.js').read_text(encoding='utf-8').replace('</script', '<\\/script')
+MM_REC = (_R / 'shared' / 'mistakes_math10_rec.js').read_text(encoding='utf-8').replace('</script', '<\\/script')
+reg += '<script>' + MM_JS + '</script>'
 reg += '<script>' + PUB + '</script>'
 # دُرّة: المحفظة والمتجر المشتركان (مضمَّنان لتعمل الصفحة وحدها بلا إنترنت)
 durra = (HERE.parent.parent / 'shared' / 'durra.js').read_text(encoding='utf-8')
@@ -86,9 +90,14 @@ lessons_js = src[k0 + len('<script>'):k1]
 _L0 = 'window.LESSONS='
 _lj = lessons_js[len(_L0):].rstrip().rstrip(';')
 _LD = json.loads(_lj)
+# قسم كلّ ورقة عمل ← الدرس الذي يُسجَّل خطؤه في دفتره («_g» = تحدّيات مختلطة بلا أثر على الأوسمة)
+WS_SEC = {'ws1': ['trans', 'sign', 'pw', 'abs', 'flr', '_g'], 'ws3': ['ang', 'trig', 'tgr', 'tid', '_g'], 'ws4': ['c41', 'tri', 'cong', 'shr', 'ins']}
 for _k, _v in _LD.items():
     _i = _v.rindex('</body>')
-    _LD[_k] = _v[:_i] + SFX_BASE + (SFX_MAP if 'function sfx' in _v else '') + _v[_i:]
+    _rec = ''
+    if 'function finish(' in _v or 'const TK=' in _v or 'function att(' in _v:   # اختبار وحدة / ورقة عمل / نشاط: يسجّل الأخطاء في دفتر أخطائي
+        _rec = '<script>window.__MM_LID=' + json.dumps(_k) + ';' + ('window.__MM_SEC=' + json.dumps(WS_SEC[_k]) + ';' if _k in WS_SEC else '') + MM_REC + '</script>'
+    _LD[_k] = _v[:_i] + SFX_BASE + (SFX_MAP if 'function sfx' in _v else '') + _rec + _v[_i:]
 lessons_js = _L0 + json.dumps(_LD, ensure_ascii=False).replace('<', '\\u003c') + ';\n'
 src = src[:k0] + '<script src="lessons.js" defer></script>' + src[k1 + len('</script>'):]
 assert src.count('function openL(id){') == 1

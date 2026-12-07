@@ -35,8 +35,8 @@ OUT.mkdir(parents=True, exist_ok=True)
               {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
 sw = (ROOT / "math" / "9" / "sw.js").read_text(encoding="utf-8")
 import re
-sw = re.sub(r'P \+ "v\d+"', 'P + "v20"', sw.replace("math9-", "math7-")).replace("(الثامن)", "(السابع)")
-assert 'const P = "math7-"' in sw and 'P + "v20"' in sw
+sw = re.sub(r'P \+ "v\d+"', 'P + "v21"', sw.replace("math9-", "math7-")).replace("(الثامن)", "(السابع)")
+assert 'const P = "math7-"' in sw and 'P + "v21"' in sw
 (OUT / "sw.js").write_text(sw, encoding="utf-8")
 sys.path.insert(0, str(ROOT / "tools"))
 pre = json.load(open(ROOT / "math" / "9" / "precache.json", encoding="utf-8"))

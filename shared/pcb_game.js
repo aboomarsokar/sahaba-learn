@@ -18,10 +18,20 @@
       var ix = G.indexOf(x), nx = G[ix + 1], bn = document.createElement("button"); bn.type = "button"; bn.style.cssText = "display:block;width:100%;margin-top:12px;padding:14px;border:none;border-radius:16px;background:linear-gradient(135deg,#00c853,#00a152);color:#fff;font:700 1.1rem inherit;font-family:inherit;box-shadow:0 5px 0 #0a5230;cursor:pointer";
       var okn = nx && nx.w.every(visited); bn.textContent = okn ? "التالي ‹ " + nx.g.title : "التالي ‹ العودة إلى الدروس"; bn.onclick = function () { ov.remove(); if (okn) open(nx); }; h.appendChild(bn); if (s > (d[x.i] || 0)) d[x.i] = s; try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} if (first) try { Durra.earn(10, "لعبة المحطة"); } catch (e) {} });
   }
+  /* بطاقة «🎯 نشاط تفاعلي» في أسفل صفحة كلّ درسٍ من المجموعة (لا آخر درسٍ فقط): مقفلةٌ حتى تُفتح دروس المجموعة الثلاثة وإلا تفتح اللعبة */
+  function lessonCard(col) {
+    var done = 0; if (col.querySelector(".pgc")) return;
+    G.forEach(function (x) { if (!x.w.some(function (w) { return w[0] === si && w[1] === ui && w[2] === li; })) return;
+      var rem = x.w.filter(function (w) { return !visited(w); }).length, ok = !rem, s = st()[x.i] || 0, r = document.createElement(ok ? "button" : "div"); r.className = "pgr pgc" + (ok ? "" : " lk"); if (ok) r.type = "button";
+      r.style.cssText = "width:100%;box-sizing:border-box;text-align:right;font-family:inherit;color:#fff;border:3px solid #ffc107;border-radius:18px;margin:14px 0 4px;background:linear-gradient(135deg,#00c853,#00a152);box-shadow:0 5px 0 #0a5230" + (ok ? "" : ";background:linear-gradient(135deg,#7bbf94,#5aa578);box-shadow:0 5px 0 #3f7d58;opacity:1");
+      r.innerHTML = '<div class="ib">' + (ok ? "🎯" : "🔒") + '</div><div class="x"><b>🎯 نشاط تفاعلي</b><small style="color:#fff">' + (ok ? "لعبةٌ تجمع دروس المجموعة" + (s ? " • " + "⭐".repeat(s) : "") : "أنهِ " + (rem === 1 ? "درساً واحداً" : rem + " دروس") + " من المجموعة لتفتح النشاط") + '</small></div><span>' + (ok ? "‹" : "") + '</span>';
+      if (ok) r.onclick = function () { open(x); }; col.appendChild(r); done++; });
+  }
   var _d = draw;
   draw = function () {
     _d.apply(this, arguments);
     try {
+      if (V === "lesson") { var lc = document.querySelector("#app .col"); if (lc) lessonCard(lc); return; }
       if (V !== "unit") return; var col = document.querySelector("#app .col"); if (!col || col.querySelector(".pgr")) return;
       G.forEach(function (x) { var last = x.w[x.w.length - 1]; if (last[0] !== si || last[1] !== ui) return;
         var ok = x.w.every(visited), s = st()[x.i] || 0, r = document.createElement("div"); r.className = "pgr" + (ok ? "" : " lk");

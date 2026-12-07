@@ -1263,6 +1263,7 @@ window.HUB_DONE=function(title){
     M["الإنشاءات الهندسية (1)"]=["cons1-activity-v1",C];M["الإنشاءات الهندسية (2)"]=["cons2-activity-v1",C];
     M["المثلث"]=["triangle-activity-v1",C];M["تكافؤ الأشكال الهندسية"]=["congruence-activity-v1",C];
     M["الأسهم"]=["shares-activity-v1",C];M["التأمين"]=["insurance-activity-v1",C];
+    window.HUB_KEYMAP=M;   /* للبطاقة داخل الدرس: مفتاح التقدّم ← عنوان المجموعة (shared/games_hub.js) */
     var m=M[title]; if(!m) return true;
     var s=null; try{s=JSON.parse(localStorage.getItem(m[0]))}catch(e){}
     if(!s) return false;
