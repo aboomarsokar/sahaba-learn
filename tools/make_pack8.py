@@ -303,10 +303,26 @@ def tts_js():
     return ""   # أُزيل زرّ «اسمع» من هذه التطبيقات (يبقى للإنجليزية بمحرّكها الخاص)
 
 
+def apply_acts(key: str, units: list) -> list:
+    """أنشطة تفاعلية لكل درس (tools/content_act/<التطبيق>.json: عنوان الدرس ← أسطر @sort/@pick/@order) تُضاف بطاقةً أخيرة «🎯 نشاط تفاعلي»
+    إلى شرح الدرس بلا مسّ نصّه. الأسطر مكتوبة من نصّ الدرس نفسه ويفحصها tools/content_act/check.py."""
+    fp = ROOT / "tools" / "content_act" / f"{key}.json"
+    if not fp.exists():
+        return units
+    acts = json.load(open(fp, encoding="utf-8"))
+    for u in units:
+        for l in u["lessons"]:
+            ln = acts.get(l["t"])
+            if ln and "# 🎯 نشاط تفاعلي" not in l["e"]:
+                l["e"] = list(l["e"]) + ["# 🎯 نشاط تفاعلي"] + ln
+    return units
+
+
 def build(sid: str) -> None:
     c = SUBJ[sid]
     units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary", "tts")}
+    units = apply_acts(sid, units)
     imgs, imgsrc = cell_imgs(c)
     data = {"cfg": cfg, "units": units, "pack": c["pack"], "books": [b for b in c.get("books", []) if b[1]], "imgs": imgs}
     out = ROOT / c["dir"]
@@ -333,7 +349,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v20", "science": "v21", "science9": "v21", "science5": "v20", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v21", "science": "v22", "science9": "v22", "science5": "v21", "math5": "v18", "math": "v19", "math9": "v18"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]

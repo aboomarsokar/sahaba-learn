@@ -130,7 +130,7 @@ function reveal(deck){clearTimeout(rvT);clearInterval(rvP);var card=deck.querySe
  if(RM||seenR[k]||units.length<2){seenR[k]=1;return}seenR[k]=1;
  units.forEach(function(u,i){if(i)u.classList.add("rvh")});units[0].classList.add("rvc");
  var btn=document.createElement("button");btn.type="button";btn.className="rvn";btn.textContent="تابع ▾";card.appendChild(btn);var i=0;
- function gated(u){return u.matches(".pk,.od,.mt,.cz,.chk")}
+ function gated(u){return u.matches(".pk,.od,.mt,.cz,.chk,.so")}
  function fin(){clearTimeout(rvT);clearInterval(rvP);btn.remove();units.forEach(function(u){u.classList.remove("rvc")})}
  function nextU(){if(i>=units.length-1)return fin();units[i].classList.remove("rvc");i++;var u=units[i];u.classList.remove("rvh");u.classList.add("rvi","rvc");sfx("tap");
   try{btn.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}

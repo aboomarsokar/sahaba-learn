@@ -136,6 +136,8 @@
 "./lib/libgo.js",
 "./lib/tools.js",
 "./glossary.js",
-"../../shared/glossary.js"
+"../../shared/glossary.js",
+"./act.js",
+"../../shared/pcb_act.js"
 ]
 }
