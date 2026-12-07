@@ -34,8 +34,8 @@ SIMS.register("che_element_explorer", {
       api.text(c, "مستوى التكافؤ", 60, 18, { size: 11, col: "#7a6a40" }); c.fillStyle = "#ffc107"; c.beginPath(); c.arc(112, 18, 4.5, 0, 7); c.fill();
       var ox = grp <= 3 ? "+" + ar(grp) : (grp >= 5 && grp <= 7 ? "−" + ar(8 - grp) : (grp === 8 ? "لا يوجد" : "—"));
       var ty = grp <= 3 && e[0] !== "Be" && e[0] !== "B" ? "أيونية فقط" : (grp >= 5 && grp <= 7 ? "أيونية وتشاركية" : (grp === 8 ? "لا يشكّل مركبات" : "—"));
-      var rows = [["العنصر", e[1] + " (" + e[0] + ")"], ["العدد الذري Z", ar(z)], ["العدد الكتلي A", ar(e[3])], ["التوزيع الإلكتروني", cf.map(ar).join("، ")], ["الدورة", ar(per)], ["المجموعة", ROM[grp] + (GN[grp] ? " — " + GN[grp] : "")], ["إلكترونات التكافؤ", ar(val)], ["رقم التأكسد", ox], ["نوع المركبات", ty]];
-      info.innerHTML = ""; rows.forEach(function (r) { var d = E("div", "", r[0]), b = E("b", "", r[1]); b.style.direction = "rtl"; d.appendChild(b); info.appendChild(d); });
+      var rows = [["العنصر", e[1] + " (" + e[0] + ")"], ["العدد الذري Z", ar(z)], ["العدد الكتلي A", ar(e[3])], ["التوزيع الإلكتروني", cf.map(ar).join(", ")], ["الدورة", ar(per)], ["المجموعة", ROM[grp] + (GN[grp] ? " — " + GN[grp] : "")], ["إلكترونات التكافؤ", ar(val)], ["رقم التأكسد", ox], ["نوع المركبات", ty]];
+      info.innerHTML = ""; rows.forEach(function (r) { var d = E("div", "", r[0]), b = E("b", "", r[1]); b.style.direction = r[0] === "التوزيع الإلكتروني" ? "ltr" : "rtl"; d.appendChild(b); info.appendChild(d); });
       if (!init) api.change();
     }
     pick(EL[3], true);

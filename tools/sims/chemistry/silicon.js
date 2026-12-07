@@ -13,7 +13,7 @@ SIMS.register("che_silicon", {
       c.clearRect(0, 0, 360, 180); c.fillStyle = "#fbf8ef"; c.fillRect(0, 0, 360, 180);
       var cx = 80, cy = 90; [24, 44, 64].forEach(function (r, i) { c.strokeStyle = "#b9ad88"; c.lineWidth = 1.5; c.beginPath(); c.arc(cx, cy, r, 0, 7); c.stroke(); var n = [2, 8, 4][i]; for (var j = 0; j < n; j++) { var a = j / n * 6.2832 - 1.57 + i * .5; c.fillStyle = i === 2 ? "#ffc107" : "#00a152"; c.strokeStyle = "#0a5230"; c.lineWidth = 1; c.beginPath(); c.arc(cx + r * Math.cos(a), cy + r * Math.sin(a), 4.5, 0, 7); c.fill(); c.stroke(); } });
       c.fillStyle = "#d64545"; c.beginPath(); c.arc(cx, cy, 15, 0, 7); c.fill(); api.text(c, "Si", cx, cy, { b: 1, size: 13, col: "#fff", ltr: 1 });
-      api.text(c, "Si₁₄ : ٢، ٨، ٤", cx, 170, { size: 12, b: 1, col: "#0a5230" });
+      api.text(c, "Si₁₄ : 2, 8, 4", cx, 170, { size: 12, b: 1, col: "#0a5230", ltr: 1 });
       // مقياس الموصلية
       var gx = 170, gw = 170, f = s.T / 100, cond = .2 + .75 * f;
       api.text(c, "الموصلية الكهربائية", gx + gw / 2, 20, { b: 1, size: 13, col: "#0a5230" });

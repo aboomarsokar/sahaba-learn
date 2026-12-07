@@ -21,12 +21,12 @@ SIMS.register("che_conservation_laws", {
       if (ex === 0) { L = [["C", 12 * s.m1 / 12, "#555"], ["O₂", 32 * s.m1 / 12, "#00a152"]]; R = [["CO₂", 44 * s.m1 / 12, "#4a7fb5"]]; }
       else { L = [["CH₄", 32, "#7a6a40"], ["O₂", s.m1, "#00a152"]]; R = [["CO₂", 44, "#4a7fb5"], ["H₂O", 18, "#5ab0e0"]]; }
       var lt = L.reduce(function (a, x) { return a + x[1]; }, 0), rt = R.reduce(function (a, x) { return a + x[1]; }, 0), d = Math.max(-1, Math.min(1, (lt - rt) / 40)), ang = d * 0.18;
-      c.save(); c.translate(180, 70); c.rotate(ang); c.strokeStyle = "#5c5030"; c.lineWidth = 4; c.beginPath(); c.moveTo(-140, 0); c.lineTo(140, 0); c.stroke(); c.restore();
+      c.save(); c.translate(180, 70); c.rotate(ang); c.strokeStyle = "#5c5030"; c.lineWidth = 4; c.beginPath(); c.moveTo(-108, 0); c.lineTo(108, 0); c.stroke(); c.restore();
       c.fillStyle = "#5c5030"; c.beginPath(); c.moveTo(180, 70); c.lineTo(165, 150); c.lineTo(195, 150); c.fill(); c.fillRect(150, 150, 60, 6);
       var ly = 70 - 140 * Math.sin(-ang) * 0 + Math.sin(ang) * -140 + 0, ry = 70 + Math.sin(ang) * 140;
-      ly = 70 - Math.sin(ang) * 140; ry = 70 + Math.sin(ang) * 140;
-      function pan(cx, y, items, tot) { c.strokeStyle = "#5c5030"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(cx, y); c.lineTo(cx - 60, y + 38); c.moveTo(cx, y); c.lineTo(cx + 60, y + 38); c.stroke(); c.fillStyle = "#e9dfc8"; c.fillRect(cx - 66, y + 38, 132, 6); var yy = y + 38; items.forEach(function (it) { var h = Math.max(14, it[1] * .55); yy -= h; bar(cx - 44, yy, 88, h, it[2], it[0] + " " + ar(it[1])); }); api.text(c, ar(tot) + " غم", cx, y + 62, { b: 1, size: 13, col: "#0a5230" }); }
-      pan(50, ly, L, lt); pan(310, ry, R, rt); api.text(c, "المتفاعلات", 50, 14, { size: 11, col: "#7a6a40" }); api.text(c, "النواتج", 310, 14, { size: 11, col: "#7a6a40" });
+      ly = 70 - Math.sin(ang) * 108; ry = 70 + Math.sin(ang) * 108;
+      function pan(cx, y, items, tot) { c.strokeStyle = "#5c5030"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(cx, y); c.lineTo(cx - 60, y + 38); c.moveTo(cx, y); c.lineTo(cx + 60, y + 38); c.stroke(); c.fillStyle = "#e9dfc8"; c.fillRect(cx - 66, y + 38, 132, 6); var yy = y + 38; items.forEach(function (it) { var h = Math.max(14, it[1] * .32); yy -= h; bar(cx - 44, yy, 88, h, it[2], it[0] + " " + ar(it[1])); }); api.text(c, ar(tot) + " غم", cx, y + 62, { b: 1, size: 13, col: "#0a5230" }); }
+      pan(72, ly, L, lt); pan(288, ry, R, rt); api.text(c, "المتفاعلات", 72, 14, { size: 11, col: "#7a6a40" }); api.text(c, "النواتج", 288, 14, { size: 11, col: "#7a6a40" });
       var eqv = Math.abs(lt - rt) < .001; api.text(c, eqv ? "✅ الكتلتان متساويتان" : "⚠ الكتلتان غير متساويتين", 180, 178, { b: 1, size: 13, col: eqv ? "#1f9d55" : "#d64545" });
       api.text(c, ex === 0 ? "C + O₂ → CO₂" : "CH₄ + O₂ → CO₂ + H₂O", 180, 200, { size: 13, b: 1, ltr: 1, col: "#0a5230" });
       ro([["كتلة المتفاعلات", ar(lt) + " غم"], ["كتلة النواتج", ar(rt) + " غم"]]);
