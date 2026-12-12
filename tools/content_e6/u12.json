@@ -1,0 +1,830 @@
+{
+ "n": 12,
+ "title": "مستكشفون عظماء",
+ "titleEn": "Great explorers",
+ "lesson": {
+  "id": "12-1",
+  "title": "Great explorers",
+  "titleAr": "مستكشفون عظماء",
+  "vocab": [
+   {
+    "en": "agree",
+    "ar": "يوافق",
+    "em": "👍",
+    "ex": "I agree with you.",
+    "exAr": "أوافقك الرأي."
+   },
+   {
+    "en": "compass",
+    "ar": "بوصلة",
+    "em": "🧭",
+    "ex": "A compass shows you north, south, east and west.",
+    "exAr": "تُظهر البوصلة الشمال والجنوب والشرق والغرب."
+   },
+   {
+    "en": "direction",
+    "ar": "اتّجاه",
+    "em": "➡️",
+    "ex": "It shows you the direction to go.",
+    "exAr": "تُظهر لك الاتّجاه الذي تسير فيه."
+   },
+   {
+    "en": "Earth",
+    "ar": "الأرض (الكوكب)",
+    "em": "🌍",
+    "ex": "This is a map of the Earth.",
+    "exAr": "هذه خريطة للأرض."
+   },
+   {
+    "en": "east",
+    "ar": "الشرق",
+    "em": "➡️",
+    "ex": "Ibn Battuta travelled east.",
+    "exAr": "سافر ابن بطّوطة شرقاً."
+   },
+   {
+    "en": "explore",
+    "ar": "يستكشف",
+    "em": "🔭",
+    "ex": "Jacques Cousteau sailed to explore the oceans.",
+    "exAr": "أبحر جاك كوستو ليستكشف المحيطات."
+   },
+   {
+    "en": "explorer",
+    "ar": "مستكشف",
+    "em": "🧗",
+    "ex": "Mr Ali’s class talk about famous explorers.",
+    "exAr": "يتحدّث صفّ السيّد علي عن مستكشفين مشهورين."
+   },
+   {
+    "en": "ocean",
+    "ar": "محيط",
+    "em": "🌊",
+    "ex": "There is lots of coral under the ocean.",
+    "exAr": "هناك الكثير من المرجان تحت المحيط."
+   },
+   {
+    "en": "south",
+    "ar": "الجنوب",
+    "em": "⬇️",
+    "ex": "He visited Africa in the south.",
+    "exAr": "زار أفريقيا في الجنوب."
+   },
+   {
+    "en": "west",
+    "ar": "الغرب",
+    "em": "⬅️",
+    "ex": "The sun goes down in the west.",
+    "exAr": "تغرب الشمس في الغرب."
+   },
+   {
+    "en": "woman",
+    "ar": "امرأة",
+    "em": "👩",
+    "ex": "She was the first woman to go into space.",
+    "exAr": "كانت أوّل امرأة تذهب إلى الفضاء."
+   }
+  ],
+  "reading": {
+   "title": "Great explorers",
+   "paras": [
+    {
+     "en": "Mr Ali and his class talk about famous explorers. Rania and Omar know about exploring the Earth and the oceans. Mr Ali shows a map of the Earth and a compass. A compass shows the directions: north, south, east and west.",
+     "ar": "يتحدّث السيّد علي وصفّه عن مستكشفين مشهورين. يعرف رانيا وعمر عن استكشاف الأرض والمحيطات. يُري السيّد علي خريطة للأرض وبوصلة. تُظهر البوصلة الاتّجاهات: الشمال والجنوب والشرق والغرب."
+    },
+    {
+     "en": "This is Jacques Cousteau. He was famous and he was from Europe. The name of his boat was ‘Calypso’. He sailed in a boat to explore the oceans and he lived on the boat for many months.",
+     "ar": "هذا جاك كوستو. كان مشهوراً وكان من أوروبا. اسم قاربه «كاليبسو». أبحر في قارب ليستكشف المحيطات وعاش على القارب أشهراً كثيرة."
+    },
+    {
+     "en": "Amy says, ‘I think it is interesting to see sea plants and sea animals.’ Ben says, ‘I agree with you. There’s lots of coral under the sea. I think it’s beautiful!’",
+     "ar": "تقول إيمي: «أظنّ أنّ رؤية نباتات البحر وحيواناته أمر مثير.» يقول بن: «أوافقك. هناك الكثير من المرجان تحت البحر. أظنّه جميلاً!»"
+    },
+    {
+     "en": "This is Ibn Battuta. He was from the north of Africa. He travelled east to visit the holy cities of Makkah and Madinah. He visited Asia in the east, Europe in the north and Africa in the south, but not North America. Omar thinks he did the most exciting things.",
+     "ar": "هذا ابن بطّوطة. كان من شمال أفريقيا. سافر شرقاً ليزور مكّة والمدينة. زار آسيا في الشرق وأوروبا في الشمال وأفريقيا في الجنوب لكن ليس أمريكا الشمالية. يظنّ عمر أنّه فعل أكثر الأشياء إثارة."
+    },
+    {
+     "en": "This is Valentina Tereshkova. She was from Asia and she was the first woman to go into space. Her spaceship went around the Earth 48 times. Alia says, ‘I don’t think travelling in space is safe.’ Rania says, ‘I don’t agree with you, Alia! I think it is more exciting than exploring the oceans.’",
+     "ar": "هذه فالنتينا تيريشكوفا. كانت من آسيا وكانت أوّل امرأة تذهب إلى الفضاء. دارت مركبتها حول الأرض 48 مرّة. تقول عاليا: «لا أظنّ أنّ السفر في الفضاء آمن.» تقول رانيا: «لا أوافقك يا عاليا! أظنّه أكثر إثارة من استكشاف المحيطات.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What shows the directions north, south, east and west?",
+     "o": [
+      "A compass",
+      "A map only",
+      "A boat"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was the name of Jacques Cousteau’s boat?",
+     "o": [
+      "Dolphin",
+      "Calypso",
+      "Explorer"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where was Ibn Battuta from?",
+     "o": [
+      "Asia",
+      "Europe",
+      "The north of Africa"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who was the first woman to go into space?",
+     "o": [
+      "Valentina Tereshkova",
+      "Alia",
+      "Amy"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many times did her spaceship go around the Earth?",
+     "o": [
+      "4 times",
+      "48 times",
+      "80 times"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Alia thinks travelling in space is safe.",
+     "why": "عاليا قالت إنّها لا تظنّ أنّ السفر في الفضاء آمن."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Giving opinions: agree and disagree",
+    "titleAr": "إبداء الرأي والموافقة والاعتراض",
+    "explain": "نعبّر عن رأينا بـ<b>I think ...</b> ونوافق بـ<b>I agree with you.</b> ونعترض بـ<b>I don’t agree with you.</b> أو <b>I don’t think ...</b> ونقول <b>agree with + شخص</b>.",
+    "form": "I think + sentence. / I agree (don’t agree) with + person",
+    "examples": [
+     {
+      "en": "**I think** it is interesting.",
+      "ar": "أظنّ أنّه مثير."
+     },
+     {
+      "en": "**I agree with** you.",
+      "ar": "أوافقك."
+     },
+     {
+      "en": "**I don’t agree with** you, Alia!",
+      "ar": "لا أوافقك يا عاليا!"
+     },
+     {
+      "en": "**I don’t think** travelling in space is safe.",
+      "ar": "لا أظنّ أنّ السفر في الفضاء آمن."
+     }
+    ],
+    "questions": [
+     {
+      "q": "I ___ with you. I think it is beautiful, too.",
+      "o": [
+       "think",
+       "explore",
+       "agree"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "I don’t ___ with you. I think it is boring.",
+      "a": [
+       "agree"
+      ]
+     },
+     {
+      "q": "Which sentence gives an opinion?",
+      "o": [
+       "I think coral is beautiful.",
+       "Coral is under the sea.",
+       "The coral is blue."
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "agree",
+       "with",
+       "you,",
+       "Rania."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«I don’t agree with you» means «I think you are wrong»."
+     }
+    ]
+   },
+   {
+    "title": "Comparatives and superlatives (revision)",
+    "titleAr": "المقارنة والتفضيل (مراجعة)",
+    "explain": "للمقارنة بين شيئين نستعمل صفة + <b>er</b> + <b>than</b> أو <b>more</b> + صفة طويلة + <b>than</b>: <b>more exciting than</b>. وللأعلى درجة نستعمل <b>the</b> + صفة + <b>est</b> أو <b>the most</b> + صفة: <b>the most exciting</b>.",
+    "form": "adj-er / more adj + than ; the adj-est / the most adj",
+    "examples": [
+     {
+      "en": "Space is **more exciting than** the oceans.",
+      "ar": "الفضاء أكثر إثارة من المحيطات."
+     },
+     {
+      "en": "Ibn Battuta did **the most exciting** things.",
+      "ar": "فعل ابن بطّوطة أكثر الأشياء إثارة."
+     },
+     {
+      "en": "Coral is **more beautiful than** rocks.",
+      "ar": "المرجان أجمل من الصخور."
+     },
+     {
+      "en": "It is **the most interesting** book.",
+      "ar": "إنّه أكثر الكتب إثارة للاهتمام."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Exploring space is ___ exciting than exploring the oceans.",
+      "o": [
+       "most",
+       "more",
+       "very more"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ibn Battuta did the ___ exciting things.",
+      "o": [
+       "more",
+       "much",
+       "most"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The ocean is ___ than a river. (big)",
+      "a": [
+       "bigger"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Omar",
+       "thinks",
+       "Ibn",
+       "Battuta",
+       "did",
+       "the",
+       "most",
+       "exciting",
+       "things."
+      ]
+     },
+     {
+      "q": "Which sentence is a superlative?",
+      "o": [
+       "She is the bravest explorer.",
+       "She is braver than him.",
+       "She is brave."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "compass",
+      "بوصلة"
+     ],
+     [
+      "ocean",
+      "محيط"
+     ],
+     [
+      "woman",
+      "امرأة"
+     ],
+     [
+      "explorer",
+      "مستكشف"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة agree؟",
+    "o": [
+     "يستكشف",
+     "يوافق",
+     "يبحر"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Valentina Tereshkova was a man.",
+    "why": "فالنتينا امرأة (the first woman in space).",
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Jacques Cousteau explored the oceans.",
+    "lv": "easy"
+   },
+   {
+    "q": "The sun comes up in the ___ and goes down in the west.",
+    "o": [
+     "south",
+     "north",
+     "east"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "A ___ shows you the direction to go.",
+    "a": [
+     "compass"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «يستكشف»؟",
+    "o": [
+     "explore",
+     "agree",
+     "sail"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "I",
+     "think",
+     "it",
+     "is",
+     "interesting",
+     "to",
+     "see",
+     "sea",
+     "animals."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Omar thinks Ibn Battuta did ___.",
+    "o": [
+     "the easiest things",
+     "the most exciting things",
+     "nothing"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Rania says, ‘I don’t ___ with you, Alia!’",
+    "a": [
+     "agree"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which is the correct way to disagree politely?",
+    "o": [
+     "I am agree you.",
+     "I agree not you.",
+     "I don’t agree with you."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Space is more exciting ___ the oceans.",
+    "a": [
+     "than"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "She",
+     "was",
+     "the",
+     "first",
+     "woman",
+     "to",
+     "go",
+     "into",
+     "space."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Ibn Battuta travelled to Makkah and Madinah. Which direction did he go?",
+    "o": [
+     "East",
+     "West",
+     "Down"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": true,
+    "q": "«Earth» is the name of the planet we live on.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "12-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We say {t|I think} for our opinion, {t|I agree} when we have the same opinion, and {t|I don’t agree} when we do not.",
+    "useAr": "نقول {t|I think} لرأينا، و{t|I agree} حين نوافق، و{t|I don’t agree} حين نخالف.",
+    "signals": [
+     "I think",
+     "I agree",
+     "I don’t agree"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|I think} + {s|opinion}",
+    "examples": [
+     {
+      "en": "{t|I think} it is beautiful.",
+      "ar": "أظنّه جميلاً."
+     },
+     {
+      "en": "{t|I agree} with you.",
+      "ar": "أوافقك."
+     }
+    ],
+    "tip": "agree تأتي مع with."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{t|I} {n|don’t agree} {t|with} + {s|person}",
+    "examples": [
+     {
+      "en": "I {n|don’t agree} with you, Alia!",
+      "ar": "لا أوافقك يا عاليا!"
+     }
+    ],
+    "tip": "نضيف الدليل: I think it is more exciting."
+   }
+  ],
+  "12-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|more ... than} to compare two things and {t|the most} for the highest.",
+    "useAr": "نستعمل {t|more ... than} للمقارنة بين شيئين و{t|the most} للأعلى.",
+    "signals": [
+     "more",
+     "than",
+     "the most"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + is + {t|more} + {v|adjective} + {t|than} ...",
+    "examples": [
+     {
+      "en": "Space is {t|more} {v|exciting} {t|than} the oceans.",
+      "ar": "الفضاء أكثر إثارة من المحيطات."
+     }
+    ],
+    "tip": "للصفات القصيرة: adj + er (bigger than)."
+   },
+   {
+    "k": "note",
+    "label": "The most",
+    "labelAr": "الأكثر",
+    "body": "للأعلى درجة: the most exciting، the oldest، the bravest.",
+    "examples": [
+     {
+      "en": "the most exciting",
+      "ar": "الأكثر إثارة"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 12,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "The four directions are north, south, east and ___.",
+      "o": [
+       "earth",
+       "west",
+       "ocean"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "A person who travels to discover new places is an ___.",
+      "a": [
+       "explorer"
+      ]
+     },
+     {
+      "q": "The big sea is an ___.",
+      "o": [
+       "compass",
+       "explorer",
+       "ocean"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «الأرض»؟",
+      "o": [
+       "Earth",
+       "direction",
+       "south"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "We live on planet ___.",
+      "a": [
+       "Earth"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I ___ coral is beautiful.",
+      "o": [
+       "agree to",
+       "think",
+       "explore"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I ___ with you. I like it too.",
+      "a": [
+       "agree"
+      ]
+     },
+     {
+      "q": "The ocean is ___ than a lake.",
+      "o": [
+       "biggest",
+       "more big",
+       "bigger"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "don’t",
+       "think",
+       "travelling",
+       "in",
+       "space",
+       "is",
+       "safe."
+      ]
+     },
+     {
+      "q": "She is the ___ brave woman I know.",
+      "o": [
+       "most",
+       "more",
+       "much"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Which is ___ exciting, space or the sea? (comparative: more)",
+      "a": [
+       "more"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where was Jacques Cousteau from?",
+      "o": [
+       "Asia",
+       "Europe",
+       "Africa"
+      ],
+      "a": 1
+     },
+     {
+      "tf": false,
+      "q": "Ibn Battuta visited North America.",
+      "why": "زار آسيا وأوروبا وأفريقيا لكن ليس أمريكا الشمالية."
+     },
+     {
+      "type": "type",
+      "q": "Valentina’s spaceship went around the Earth 48 ___.",
+      "a": [
+       "times"
+      ]
+     },
+     {
+      "q": "What did Ibn Battuta travel east to visit?",
+      "o": [
+       "Space",
+       "The oceans",
+       "Makkah and Madinah"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "مستكشفون عظماء",
+  "titleEn": "Great explorers",
+  "intro": "في هذه الوحدة تتعرّف على مستكشفين عظماء كابن بطّوطة وجاك كوستو وفالنتينا تيريشكوفا، وتتعلّم الاتّجاهات الأربعة، وتعبّر عن رأيك وتوافق وتعترض، وتراجع المقارنة والتفضيل.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a compass?",
+    "qAr": "ما هي البوصلة؟",
+    "a": "A **compass** shows north, south, east and west.",
+    "aAr": "البوصلة تُظهر الشمال والجنوب والشرق والغرب.",
+    "ex": [
+     [
+      "A compass shows directions.",
+      "البوصلة تُظهر الاتّجاهات."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is an explorer?",
+    "qAr": "من هو المستكشف؟",
+    "a": "An **explorer** goes to new places to learn about them.",
+    "aAr": "المستكشف يذهب إلى أماكن جديدة ليتعلّم عنها.",
+    "ex": [
+     [
+      "Ibn Battuta was an explorer.",
+      "كان ابن بطّوطة مستكشفاً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are the four directions?",
+    "qAr": "ما الاتّجاهات الأربعة؟",
+    "a": "North, south, **east** and **west**.",
+    "aAr": "الشمال والجنوب والشرق والغرب.",
+    "ex": [
+     [
+      "He travelled east.",
+      "سافر شرقاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give an opinion?",
+    "qAr": "كيف نبدي رأياً؟",
+    "a": "We say **I think ...**",
+    "aAr": "نقول I think ...",
+    "ex": [
+     [
+      "I think it is beautiful.",
+      "أظنّه جميلاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we agree and disagree?",
+    "qAr": "كيف نوافق ونعترض؟",
+    "a": "**I agree with you.** / **I don’t agree with you.**",
+    "aAr": "I agree with you. / I don’t agree with you.",
+    "ex": [
+     [
+      "I don’t agree with you!",
+      "لا أوافقك!"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say the highest?",
+    "qAr": "كيف نقول الأعلى درجة؟",
+    "a": "We use **the most** or **-est**.",
+    "aAr": "نستعمل the most أو est.",
+    "ex": [
+     [
+      "the most exciting",
+      "الأكثر إثارة"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did Jacques Cousteau explore?",
+    "qAr": "ماذا استكشف جاك كوستو؟",
+    "a": "The **oceans**.",
+    "aAr": "المحيطات.",
+    "ex": [
+     [
+      "He sailed to explore the oceans.",
+      "أبحر ليستكشف المحيطات."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What was special about Valentina Tereshkova?",
+    "qAr": "ما الخاصّ في فالنتينا؟",
+    "a": "She was the first **woman** in space.",
+    "aAr": "كانت أوّل امرأة في الفضاء.",
+    "ex": [
+     [
+      "Her spaceship went around the Earth 48 times.",
+      "دارت مركبتها حول الأرض 48 مرّة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What punctuation do we use for possessives?",
+    "qAr": "ما علامة الترقيم للملكيّة؟",
+    "a": "We use an **apostrophe + s**.",
+    "aAr": "نستعمل فاصلة عليا + s.",
+    "ex": [
+     [
+      "Cousteau’s boat",
+      "قارب كوستو"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask for an opinion?",
+    "qAr": "كيف تسأل عن الرأي؟",
+    "a": "Ask: **What do you think about ...?**",
+    "aAr": "اسأل: What do you think about ...؟",
+    "ex": [
+     [
+      "What do you think about exploring?",
+      "ما رأيك في الاستكشاف؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

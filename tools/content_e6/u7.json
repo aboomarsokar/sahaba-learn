@@ -1,0 +1,858 @@
+{
+ "n": 7,
+ "title": "لافتات من حولنا",
+ "titleEn": "Signs around us",
+ "lesson": {
+  "id": "7-1",
+  "title": "Signs around us",
+  "titleAr": "لافتات من حولنا",
+  "vocab": [
+   {
+    "en": "boil",
+    "ar": "يغلي",
+    "em": "♨️",
+    "ex": "You boil the potatoes.",
+    "exAr": "تسلق البطاطا."
+   },
+   {
+    "en": "careful",
+    "ar": "حذر",
+    "em": "⚠️",
+    "ex": "You must be careful, it gets very hot.",
+    "exAr": "يجب أن تكون حذراً، فهو يصبح ساخناً جدّاً."
+   },
+   {
+    "en": "fire",
+    "ar": "نار",
+    "em": "🔥",
+    "ex": "You mustn’t make a fire here.",
+    "exAr": "ممنوع إشعال النار هنا."
+   },
+   {
+    "en": "garlic",
+    "ar": "ثوم",
+    "em": "🧄",
+    "ex": "Add some onions and garlic.",
+    "exAr": "أضف بعض البصل والثوم."
+   },
+   {
+    "en": "grass",
+    "ar": "عشب",
+    "em": "🌱",
+    "ex": "You must not walk on the grass.",
+    "exAr": "ممنوع المشي على العشب."
+   },
+   {
+    "en": "hungry",
+    "ar": "جائع",
+    "em": "😋",
+    "ex": "Mmm, this smells good. I’m hungry.",
+    "exAr": "ممم، رائحته طيّبة. أنا جائع."
+   },
+   {
+    "en": "must",
+    "ar": "يجب",
+    "em": "❗",
+    "ex": "You must wash your hands.",
+    "exAr": "يجب أن تغسل يديك."
+   },
+   {
+    "en": "pepper",
+    "ar": "فلفل",
+    "em": "🌶️",
+    "ex": "You mustn’t add lots of salt and pepper.",
+    "exAr": "يجب ألّا تضيف الكثير من الملح والفلفل."
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "em": "✅",
+    "ex": "They are getting the picnic ready.",
+    "exAr": "يجهّزون النزهة."
+   },
+   {
+    "en": "salt",
+    "ar": "ملح",
+    "em": "🧂",
+    "ex": "Ben added lots of salt.",
+    "exAr": "أضاف بن الكثير من الملح."
+   },
+   {
+    "en": "sign",
+    "ar": "لافتة",
+    "em": "🪧",
+    "ex": "That sign says you mustn’t pick the flowers.",
+    "exAr": "تقول تلك اللافتة إنّه ممنوع قطف الزهور."
+   },
+   {
+    "en": "smell",
+    "ar": "رائحة / يشمّ",
+    "em": "👃",
+    "ex": "Mmm, this smells good.",
+    "exAr": "ممم، رائحته طيّبة."
+   },
+   {
+    "en": "stone",
+    "ar": "حجر",
+    "em": "🪨",
+    "ex": "Rania, stop playing with stones.",
+    "exAr": "يا رانيا، توقّفي عن اللعب بالحجارة."
+   }
+  ],
+  "reading": {
+   "title": "A picnic in the park",
+   "paras": [
+    {
+     "en": "Ben’s mum is making a potato dish for the picnic. Ben is helping her in the kitchen. She says, ‘You boil the potatoes and add in some onions and garlic.’",
+     "ar": "تصنع أمّ بن طبق بطاطا للنزهة. يساعدها بن في المطبخ. تقول: «تسلق البطاطا وتضيف بعض البصل والثوم.»"
+    },
+    {
+     "en": "Ben wants to add salt and pepper. His mum says, ‘You mustn’t add lots of salt and pepper. It’s not healthy!’",
+     "ar": "يريد بن أن يضيف الملح والفلفل. تقول أمّه: «يجب ألّا تضيف الكثير من الملح والفلفل. إنّه غير صحّي!»"
+    },
+    {
+     "en": "Omar’s mum says, ‘You fry the chicken in a little olive oil. You must be careful, it gets very hot.’ Ben says, ‘Mmm, this smells good. I’m hungry.’",
+     "ar": "تقول أمّ عمر: «تقلي الدجاج بقليل من زيت الزيتون. يجب أن تكوني حذرة فهو يصبح ساخناً جدّاً.» يقول بن: «ممم، رائحته طيّبة. أنا جائع.»"
+    },
+    {
+     "en": "Rania, Amy and their mums are in the park. Rania says, ‘That sign says you mustn’t pick the flowers.’ Amy says, ‘That sign says you mustn’t ride your bike there.’",
+     "ar": "رانيا وإيمي وأمّاهما في الحديقة. تقول رانيا: «تقول تلك اللافتة إنّه ممنوع قطف الزهور.» وتقول إيمي: «تقول تلك اللافتة إنّه ممنوع ركوب الدرّاجة هناك.»"
+    },
+    {
+     "en": "Ben and Omar see signs: you must not walk on the grass and you must not make fires. Rania’s mum says, ‘Rania, stop playing with stones. You must wash your hands. Get ready for lunch!’",
+     "ar": "يرى بن وعمر لافتات: ممنوع المشي على العشب وممنوع إشعال النار. تقول أمّ رانيا: «يا رانيا، توقّفي عن اللعب بالحجارة. يجب أن تغسلي يديك. استعدّي للغداء!»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is Ben helping his mum make?",
+     "o": [
+      "A potato dish",
+      "A cake",
+      "A fried chicken"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Ben want to add to the potatoes?",
+     "o": [
+      "Sugar",
+      "Lots of salt and pepper",
+      "Olive oil"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Omar’s mum say about the hot oil?",
+     "o": [
+      "You should run.",
+      "It is cold.",
+      "You must be careful."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the sign in the park say about flowers?",
+     "o": [
+      "You mustn’t pick them.",
+      "You must pick them.",
+      "You can sell them."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What must Rania do before lunch?",
+     "o": [
+      "Ride her bike",
+      "Wash her hands",
+      "Play with stones"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "The signs say you must walk on the grass.",
+     "why": "تقول اللافتات إنّه ممنوع المشي على العشب."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Must / mustn’t",
+    "titleAr": "must وmustn’t",
+    "explain": "نستعمل <b>must</b> للشيء الواجب (يجب)، و<b>mustn’t</b> للشيء الممنوع (ممنوع). بعدهما الفعل الأصلي: <b>You must wash your hands.</b> <b>You mustn’t pick the flowers.</b> وتُكتب mustn’t بفاصلة عليا ’ بدل الحرف المحذوف.",
+    "form": "Subject + must / mustn’t + verb",
+    "examples": [
+     {
+      "en": "You **must** wash your hands.",
+      "ar": "يجب أن تغسل يديك."
+     },
+     {
+      "en": "You **must** be careful.",
+      "ar": "يجب أن تكون حذراً."
+     },
+     {
+      "en": "You **mustn’t** pick the flowers.",
+      "ar": "ممنوع أن تقطف الزهور."
+     },
+     {
+      "en": "You **mustn’t** make a fire here.",
+      "ar": "ممنوع إشعال النار هنا."
+     }
+    ],
+    "questions": [
+     {
+      "q": "You ___ walk on the grass. The sign says no.",
+      "o": [
+       "must",
+       "should to",
+       "mustn’t"
+      ],
+      "a": 2
+     },
+     {
+      "q": "You ___ wash your hands before lunch.",
+      "o": [
+       "must",
+       "mustn’t",
+       "mustn"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "You ___ be careful with hot oil. (must)",
+      "a": [
+       "must"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "mustn’t",
+       "add",
+       "lots",
+       "of",
+       "salt."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«Mustn’t» means something is not allowed."
+     }
+    ]
+   },
+   {
+    "title": "Polite requests with «could»",
+    "titleAr": "الطلب بأدب بـ could",
+    "explain": "نستعمل <b>Could you ... , please?</b> لنطلب من شخص أن يفعل شيئاً، و<b>Could I help, please?</b> لنعرض المساعدة. ونجيب <b>Yes, of course.</b>",
+    "form": "Could you + verb, please?",
+    "examples": [
+     {
+      "en": "**Could you** help me, please?",
+      "ar": "هل يمكنك أن تساعدني من فضلك؟"
+     },
+     {
+      "en": "**Could I** help, please?",
+      "ar": "هل يمكنني أن أساعد من فضلك؟"
+     },
+     {
+      "en": "**Could you** boil some water, please?",
+      "ar": "هل يمكنك أن تغلي بعض الماء من فضلك؟"
+     },
+     {
+      "en": "Yes, of course.",
+      "ar": "نعم طبعاً."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ you help me put the books on the shelf, please?",
+      "o": [
+       "Must",
+       "Could",
+       "Mustn’t"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Could you ___ some water, please? (boil)",
+      "a": [
+       "boil"
+      ]
+     },
+     {
+      "q": "A polite answer to a request is:",
+      "o": [
+       "No way!",
+       "Go home.",
+       "Yes, of course."
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Could",
+       "I",
+       "help,",
+       "please?"
+      ]
+     },
+     {
+      "q": "Which request is polite?",
+      "o": [
+       "Could you wash the dishes, please?",
+       "Wash dishes now.",
+       "Dishes you wash."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "salt",
+      "ملح"
+     ],
+     [
+      "garlic",
+      "ثوم"
+     ],
+     [
+      "stone",
+      "حجر"
+     ],
+     [
+      "grass",
+      "عشب"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة hungry؟",
+    "o": [
+     "متعب",
+     "جائع",
+     "حذر"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Ben’s mum made a potato dish.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "The sign says you must pick the flowers.",
+    "why": "اللافتة تقول إنّه ممنوع قطف الزهور.",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «لافتة»؟",
+    "o": [
+     "smell",
+     "stone",
+     "sign"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "You ___ the potatoes in hot water. (boil)",
+    "a": [
+     "boil"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "«Be careful» means ___.",
+    "o": [
+     "take care",
+     "run fast",
+     "be hungry"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "You",
+     "must",
+     "wash",
+     "your",
+     "hands."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "What does the dish smell like?",
+    "o": [
+     "It smells bad.",
+     "It smells good.",
+     "It has no smell."
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "You mustn’t make a ___ in the park.",
+    "a": [
+     "fire"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about bikes is correct?",
+    "o": [
+     "You mustn’t to ride your bike here.",
+     "You mustn’t riding your bike here.",
+     "You mustn’t ride your bike here."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Get ___ for the picnic! (prepared)",
+    "a": [
+     "ready"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Could",
+     "you",
+     "help",
+     "me",
+     "put",
+     "the",
+     "books",
+     "on",
+     "the",
+     "shelf?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What does «mustn’t» stand for?",
+    "o": [
+     "must not",
+     "may not",
+     "must to"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "After «must» we use «to» + verb.",
+    "why": "بعد must نستعمل الفعل الأصلي مباشرة بلا to.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "7-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|must} for rules we have to follow, and {t|mustn’t} for things that are not allowed.",
+    "useAr": "نستعمل {t|must} للقواعد الواجبة، و{t|mustn’t} للممنوعات.",
+    "signals": [
+     "must",
+     "mustn’t",
+     "sign",
+     "rule"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|must} + {v|verb}",
+    "examples": [
+     {
+      "en": "You {t|must} {v|wash} your hands.",
+      "ar": "يجب أن تغسل يديك."
+     },
+     {
+      "en": "You {t|must} {v|be} careful.",
+      "ar": "يجب أن تكون حذراً."
+     }
+    ],
+    "tip": "لا نضيف s لـ must ولا نستعمل to بعده."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|mustn’t} + {v|verb}",
+    "examples": [
+     {
+      "en": "You {n|mustn’t} {v|walk} on the grass.",
+      "ar": "ممنوع أن تمشي على العشب."
+     },
+     {
+      "en": "You {n|mustn’t} {v|make} a fire.",
+      "ar": "ممنوع إشعال النار."
+     }
+    ],
+    "tip": "mustn’t = must not، والفاصلة العليا مكان o المحذوفة."
+   },
+   {
+    "k": "note",
+    "label": "Signs",
+    "labelAr": "اللافتات",
+    "body": "اللافتات تستعمل must وmustn’t: «You mustn’t ride your bike here.»",
+    "examples": [
+     {
+      "en": "You mustn’t pick the flowers.",
+      "ar": "ممنوع قطف الزهور."
+     }
+    ]
+   }
+  ],
+  "7-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We say {t|Could you ...?} to ask someone politely to do something.",
+    "useAr": "نقول {t|Could you ...?} لنطلب من أحد بأدب أن يفعل شيئاً.",
+    "signals": [
+     "Could you...?",
+     "Could I...?",
+     "please"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Could} {s|you} + {v|verb} + ..., please?",
+    "examples": [
+     {
+      "en": "{t|Could} you {v|help} me, please?",
+      "ar": "هل يمكنك مساعدتي من فضلك؟"
+     },
+     {
+      "en": "{t|Could} you {v|boil} some water, please?",
+      "ar": "هل يمكنك أن تغلي بعض الماء من فضلك؟"
+     }
+    ],
+    "tip": "نجيب: Yes, of course. / Sure."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Could} {s|I} {v|help}, please?",
+    "examples": [
+     {
+      "en": "{t|Could} I {v|help}, please?",
+      "ar": "هل يمكنني المساعدة من فضلك؟"
+     }
+    ],
+    "tip": "عرض مساعدة مهذّب."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 7,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "You put it on food to make it taste better: ___.",
+      "o": [
+       "stone",
+       "salt",
+       "grass"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "You can see a ___ on the road. It tells you what to do.",
+      "a": [
+       "sign"
+      ]
+     },
+     {
+      "q": "You must ___ water to make tea.",
+      "o": [
+       "smell",
+       "pepper",
+       "boil"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Mmm, this chicken ___ good.",
+      "a": [
+       "smells"
+      ]
+     },
+     {
+      "q": "«Pepper» is ___.",
+      "o": [
+       "a hot spice",
+       "a sign",
+       "a stone"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "You ___ run in the library. It is not allowed.",
+      "o": [
+       "must",
+       "mustn’t",
+       "could"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "You ___ wash your hands before eating. (must)",
+      "a": [
+       "must"
+      ]
+     },
+     {
+      "q": "___ you pass the salt, please?",
+      "o": [
+       "Mustn’t",
+       "Should I",
+       "Could"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "must",
+       "not",
+       "walk",
+       "on",
+       "the",
+       "grass."
+      ]
+     },
+     {
+      "q": "What does «You must be careful» tell us?",
+      "o": [
+       "We have to take care.",
+       "We can run.",
+       "We can sleep."
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "You mustn’t ___ the flowers. (pick)",
+      "a": [
+       "pick"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where were Rania, Amy and their mums?",
+      "o": [
+       "At school",
+       "In the park",
+       "At the farm"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Ben and Omar saw a sign about the grass."
+     },
+     {
+      "type": "type",
+      "q": "Omar’s mum said, ‘You fry the chicken in a little olive ___.’",
+      "a": [
+       "oil"
+      ]
+     },
+     {
+      "q": "What did Ben’s mum not want him to add a lot of?",
+      "o": [
+       "Onions",
+       "Garlic",
+       "Salt and pepper"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "لافتات من حولنا",
+  "titleEn": "Signs around us",
+  "intro": "في هذه الوحدة تذهب مع العائلات إلى نزهة في الحديقة وتقرأ اللافتات، وتتعلّم كلمات مثل salt وgarlic وsign، وتستعمل must وmustn’t للواجب والممنوع وcould للطلب بأدب.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «sign»?",
+    "qAr": "ما هي اللافتة sign؟",
+    "a": "A **sign** tells people what to do or not to do.",
+    "aAr": "اللافتة تخبر الناس بما يجب فعله أو عدم فعله.",
+    "ex": [
+     [
+      "That sign says you mustn’t pick the flowers.",
+      "تقول تلك اللافتة ممنوع قطف الزهور."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «boil» mean?",
+    "qAr": "ما معنى boil؟",
+    "a": "To **boil** is to heat water until it bubbles.",
+    "aAr": "boil تعني تسخين الماء حتى يغلي.",
+    "ex": [
+     [
+      "You boil the potatoes.",
+      "تسلق البطاطا."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «salt» and «pepper» do?",
+    "qAr": "ما فائدة salt وpepper؟",
+    "a": "They make food taste better, but not too much.",
+    "aAr": "يجعلان الطعام ألذّ لكن دون إفراط.",
+    "ex": [
+     [
+      "Don’t add lots of salt.",
+      "لا تضف الكثير من الملح."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «must» mean?",
+    "qAr": "ما معنى must؟",
+    "a": "**Must** means you have to do something.",
+    "aAr": "must تعني أنّ عليك أن تفعل شيئاً.",
+    "ex": [
+     [
+      "You must wash your hands.",
+      "يجب أن تغسل يديك."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «mustn’t» mean?",
+    "qAr": "ما معنى mustn’t؟",
+    "a": "**Mustn’t** means you are not allowed to do something.",
+    "aAr": "mustn’t تعني أنّك ممنوع من فعل شيء.",
+    "ex": [
+     [
+      "You mustn’t walk on the grass.",
+      "ممنوع المشي على العشب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask politely for help?",
+    "qAr": "كيف نطلب المساعدة بأدب؟",
+    "a": "We say **Could you ..., please?**",
+    "aAr": "نقول Could you ..., please؟",
+    "ex": [
+     [
+      "Could you help me, please?",
+      "هل يمكنك مساعدتي من فضلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did Ben’s mum make?",
+    "qAr": "ماذا صنعت أمّ بن؟",
+    "a": "A **potato dish**.",
+    "aAr": "طبق بطاطا.",
+    "ex": [
+     [
+      "Ben’s mum made a potato dish.",
+      "صنعت أمّ بن طبق بطاطا."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did the signs in the park say?",
+    "qAr": "ماذا قالت اللافتات في الحديقة؟",
+    "a": "No picking flowers, no fires and no walking on the grass.",
+    "aAr": "ممنوع قطف الزهور وإشعال النار والمشي على العشب.",
+    "ex": [
+     [
+      "You mustn’t make a fire.",
+      "ممنوع إشعال النار."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we use in «mustn’t»?",
+    "qAr": "ماذا نستعمل في mustn’t؟",
+    "a": "We use an **apostrophe** for the missing letters.",
+    "aAr": "نستعمل فاصلة عليا مكان الحروف المحذوفة.",
+    "ex": [
+     [
+      "mustn’t = must not",
+      "mustn’t = must not"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask what the rules are?",
+    "qAr": "كيف تسأل عن القواعد؟",
+    "a": "Ask: **What must you do? What mustn’t you do?**",
+    "aAr": "اسأل: What must you do؟ What mustn’t you do؟",
+    "ex": [
+     [
+      "What mustn’t you do in the park?",
+      "ما الممنوع في الحديقة؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

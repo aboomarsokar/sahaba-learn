@@ -1,0 +1,861 @@
+{
+ "n": 11,
+ "title": "في العيادة",
+ "titleEn": "At the clinic",
+ "lesson": {
+  "id": "11-1",
+  "title": "At the clinic",
+  "titleAr": "في العيادة",
+  "vocab": [
+   {
+    "en": "backache",
+    "ar": "ألم في الظهر",
+    "em": "🦴",
+    "ex": "I’ve a backache too.",
+    "exAr": "عندي ألم في الظهر أيضاً."
+   },
+   {
+    "en": "bug",
+    "ar": "فيروس / عدوى",
+    "em": "🦠",
+    "ex": "There’s a flu bug going around.",
+    "exAr": "هناك عدوى إنفلونزا منتشرة."
+   },
+   {
+    "en": "cold",
+    "ar": "زكام",
+    "em": "🤧",
+    "ex": "I think they both have colds.",
+    "exAr": "أظنّ أنّ كليهما مصاب بالزكام."
+   },
+   {
+    "en": "cough",
+    "ar": "يسعل",
+    "em": "😷",
+    "ex": "Amy was coughing all day yesterday.",
+    "exAr": "كانت إيمي تسعل طوال أمس."
+   },
+   {
+    "en": "earache",
+    "ar": "ألم في الأذن",
+    "em": "👂",
+    "ex": "I have an earache.",
+    "exAr": "عندي ألم في الأذن."
+   },
+   {
+    "en": "fever",
+    "ar": "حمّى",
+    "em": "🌡️",
+    "ex": "Omar has a fever.",
+    "exAr": "عمر عنده حمّى."
+   },
+   {
+    "en": "flu",
+    "ar": "إنفلونزا",
+    "em": "🤒",
+    "ex": "Omar had flu.",
+    "exAr": "كان عمر مصاباً بالإنفلونزا."
+   },
+   {
+    "en": "sick",
+    "ar": "مريض",
+    "em": "🤢",
+    "ex": "How long have you been sick?",
+    "exAr": "منذ متى وأنتَ مريض؟"
+   },
+   {
+    "en": "since",
+    "ar": "منذ (نقطة زمنية)",
+    "em": "📍",
+    "ex": "They have been sick since last night.",
+    "exAr": "هم مرضى منذ ليلة أمس."
+   },
+   {
+    "en": "sneeze",
+    "ar": "يعطس",
+    "em": "🤧",
+    "ex": "Ben was sneezing all day.",
+    "exAr": "كان بن يعطس طوال اليوم."
+   },
+   {
+    "en": "sore throat",
+    "ar": "التهاب الحلق",
+    "em": "🗣️",
+    "ex": "Rania has a sore throat.",
+    "exAr": "رانيا عندها التهاب في الحلق."
+   },
+   {
+    "en": "stomachache",
+    "ar": "ألم في المعدة",
+    "em": "🤕",
+    "ex": "Hassan has had a stomachache all night.",
+    "exAr": "حسّان يعاني ألم المعدة طوال الليل."
+   },
+   {
+    "en": "thirsty",
+    "ar": "عطشان",
+    "em": "🥵",
+    "ex": "I’m so hot and thirsty.",
+    "exAr": "أنا حارّ جدّاً وعطشان."
+   },
+   {
+    "en": "until",
+    "ar": "حتّى",
+    "em": "⏳",
+    "ex": "Stay in bed until you feel better.",
+    "exAr": "ابقَ في السرير حتّى تشعر بتحسّن."
+   }
+  ],
+  "reading": {
+   "title": "At the clinic",
+   "paras": [
+    {
+     "en": "Ben’s mum took the children to the doctor’s. The doctor asks, ‘Good morning! How long have the children been sick?’ Ben’s mum says, ‘Since yesterday. I think they both have colds.’",
+     "ar": "أخذت أمّ بن الأولاد إلى الطبيب. يسأل الطبيب: «صباح الخير! منذ متى الأولاد مرضى؟» تقول أمّ بن: «منذ أمس. أظنّ أنّ كليهما مصاب بالزكام.»"
+    },
+    {
+     "en": "Ben was sneezing and Amy was coughing all day yesterday. Ben says, ‘I’ve been tired for a week. And I have a backache too.’",
+     "ar": "كان بن يعطس وإيمي تسعل طوال أمس. يقول بن: «أنا متعب منذ أسبوع. وعندي ألم في الظهر أيضاً.»"
+    },
+    {
+     "en": "The doctor says, ‘They should go home and stay in bed until they feel better.’ Omar’s mum, Rania and Omar were also at the doctor’s. Omar had flu and Rania had a sore throat. The doctor gave them some medicine.",
+     "ar": "يقول الطبيب: «يجب أن يعودوا إلى البيت ويبقوا في السرير حتّى يتحسّنوا.» كانت أمّ عمر ورانيا وعمر هناك أيضاً. كان عمر مصاباً بالإنفلونزا ورانيا عندها التهاب حلق. أعطاهم الطبيب دواءً."
+    },
+    {
+     "en": "Omar hasn’t slept well since last night and he has a fever. Rania says, ‘I’m so hot and thirsty.’ Omar says, ‘I have an earache and a toothache too.’",
+     "ar": "لم ينم عمر جيّداً منذ ليلة أمس وعنده حمّى. تقول رانيا: «أنا حارّة جدّاً وعطشانة.» يقول عمر: «عندي ألم أذن وألم أسنان أيضاً.»"
+    },
+    {
+     "en": "Many children visited the clinic that morning with a stomachache. There was a stomach bug going around. Mr Ali only had five children in his class the next morning.",
+     "ar": "زار الكثير من الأولاد العيادة ذلك الصباح بألم في المعدة. كانت هناك عدوى معدة منتشرة. لم يكن عند السيّد علي سوى خمسة أولاد في صفّه صباح اليوم التالي."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long have Ben and Amy been sick?",
+     "o": [
+      "Since yesterday",
+      "For a year",
+      "Since last month"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was Amy doing all day yesterday?",
+     "o": [
+      "Swimming",
+      "Coughing",
+      "Singing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the doctor say they should do?",
+     "o": [
+      "Go to school",
+      "Play outside",
+      "Stay in bed until they feel better"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What did Omar have?",
+     "o": [
+      "Flu",
+      "A broken arm",
+      "A toothache only"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did Mr Ali only have five children in class?",
+     "o": [
+      "It was a holiday.",
+      "A bug was going around.",
+      "The school was closed."
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Rania has an earache.",
+     "why": "رانيا عندها التهاب في الحلق (a sore throat)."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present perfect with «for» and «since»",
+    "titleAr": "المضارع التامّ مع for وsince",
+    "explain": "نستعمل <b>since</b> مع نقطة بدء زمنية: <b>since yesterday, since 5 o’clock, since last night</b>. ونستعمل <b>for</b> مع مدّة زمنية: <b>for a week, for two hours, for three days</b>. والفعل: <b>have / has + past participle</b>.",
+    "form": "have / has + past participle + for / since",
+    "examples": [
+     {
+      "en": "Ben has been tired **for** a week.",
+      "ar": "بن متعب منذ أسبوع."
+     },
+     {
+      "en": "They have been sick **since** yesterday.",
+      "ar": "هم مرضى منذ أمس."
+     },
+     {
+      "en": "Omar hasn’t slept well **since** last night.",
+      "ar": "لم ينم عمر جيّداً منذ ليلة أمس."
+     },
+     {
+      "en": "Amy has coughed **for** two days.",
+      "ar": "إيمي تسعل منذ يومين."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ben has been sick ___ yesterday.",
+      "o": [
+       "for",
+       "in",
+       "since"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Amy has had a cold ___ three days.",
+      "o": [
+       "for",
+       "since",
+       "from"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Omar has been sick ___ 5 o’clock. (point in time)",
+      "a": [
+       "since"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "They",
+       "have",
+       "been",
+       "sick",
+       "since",
+       "last",
+       "night."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We use «for» with a period of time like «a week»."
+     }
+    ]
+   },
+   {
+    "title": "Asking «How long ...?»",
+    "titleAr": "السؤال How long",
+    "explain": "نسأل <b>How long have you been ...?</b> عن مدّة استمرار شيء حتّى الآن، ونجيب بـ for أو since: <b>How long have you been sick? — For two days. / Since Monday.</b>",
+    "form": "How long + have / has + subject + been ...?",
+    "examples": [
+     {
+      "en": "**How long have** you **been** sick?",
+      "ar": "منذ متى وأنتَ مريض؟"
+     },
+     {
+      "en": "**How long has** Ben **been** tired?",
+      "ar": "منذ متى بن متعب؟"
+     },
+     {
+      "en": "**How long have** they **had** colds?",
+      "ar": "منذ متى هم مصابون بالزكام؟"
+     },
+     {
+      "en": "**For** a week.",
+      "ar": "منذ أسبوع."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ have you been sick? For two days.",
+      "o": [
+       "How many",
+       "How long",
+       "How old"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How long has Ben ___ tired? Since Monday.",
+      "o": [
+       "be",
+       "was",
+       "been"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "How long ___ the children been sick? (have)",
+      "a": [
+       "have"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "How",
+       "long",
+       "have",
+       "you",
+       "been",
+       "sick?"
+      ]
+     },
+     {
+      "q": "Which answer to «How long has Hassan had a stomachache?» is correct?",
+      "o": [
+       "Since last night.",
+       "In last night.",
+       "Is last night."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "fever",
+      "حمّى"
+     ],
+     [
+      "cough",
+      "يسعل"
+     ],
+     [
+      "thirsty",
+      "عطشان"
+     ],
+     [
+      "sick",
+      "مريض"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة sneeze؟",
+    "o": [
+     "يسعل",
+     "يعطس",
+     "ينام"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The doctor gave Omar and Rania some medicine.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Ben and Amy have been sick for a year.",
+    "why": "هما مريضان منذ أمس (since yesterday).",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «ألم في الأذن»؟",
+    "o": [
+     "backache",
+     "stomachache",
+     "earache"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Rania has a ___ throat.",
+    "a": [
+     "sore"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "We use «for» with ___.",
+    "o": [
+     "a length of time",
+     "a starting point",
+     "a place"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "There",
+     "is",
+     "a",
+     "flu",
+     "bug",
+     "going",
+     "around."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The doctor says to stay in bed ___ you feel better.",
+    "o": [
+     "since",
+     "until",
+     "for"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Ben has been tired ___ a week.",
+    "a": [
+     "for"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which pair is correct?",
+    "o": [
+     "since two days / for Monday",
+     "for Monday / since two days",
+     "for two days / since Monday"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Omar ___ not slept well since last night. (has)",
+    "a": [
+     "has"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "How",
+     "long",
+     "has",
+     "Ben",
+     "been",
+     "tired?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "«A bug is going around» means ___.",
+    "o": [
+     "many people are getting the same illness",
+     "an insect is flying",
+     "a bus is moving"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "«Since» is followed by a length of time like «a week».",
+    "why": "since تأتي مع نقطة بداية مثل since yesterday، أمّا a week فمع for.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "11-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|for} with a length of time and {t|since} with a starting point.",
+    "useAr": "نستعمل {t|for} مع مدّة زمنية و{t|since} مع نقطة بداية.",
+    "signals": [
+     "for",
+     "since",
+     "all day"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|have/has} + {v|past participle} + {t|for / since} + time",
+    "examples": [
+     {
+      "en": "Ben {t|has} {v|been} tired {t|for} a week.",
+      "ar": "بن متعب منذ أسبوع."
+     },
+     {
+      "en": "They {t|have} {v|been} sick {t|since} yesterday.",
+      "ar": "هم مرضى منذ أمس."
+     }
+    ],
+    "tip": "for a week / since Monday."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|haven’t / hasn’t} + {v|past participle} + {t|since}",
+    "examples": [
+     {
+      "en": "Omar {n|hasn’t} {v|slept} well {t|since} last night.",
+      "ar": "لم ينم عمر جيّداً منذ ليلة أمس."
+     }
+    ],
+    "tip": "hasn’t مع المفرد الغائب."
+   },
+   {
+    "k": "note",
+    "label": "Until",
+    "labelAr": "حتّى until",
+    "body": "نستعمل until لنقول إلى متى: Stay in bed until you feel better.",
+    "examples": [
+     {
+      "en": "Stay in bed until you feel better.",
+      "ar": "ابقَ في السرير حتّى تتحسّن."
+     }
+    ]
+   }
+  ],
+  "11-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We ask {t|How long} to find out the length of an illness or action up to now.",
+    "useAr": "نسأل {t|How long} لنعرف مدّة المرض أو الفعل حتّى الآن.",
+    "signals": [
+     "How long...?",
+     "for",
+     "since"
+    ]
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|How long} {t|have/has} + {s|subject} + {v|been}...?",
+    "examples": [
+     {
+      "en": "{t|How long} {t|have} you {v|been} sick?",
+      "ar": "منذ متى وأنتَ مريض؟"
+     },
+     {
+      "en": "{t|How long} {t|has} Ben {v|been} tired?",
+      "ar": "منذ متى بن متعب؟"
+     }
+    ],
+    "tip": "نجيب: For + مدّة، أو Since + بداية."
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|have/has} + {v|been} + {t|for/since}",
+    "examples": [
+     {
+      "en": "I {t|have} {v|been} sick {t|for} two days.",
+      "ar": "أنا مريض منذ يومين."
+     }
+    ],
+    "tip": "been هو التصريف الثالث لـ be."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 11,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "When your head is very hot and you are sick, you have a ___.",
+      "o": [
+       "bug",
+       "fever",
+       "backache"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I need some water. I’m very ___.",
+      "a": [
+       "thirsty"
+      ]
+     },
+     {
+      "q": "The illness that makes your nose run and you sneeze is a ___.",
+      "o": [
+       "stomachache",
+       "sore throat",
+       "cold"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «ألم في الظهر»؟",
+      "o": [
+       "backache",
+       "earache",
+       "toothache"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "A flu ___ is going around the school.",
+      "a": [
+       "bug"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I have been sick ___ Sunday.",
+      "o": [
+       "for",
+       "since",
+       "until"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "She has had a cold ___ three days. (for/since)",
+      "a": [
+       "for"
+      ]
+     },
+     {
+      "q": "How long ___ you been sick?",
+      "o": [
+       "has",
+       "did",
+       "have"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Omar",
+       "hasn’t",
+       "slept",
+       "well",
+       "since",
+       "last",
+       "night."
+      ]
+     },
+     {
+      "q": "Stay home ___ you are better.",
+      "o": [
+       "until",
+       "since",
+       "for"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "How long ___ Ben been tired? (has)",
+      "a": [
+       "has"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who took the children to the doctor?",
+      "o": [
+       "Amy’s dad",
+       "Ben’s mum",
+       "Mr Ali"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Ben was sneezing all day yesterday."
+     },
+     {
+      "type": "type",
+      "q": "The doctor said, ‘You should stay in bed ___ you feel better.’",
+      "a": [
+       "until"
+      ]
+     },
+     {
+      "q": "How many children were in Mr Ali’s class the next morning?",
+      "o": [
+       "Twenty",
+       "None",
+       "Five"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "في العيادة",
+  "titleEn": "At the clinic",
+  "intro": "في هذه الوحدة تزور العيادة وتتعلّم أسماء الأمراض وأعراضها كالحمّى والسعال والزكام، وتستعمل المضارع التامّ مع for وsince وتسأل How long؟ وتتعلّم until.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What are some illnesses in this unit?",
+    "qAr": "ما بعض الأمراض في هذه الوحدة؟",
+    "a": "A **cold**, **flu**, a **fever**, a **sore throat** and a **stomachache**.",
+    "aAr": "الزكام والإنفلونزا والحمّى والتهاب الحلق وألم المعدة.",
+    "ex": [
+     [
+      "Omar had flu.",
+      "كان عمر مصاباً بالإنفلونزا."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «bug» mean here?",
+    "qAr": "ما معنى bug هنا؟",
+    "a": "A **bug** is a small germ that makes people sick.",
+    "aAr": "هي جرثومة صغيرة تُمرض الناس.",
+    "ex": [
+     [
+      "There’s a flu bug going around.",
+      "هناك عدوى إنفلونزا منتشرة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «cough» and «sneeze» mean?",
+    "qAr": "ما معنى cough وsneeze؟",
+    "a": "**Cough** and **sneeze** are things we do when we have a cold.",
+    "aAr": "نسعل ونعطس حين نصاب بالزكام.",
+    "ex": [
+     [
+      "Ben was sneezing.",
+      "كان بن يعطس."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «since»?",
+    "qAr": "متى نستعمل since؟",
+    "a": "With a **starting point**: since yesterday.",
+    "aAr": "مع نقطة بداية: since yesterday.",
+    "ex": [
+     [
+      "They have been sick since yesterday.",
+      "هم مرضى منذ أمس."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «for»?",
+    "qAr": "متى نستعمل for؟",
+    "a": "With a **length of time**: for a week.",
+    "aAr": "مع مدّة زمنية: for a week.",
+    "ex": [
+     [
+      "Ben has been tired for a week.",
+      "بن متعب منذ أسبوع."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask about length of time?",
+    "qAr": "كيف نسأل عن المدّة؟",
+    "a": "We ask **How long have you been ...?**",
+    "aAr": "نسأل How long have you been ...؟",
+    "ex": [
+     [
+      "How long have you been sick?",
+      "منذ متى وأنتَ مريض؟"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did the doctor say to Ben and Amy?",
+    "qAr": "ماذا قال الطبيب لبن وإيمي؟",
+    "a": "Stay in bed **until** they feel better.",
+    "aAr": "ابقيا في السرير حتّى تتحسّنا.",
+    "ex": [
+     [
+      "Stay in bed until you feel better.",
+      "ابقَ في السرير حتّى تتحسّن."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did Hassan have?",
+    "qAr": "ماذا أصاب حسّان؟",
+    "a": "A **stomachache**.",
+    "aAr": "ألم في المعدة.",
+    "ex": [
+     [
+      "Hassan has had a stomachache all night.",
+      "حسّان يعاني ألم المعدة طوال الليل."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we use for missing letters?",
+    "qAr": "ماذا نستعمل للحروف المحذوفة؟",
+    "a": "We use an **apostrophe**.",
+    "aAr": "نستعمل الفاصلة العليا.",
+    "ex": [
+     [
+      "hasn’t = has not",
+      "hasn’t = has not"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask a friend who is sick?",
+    "qAr": "كيف تسأل صديقاً مريضاً؟",
+    "a": "Ask: **How long have you been sick?**",
+    "aAr": "اسأل: How long have you been sick؟",
+    "ex": [
+     [
+      "How long have you been sick?",
+      "منذ متى وأنتَ مريض؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,853 @@
+{
+ "n": 10,
+ "title": "أشياء مثيرة نفعلها",
+ "titleEn": "Exciting things to do",
+ "lesson": {
+  "id": "10-1",
+  "title": "Exciting things to do",
+  "titleAr": "أشياء مثيرة نفعلها",
+  "vocab": [
+   {
+    "en": "bat",
+    "ar": "خفّاش",
+    "em": "🦇",
+    "ex": "I’ve seen bats flying out of a cave at night.",
+    "exAr": "رأيت خفافيش تطير من كهف ليلاً."
+   },
+   {
+    "en": "cave",
+    "ar": "كهف",
+    "em": "🕳️",
+    "ex": "The bats flew out of a cave.",
+    "exAr": "طارت الخفافيش من كهف."
+   },
+   {
+    "en": "coral",
+    "ar": "مرجان",
+    "em": "🪸",
+    "ex": "I’ve swum under the water and I’ve seen coral!",
+    "exAr": "سبحتُ تحت الماء ورأيت المرجان!"
+   },
+   {
+    "en": "flippers",
+    "ar": "زعانف سباحة",
+    "em": "🦶",
+    "ex": "Have you ever used goggles and flippers?",
+    "exAr": "هل استعملتَ من قبل نظّارات وزعانف سباحة؟"
+   },
+   {
+    "en": "goggles",
+    "ar": "نظّارات سباحة",
+    "em": "🥽",
+    "ex": "I’ve never used goggles.",
+    "exAr": "لم أستعمل نظّارات السباحة قطّ."
+   },
+   {
+    "en": "hedgehog",
+    "ar": "قنفذ",
+    "em": "🦔",
+    "ex": "I saw wild cats and a hedgehog.",
+    "exAr": "رأيت قططاً برّية وقنفذاً."
+   },
+   {
+    "en": "never",
+    "ar": "أبداً",
+    "em": "🚫",
+    "ex": "No, I’ve never used flippers.",
+    "exAr": "لا، لم أستعمل الزعانف أبداً."
+   },
+   {
+    "en": "sail",
+    "ar": "يبحر",
+    "em": "⛵",
+    "ex": "I sailed in a boat at summer camp.",
+    "exAr": "أبحرتُ في قارب في المخيّم الصيفي."
+   },
+   {
+    "en": "star",
+    "ar": "نجمة",
+    "em": "⭐",
+    "ex": "Have you ever slept under the stars?",
+    "exAr": "هل نمتَ يوماً تحت النجوم؟"
+   },
+   {
+    "en": "sunrise",
+    "ar": "شروق الشمس",
+    "em": "🌅",
+    "ex": "Have you ever got up at sunrise?",
+    "exAr": "هل استيقظتَ يوماً عند شروق الشمس؟"
+   },
+   {
+    "en": "sunset",
+    "ar": "غروب الشمس",
+    "em": "🌇",
+    "ex": "I’ve seen a beautiful sunset.",
+    "exAr": "رأيت غروباً جميلاً."
+   },
+   {
+    "en": "wild cat",
+    "ar": "قطّ برّي",
+    "em": "🐈",
+    "ex": "We saw wild cats while camping.",
+    "exAr": "رأينا قططاً برّية أثناء التخييم."
+   }
+  ],
+  "reading": {
+   "title": "Have you ever...?",
+   "paras": [
+    {
+     "en": "Omar and Ben are talking about things they have done. Omar asks, ‘Have you ever ridden a camel?’ Ben says, ‘Yes, of course! In Jericho. I love riding camels.’",
+     "ar": "يتحدّث عمر وبن عمّا فعلاه. يسأل عمر: «هل ركبتَ جملاً من قبل؟» يقول بن: «نعم طبعاً! في أريحا. أحبّ ركوب الجمال.»"
+    },
+    {
+     "en": "Ben asks, ‘Have you ever used goggles and flippers?’ Omar says, ‘No, I’ve never used goggles and flippers. But I’ve swum under the water and I’ve seen coral!’",
+     "ar": "يسأل بن: «هل استعملتَ نظّارات وزعانف سباحة؟» يقول عمر: «لا، لم أستعملها أبداً. لكنّي سبحتُ تحت الماء ورأيت المرجان!»"
+    },
+    {
+     "en": "Rania and Amy are talking too. Amy says, ‘I sailed in a boat at summer camp last year.’ Rania says, ‘I’ve never sailed, but I’ve seen a beautiful sunset.’",
+     "ar": "رانيا وإيمي تتحدّثان أيضاً. تقول إيمي: «أبحرتُ في قارب في المخيّم الصيفي العام الماضي.» تقول رانيا: «لم أبحر قطّ لكنّي رأيت غروباً جميلاً.»"
+    },
+    {
+     "en": "Mr Ali talks to his class about desert animals in Palestine. A boy says, ‘I saw wild cats and a hedgehog while camping.’ Another boy says, ‘I’ve seen bats flying out of a cave at night.’",
+     "ar": "يتحدّث السيّد علي إلى صفّه عن حيوانات الصحراء في فلسطين. يقول ولد: «رأيت قططاً برّية وقنفذاً أثناء التخييم.» ويقول آخر: «رأيت خفافيش تطير من كهف ليلاً.»"
+    },
+    {
+     "en": "Omar and Ben’s dads talk about what they did when they were young. ‘Have you ever camped at the Dead Sea?’ ‘Yes! Have you ever slept under the stars?’ ‘Yes, and it’s cool at sunrise.’",
+     "ar": "يتحدّث والدا عمر وبن عمّا فعلاه حين كانا صغيرين. «هل خيّمتَ عند البحر الميّت؟» «نعم! وهل نمتَ تحت النجوم؟» «نعم، والجوّ لطيف عند الشروق.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where has Ben ridden a camel?",
+     "o": [
+      "In Jericho",
+      "At the beach",
+      "In England"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What has Omar seen under the water?",
+     "o": [
+      "A car",
+      "Coral",
+      "A tree"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did Amy do at summer camp last year?",
+     "o": [
+      "Rode a horse",
+      "Flew a kite",
+      "Sailed in a boat"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What did the boy see flying out of a cave?",
+     "o": [
+      "Bats",
+      "Birds",
+      "Planes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When is it cool at the Dead Sea, says the dad?",
+     "o": [
+      "At noon",
+      "At sunrise",
+      "At midnight"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Omar has used goggles and flippers many times.",
+     "why": "عمر لم يستعمل النظّارات والزعانف أبداً (never)."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present perfect with «never»",
+    "titleAr": "المضارع التامّ مع never",
+    "explain": "نستعمل <b>never</b> (أبداً) مع have / has لنقول إنّنا لم نفعل شيئاً في حياتنا: <b>I’ve never used flippers.</b> ولا نستعمل not مع never. و<b>I’ve = I have</b> و<b>he’s = he has</b>.",
+    "form": "Subject + have / has + never + past participle",
+    "examples": [
+     {
+      "en": "I’**ve never** used goggles.",
+      "ar": "لم أستعمل نظّارات السباحة أبداً."
+     },
+     {
+      "en": "Omar **has never** ridden a camel.",
+      "ar": "عمر لم يركب جملاً قطّ."
+     },
+     {
+      "en": "They’**ve never** seen a hedgehog.",
+      "ar": "لم يروا قنفذاً قطّ."
+     },
+     {
+      "en": "Ben **has never** seen desert animals.",
+      "ar": "بن لم يرَ حيوانات صحراء قطّ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "I have ___ sailed in a boat. This is my first time.",
+      "o": [
+       "ever",
+       "always",
+       "never"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Omar has ___ used flippers. (never)",
+      "a": [
+       "never"
+      ]
+     },
+     {
+      "q": "We have never ___ a wild cat.",
+      "o": [
+       "seen",
+       "saw",
+       "see"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "have",
+       "never",
+       "ridden",
+       "a",
+       "horse."
+      ]
+     },
+     {
+      "tf": false,
+      "q": "We use «not» together with «never».",
+      "why": "لا نستعمل not مع never لأنّ never نفي بحدّ ذاتها."
+     }
+    ]
+   },
+   {
+    "title": "Ever and never in short answers",
+    "titleAr": "ever وnever في الأسئلة والأجوبة",
+    "explain": "نسأل بـ<b>ever</b>: <b>Has Ben ever sailed in a boat?</b> ونجيب <b>Yes, he has.</b> أو <b>No, he hasn’t. He has never sailed.</b> وندمج الجواب بالاختصار: <b>I’ve</b>، <b>he’s</b>، <b>they’ve</b>.",
+    "form": "Have / Has + subject + ever + past participle?",
+    "examples": [
+     {
+      "en": "**Has Ben ever sailed** in a boat?",
+      "ar": "هل أبحر بن يوماً في قارب؟"
+     },
+     {
+      "en": "Yes, **he has**.",
+      "ar": "نعم."
+     },
+     {
+      "en": "**Have you ever seen** bats?",
+      "ar": "هل رأيتَ خفافيش يوماً؟"
+     },
+     {
+      "en": "No, **I haven’t**. I’ve never seen bats.",
+      "ar": "لا. لم أرَ خفافيش قطّ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ Omar ever used goggles?",
+      "o": [
+       "Have",
+       "Has",
+       "Is"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Have they ever camped? Yes, they ___.",
+      "o": [
+       "has",
+       "did",
+       "have"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Have you ever slept under the stars? No, I ___.",
+      "a": [
+       "haven’t"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Has",
+       "Ben",
+       "ever",
+       "sailed",
+       "in",
+       "a",
+       "boat?"
+      ]
+     },
+     {
+      "q": "«I’ve» is short for ___.",
+      "o": [
+       "I have",
+       "I has",
+       "I am"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "coral",
+      "مرجان"
+     ],
+     [
+      "cave",
+      "كهف"
+     ],
+     [
+      "star",
+      "نجمة"
+     ],
+     [
+      "sunset",
+      "غروب الشمس"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة never؟",
+    "o": [
+     "دائماً",
+     "أبداً",
+     "أحياناً"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Ben has ridden a camel in Jericho.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Omar has used flippers and goggles.",
+    "why": "عمر لم يستعملها أبداً.",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «شروق الشمس»؟",
+    "o": [
+     "sunset",
+     "star",
+     "sunrise"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Bats fly out of a ___ at night.",
+    "a": [
+     "cave"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "You wear ___ on your feet to swim fast.",
+    "o": [
+     "flippers",
+     "goggles",
+     "stars"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "I",
+     "have",
+     "never",
+     "used",
+     "goggles",
+     "and",
+     "flippers."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Who sailed in a boat at summer camp?",
+    "o": [
+     "Rania",
+     "Amy",
+     "Omar"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Have you ever ___ under the stars? (sleep → slept)",
+    "a": [
+     "slept"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about Ben and desert animals is correct?",
+    "o": [
+     "Ben has never saw desert animals.",
+     "Ben never has seen not desert animals.",
+     "Ben has never seen desert animals."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Has Ben ever ___ in a boat? (sail → sailed)",
+    "a": [
+     "sailed"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "They",
+     "have",
+     "seen",
+     "wild",
+     "cats",
+     "and",
+     "a",
+     "hedgehog."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "«I’ve never worn a coat» means ___.",
+    "o": [
+     "I haven’t worn a coat in my life",
+     "I always wear a coat",
+     "I wore a coat yesterday"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": true,
+    "q": "«Has he ever sailed?» can be answered with «Yes, he has.»",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "10-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|never} with the present perfect for things we have not done in our life.",
+    "useAr": "نستعمل {t|never} مع المضارع التامّ لأشياء لم نفعلها في حياتنا.",
+    "signals": [
+     "never",
+     "I’ve never",
+     "He’s never"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|have/has} + {n|never} + {v|past participle}",
+    "examples": [
+     {
+      "en": "I’ve {n|never} {v|used} flippers.",
+      "ar": "لم أستعمل الزعانف أبداً."
+     },
+     {
+      "en": "Omar has {n|never} {v|ridden} a camel.",
+      "ar": "لم يركب عمر جملاً أبداً."
+     }
+    ],
+    "tip": "never تأتي بين have/has والفعل."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Have/Has} + {s|subject} + {t|ever} + {v|past participle}?",
+    "examples": [
+     {
+      "en": "{t|Has} Ben {t|ever} {v|sailed} in a boat?",
+      "ar": "هل أبحر بن يوماً في قارب؟"
+     }
+    ],
+    "tip": "الجواب: Yes, he has. / No, he hasn’t."
+   },
+   {
+    "k": "note",
+    "label": "Contractions",
+    "labelAr": "الاختصارات",
+    "body": "I have = I’ve، he has = he’s، they have = they’ve.",
+    "examples": [
+     {
+      "en": "I’ve never swum with dolphins.",
+      "ar": "لم أسبح مع الدلافين قطّ."
+     }
+    ]
+   }
+  ],
+  "10-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We answer {t|ever} questions with short answers: {t|Yes, I have.} or {t|No, I haven’t.}",
+    "useAr": "نجيب عن أسئلة {t|ever} بإجابات قصيرة: {t|Yes, I have.} أو {t|No, I haven’t.}",
+    "signals": [
+     "Yes, I have",
+     "No, I haven’t",
+     "Yes, he has"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Yes}, {s|subject} + {t|have/has}.",
+    "examples": [
+     {
+      "en": "{t|Yes}, he {t|has}.",
+      "ar": "نعم."
+     },
+     {
+      "en": "{t|Yes}, they {t|have}.",
+      "ar": "نعم."
+     }
+    ],
+    "tip": "لا نكرّر الفعل الرئيسي في الجواب القصير."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{t|No}, {s|subject} + {n|haven’t / hasn’t}.",
+    "examples": [
+     {
+      "en": "{t|No}, I {n|haven’t}.",
+      "ar": "لا."
+     },
+     {
+      "en": "{t|No}, she {n|hasn’t}.",
+      "ar": "لا."
+     }
+    ],
+    "tip": "ويمكن أن نضيف: I’ve never…"
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 10,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "An animal with big ears that flies at night is a ___.",
+      "o": [
+       "hedgehog",
+       "bat",
+       "wild cat"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "You wear ___ to see under the water.",
+      "a": [
+       "goggles"
+      ]
+     },
+     {
+      "q": "The sun goes down at ___.",
+      "o": [
+       "sunrise",
+       "never",
+       "sunset"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A small animal with spikes is a ___.",
+      "o": [
+       "hedgehog",
+       "bat",
+       "coral"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "To travel on water in a boat is to ___.",
+      "a": [
+       "sail"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I have ___ been to the moon.",
+      "o": [
+       "ever",
+       "never",
+       "yet"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "They have ___ camped in the desert. (never)",
+      "a": [
+       "never"
+      ]
+     },
+     {
+      "q": "___ Ben ever slept under the stars?",
+      "o": [
+       "Have",
+       "Did",
+       "Has"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Have",
+       "you",
+       "ever",
+       "sailed",
+       "in",
+       "a",
+       "boat?"
+      ]
+     },
+     {
+      "q": "«He’s never ridden a horse.» Here «he’s» means ___.",
+      "o": [
+       "he has",
+       "he is",
+       "he was"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "No, I ___. I’ve never seen coral.",
+      "a": [
+       "haven’t"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who has ridden a camel in Jericho?",
+      "o": [
+       "Omar",
+       "Ben",
+       "Rania"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Rania has never sailed in a boat."
+     },
+     {
+      "type": "type",
+      "q": "The dads slept under the ___ at the Dead Sea.",
+      "a": [
+       "stars"
+      ]
+     },
+     {
+      "q": "Which animals did the boy see while camping?",
+      "o": [
+       "Sharks and dolphins",
+       "Camels and horses",
+       "Wild cats and a hedgehog"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أشياء مثيرة نفعلها",
+  "titleEn": "Exciting things to do",
+  "intro": "في هذه الوحدة يتحدّث الأصدقاء عن أشياء مثيرة فعلوها أو لم يفعلوها، وتتعلّم كلمات مثل coral وgoggles وsunrise، وتستعمل المضارع التامّ مع never وever وتجيب بإجابات قصيرة.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What do we use to swim under water?",
+    "qAr": "ماذا نستعمل للسباحة تحت الماء؟",
+    "a": "We use **goggles** and **flippers**.",
+    "aAr": "نستعمل النظّارات والزعانف.",
+    "ex": [
+     [
+      "I’ve used goggles and flippers.",
+      "استعملت النظّارات والزعانف."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is coral?",
+    "qAr": "ما هو المرجان؟",
+    "a": "**Coral** is a beautiful sea thing that grows under the water.",
+    "aAr": "المرجان شيء جميل ينمو تحت ماء البحر.",
+    "ex": [
+     [
+      "I’ve seen coral.",
+      "رأيت المرجان."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are «sunrise» and «sunset»?",
+    "qAr": "ما معنى sunrise وsunset؟",
+    "a": "**Sunrise** is when the sun comes up and **sunset** is when it goes down.",
+    "aAr": "sunrise حين تطلع الشمس وsunset حين تغرب.",
+    "ex": [
+     [
+      "I’ve seen a beautiful sunset.",
+      "رأيت غروباً جميلاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «never» mean?",
+    "qAr": "ما معنى never؟",
+    "a": "It means **not at any time**.",
+    "aAr": "تعني ليس في أيّ وقت.",
+    "ex": [
+     [
+      "I’ve never used flippers.",
+      "لم أستعمل الزعانف أبداً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make a never sentence?",
+    "qAr": "كيف نكوّن جملة بـ never؟",
+    "a": "Use **have / has + never + past participle**.",
+    "aAr": "نستعمل have / has + never + التصريف الثالث.",
+    "ex": [
+     [
+      "He has never ridden a camel.",
+      "لم يركب جملاً أبداً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we answer «Have you ever ...?»",
+    "qAr": "كيف نجيب Have you ever ...؟",
+    "a": "Say **Yes, I have.** or **No, I haven’t.**",
+    "aAr": "نقول Yes, I have. أو No, I haven’t.",
+    "ex": [
+     [
+      "Yes, I have.",
+      "نعم."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What has Ben done in Jericho?",
+    "qAr": "ماذا فعل بن في أريحا؟",
+    "a": "He has **ridden a camel**.",
+    "aAr": "ركب جملاً.",
+    "ex": [
+     [
+      "I love riding camels.",
+      "أحبّ ركوب الجمال."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What have the dads done at the Dead Sea?",
+    "qAr": "ماذا فعل الأبوان عند البحر الميّت؟",
+    "a": "They camped and slept under the **stars**.",
+    "aAr": "خيّما ونامَا تحت النجوم.",
+    "ex": [
+     [
+      "We camped at the Dead Sea.",
+      "خيّمنا عند البحر الميّت."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we use for missing letters?",
+    "qAr": "ماذا نستعمل للحروف المحذوفة؟",
+    "a": "We use an **apostrophe**.",
+    "aAr": "نستعمل الفاصلة العليا.",
+    "ex": [
+     [
+      "I’ve never skated.",
+      "لم أتزلّج قطّ."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you tell what you have never done?",
+    "qAr": "كيف تقول ما لم تفعله أبداً؟",
+    "a": "Say **I’ve never ...**",
+    "aAr": "قل I’ve never ...",
+    "ex": [
+     [
+      "I’ve never sailed in a boat.",
+      "لم أبحر في قارب أبداً."
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -96,4 +96,4 @@ def main(keys):
 
 
 if __name__ == "__main__":
-    sys.exit(1 if main(sys.argv[1:] or ["arabic5", "arabic6", "arabic8", "arabic9", "arabic10", "english5", "english8", "english9", "english10", "islamic5", "islamic7", "islamic8", "islamic9", "islamic10", "science5", "science6", "science7", "science", "science9", "physics", "chemistry", "biology", "math5", "math6", "math7", "math", "math9"]) else 0)
+    sys.exit(1 if main(sys.argv[1:] or ["arabic5", "arabic6", "arabic8", "arabic9", "arabic10", "english5", "english6", "english8", "english9", "english10", "islamic5", "islamic7", "islamic8", "islamic9", "islamic10", "science5", "science6", "science7", "science", "science9", "physics", "chemistry", "biology", "math5", "math6", "math7", "math", "math9"]) else 0)

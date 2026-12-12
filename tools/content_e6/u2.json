@@ -1,0 +1,841 @@
+{
+ "n": 2,
+ "title": "أصدقاء طيّبون",
+ "titleEn": "Good friends",
+ "lesson": {
+  "id": "2-1",
+  "title": "Good friends",
+  "titleAr": "أصدقاء طيّبون",
+  "vocab": [
+   {
+    "en": "anyone",
+    "ar": "أيّ أحد",
+    "em": "🧑",
+    "ex": "I don’t like arguing with anyone.",
+    "exAr": "لا أحبّ الجدال مع أيّ أحد."
+   },
+   {
+    "en": "argue",
+    "ar": "يتجادل",
+    "em": "🗣️",
+    "ex": "Rania argued with Fatima about her book.",
+    "exAr": "تجادلت رانيا مع فاطمة بسبب كتابها."
+   },
+   {
+    "en": "but",
+    "ar": "لكن",
+    "em": "↔️",
+    "ex": "I had a great time, but I missed you.",
+    "exAr": "قضيت وقتاً رائعاً، لكنّي اشتقت إليك."
+   },
+   {
+    "en": "cry",
+    "ar": "يبكي",
+    "em": "😭",
+    "ex": "Ben cried when Bilal said ‘Go away!’",
+    "exAr": "بكى بن حين قال له بلال: «اذهب بعيداً!»"
+   },
+   {
+    "en": "give back",
+    "ar": "يُرجع",
+    "em": "↩️",
+    "ex": "Fatima gave back Rania’s book.",
+    "exAr": "أرجعت فاطمة كتاب رانيا."
+   },
+   {
+    "en": "go away",
+    "ar": "يذهب بعيداً",
+    "em": "🚶",
+    "ex": "Bilal said to Ben, ‘Go away!’",
+    "exAr": "قال بلال لبن: «اذهب بعيداً!»"
+   },
+   {
+    "en": "invite",
+    "ar": "يدعو",
+    "em": "💌",
+    "ex": "Omar invited Bilal to play.",
+    "exAr": "دعا عمر بلالاً ليلعب."
+   },
+   {
+    "en": "lend",
+    "ar": "يُعير",
+    "em": "🤲",
+    "ex": "Rania lent Fatima her favourite book.",
+    "exAr": "أعارت رانيا فاطمة كتابها المفضّل."
+   },
+   {
+    "en": "problem",
+    "ar": "مشكلة",
+    "em": "😟",
+    "ex": "Rania had a problem.",
+    "exAr": "كانت لدى رانيا مشكلة."
+   },
+   {
+    "en": "quiz",
+    "ar": "اختبار قصير",
+    "em": "📝",
+    "ex": "Let’s do this quiz about friends!",
+    "exAr": "لنحلّ هذا الاختبار القصير عن الأصدقاء!"
+   },
+   {
+    "en": "share",
+    "ar": "يشارك",
+    "em": "🤝",
+    "ex": "I like sharing my books with someone.",
+    "exAr": "أحبّ أن أشارك كتبي مع أحد."
+   },
+   {
+    "en": "someone",
+    "ar": "شخص ما",
+    "em": "👤",
+    "ex": "We can find someone nice to play with.",
+    "exAr": "نستطيع أن نجد شخصاً لطيفاً نلعب معه."
+   },
+   {
+    "en": "understand",
+    "ar": "يفهم",
+    "em": "💡",
+    "ex": "I don’t understand why you are crying.",
+    "exAr": "لا أفهم لماذا تبكين."
+   }
+  ],
+  "reading": {
+   "title": "Rania has a problem",
+   "paras": [
+    {
+     "en": "Rania was crying. She had a problem. She lent Fatima her favourite book, but Fatima left it at home. Rania needed her book.",
+     "ar": "كانت رانيا تبكي. كانت لديها مشكلة. أعارت فاطمة كتابها المفضّل لكنّ فاطمة تركته في البيت. كانت رانيا بحاجة إلى كتابها."
+    },
+    {
+     "en": "Fatima said, ‘Sorry, Rania. I will give back your book.’ Rania and Fatima were friends again.",
+     "ar": "قالت فاطمة: «آسفة يا رانيا. سأُرجع لك كتابك.» وعادت رانيا وفاطمة صديقتين."
+    },
+    {
+     "en": "Ben was very sad. Bilal said to Ben, ‘Go away! You’re not my friend.’ Ben didn’t understand why Bilal didn’t like playing with him.",
+     "ar": "كان بن حزيناً جدّاً. قال بلال لبن: «اذهب بعيداً! لستَ صديقي.» لم يفهم بن لماذا لا يحبّ بلال اللعب معه."
+    },
+    {
+     "en": "Omar said, ‘Come, Ben, don’t be sad. We can find someone nice to play with.’ Omar saw Bilal and invited him to play basketball.",
+     "ar": "قال عمر: «تعال يا بن، لا تحزن. نستطيع أن نجد شخصاً لطيفاً نلعب معه.» رأى عمر بلالاً ودعاه ليلعب كرة السلّة."
+    },
+    {
+     "en": "Ben and Bilal were friends again. Amy said, ‘Let’s go home and do this quiz about friends!’",
+     "ar": "عاد بن وبلال صديقين. قالت إيمي: «لنذهب إلى البيت ونحلّ هذا الاختبار القصير عن الأصدقاء!»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was Rania crying?",
+     "o": [
+      "Fatima didn’t give back her book.",
+      "She lost her pen.",
+      "Amy argued with her."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Rania lend Fatima?",
+     "o": [
+      "Her bag",
+      "Her favourite book",
+      "Her bike"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did Bilal say to Ben?",
+     "o": [
+      "Come here!",
+      "Let’s play!",
+      "Go away!"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who invited Bilal to play basketball?",
+     "o": [
+      "Omar",
+      "Rania",
+      "Fatima"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Amy want to do at the end?",
+     "o": [
+      "Play basketball",
+      "Do a quiz about friends",
+      "Go to the park"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Ben understood why Bilal was angry.",
+     "why": "بن لم يفهم لماذا لا يحبّ بلال اللعب معه."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Using «but»",
+    "titleAr": "استعمال but",
+    "explain": "نستعمل <b>but</b> (لكنّ) لنربط جملتين بينهما تناقض أو عكس: <b>I like apples, but I don’t like oranges.</b> نضع فاصلة قبل but عادةً.",
+    "form": "Sentence 1, but sentence 2",
+    "examples": [
+     {
+      "en": "I lent Fatima my book, **but** she left it at home.",
+      "ar": "أعرتُ فاطمة كتابي لكنّها تركته في البيت."
+     },
+     {
+      "en": "I like sharing, **but** I want my things back.",
+      "ar": "أحبّ المشاركة لكنّي أريد أشيائي أن تعود."
+     },
+     {
+      "en": "Ben was sad, **but** Omar helped him.",
+      "ar": "كان بن حزيناً لكنّ عمر ساعده."
+     },
+     {
+      "en": "We wanted to play, **but** it was late.",
+      "ar": "أردنا اللعب لكنّ الوقت تأخّر."
+     }
+    ],
+    "questions": [
+     {
+      "q": "I like football, ___ I don’t like swimming.",
+      "o": [
+       "because",
+       "and",
+       "but"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Amy was tired, ___ she still had fun.",
+      "a": [
+       "but"
+      ]
+     },
+     {
+      "q": "Choose the sentence that uses «but» correctly:",
+      "o": [
+       "Rania was sad, but Fatima said sorry.",
+       "Rania was sad, but happy because.",
+       "But Rania was sad Fatima."
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "like",
+       "sharing",
+       "but",
+       "I",
+       "want",
+       "them",
+       "back."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We use «but» to join two ideas that are different."
+     }
+    ]
+   },
+   {
+    "title": "Past simple stories",
+    "titleAr": "الماضي البسيط في القصص",
+    "explain": "نحكي قصص الأصدقاء بالماضي البسيط: <b>lend → lent</b>، <b>give → gave</b>، <b>say → said</b>، <b>leave → left</b>، <b>tell → told</b>، والمنتظم: <b>invite → invited</b>، <b>cry → cried</b>، <b>argue → argued</b>.",
+    "form": "Subject + verb (past)",
+    "examples": [
+     {
+      "en": "Rania **lent** Fatima a book.",
+      "ar": "أعارت رانيا فاطمة كتاباً."
+     },
+     {
+      "en": "Fatima **left** it at home.",
+      "ar": "تركته فاطمة في البيت."
+     },
+     {
+      "en": "Omar **invited** Bilal to play.",
+      "ar": "دعا عمر بلالاً للّعب."
+     },
+     {
+      "en": "Ben **cried** when Bilal said ‘Go away!’",
+      "ar": "بكى بن حين قال له بلال اذهب بعيداً."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Rania ___ Fatima her book yesterday.",
+      "o": [
+       "lend",
+       "lent",
+       "lends"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Bilal ___ ‘Go away!’ to Ben. (say)",
+      "a": [
+       "said"
+      ]
+     },
+     {
+      "q": "Ben ___ because he was sad.",
+      "o": [
+       "cry",
+       "cries",
+       "cried"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Fatima ___ the book at home. (leave)",
+      "a": [
+       "left"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Omar",
+       "invited",
+       "Bilal",
+       "to",
+       "play",
+       "basketball."
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "share",
+      "يشارك"
+     ],
+     [
+      "cry",
+      "يبكي"
+     ],
+     [
+      "invite",
+      "يدعو"
+     ],
+     [
+      "problem",
+      "مشكلة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة lend؟",
+    "o": [
+     "يُعير",
+     "يُرجع",
+     "يفهم"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Rania lent Fatima her favourite book.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Omar said ‘Go away!’ to Ben.",
+    "why": "بلال هو الذي قال ذلك لبن.",
+    "lv": "easy"
+   },
+   {
+    "q": "The opposite of «sad» is ___.",
+    "o": [
+     "tired",
+     "happy",
+     "awful"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Rania was ___ because she had a problem. (cry)",
+    "a": [
+     "crying"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Fatima ___ Rania’s book at home.",
+    "o": [
+     "leaved",
+     "leave",
+     "left"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Fatima",
+     "gave",
+     "back",
+     "the",
+     "book."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «يفهم»؟",
+    "o": [
+     "understand",
+     "argue",
+     "invite"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Bilal didn’t ___ to play with Ben. (want)",
+    "a": [
+     "want"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Choose the best ending: Ben was sad, ___",
+    "o": [
+     "because happy.",
+     "but Omar helped him.",
+     "and not."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "q": "«Give back» means ___.",
+    "o": [
+     "lend something",
+     "forget something",
+     "return something"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Omar",
+     "saw",
+     "Bilal",
+     "and",
+     "invited",
+     "him."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "I like sharing my toys, ___ I want them back.",
+    "a": [
+     "but"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which sentence is in the past?",
+    "o": [
+     "Omar invited Bilal.",
+     "Omar invites Bilal.",
+     "Omar is inviting Bilal."
+    ],
+    "a": 0,
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "2-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|but} to join two different ideas.",
+    "useAr": "نستعمل {t|but} لنربط فكرتين مختلفتين.",
+    "signals": [
+     "but",
+     "however"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Idea 1}, {t|but} {s|idea 2}",
+    "examples": [
+     {
+      "en": "I lent her my book, {t|but} she left it at home.",
+      "ar": "أعرتها كتابي لكنّها تركته في البيت."
+     },
+     {
+      "en": "I like sharing, {t|but} I want my things back.",
+      "ar": "أحبّ المشاركة لكنّي أريد أشيائي."
+     }
+    ],
+    "tip": "ضع فاصلة قبل but ثم أكمل الجملة."
+   },
+   {
+    "k": "note",
+    "label": "Capital letters",
+    "labelAr": "الحروف الكبيرة",
+    "body": "نبدأ كل جملة وكل اسم علم (Rania, Fatima) بحرف كبير.",
+    "examples": [
+     {
+      "en": "Rania and Fatima are friends.",
+      "ar": "رانيا وفاطمة صديقتان."
+     }
+    ]
+   }
+  ],
+  "2-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We tell stories about friends with the {t|simple past}.",
+    "useAr": "نحكي قصص الأصدقاء بـ{t|الماضي البسيط}.",
+    "signals": [
+     "lent",
+     "gave",
+     "said",
+     "left"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {v|verb (past)}",
+    "examples": [
+     {
+      "en": "Rania {v|lent} Fatima a book.",
+      "ar": "أعارت رانيا فاطمة كتاباً."
+     },
+     {
+      "en": "Omar {v|invited} Bilal.",
+      "ar": "دعا عمر بلالاً."
+     }
+    ],
+    "tip": "المنتظم + ed، والشاذّ يتغيّر شكله."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|didn’t} + verb",
+    "examples": [
+     {
+      "en": "Fatima {n|didn’t} {v|give} back the book.",
+      "ar": "لم تُرجع فاطمة الكتاب."
+     }
+    ],
+    "tip": "بعد didn’t يعود الفعل إلى أصله."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Did} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Did} Omar {v|invite} Bilal?",
+      "ar": "هل دعا عمر بلالاً؟"
+     }
+    ],
+    "tip": "Yes, he did. / No, he didn’t."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 2,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "When two friends say angry words to each other, they ___.",
+      "o": [
+       "share",
+       "argue",
+       "lend"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When you ask a friend to come to your party, you ___ him.",
+      "o": [
+       "cry",
+       "miss",
+       "invite"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "I need to talk to you. I have a ___.",
+      "a": [
+       "problem"
+      ]
+     },
+     {
+      "q": "Which word means «شخص ما»؟",
+      "o": [
+       "someone",
+       "anyone",
+       "problem"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Please ___ me your pencil. I will give it back.",
+      "a": [
+       "lend"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I was tired, ___ I did my homework.",
+      "o": [
+       "because",
+       "but",
+       "when"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Rania ___ her book to Fatima. (lend)",
+      "a": [
+       "lent"
+      ]
+     },
+     {
+      "q": "Fatima ___ the book at home yesterday.",
+      "o": [
+       "leaves",
+       "leaving",
+       "left"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Rania",
+       "and",
+       "Fatima",
+       "were",
+       "friends",
+       "again."
+      ]
+     },
+     {
+      "q": "Which is the correct question about Omar?",
+      "o": [
+       "Did Omar invite Bilal?",
+       "Did Omar invited Bilal?",
+       "Omar did invite Bilal?"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Ben ___ when Bilal was unkind. (cry)",
+      "a": [
+       "cried"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Why couldn’t Rania read her book?",
+      "o": [
+       "It was lost.",
+       "It was at Fatima’s home.",
+       "It was old."
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Omar and Ben wanted to play basketball."
+     },
+     {
+      "type": "type",
+      "q": "Fatima said, ‘Sorry, Rania. I will give ___ your book.’",
+      "a": [
+       "back"
+      ]
+     },
+     {
+      "q": "What did Amy say they should do at home?",
+      "o": [
+       "A football game",
+       "Homework",
+       "A quiz about friends"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أصدقاء طيّبون",
+  "titleEn": "Good friends",
+  "intro": "في هذه الوحدة تقرأ عن مشكلات الأصدقاء وكيف تُحلّ بالاعتذار والدعوة والمشاركة، وتتعلّم كلمات مثل lend وshare وinvite، وتستعمل but لربط فكرتين مختلفتين وتحكي القصص بالماضي.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «lend» mean?",
+    "qAr": "ما معنى lend؟",
+    "a": "**Lend** means to give something to someone for a short time.",
+    "aAr": "lend تعني أن تعطي شيئاً لشخص لوقت قصير.",
+    "ex": [
+     [
+      "I lent her a book.",
+      "أعرتها كتاباً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do we do when we «share»?",
+    "qAr": "ماذا نفعل حين نشارك share؟",
+    "a": "We let other people use or have a part of our things.",
+    "aAr": "ندع الآخرين يستعملون أشياءنا أو جزءاً منها.",
+    "ex": [
+     [
+      "I like sharing my books.",
+      "أحبّ مشاركة كتبي."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «problem»?",
+    "qAr": "ما هي المشكلة problem؟",
+    "a": "A **problem** is something difficult or sad that we need to solve.",
+    "aAr": "المشكلة شيء صعب أو محزن نحتاج إلى حلّه.",
+    "ex": [
+     [
+      "I have a problem.",
+      "لدي مشكلة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «but»?",
+    "qAr": "متى نستعمل but؟",
+    "a": "We use **but** to join two different ideas.",
+    "aAr": "نستعمل but لنربط فكرتين مختلفتين.",
+    "ex": [
+     [
+      "I lent her my book, but she left it at home.",
+      "أعرتها كتابي لكنّها تركته في البيت."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What are the past forms of «lend» and «give»?",
+    "qAr": "ما ماضي lend وgive؟",
+    "a": "They are **lent** and **gave**.",
+    "aAr": "هما lent وgave.",
+    "ex": [
+     [
+      "She gave back my book.",
+      "أرجعت لي كتابي."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why was Rania sad?",
+    "qAr": "لماذا كانت رانيا حزينة؟",
+    "a": "Fatima left Rania’s book at home.",
+    "aAr": "تركت فاطمة كتاب رانيا في البيت.",
+    "ex": [
+     [
+      "She needed her book.",
+      "كانت بحاجة إلى كتابها."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How did Omar help Ben?",
+    "qAr": "كيف ساعد عمر بن؟",
+    "a": "He invited **Bilal** to play basketball.",
+    "aAr": "دعا بلالاً ليلعب كرة السلّة.",
+    "ex": [
+     [
+      "Omar invited Bilal to play.",
+      "دعا عمر بلالاً ليلعب."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "When do we use capital letters?",
+    "qAr": "متى نستعمل الحروف الكبيرة؟",
+    "a": "At the start of a sentence and for names.",
+    "aAr": "في بداية الجملة ولأسماء الأعلام.",
+    "ex": [
+     [
+      "Rania and Fatima were friends.",
+      "كانت رانيا وفاطمة صديقتين."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you say to say sorry?",
+    "qAr": "ماذا تقول لتعتذر؟",
+    "a": "Say **I’m sorry.**",
+    "aAr": "قل I’m sorry.",
+    "ex": [
+     [
+      "I’m sorry, Ben.",
+      "آسف يا بن."
+     ]
+    ]
+   }
+  ]
+ }
+}

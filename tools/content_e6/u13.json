@@ -1,0 +1,840 @@
+{
+ "n": 13,
+ "title": "أصدقائي ولماذا أحبّهم",
+ "titleEn": "My friends and why I love them",
+ "lesson": {
+  "id": "13-1",
+  "title": "My friends and why I love them",
+  "titleAr": "أصدقائي ولماذا أحبّهم",
+  "vocab": [
+   {
+    "en": "brave",
+    "ar": "شجاع",
+    "em": "🦁",
+    "ex": "Reem is brave.",
+    "exAr": "ريم شجاعة."
+   },
+   {
+    "en": "don’t mind",
+    "ar": "لا مانع عندي",
+    "em": "🙂",
+    "ex": "I hope you don’t mind me telling my class about you.",
+    "exAr": "آمل ألّا تمانعي أن أحكي لصفّي عنكِ."
+   },
+   {
+    "en": "friendly",
+    "ar": "ودود",
+    "em": "😊",
+    "ex": "He’s helpful and friendly.",
+    "exAr": "هو متعاون وودود."
+   },
+   {
+    "en": "generous",
+    "ar": "كريم",
+    "em": "🎁",
+    "ex": "Amy is generous. She lends her books.",
+    "exAr": "إيمي كريمة. تُعير كتبها."
+   },
+   {
+    "en": "hate",
+    "ar": "يكره",
+    "em": "👎",
+    "ex": "I hate shouting!",
+    "exAr": "أكره الصراخ!"
+   },
+   {
+    "en": "helpful",
+    "ar": "متعاون",
+    "em": "🤲",
+    "ex": "Mohammad is helpful.",
+    "exAr": "محمّد متعاون."
+   },
+   {
+    "en": "honest",
+    "ar": "صادق",
+    "em": "✅",
+    "ex": "Jordan is honest. He never tells lies.",
+    "exAr": "جوردان صادق. لا يكذب أبداً."
+   },
+   {
+    "en": "hope",
+    "ar": "يأمل",
+    "em": "🌠",
+    "ex": "Reem hopes to be a spacewoman.",
+    "exAr": "تأمل ريم أن تصبح رائدة فضاء."
+   },
+   {
+    "en": "kind",
+    "ar": "لطيف",
+    "em": "💗",
+    "ex": "Alena is kind and polite to others.",
+    "exAr": "أليينا لطيفة ومهذّبة مع الآخرين."
+   },
+   {
+    "en": "polite",
+    "ar": "مهذّب",
+    "em": "🙏",
+    "ex": "Alena is polite to others.",
+    "exAr": "أليينا مهذّبة مع الآخرين."
+   },
+   {
+    "en": "promise",
+    "ar": "يعد",
+    "em": "🤞",
+    "ex": "I promise to give her books back.",
+    "exAr": "أعد بأن أُرجع لها كتبها."
+   },
+   {
+    "en": "shout",
+    "ar": "يصرخ",
+    "em": "📢",
+    "ex": "He shouts when he is angry.",
+    "exAr": "يصرخ حين يغضب."
+   },
+   {
+    "en": "tell lies",
+    "ar": "يكذب",
+    "em": "🤥",
+    "ex": "He never tells lies.",
+    "exAr": "لا يكذب أبداً."
+   }
+  ],
+  "reading": {
+   "title": "Why I love my friends",
+   "paras": [
+    {
+     "en": "Amy’s class are talking about why they love their friends. Amy’s teacher says, ‘Children, today we are going to talk about our friends and why we love them.’",
+     "ar": "يتحدّث صفّ إيمي عن سبب حبّهم لأصدقائهم. تقول معلّمتها: «يا أولاد، سنتحدّث اليوم عن أصدقائنا ولماذا نحبّهم.»"
+    },
+    {
+     "en": "Mohammad says, ‘I love my friend Jordan because he’s honest. He never tells lies. But when he is angry he always shouts. I hate shouting!’ Jordan says, ‘I love my friend Mohammad because he’s helpful and friendly. He’s teaching me to swim.’",
+     "ar": "يقول محمّد: «أحبّ صديقي جوردان لأنّه صادق. لا يكذب أبداً. لكنّه حين يغضب يصرخ دائماً. أكره الصراخ!» يقول جوردان: «أحبّ صديقي محمّد لأنّه متعاون وودود. إنّه يعلّمني السباحة.»"
+    },
+    {
+     "en": "Alena says, ‘I love my friend Amy because she is generous. I promise to give her books back.’ Amy says, ‘Alena is kind and polite to others. She is good at listening and giving good advice.’",
+     "ar": "تقول أليينا: «أحبّ صديقتي إيمي لأنّها كريمة. أعد بأن أُرجع لها كتبها.» تقول إيمي: «أليينا لطيفة ومهذّبة مع الآخرين. وهي جيّدة في الاستماع وإعطاء النصيحة.»"
+    },
+    {
+     "en": "Bilal says, ‘I love my big sister Reem. She enjoys writing stories about explorers.’ He thinks she is brave because she can’t walk, but she hopes to be a spacewoman.",
+     "ar": "يقول بلال: «أحبّ أختي الكبرى ريم. تستمتع بكتابة قصص عن المستكشفين.» يظنّ أنّها شجاعة لأنّها لا تستطيع المشي لكنّها تأمل أن تصبح رائدة فضاء."
+    },
+    {
+     "en": "Bilal says to Reem, ‘I hope you don’t mind me telling my class about you.’ Reem says, ‘No, of course not! I don’t need to walk in space, I can float.’",
+     "ar": "يقول بلال لريم: «آمل ألّا تمانعي أن أحكي لصفّي عنكِ.» تقول ريم: «لا، طبعاً! لا أحتاج إلى المشي في الفضاء، أستطيع أن أطفو.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does Mohammad love Jordan?",
+     "o": [
+      "Jordan is honest.",
+      "Jordan is rich.",
+      "Jordan is tall."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Mohammad hate?",
+     "o": [
+      "Swimming",
+      "Shouting",
+      "Books"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why does Alena love Amy?",
+     "o": [
+      "Amy is fast.",
+      "Amy is quiet.",
+      "Amy is generous."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Reem hope to be?",
+     "o": [
+      "A spacewoman",
+      "A teacher",
+      "A doctor"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Reem enjoy writing?",
+     "o": [
+      "Letters to Bilal",
+      "Stories about explorers",
+      "Songs"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Jordan is teaching Mohammad to swim.",
+     "why": "محمّد هو الذي يعلّم جوردان السباحة."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Verbs followed by «-ing»",
+    "titleAr": "أفعال يتبعها فعل مع ing",
+    "explain": "بعض الأفعال يأتي بعدها فعل آخر في صيغة <b>-ing</b>: <b>hate shouting</b> (أكره الصراخ)، <b>enjoy writing</b> (يستمتع بالكتابة)، <b>love swimming</b>، <b>like reading</b>. لا نقول: I hate to shout هنا بل <b>I hate shouting</b> عندما نتحدّث عن شيء نكرهه عموماً.",
+    "form": "like / love / hate / enjoy + verb-ing",
+    "examples": [
+     {
+      "en": "I **hate shouting**.",
+      "ar": "أكره الصراخ."
+     },
+     {
+      "en": "Reem **enjoys writing** stories.",
+      "ar": "تستمتع ريم بكتابة القصص."
+     },
+     {
+      "en": "She **loves helping** me.",
+      "ar": "تحبّ مساعدتي."
+     },
+     {
+      "en": "He **likes swimming**.",
+      "ar": "يحبّ السباحة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Mohammad hates ___.",
+      "o": [
+       "shout",
+       "to shouted",
+       "shouting"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Reem enjoys ___ stories.",
+      "o": [
+       "writing",
+       "write",
+       "wrote"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Alena loves ___ people. (help)",
+      "a": [
+       "helping"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "hate",
+       "shouting."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "After «enjoy» we use a verb with -ing."
+     }
+    ]
+   },
+   {
+    "title": "Verbs followed by «to + infinitive»",
+    "titleAr": "أفعال يتبعها to + مصدر",
+    "explain": "بعض الأفعال يأتي بعدها <b>to</b> + الفعل الأصلي: <b>hope to be</b> (تأمل أن تكون)، <b>promise to give</b> (يعد أن يُعطي)، <b>want to learn</b>، <b>agree to lend</b> (يوافق على إعارة).",
+    "form": "hope / promise / want / agree + to + verb",
+    "examples": [
+     {
+      "en": "Reem **hopes to be** a spacewoman.",
+      "ar": "تأمل ريم أن تصبح رائدة فضاء."
+     },
+     {
+      "en": "I **promise to give** your books back.",
+      "ar": "أعد بإرجاع كتبك."
+     },
+     {
+      "en": "Jordan **wants to learn** to swim.",
+      "ar": "يريد جوردان أن يتعلّم السباحة."
+     },
+     {
+      "en": "Amy **agrees to lend** her books.",
+      "ar": "توافق إيمي على إعارة كتبها."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Reem hopes ___ a spacewoman.",
+      "o": [
+       "being",
+       "to be",
+       "be"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I promise ___ your book back.",
+      "o": [
+       "giving",
+       "gave",
+       "to give"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Jordan wants ___ swim. (to)",
+      "a": [
+       "to"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Amy",
+       "agrees",
+       "to",
+       "lend",
+       "her",
+       "books."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "After «hope» we use «to» + the base verb."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "brave",
+      "شجاع"
+     ],
+     [
+      "generous",
+      "كريم"
+     ],
+     [
+      "polite",
+      "مهذّب"
+     ],
+     [
+      "honest",
+      "صادق"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة hate؟",
+    "o": [
+     "يكره",
+     "يحبّ",
+     "يأمل"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Reem is brave because she hopes to be a spacewoman.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Jordan tells lies all the time.",
+    "why": "جوردان صادق ولا يكذب أبداً.",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «يصرخ»؟",
+    "o": [
+     "promise",
+     "shout",
+     "hope"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "A friend who helps you is ___.",
+    "a": [
+     "helpful"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Alena is kind and polite ___ others.",
+    "o": [
+     "at",
+     "from",
+     "to"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Reem",
+     "enjoys",
+     "writing",
+     "stories",
+     "about",
+     "explorers."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "«I don’t mind» means ___.",
+    "o": [
+     "it is OK with me",
+     "I am angry",
+     "I am sorry"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "I ___ to give her books back. (promise)",
+    "a": [
+     "promise"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about Mohammad is correct?",
+    "o": [
+     "Mohammad hates shout.",
+     "Mohammad hates shouting.",
+     "Mohammad hates to shouting."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Reem hopes ___ become a spacewoman.",
+    "a": [
+     "to"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "I",
+     "hope",
+     "you",
+     "don’t",
+     "mind",
+     "me",
+     "telling",
+     "my",
+     "class",
+     "about",
+     "you."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "«Never tells lies» means the person is ___.",
+    "o": [
+     "generous",
+     "angry",
+     "honest"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "After «promise» we use a verb with -ing.",
+    "why": "بعد promise نستعمل to + الفعل الأصلي.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "13-1#0": [
+   {
+    "k": "intro",
+    "useEn": "After {t|like, love, hate and enjoy} we often use a verb ending in {t|-ing}.",
+    "useAr": "بعد {t|like وlove وhate وenjoy} نستعمل غالباً فعلاً بصيغة {t|ing}.",
+    "signals": [
+     "hate",
+     "enjoy",
+     "love",
+     "like"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|enjoy/hate/love} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "Reem {t|enjoys} {v|writing} stories.",
+      "ar": "تستمتع ريم بكتابة القصص."
+     },
+     {
+      "en": "I {t|hate} {v|shouting}.",
+      "ar": "أكره الصراخ."
+     }
+    ],
+    "tip": "نضيف ing إلى الفعل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|don’t/doesn’t} + {t|like} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "I {n|don’t} like {v|shouting}.",
+      "ar": "لا أحبّ الصراخ."
+     }
+    ],
+    "tip": "النفي بـ don’t / doesn’t."
+   }
+  ],
+  "13-1#1": [
+   {
+    "k": "intro",
+    "useEn": "After {t|hope, promise, want and agree} we use {t|to} + the base verb.",
+    "useAr": "بعد {t|hope وpromise وwant وagree} نستعمل {t|to} + الفعل الأصلي.",
+    "signals": [
+     "hope to",
+     "promise to",
+     "want to",
+     "agree to"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|hope/promise/want} + {t|to} + {v|verb}",
+    "examples": [
+     {
+      "en": "Reem {t|hopes} {t|to} {v|be} a spacewoman.",
+      "ar": "تأمل ريم أن تصبح رائدة فضاء."
+     },
+     {
+      "en": "I {t|promise} {t|to} {v|give} it back.",
+      "ar": "أعد بإرجاعه."
+     }
+    ],
+    "tip": "لا تضف s إلى الفعل بعد to."
+   },
+   {
+    "k": "note",
+    "label": "Reasons",
+    "labelAr": "الأسباب",
+    "body": "نستعمل because لنقول لماذا نحبّ أصدقاءنا: I love him because he is honest.",
+    "examples": [
+     {
+      "en": "I love Amy because she is generous.",
+      "ar": "أحبّ إيمي لأنّها كريمة."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 13,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A person who gives to others is ___.",
+      "o": [
+       "generous",
+       "polite",
+       "honest"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "A person who is not afraid is ___.",
+      "a": [
+       "brave"
+      ]
+     },
+     {
+      "q": "A friend who always says «please» and «thank you» is ___.",
+      "o": [
+       "angry",
+       "polite",
+       "tired"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which word means «يكذب»؟",
+      "o": [
+       "shout",
+       "hope",
+       "tell lies"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "A ___ person smiles and likes meeting people.",
+      "a": [
+       "friendly"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Reem likes ___ her stories to Bilal.",
+      "o": [
+       "reading",
+       "to read",
+       "read"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Amy agrees ___ lend her books. (to)",
+      "a": [
+       "to"
+      ]
+     },
+     {
+      "q": "I love Amy ___ she is generous.",
+      "o": [
+       "but",
+       "because",
+       "until"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "She",
+       "is",
+       "good",
+       "at",
+       "listening",
+       "and",
+       "giving",
+       "good",
+       "advice."
+      ]
+     },
+     {
+      "q": "Amy ___ to lend Alena her books.",
+      "o": [
+       "agree",
+       "agreeing",
+       "agrees"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Mohammad hates ___. (shout)",
+      "a": [
+       "shouting"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who is teaching Jordan to swim?",
+      "o": [
+       "Mohammad",
+       "Bilal",
+       "Alena"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "Amy says Alena is good at listening."
+     },
+     {
+      "type": "type",
+      "q": "Reem said, ‘I don’t need to walk in space, I can ___.’",
+      "a": [
+       "float"
+      ]
+     },
+     {
+      "q": "What does Bilal hope Reem doesn’t mind?",
+      "o": [
+       "Him reading her stories",
+       "Him telling his class about her",
+       "Him shouting"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أصدقائي ولماذا أحبّهم",
+  "titleEn": "My friends and why I love them",
+  "intro": "في هذه الوحدة يتحدّث الأولاد عن صفات أصدقائهم كالشجاعة والكرم والصدق، وتتعلّم أفعالاً يتبعها فعل مع ing مثل hate shouting وأفعالاً يتبعها to مثل hope to be، وتذكر الأسباب بـ because.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What do «brave» and «generous» mean?",
+    "qAr": "ما معنى brave وgenerous؟",
+    "a": "**Brave** means not afraid and **generous** means happy to give.",
+    "aAr": "brave تعني شجاعاً وgenerous تعني كريماً.",
+    "ex": [
+     [
+      "Amy is generous.",
+      "إيمي كريمة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «honest» mean?",
+    "qAr": "ما معنى honest؟",
+    "a": "An **honest** person always tells the truth.",
+    "aAr": "الصادق يقول الحقيقة دائماً.",
+    "ex": [
+     [
+      "He never tells lies.",
+      "لا يكذب أبداً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «hate» and «promise» mean?",
+    "qAr": "ما معنى hate وpromise؟",
+    "a": "**Hate** means to dislike very much, and **promise** is to say you will really do something.",
+    "aAr": "hate يكره جدّاً وpromise يعد بأنّه سيفعل.",
+    "ex": [
+     [
+      "I promise to give it back.",
+      "أعد بإرجاعه."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Which verbs are followed by -ing?",
+    "qAr": "أيّ أفعال يتبعها ing؟",
+    "a": "**like, love, hate** and **enjoy**.",
+    "aAr": "like وlove وhate وenjoy.",
+    "ex": [
+     [
+      "She enjoys writing stories.",
+      "تستمتع بكتابة القصص."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Which verbs are followed by to + verb?",
+    "qAr": "أيّ أفعال يتبعها to + فعل؟",
+    "a": "**hope, promise, want** and **agree**.",
+    "aAr": "hope وpromise وwant وagree.",
+    "ex": [
+     [
+      "She hopes to be a spacewoman.",
+      "تأمل أن تصبح رائدة فضاء."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give a reason?",
+    "qAr": "كيف نذكر السبب؟",
+    "a": "We use **because**.",
+    "aAr": "نستعمل because.",
+    "ex": [
+     [
+      "I love her because she is kind.",
+      "أحبّها لأنّها لطيفة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why does Mohammad love Jordan?",
+    "qAr": "لماذا يحبّ محمّد جوردان؟",
+    "a": "Jordan is **honest**.",
+    "aAr": "لأنّ جوردان صادق.",
+    "ex": [
+     [
+      "He never tells lies.",
+      "لا يكذب أبداً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why is Reem brave?",
+    "qAr": "لماذا ريم شجاعة؟",
+    "a": "She can’t walk but she hopes to be a spacewoman.",
+    "aAr": "لا تستطيع المشي لكنّها تأمل أن تصبح رائدة فضاء.",
+    "ex": [
+     [
+      "She is brave.",
+      "إنّها شجاعة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we start a sentence?",
+    "qAr": "كيف نبدأ الجملة؟",
+    "a": "With a **capital letter**.",
+    "aAr": "بحرف كبير.",
+    "ex": [
+     [
+      "Amy hates angry people.",
+      "إيمي تكره الغاضبين."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you say why you love a friend?",
+    "qAr": "كيف تقول لماذا تحبّ صديقاً؟",
+    "a": "Say **I love ... because he/she is ...**",
+    "aAr": "قل I love ... because he/she is ...",
+    "ex": [
+     [
+      "I love my friend because he is helpful.",
+      "أحبّ صديقي لأنّه متعاون."
+     ]
+    ]
+   }
+  ]
+ }
+}

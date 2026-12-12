@@ -1,0 +1,844 @@
+{
+ "n": 8,
+ "title": "من أين يأتي المطر؟",
+ "titleEn": "Where does rain come from?",
+ "lesson": {
+  "id": "8-1",
+  "title": "Where does rain come from?",
+  "titleAr": "من أين يأتي المطر؟",
+  "vocab": [
+   {
+    "en": "above",
+    "ar": "فوق",
+    "em": "⬆️",
+    "ex": "The sun is high above us.",
+    "exAr": "الشمس عالية فوقنا."
+   },
+   {
+    "en": "air",
+    "ar": "هواء",
+    "em": "🌬️",
+    "ex": "Hot air rises.",
+    "exAr": "الهواء الساخن يرتفع."
+   },
+   {
+    "en": "become",
+    "ar": "يصبح",
+    "em": "🔄",
+    "ex": "The clouds become heavy with water.",
+    "exAr": "تصبح الغيوم ثقيلة بالماء."
+   },
+   {
+    "en": "change",
+    "ar": "يتحوّل / يتغيّر",
+    "em": "🔁",
+    "ex": "Water changes into vapour.",
+    "exAr": "يتحوّل الماء إلى بخار."
+   },
+   {
+    "en": "cloud",
+    "ar": "غيمة",
+    "em": "☁️",
+    "ex": "The vapour makes clouds.",
+    "exAr": "يصنع البخار الغيوم."
+   },
+   {
+    "en": "correct",
+    "ar": "صحيح",
+    "em": "✔️",
+    "ex": "You are correct, Rania!",
+    "exAr": "أنتِ محقّة يا رانيا!"
+   },
+   {
+    "en": "cycle",
+    "ar": "دورة",
+    "em": "🔄",
+    "ex": "The water cycle shows us how we get rain.",
+    "exAr": "تُظهر دورة الماء كيف نحصل على المطر."
+   },
+   {
+    "en": "into",
+    "ar": "إلى / يتحوّل إلى",
+    "em": "➡️",
+    "ex": "Water changes into vapour.",
+    "exAr": "يتحوّل الماء إلى بخار."
+   },
+   {
+    "en": "rain",
+    "ar": "مطر",
+    "em": "🌧️",
+    "ex": "Rain comes from the clouds.",
+    "exAr": "المطر يأتي من الغيوم."
+   },
+   {
+    "en": "rise",
+    "ar": "يرتفع",
+    "em": "📈",
+    "ex": "The hot vapour rises.",
+    "exAr": "البخار الساخن يرتفع."
+   },
+   {
+    "en": "sun",
+    "ar": "شمس",
+    "em": "☀️",
+    "ex": "The sun makes the water hot.",
+    "exAr": "الشمس تجعل الماء ساخناً."
+   },
+   {
+    "en": "vapour",
+    "ar": "بخار",
+    "em": "💨",
+    "ex": "The water changes into vapour.",
+    "exAr": "يتحوّل الماء إلى بخار."
+   }
+  ],
+  "reading": {
+   "title": "The water cycle",
+   "paras": [
+    {
+     "en": "Mr Ali asks the class about rain. He shows a picture of the water cycle. The children think rain comes from many places and they are correct.",
+     "ar": "يسأل السيّد علي الصفّ عن المطر. ويُري صورة لدورة الماء. يظنّ الأولاد أنّ المطر يأتي من أماكن كثيرة وهم محقّون."
+    },
+    {
+     "en": "The sun is very hot. The water in the sea becomes warm and some of it changes into vapour. The air becomes wet.",
+     "ar": "الشمس حارّة جدّاً. يصبح ماء البحر دافئاً ويتحوّل جزء منه إلى بخار. ويصبح الهواء رطباً."
+    },
+    {
+     "en": "The vapour is hot, so it rises into the air. Hot air rises. When the vapour is high above us, it cools and makes clouds.",
+     "ar": "البخار ساخن فيرتفع في الهواء. الهواء الساخن يرتفع. وحين يصير البخار عالياً فوقنا يبرد ويصنع الغيوم."
+    },
+    {
+     "en": "Mr Ali boils water. It changes into vapour and rises into the air. He holds a spoon above the hot vapour. The vapour touches the spoon, becomes water and falls.",
+     "ar": "يغلي السيّد علي الماء. يتحوّل إلى بخار ويرتفع في الهواء. يمسك ملعقة فوق البخار الساخن. يلمس البخار الملعقة ويتحوّل إلى ماء ويسقط."
+    },
+    {
+     "en": "The clouds get full of water and then it rains. Then the cycle starts again! Mr Ali says, ‘Fantastic! What clever children you are!’",
+     "ar": "تمتلئ الغيوم بالماء ثمّ تمطر. ثمّ تبدأ الدورة من جديد! يقول السيّد علي: «رائع! يا لكم من أولاد أذكياء!»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Mr Ali show the class?",
+     "o": [
+      "A picture of the water cycle",
+      "A map",
+      "A film"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What makes the sea water warm?",
+     "o": [
+      "The wind",
+      "The sun",
+      "The clouds"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does hot vapour do?",
+     "o": [
+      "It falls into the sea.",
+      "It freezes.",
+      "It rises into the air."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What happens when the vapour touches the cold spoon?",
+     "o": [
+      "It changes into water.",
+      "It disappears.",
+      "It becomes soap."
+     ],
+     "a": 0
+    },
+    {
+     "q": "When does it rain?",
+     "o": [
+      "When the sun is hot",
+      "When the clouds are full of water",
+      "When the wind stops"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Vapour is cold and heavy.",
+     "why": "البخار ساخن ويرتفع إلى أعلى."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present simple for facts",
+    "titleAr": "المضارع البسيط للحقائق",
+    "explain": "نستعمل <b>المضارع البسيط</b> للحقائق العلمية التي تحدث دائماً: <b>Rain comes from the clouds.</b> ومع he / she / it والمفرد نضيف <b>-s</b> إلى الفعل: <b>rises, changes, falls</b>.",
+    "form": "Subject + verb(s)",
+    "examples": [
+     {
+      "en": "The sun **makes** the water hot.",
+      "ar": "الشمس تجعل الماء ساخناً."
+     },
+     {
+      "en": "Hot air **rises**.",
+      "ar": "الهواء الساخن يرتفع."
+     },
+     {
+      "en": "Water **changes** into vapour.",
+      "ar": "يتحوّل الماء إلى بخار."
+     },
+     {
+      "en": "Rain **comes** from the clouds.",
+      "ar": "المطر يأتي من الغيوم."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The sun ___ the water hot.",
+      "o": [
+       "make",
+       "making",
+       "makes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hot vapour ___ into the air.",
+      "o": [
+       "rises",
+       "rise",
+       "rising"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Water ___ into vapour when it is hot. (change)",
+      "a": [
+       "changes"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Rain",
+       "comes",
+       "from",
+       "the",
+       "clouds."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "With «it» in the present simple we add -s to the verb."
+     }
+    ]
+   },
+   {
+    "title": "Sequence words",
+    "titleAr": "كلمات الترتيب",
+    "explain": "نستعمل <b>First, Then, Next, In the end</b> لنصف خطوات العمليّة بالترتيب: <b>First the sun makes the water hot. Then the vapour rises.</b> وبعد First أو Then نضع فاصلة أحياناً.",
+    "form": "First, ... Then ... Next ... In the end ...",
+    "examples": [
+     {
+      "en": "**First** the sun makes the water hot.",
+      "ar": "أوّلاً تجعل الشمس الماء ساخناً."
+     },
+     {
+      "en": "**Then** the hot vapour rises.",
+      "ar": "ثمّ يرتفع البخار الساخن."
+     },
+     {
+      "en": "**Next** it cools and becomes clouds.",
+      "ar": "بعد ذلك يبرد ويصبح غيوماً."
+     },
+     {
+      "en": "**In the end** the clouds get heavy and rain falls.",
+      "ar": "في النهاية تثقل الغيوم ويسقط المطر."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ the sun makes the water hot. This is the first step.",
+      "o": [
+       "In the end",
+       "First",
+       "Next"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ the clouds get heavy and the rain falls. This is the last step.",
+      "o": [
+       "First",
+       "Then",
+       "In the end"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "First, then, ___, in the end. (the third word)",
+      "a": [
+       "next"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Then",
+       "the",
+       "hot",
+       "vapour",
+       "rises."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«First» is used for the first step."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "rain",
+      "مطر"
+     ],
+     [
+      "cloud",
+      "غيمة"
+     ],
+     [
+      "sun",
+      "شمس"
+     ],
+     [
+      "air",
+      "هواء"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة vapour؟",
+    "o": [
+     "بخار",
+     "غيمة",
+     "مطر"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The sun makes the water hot.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Rain comes from the ground.",
+    "why": "المطر يأتي من الغيوم.",
+    "lv": "easy"
+   },
+   {
+    "q": "The opposite of «below» is ___.",
+    "o": [
+     "into",
+     "above",
+     "correct"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "The hot vapour ___ into the sky. (rise)",
+    "a": [
+     "rises"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «يرتفع»؟",
+    "o": [
+     "change",
+     "become",
+     "rise"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "First",
+     "the",
+     "sun",
+     "makes",
+     "the",
+     "water",
+     "hot."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "What does Mr Ali hold above the hot vapour?",
+    "o": [
+     "A spoon",
+     "A cup",
+     "A book"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "The water ___ into vapour. (change)",
+    "a": [
+     "changes"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which is the correct order?",
+    "o": [
+     "Rain, sun, clouds, vapour",
+     "Sun, vapour, clouds, rain",
+     "Clouds, sun, rain, vapour"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Hot air ___ and cool air falls. (rise)",
+    "a": [
+     "rises"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "In",
+     "the",
+     "end",
+     "the",
+     "clouds",
+     "get",
+     "heavy",
+     "and",
+     "it",
+     "rains."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "«Water cycle» means ___.",
+    "o": [
+     "a bike for water",
+     "a very big river",
+     "how water moves from the sea to the sky and back"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Vapour changes into clouds when it is hot.",
+    "why": "يتحوّل البخار إلى غيوم حين يبرد.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "8-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present simple} for facts that are always true, like the water cycle.",
+    "useAr": "نستعمل {t|المضارع البسيط} للحقائق الثابتة مثل دورة الماء.",
+    "signals": [
+     "always",
+     "every time",
+     "facts"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|It/He/She} + {v|verb + s}",
+    "examples": [
+     {
+      "en": "The sun {v|makes} the water hot.",
+      "ar": "الشمس تجعل الماء ساخناً."
+     },
+     {
+      "en": "Hot air {v|rises}.",
+      "ar": "الهواء الساخن يرتفع."
+     }
+    ],
+    "tip": "في المفرد الغائب نضيف s."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|It} + {n|doesn’t} + verb",
+    "examples": [
+     {
+      "en": "Vapour {n|doesn’t} {v|fall}.",
+      "ar": "البخار لا يسقط."
+     }
+    ],
+    "tip": "doesn’t مع المفرد الغائب."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Does} + {s|it} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Does} hot air {v|rise}?",
+      "ar": "هل يرتفع الهواء الساخن؟"
+     }
+    ],
+    "tip": "Yes, it does. / No, it doesn’t."
+   }
+  ],
+  "8-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|First}, {t|Then}, {t|Next} and {t|In the end} to put steps in order.",
+    "useAr": "نستعمل {t|First} و{t|Then} و{t|Next} و{t|In the end} لترتيب الخطوات.",
+    "signals": [
+     "First",
+     "Then",
+     "Next",
+     "In the end"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|First}, {s|step 1}. {t|Then}, {s|step 2}.",
+    "examples": [
+     {
+      "en": "{t|First} the sun makes the water hot.",
+      "ar": "أوّلاً تسخّن الشمس الماء."
+     },
+     {
+      "en": "{t|Then} the vapour rises.",
+      "ar": "ثمّ يرتفع البخار."
+     }
+    ],
+    "tip": "كلّ جملة تبدأ بحرف كبير."
+   },
+   {
+    "k": "note",
+    "label": "The water cycle",
+    "labelAr": "دورة الماء",
+    "body": "الشمس ← بخار ← غيوم ← مطر ← تبدأ الدورة من جديد.",
+    "examples": [
+     {
+      "en": "sun → vapour → clouds → rain",
+      "ar": "شمس ← بخار ← غيوم ← مطر"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 8,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "When you are right, your answer is ___.",
+      "o": [
+       "correct",
+       "above",
+       "into"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The ___ cycle shows how we get rain.",
+      "a": [
+       "water"
+      ]
+     },
+     {
+      "q": "«Become» means ___.",
+      "o": [
+       "to fall down",
+       "to change into something",
+       "to wash"
+      ],
+      "a": 1
+     },
+     {
+      "q": "High in the sky, ___ the clouds, is a bird.",
+      "o": [
+       "into",
+       "below",
+       "above"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "We breathe ___.",
+      "a": [
+       "air"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "The sun ___ the water warm.",
+      "o": [
+       "makes",
+       "make",
+       "making"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Rain ___ from the clouds. (come)",
+      "a": [
+       "comes"
+      ]
+     },
+     {
+      "q": "___ the vapour rises. This is the second step.",
+      "o": [
+       "First",
+       "Then",
+       "Because"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Next",
+       "the",
+       "vapour",
+       "cools",
+       "and",
+       "makes",
+       "clouds."
+      ]
+     },
+     {
+      "q": "Which sentence is a fact?",
+      "o": [
+       "Hot air rose yesterday.",
+       "Hot air will rise tomorrow.",
+       "Hot air rises."
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "In the ___, the rain falls down.",
+      "a": [
+       "end"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Mr Ali boil in the class?",
+      "o": [
+       "Water",
+       "Milk",
+       "Tea"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "The clouds get full of water and then it rains."
+     },
+     {
+      "type": "type",
+      "q": "Mr Ali said, ‘What ___ children you are!’",
+      "a": [
+       "clever"
+      ]
+     },
+     {
+      "q": "Where does the vapour become water again?",
+      "o": [
+       "In the sea",
+       "On the cold spoon",
+       "In the soap"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "من أين يأتي المطر؟",
+  "titleEn": "Where does rain come from?",
+  "intro": "في هذه الوحدة تتعلّم دورة الماء: كيف تسخّن الشمس الماء فيصير بخاراً يرتفع ويصنع الغيوم ثمّ تمطر، وتستعمل المضارع البسيط للحقائق وكلمات الترتيب First وThen وNext وIn the end.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is vapour?",
+    "qAr": "ما هو البخار vapour؟",
+    "a": "**Vapour** is water in the air when it is hot.",
+    "aAr": "البخار هو الماء في الهواء حين يكون ساخناً.",
+    "ex": [
+     [
+      "The water changes into vapour.",
+      "يتحوّل الماء إلى بخار."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «water cycle» mean?",
+    "qAr": "ما معنى water cycle؟",
+    "a": "It is how water goes up, makes clouds, falls as rain and starts again.",
+    "aAr": "هي كيف يرتفع الماء ويصنع غيوماً ثمّ يسقط مطراً ويبدأ من جديد.",
+    "ex": [
+     [
+      "The cycle starts again!",
+      "تبدأ الدورة من جديد!"
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «rise» and «above» mean?",
+    "qAr": "ما معنى rise وabove؟",
+    "a": "**Rise** is to go up and **above** is higher than something.",
+    "aAr": "rise تعني يرتفع وabove تعني فوق.",
+    "ex": [
+     [
+      "Hot air rises above us.",
+      "الهواء الساخن يرتفع فوقنا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use the present simple?",
+    "qAr": "متى نستعمل المضارع البسيط؟",
+    "a": "For facts that are always true.",
+    "aAr": "للحقائق الثابتة دائماً.",
+    "ex": [
+     [
+      "Rain comes from the clouds.",
+      "المطر يأتي من الغيوم."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What do we add to the verb with it / he / she?",
+    "qAr": "ماذا نضيف للفعل مع it / he / she؟",
+    "a": "We add **-s**.",
+    "aAr": "نضيف s.",
+    "ex": [
+     [
+      "Water changes into vapour.",
+      "الماء يتحوّل إلى بخار."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What words show the order of steps?",
+    "qAr": "ما الكلمات التي تُظهر ترتيب الخطوات؟",
+    "a": "**First, Then, Next, In the end**.",
+    "aAr": "First وThen وNext وIn the end.",
+    "ex": [
+     [
+      "First the sun makes the water hot.",
+      "أوّلاً تسخّن الشمس الماء."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What makes the sea water warm?",
+    "qAr": "ما الذي يجعل ماء البحر دافئاً؟",
+    "a": "The **sun**.",
+    "aAr": "الشمس.",
+    "ex": [
+     [
+      "The sun is very hot.",
+      "الشمس حارّة جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How does Mr Ali show vapour changing to water?",
+    "qAr": "كيف يُري السيّد علي تحوّل البخار إلى ماء؟",
+    "a": "He holds a **spoon** above the hot vapour.",
+    "aAr": "يمسك ملعقة فوق البخار الساخن.",
+    "ex": [
+     [
+      "The vapour touches the spoon.",
+      "يلمس البخار الملعقة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write the steps in order?",
+    "qAr": "كيف نكتب الخطوات بالترتيب؟",
+    "a": "Start with **First** and use **Then** and **Next**.",
+    "aAr": "نبدأ بـ First ونستعمل Then وNext.",
+    "ex": [
+     [
+      "First the sun makes the water hot.",
+      "أوّلاً تسخّن الشمس الماء."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask about rain?",
+    "qAr": "كيف تسأل عن المطر؟",
+    "a": "Ask: **Where does rain come from?**",
+    "aAr": "اسأل: Where does rain come from؟",
+    "ex": [
+     [
+      "Where does rain come from?",
+      "من أين يأتي المطر؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

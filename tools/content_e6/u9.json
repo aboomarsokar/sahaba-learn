@@ -1,0 +1,868 @@
+{
+ "n": 9,
+ "title": "زيارة إلى البحر الميّت",
+ "titleEn": "A visit to the Dead Sea",
+ "lesson": {
+  "id": "9-1",
+  "title": "A visit to the Dead Sea",
+  "titleAr": "زيارة إلى البحر الميّت",
+  "vocab": [
+   {
+    "en": "anywhere",
+    "ar": "أيّ مكان",
+    "em": "📍",
+    "ex": "Have you ever been anywhere below sea level?",
+    "exAr": "هل ذهبتَ من قبل إلى أيّ مكان تحت مستوى سطح البحر؟"
+   },
+   {
+    "en": "below sea level",
+    "ar": "تحت مستوى سطح البحر",
+    "em": "⬇️",
+    "ex": "The Dead Sea is 400 metres below sea level.",
+    "exAr": "البحر الميّت على عمق 400 متر تحت مستوى سطح البحر."
+   },
+   {
+    "en": "desert",
+    "ar": "صحراء",
+    "em": "🏜️",
+    "ex": "There are many desert animals near the Dead Sea.",
+    "exAr": "هناك حيوانات صحراويّة كثيرة قرب البحر الميّت."
+   },
+   {
+    "en": "ever",
+    "ar": "في أيّ وقت / من قبل",
+    "em": "❓",
+    "ex": "Have you ever been to the Dead Sea?",
+    "exAr": "هل زرتَ البحر الميّت من قبل؟"
+   },
+   {
+    "en": "gazelle",
+    "ar": "غزال",
+    "em": "🦌",
+    "ex": "I’ve seen a jerboa and a gazelle.",
+    "exAr": "رأيت يربوعاً وغزالاً."
+   },
+   {
+    "en": "jerboa",
+    "ar": "يربوع",
+    "em": "🐭",
+    "ex": "A jerboa is a desert animal.",
+    "exAr": "اليربوع حيوان صحراويّ."
+   },
+   {
+    "en": "man",
+    "ar": "رجل",
+    "em": "👨",
+    "ex": "The man is floating and reading a newspaper.",
+    "exAr": "الرجل يطفو ويقرأ صحيفة."
+   },
+   {
+    "en": "mud",
+    "ar": "طين",
+    "em": "🟤",
+    "ex": "People put black mud on their bodies.",
+    "exAr": "يضع الناس الطين الأسود على أجسادهم."
+   },
+   {
+    "en": "oasis",
+    "ar": "واحة",
+    "em": "🌴",
+    "ex": "Palm trees grow in an oasis.",
+    "exAr": "تنمو أشجار النخيل في الواحة."
+   },
+   {
+    "en": "palm tree",
+    "ar": "نخلة",
+    "em": "🌴",
+    "ex": "Palm trees grow where water comes from a spring.",
+    "exAr": "تنمو النخيل حيث يأتي الماء من نبع."
+   },
+   {
+    "en": "rock",
+    "ar": "صخرة",
+    "em": "🪨",
+    "ex": "Some plants can grow between the rocks.",
+    "exAr": "تستطيع بعض النباتات أن تنمو بين الصخور."
+   },
+   {
+    "en": "salty",
+    "ar": "مالح",
+    "em": "🧂",
+    "ex": "The water is very salty.",
+    "exAr": "الماء مالح جدّاً."
+   },
+   {
+    "en": "skin",
+    "ar": "جلد / بشرة",
+    "em": "🖐️",
+    "ex": "The mud makes your skin feel great.",
+    "exAr": "الطين يجعل بشرتك تشعر بالراحة."
+   },
+   {
+    "en": "spring",
+    "ar": "نبع",
+    "em": "💧",
+    "ex": "The water in an oasis comes from a spring.",
+    "exAr": "الماء في الواحة يأتي من نبع."
+   }
+  ],
+  "reading": {
+   "title": "The Dead Sea",
+   "paras": [
+    {
+     "en": "Amy, Rania and Ben are looking at pictures of the Dead Sea. Rania visited the Dead Sea two years ago. The man in the picture is floating and reading a newspaper!",
+     "ar": "تنظر إيمي ورانيا وبن إلى صور البحر الميّت. زارت رانيا البحر الميّت قبل عامين. الرجل في الصورة يطفو ويقرأ صحيفة!"
+    },
+    {
+     "en": "The Dead Sea is 400 metres below sea level. The water is very salty. There are no fish or plants in this sea.",
+     "ar": "البحر الميّت على عمق 400 متر تحت مستوى سطح البحر. الماء مالح جدّاً. لا توجد أسماك أو نباتات في هذا البحر."
+    },
+    {
+     "en": "Amy and Rania are looking at photos of people with black mud on their bodies. The mud is a medicine for your skin. It makes your skin feel great.",
+     "ar": "تنظر إيمي ورانيا إلى صور لأشخاص عليهم طين أسود على أجسادهم. الطين دواء لبشرتك ويجعلها تشعر بالراحة."
+    },
+    {
+     "en": "Palm trees grow in an oasis because water comes from a spring. Some plants can grow between the rocks in the desert.",
+     "ar": "تنمو النخيل في الواحة لأنّ الماء يأتي من نبع. وتستطيع بعض النباتات أن تنمو بين الصخور في الصحراء."
+    },
+    {
+     "en": "There are many desert animals near the Dead Sea. Omar has seen a jerboa and a gazelle. Rania asks, ‘Have you ever put Dead Sea mud on your body?’",
+     "ar": "هناك حيوانات صحراويّة كثيرة قرب البحر الميّت. رأى عمر يربوعاً وغزالاً. تسأل رانيا: «هل وضعتَ من قبل طين البحر الميّت على جسمك؟»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How far below sea level is the Dead Sea?",
+     "o": [
+      "400 metres",
+      "40 metres",
+      "4 metres"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can you do in the Dead Sea?",
+     "o": [
+      "Catch fish",
+      "Float and read a newspaper",
+      "Grow plants"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why do people put mud on their skin?",
+     "o": [
+      "It is cold.",
+      "It is sweet.",
+      "It is a medicine for the skin."
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where does the water of an oasis come from?",
+     "o": [
+      "A spring",
+      "The sea",
+      "The rain only"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which desert animals has Omar seen?",
+     "o": [
+      "A tiger and a lion",
+      "A jerboa and a gazelle",
+      "A dolphin and a fish"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "There are lots of fish in the Dead Sea.",
+     "why": "لا توجد أسماك ولا نباتات في البحر الميّت لأنّ ماءه مالح جدّاً."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present perfect with «ever»",
+    "titleAr": "المضارع التامّ مع ever",
+    "explain": "نستعمل <b>Have you ever + past participle?</b> لنسأل عن تجربة حدثت في حياتنا (لم نذكر وقتها). الجواب: <b>Yes, I have.</b> أو <b>No, I haven’t.</b> وفي المفرد الغائب نستعمل <b>Has he / she ever ...?</b>",
+    "form": "Have / Has + subject + ever + past participle?",
+    "examples": [
+     {
+      "en": "**Have you ever been** to the Dead Sea?",
+      "ar": "هل ذهبتَ من قبل إلى البحر الميّت؟"
+     },
+     {
+      "en": "**Have you ever floated** in the sea?",
+      "ar": "هل طفوتَ من قبل في البحر؟"
+     },
+     {
+      "en": "**Has she ever seen** a jerboa?",
+      "ar": "هل رأت يوماً يربوعاً؟"
+     },
+     {
+      "en": "Yes, I **have**. / No, I **haven’t**.",
+      "ar": "نعم. / لا."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Have you ___ been to the Dead Sea?",
+      "o": [
+       "never",
+       "yet to",
+       "ever"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Have you ever ___ a gazelle?",
+      "o": [
+       "seen",
+       "saw",
+       "see"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Has Huda ever ___ a camel? (ride → ridden)",
+      "a": [
+       "ridden"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Have",
+       "you",
+       "ever",
+       "floated",
+       "in",
+       "the",
+       "sea?"
+      ]
+     },
+     {
+      "q": "A short answer for «Have you ever seen a jerboa?» is ___.",
+      "o": [
+       "Yes, I did.",
+       "Yes, I have.",
+       "Yes, I am."
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "title": "Past participles",
+    "titleAr": "التصريف الثالث (past participle)",
+    "explain": "نكوّن المضارع التامّ بـ <b>have / has + past participle</b>. المنتظم نضيف ed: <b>float → floated</b>. والشاذّ يتغيّر: <b>be → been</b>، <b>see → seen</b>، <b>eat → eaten</b>، <b>drink → drunk</b>، <b>fly → flown</b>، <b>fall → fallen</b>.",
+    "form": "have / has + past participle",
+    "examples": [
+     {
+      "en": "I **have been** to the Dead Sea.",
+      "ar": "لقد ذهبتُ إلى البحر الميّت."
+     },
+     {
+      "en": "She **has seen** a jerboa.",
+      "ar": "لقد رأت يربوعاً."
+     },
+     {
+      "en": "They **have drunk** water from a spring.",
+      "ar": "لقد شربوا ماءً من نبع."
+     },
+     {
+      "en": "He **has fallen** off a bike.",
+      "ar": "لقد سقط عن دراجة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The past participle of «see» is ___.",
+      "o": [
+       "saw",
+       "seed",
+       "seen"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The past participle of «drink» is ___.",
+      "a": [
+       "drunk"
+      ]
+     },
+     {
+      "q": "I have ___ a camel.",
+      "o": [
+       "ridden",
+       "rode",
+       "ride"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "She",
+       "has",
+       "seen",
+       "a",
+       "jerboa."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "The past participle of «float» is «floated»."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "desert",
+      "صحراء"
+     ],
+     [
+      "mud",
+      "طين"
+     ],
+     [
+      "salty",
+      "مالح"
+     ],
+     [
+      "skin",
+      "جلد"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة oasis؟",
+    "o": [
+     "نبع",
+     "واحة",
+     "صخرة"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The Dead Sea is below sea level.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Palm trees grow in the sea.",
+    "why": "تنمو النخيل في الواحة حيث الماء من نبع.",
+    "lv": "easy"
+   },
+   {
+    "q": "A jerboa is a ___.",
+    "o": [
+     "fish",
+     "bird",
+     "desert animal"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Have you ever ___ to the Dead Sea? (be → been)",
+    "a": [
+     "been"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "What do people use as medicine for their skin?",
+    "o": [
+     "Dead Sea mud",
+     "Olive oil",
+     "Sand"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "Dead",
+     "Sea",
+     "is",
+     "very",
+     "salty."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «نبع»؟",
+    "o": [
+     "rock",
+     "spring",
+     "skin"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Some plants can grow between the ___ in the desert.",
+    "a": [
+     "rocks"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which question is correct?",
+    "o": [
+     "Has she ever saw a gazelle?",
+     "Have she ever seen a gazelle?",
+     "Has she ever seen a gazelle?"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Rania has ___ the Dead Sea. (visit)",
+    "a": [
+     "visited"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Have",
+     "you",
+     "ever",
+     "put",
+     "mud",
+     "on",
+     "your",
+     "skin?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What is «anywhere» in Arabic?",
+    "o": [
+     "أيّ مكان",
+     "لا مكان",
+     "هناك"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "«Have you ever…?» asks about a definite time yesterday.",
+    "why": "هذا السؤال عن تجربة عامّة في الحياة ولا يحدّد وقتاً.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "9-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Have you ever ...?} to ask about experiences in our life.",
+    "useAr": "نستعمل {t|Have you ever ...?} لنسأل عن تجارب في حياتنا.",
+    "signals": [
+     "ever",
+     "Have you...?",
+     "Yes, I have",
+     "No, I haven’t"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|I / You / We / They} + {t|have} + {v|past participle}",
+    "examples": [
+     {
+      "en": "I {t|have} {v|been} to the Dead Sea.",
+      "ar": "لقد ذهبتُ إلى البحر الميّت."
+     },
+     {
+      "en": "She {t|has} {v|seen} a jerboa.",
+      "ar": "لقد رأت يربوعاً."
+     }
+    ],
+    "tip": "مع he / she / it نستعمل has."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|haven’t / hasn’t} + {v|past participle}",
+    "examples": [
+     {
+      "en": "I {n|haven’t} {v|floated} in the sea.",
+      "ar": "لم أطفُ في البحر من قبل."
+     }
+    ],
+    "tip": "haven’t = have not وhasn’t = has not."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Have/Has} + {s|subject} + {t|ever} + {v|past participle}?",
+    "examples": [
+     {
+      "en": "{t|Have} you {t|ever} {v|seen} a gazelle?",
+      "ar": "هل رأيتَ غزالاً من قبل؟"
+     }
+    ],
+    "tip": "Yes, I have. / No, I haven’t."
+   }
+  ],
+  "9-1#1": [
+   {
+    "k": "intro",
+    "useEn": "The {t|past participle} is the verb form we use after {t|have / has}.",
+    "useAr": "الـ{t|past participle} هو شكل الفعل الذي نستعمله بعد {t|have / has}.",
+    "signals": [
+     "been",
+     "seen",
+     "eaten",
+     "drunk"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|have/has} + {v|past participle}",
+    "examples": [
+     {
+      "en": "He {t|has} {v|eaten} five ice-creams.",
+      "ar": "لقد أكل خمس بوظات."
+     },
+     {
+      "en": "We {t|have} {v|drunk} spring water.",
+      "ar": "لقد شربنا ماء نبع."
+     }
+    ],
+    "tip": "المنتظم + ed، والشاذّ نحفظه."
+   },
+   {
+    "k": "note",
+    "label": "Irregular verbs",
+    "labelAr": "أفعال شاذّة",
+    "body": "be ← been، see ← seen، eat ← eaten، drink ← drunk، fly ← flown، fall ← fallen، ride ← ridden.",
+    "examples": [
+     {
+      "en": "see → seen",
+      "ar": "يرى ← رأى"
+     },
+     {
+      "en": "drink → drunk",
+      "ar": "يشرب ← شرب"
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 9,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A place in the desert with water and palm trees is an ___.",
+      "o": [
+       "spring",
+       "oasis",
+       "rock"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "People put black ___ on their skin.",
+      "a": [
+       "mud"
+      ]
+     },
+     {
+      "q": "«Salty» is the taste of ___.",
+      "o": [
+       "sugar",
+       "honey",
+       "sea water"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «يربوع»؟",
+      "o": [
+       "jerboa",
+       "gazelle",
+       "oasis"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The water in an oasis comes from a ___.",
+      "a": [
+       "spring"
+      ]
+     },
+     {
+      "q": "The Dead Sea is 400 metres ___.",
+      "o": [
+       "above the clouds",
+       "below sea level",
+       "in the sky"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Have you ___ eaten an olive?",
+      "o": [
+       "never",
+       "always",
+       "ever"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "She has ___ a jerboa. (see)",
+      "a": [
+       "seen"
+      ]
+     },
+     {
+      "q": "Which sentence uses the present perfect?",
+      "o": [
+       "I have been to the Dead Sea.",
+       "I went to the Dead Sea.",
+       "I am going to the Dead Sea."
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "He",
+       "has",
+       "never",
+       "seen",
+       "a",
+       "gazelle."
+      ]
+     },
+     {
+      "q": "«No, I ___.» is the short negative answer.",
+      "o": [
+       "didn’t",
+       "haven’t",
+       "wasn’t"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who visited the Dead Sea two years ago?",
+      "o": [
+       "Amy",
+       "Ben",
+       "Rania"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "The man in the picture was floating and reading a newspaper."
+     },
+     {
+      "type": "type",
+      "q": "Rania asked, ‘Have you ever put Dead Sea ___ on your body?’",
+      "a": [
+       "mud"
+      ]
+     },
+     {
+      "q": "What do the children see near the Dead Sea?",
+      "o": [
+       "Desert animals",
+       "Snow",
+       "Big ships"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "زيارة إلى البحر الميّت",
+  "titleEn": "A visit to the Dead Sea",
+  "intro": "في هذه الوحدة تتعرّف على البحر الميّت وواحاته وحيواناته، وتتعلّم المضارع التامّ مع ever لتسأل عن التجارب (Have you ever...?) وتتعرّف على التصريف الثالث للأفعال.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is special about the Dead Sea?",
+    "qAr": "ما الذي يميّز البحر الميّت؟",
+    "a": "It is very **salty** and you can float in it.",
+    "aAr": "هو شديد الملوحة ويمكنك أن تطفو فيه.",
+    "ex": [
+     [
+      "The water is very salty.",
+      "الماء مالح جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is an oasis?",
+    "qAr": "ما هي الواحة؟",
+    "a": "An **oasis** is a place in the desert with water and palm trees.",
+    "aAr": "الواحة مكان في الصحراء فيه ماء ونخيل.",
+    "ex": [
+     [
+      "Palm trees grow in an oasis.",
+      "تنمو النخيل في الواحة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are a jerboa and a gazelle?",
+    "qAr": "ما هما jerboa وgazelle؟",
+    "a": "They are **desert animals**.",
+    "aAr": "هما حيوانان صحراويّان.",
+    "ex": [
+     [
+      "I’ve seen a jerboa and a gazelle.",
+      "رأيت يربوعاً وغزالاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask about experiences?",
+    "qAr": "كيف نسأل عن التجارب؟",
+    "a": "We ask **Have you ever + past participle?**",
+    "aAr": "نسأل Have you ever + التصريف الثالث؟",
+    "ex": [
+     [
+      "Have you ever floated in the sea?",
+      "هل طفوتَ في البحر من قبل؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we answer?",
+    "qAr": "كيف نجيب؟",
+    "a": "We say **Yes, I have.** or **No, I haven’t.**",
+    "aAr": "نقول Yes, I have. أو No, I haven’t.",
+    "ex": [
+     [
+      "No, I haven’t.",
+      "لا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What are the past participles of «see» and «eat»?",
+    "qAr": "ما التصريف الثالث لـ see وeat؟",
+    "a": "They are **seen** and **eaten**.",
+    "aAr": "هما seen وeaten.",
+    "ex": [
+     [
+      "She has seen a gazelle.",
+      "لقد رأت غزالاً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why are there no fish in the Dead Sea?",
+    "qAr": "لماذا لا توجد أسماك في البحر الميّت؟",
+    "a": "The water is very **salty**.",
+    "aAr": "لأنّ الماء مالح جدّاً.",
+    "ex": [
+     [
+      "There are no fish or plants.",
+      "لا توجد أسماك أو نباتات."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What helps plants grow in an oasis?",
+    "qAr": "ما الذي يساعد النباتات على النموّ في الواحة؟",
+    "a": "Water from a **spring**.",
+    "aAr": "ماء من نبع.",
+    "ex": [
+     [
+      "Water comes from a spring.",
+      "الماء يأتي من نبع."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we put at the end of a question?",
+    "qAr": "ماذا نضع في نهاية السؤال؟",
+    "a": "We put a **question mark**.",
+    "aAr": "نضع علامة استفهام.",
+    "ex": [
+     [
+      "Have you ever been to an oasis?",
+      "هل ذهبتَ من قبل إلى واحة؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask a friend about an experience?",
+    "qAr": "كيف تسأل صديقاً عن تجربة؟",
+    "a": "Ask: **Have you ever ...?**",
+    "aAr": "اسأل: Have you ever ...؟",
+    "ex": [
+     [
+      "Have you ever seen a desert animal?",
+      "هل رأيتَ حيواناً صحراويّاً؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,836 @@
+{
+ "n": 6,
+ "title": "أشجار الزيتون في فلسطين",
+ "titleEn": "The olive trees of Palestine",
+ "lesson": {
+  "id": "6-1",
+  "title": "The olive trees of Palestine",
+  "titleAr": "أشجار الزيتون في فلسطين",
+  "vocab": [
+   {
+    "en": "dish",
+    "ar": "طبق (طعام)",
+    "em": "🍽️",
+    "ex": "We use olive oil in many dishes.",
+    "exAr": "نستعمل زيت الزيتون في أطباق كثيرة."
+   },
+   {
+    "en": "harvest",
+    "ar": "يقطف / حصاد",
+    "em": "🧺",
+    "ex": "You can harvest olives from old trees.",
+    "exAr": "تستطيع قطف الزيتون من الأشجار القديمة."
+   },
+   {
+    "en": "hundred",
+    "ar": "مئة",
+    "em": "💯",
+    "ex": "Some trees are more than a hundred years old.",
+    "exAr": "بعض الأشجار عمرها أكثر من مئة عام."
+   },
+   {
+    "en": "love",
+    "ar": "يحبّ جدّاً",
+    "em": "❤️",
+    "ex": "I’d love to help you.",
+    "exAr": "يسعدني أن أساعدك."
+   },
+   {
+    "en": "may",
+    "ar": "هل يجوز",
+    "em": "🙋",
+    "ex": "May I try one?",
+    "exAr": "هل يمكنني أن أجرّب واحدة؟"
+   },
+   {
+    "en": "million",
+    "ar": "مليون",
+    "em": "🔢",
+    "ex": "There are millions of olive trees in Palestine.",
+    "exAr": "هناك ملايين أشجار الزيتون في فلسطين."
+   },
+   {
+    "en": "north",
+    "ar": "الشمال",
+    "em": "🧭",
+    "ex": "Lots of olive trees are in the north.",
+    "exAr": "كثير من أشجار الزيتون في الشمال."
+   },
+   {
+    "en": "oil",
+    "ar": "زيت",
+    "em": "🫒",
+    "ex": "We make olive oil.",
+    "exAr": "نصنع زيت الزيتون."
+   },
+   {
+    "en": "soap",
+    "ar": "صابون",
+    "em": "🧼",
+    "ex": "We make soap from olive oil.",
+    "exAr": "نصنع الصابون من زيت الزيتون."
+   },
+   {
+    "en": "thousand",
+    "ar": "ألف",
+    "em": "🔟",
+    "ex": "Palestinians grew olives five thousand years ago.",
+    "exAr": "زرع الفلسطينيون الزيتون قبل خمسة آلاف عام."
+   },
+   {
+    "en": "useful",
+    "ar": "مفيد",
+    "em": "🛠️",
+    "ex": "Olives are very useful.",
+    "exAr": "الزيتون مفيد جدّاً."
+   },
+   {
+    "en": "wise",
+    "ar": "حكيم",
+    "em": "🧓",
+    "ex": "Grandfather is wise.",
+    "exAr": "الجدّ حكيم."
+   }
+  ],
+  "reading": {
+   "title": "At the olive farm",
+   "paras": [
+    {
+     "en": "Omar and Rania are visiting their grandfather’s olive farm. Some olive trees are very old but you can harvest olives from them.",
+     "ar": "يزور عمر ورانيا مزرعة زيتون جدّهما. بعض أشجار الزيتون قديمة جدّاً لكنّك تستطيع قطف الزيتون منها."
+    },
+    {
+     "en": "Rania asks, ‘Grandpa, how old are these trees?’ Grandpa says, ‘My grandfather planted some of these trees. They are more than 150 years old.’",
+     "ar": "تسأل رانيا: «يا جدّي، كم عمر هذه الأشجار؟» يقول الجدّ: «زرع جدّي بعضها. عمرها أكثر من 150 عاماً.»"
+    },
+    {
+     "en": "There are millions of olive trees in Palestine. Lots of them are in the north. Palestinians were growing olives here more than 5,000 years ago!",
+     "ar": "هناك ملايين أشجار الزيتون في فلسطين. كثير منها في الشمال. كان الفلسطينيون يزرعون الزيتون هنا منذ أكثر من 5000 عام!"
+    },
+    {
+     "en": "In the kitchen, Rania says, ‘There is olive oil in the fatoush. May I try one?’ Grandma says, ‘Of course, go ahead.’ Olives are very useful. We eat them and we make olive oil and soap.",
+     "ar": "في المطبخ تقول رانيا: «يوجد زيت زيتون في الفتّوش. هل يمكنني أن أجرّب واحدة؟» تقول الجدّة: «طبعاً، تفضّلي.» الزيتون مفيد جدّاً. نأكله ونصنع منه زيت الزيتون والصابون."
+    },
+    {
+     "en": "Omar’s grandfather is wise because he knows olives are very healthy. He says, ‘We collect the olives after we harvest them. Then we press the olives and get olive oil.’",
+     "ar": "جدّ عمر حكيم لأنّه يعرف أنّ الزيتون صحّي جدّاً. يقول: «نجمع الزيتون بعد أن نقطفه. ثمّ نعصر الزيتون ونحصل على زيت الزيتون.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where are Omar and Rania?",
+     "o": [
+      "On their grandfather’s olive farm",
+      "At school",
+      "At the market"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How old are some of the olive trees?",
+     "o": [
+      "Ten years old",
+      "More than 150 years old",
+      "Two years old"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where are lots of the olive trees in Palestine?",
+     "o": [
+      "In the south",
+      "In the sea",
+      "In the north"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What can we make from olive oil?",
+     "o": [
+      "Soap",
+      "Glass",
+      "Paper"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do farmers do after they harvest olives?",
+     "o": [
+      "They throw them away.",
+      "They press them to get oil.",
+      "They freeze them."
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Palestinians started to grow olives only fifty years ago.",
+     "why": "بدأ الفلسطينيون يزرعون الزيتون منذ أكثر من 5000 عام."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Asking permission: may / can",
+    "titleAr": "طلب الإذن بـ may وcan",
+    "explain": "نستعمل <b>May I ...?</b> لنطلب الإذن بأدب، ونجيب <b>Yes, of course. / Yes, you may. / Go ahead.</b> ويمكن استعمال <b>Can I ...?</b> بين الأصدقاء.",
+    "form": "May I + verb?",
+    "examples": [
+     {
+      "en": "**May I** try one?",
+      "ar": "هل يمكنني أن أجرّب واحدة؟"
+     },
+     {
+      "en": "**May I** open the window, please?",
+      "ar": "هل يمكنني أن أفتح النافذة من فضلك؟"
+     },
+     {
+      "en": "**Can I** drink some water?",
+      "ar": "هل يمكنني أن أشرب بعض الماء؟"
+     },
+     {
+      "en": "Yes, **of course**. Go ahead.",
+      "ar": "نعم طبعاً. تفضّل."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ I try one? Yes, of course.",
+      "o": [
+       "Must",
+       "Should",
+       "May"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "May I ___ the window, please? (open)",
+      "a": [
+       "open"
+      ]
+     },
+     {
+      "q": "Which answer says yes?",
+      "o": [
+       "Yes, of course. Go ahead.",
+       "No, thank you.",
+       "I can’t."
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "May",
+       "I",
+       "help",
+       "you?"
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«May I» is a polite way to ask for permission."
+     }
+    ]
+   },
+   {
+    "title": "Invitations and offers",
+    "titleAr": "الدعوات وعروض المساعدة",
+    "explain": "نقدّم دعوة بـ<b>Would you like to ...?</b> ونقبل بـ<b>Yes, I’d love to.</b>. ونعرض المساعدة بـ<b>May I help you?</b> ونقبل بـ<b>Yes, please.</b> أو <b>Yes, sure.</b>",
+    "form": "Would you like to + verb?",
+    "examples": [
+     {
+      "en": "**Would you like to** help me make soap?",
+      "ar": "هل تودّين أن تساعديني في صنع الصابون؟"
+     },
+     {
+      "en": "Yes, **I’d love to**!",
+      "ar": "نعم، يسعدني ذلك!"
+     },
+     {
+      "en": "**May I help** you?",
+      "ar": "هل أستطيع مساعدتك؟"
+     },
+     {
+      "en": "Yes, **please**.",
+      "ar": "نعم من فضلك."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ you like to play football after school?",
+      "o": [
+       "May",
+       "Would",
+       "Should"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Yes, I’d ___ to!",
+      "a": [
+       "love"
+      ]
+     },
+     {
+      "q": "You want to offer help. You say:",
+      "o": [
+       "Would you like me?",
+       "Go away.",
+       "May I help you?"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Would",
+       "you",
+       "like",
+       "to",
+       "help",
+       "me?"
+      ]
+     },
+     {
+      "q": "«I’d love to» means ___.",
+      "o": [
+       "I would really like to",
+       "I don’t want to",
+       "I can’t"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "soap",
+      "صابون"
+     ],
+     [
+      "oil",
+      "زيت"
+     ],
+     [
+      "north",
+      "الشمال"
+     ],
+     [
+      "useful",
+      "مفيد"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة harvest؟",
+    "o": [
+     "يغسل",
+     "يقطف الثمار",
+     "يرسم"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "There are millions of olive trees in Palestine.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "You can’t make soap from olive oil.",
+    "why": "نصنع الصابون من زيت الزيتون.",
+    "lv": "easy"
+   },
+   {
+    "q": "How many is a thousand?",
+    "o": [
+     "100",
+     "1,000,000",
+     "1,000"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "A ___ is 1,000,000.",
+    "a": [
+     "million"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "«May I help you?» Which is a good answer?",
+    "o": [
+     "Yes, please.",
+     "No, I won’t.",
+     "It is red."
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "We",
+     "press",
+     "the",
+     "olives",
+     "and",
+     "get",
+     "olive",
+     "oil."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Grandfather is wise because he ___.",
+    "o": [
+     "is old",
+     "knows olives are healthy",
+     "is tall"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "May I ___ one? (try)",
+    "a": [
+     "try"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "You want to invite a friend. What do you say?",
+    "o": [
+     "May you come house?",
+     "Do you invite?",
+     "Would you like to come to my house?"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Palestinians were ___ olives here more than 5,000 years ago. (grow)",
+    "a": [
+     "growing"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Olive",
+     "oil",
+     "is",
+     "used",
+     "in",
+     "many",
+     "Palestinian",
+     "dishes."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which sentence is polite?",
+    "o": [
+     "May I open the window, please?",
+     "Open the window!",
+     "I open window."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Most olive trees are in the south of Palestine.",
+    "why": "معظم أشجار الزيتون في شمال فلسطين.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "6-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|May I} + verb to ask for permission politely.",
+    "useAr": "نستعمل {t|May I} + الفعل لنطلب الإذن بأدب.",
+    "signals": [
+     "May I...?",
+     "Go ahead",
+     "of course"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|May} {s|I} + {v|verb} + ...?",
+    "examples": [
+     {
+      "en": "{t|May} I {v|try} one?",
+      "ar": "هل يمكنني أن أجرّب واحدة؟"
+     },
+     {
+      "en": "{t|May} I {v|come} in, please?",
+      "ar": "هل يمكنني الدخول من فضلك؟"
+     }
+    ],
+    "tip": "أجوبة: Yes, of course. / Yes, you may. / Go ahead."
+   },
+   {
+    "k": "note",
+    "label": "Polite words",
+    "labelAr": "كلمات مهذّبة",
+    "body": "نضيف please في النهاية لنكون أكثر أدباً.",
+    "examples": [
+     {
+      "en": "May I sit here, please?",
+      "ar": "هل يمكنني الجلوس هنا من فضلك؟"
+     }
+    ]
+   }
+  ],
+  "6-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Would you like to ...?} for an invitation and {t|May I help you?} to offer help.",
+    "useAr": "نستعمل {t|Would you like to ...?} للدعوة و{t|May I help you?} لعرض المساعدة.",
+    "signals": [
+     "Would you like to...?",
+     "I’d love to",
+     "May I help?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Would you like to} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Would you like to} {v|help} me?",
+      "ar": "هل تودّ أن تساعدني؟"
+     },
+     {
+      "en": "{t|Would you like to} {v|play} football?",
+      "ar": "هل تودّ أن تلعب كرة القدم؟"
+     }
+    ],
+    "tip": "نقبل: Yes, I’d love to. ونرفض بلطف: No, thank you."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|May} {s|I} {v|help} you?",
+    "examples": [
+     {
+      "en": "{t|May} I {v|help} you?",
+      "ar": "هل أستطيع مساعدتك؟"
+     }
+    ],
+    "tip": "نجيب: Yes, sure. / Yes, please."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 6,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A part of a meal like fatoush is a ___.",
+      "o": [
+       "soap",
+       "dish",
+       "north"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "You wash your hands with ___.",
+      "a": [
+       "soap"
+      ]
+     },
+     {
+      "q": "The number 100 is a ___.",
+      "o": [
+       "thousand",
+       "million",
+       "hundred"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «حكيم»؟",
+      "o": [
+       "wise",
+       "useful",
+       "north"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "When you like something very much, you ___ it.",
+      "a": [
+       "love"
+      ]
+     },
+     {
+      "q": "To pick olives from the trees is to ___ them.",
+      "o": [
+       "press",
+       "harvest",
+       "boil"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "___ I use your pen, please?",
+      "o": [
+       "Would",
+       "Should",
+       "May"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Would you ___ to help me?",
+      "a": [
+       "like"
+      ]
+     },
+     {
+      "q": "Which is a good answer to «Would you like to help me make soap?»",
+      "o": [
+       "Yes, I’d love to.",
+       "Yes, I do not.",
+       "It is soap."
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "May",
+       "I",
+       "try",
+       "one",
+       "of",
+       "your",
+       "olives?"
+      ]
+     },
+     {
+      "q": "To offer help, we say ___",
+      "o": [
+       "Where is help?",
+       "May I help you?",
+       "Would you help?"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who is visiting the olive farm?",
+      "o": [
+       "Amy and Ben",
+       "Bilal and Fatima",
+       "Omar and Rania"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "Rania’s grandmother said, ‘Of course, go ahead.’"
+     },
+     {
+      "type": "type",
+      "q": "First farmers harvest the olives and then they ___ them.",
+      "a": [
+       "press"
+      ]
+     },
+     {
+      "q": "What did Palestinians do 5,000 years ago?",
+      "o": [
+       "They grew olives.",
+       "They made cars.",
+       "They sold soap."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أشجار الزيتون في فلسطين",
+  "titleEn": "The olive trees of Palestine",
+  "intro": "في هذه الوحدة تقرأ عن أشجار الزيتون وما نصنعه منها كالزيت والصابون، وتتعلّم الأعداد hundred وthousand وmillion، وتطلب الإذن بـ May I وتقدّم الدعوات والمساعدة بأدب.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What are «hundred», «thousand» and «million»?",
+    "qAr": "ما معنى hundred وthousand وmillion؟",
+    "a": "They are big numbers: 100, 1,000 and 1,000,000.",
+    "aAr": "أعداد كبيرة: 100 و1000 و1,000,000.",
+    "ex": [
+     [
+      "There are millions of olive trees.",
+      "هناك ملايين أشجار الزيتون."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «harvest» mean?",
+    "qAr": "ما معنى harvest؟",
+    "a": "To **harvest** is to pick the fruit from the trees.",
+    "aAr": "harvest تعني قطف الثمار من الأشجار.",
+    "ex": [
+     [
+      "We harvest olives.",
+      "نقطف الزيتون."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What are olives useful for?",
+    "qAr": "فيمَ يفيد الزيتون؟",
+    "a": "We eat them and make **oil** and **soap**.",
+    "aAr": "نأكله ونصنع منه الزيت والصابون.",
+    "ex": [
+     [
+      "Olives are very useful.",
+      "الزيتون مفيد جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask permission?",
+    "qAr": "كيف نطلب الإذن؟",
+    "a": "We say **May I ...?**",
+    "aAr": "نقول May I ...؟",
+    "ex": [
+     [
+      "May I try one?",
+      "هل يمكنني أن أجرّب واحدة؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we invite someone?",
+    "qAr": "كيف ندعو شخصاً؟",
+    "a": "We say **Would you like to ...?**",
+    "aAr": "نقول Would you like to ...؟",
+    "ex": [
+     [
+      "Would you like to help me?",
+      "هل تودّ أن تساعدني؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we offer help?",
+    "qAr": "كيف نعرض المساعدة؟",
+    "a": "We say **May I help you?**",
+    "aAr": "نقول May I help you؟",
+    "ex": [
+     [
+      "May I help you?",
+      "هل أستطيع مساعدتك؟"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How old are some of the trees?",
+    "qAr": "كم عمر بعض الأشجار؟",
+    "a": "They are more than **150** years old.",
+    "aAr": "عمرها أكثر من 150 عاماً.",
+    "ex": [
+     [
+      "They are more than 150 years old.",
+      "عمرها أكثر من 150 عاماً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How do we get olive oil?",
+    "qAr": "كيف نحصل على زيت الزيتون؟",
+    "a": "We harvest the olives and then **press** them.",
+    "aAr": "نقطف الزيتون ثم نعصره.",
+    "ex": [
+     [
+      "We press the olives.",
+      "نعصر الزيتون."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "When do we use an exclamation mark?",
+    "qAr": "متى نستعمل علامة التعجّب؟",
+    "a": "We use it with strong feelings.",
+    "aAr": "نستعملها مع المشاعر القويّة.",
+    "ex": [
+     [
+      "How interesting!",
+      "كم هذا مثير!"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How do you accept an offer of help?",
+    "qAr": "كيف تقبل عرض مساعدة؟",
+    "a": "Say **Yes, please.** or **Yes, sure.**",
+    "aAr": "قل Yes, please. أو Yes, sure.",
+    "ex": [
+     [
+      "Yes, please.",
+      "نعم من فضلك."
+     ]
+    ]
+   }
+  ]
+ }
+}

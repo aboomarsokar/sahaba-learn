@@ -1,0 +1,883 @@
+{
+ "n": 3,
+ "title": "مغامرات الصيف",
+ "titleEn": "Summer adventures",
+ "lesson": {
+  "id": "3-1",
+  "title": "Summer adventures",
+  "titleAr": "مغامرات الصيف",
+  "vocab": [
+   {
+    "en": "thirteenth",
+    "ar": "الثالث عشر",
+    "em": "1️⃣3️⃣",
+    "ex": "Amy had an adventure on the thirteenth of August.",
+    "exAr": "خاضت إيمي مغامرة في الثالث عشر من آب."
+   },
+   {
+    "en": "fourteenth",
+    "ar": "الرابع عشر",
+    "em": "📅",
+    "ex": "Omar was biking on the fourteenth of August.",
+    "exAr": "كان عمر يركب دراجته في الرابع عشر من آب."
+   },
+   {
+    "en": "fifteenth",
+    "ar": "الخامس عشر",
+    "em": "🗓️",
+    "ex": "Rania’s holiday began on the fifteenth.",
+    "exAr": "بدأت عطلة رانيا في الخامس عشر."
+   },
+   {
+    "en": "sixteenth",
+    "ar": "السادس عشر",
+    "em": "📆",
+    "ex": "I have swimming on the sixteenth.",
+    "exAr": "عندي سباحة في السادس عشر."
+   },
+   {
+    "en": "seventeenth",
+    "ar": "السابع عشر",
+    "em": "🔢",
+    "ex": "Next Friday is the seventeenth.",
+    "exAr": "يوم الجمعة القادم هو السابع عشر."
+   },
+   {
+    "en": "eighteenth",
+    "ar": "الثامن عشر",
+    "em": "📅",
+    "ex": "Rania’s family went home on the eighteenth.",
+    "exAr": "عادت عائلة رانيا في الثامن عشر."
+   },
+   {
+    "en": "nineteenth",
+    "ar": "التاسع عشر",
+    "em": "📅",
+    "ex": "Her birthday is on the nineteenth.",
+    "exAr": "عيد ميلادها في التاسع عشر."
+   },
+   {
+    "en": "twentieth",
+    "ar": "العشرون",
+    "em": "🗓️",
+    "ex": "We drove back the day after the twentieth.",
+    "exAr": "عدنا بالسيارة في اليوم التالي للعشرين."
+   },
+   {
+    "en": "twenty-first",
+    "ar": "الحادي والعشرون",
+    "em": "📆",
+    "ex": "We left the farm on the twenty-first of July.",
+    "exAr": "غادرنا المزرعة في الحادي والعشرين من تمّوز."
+   },
+   {
+    "en": "thirtieth",
+    "ar": "الثلاثون",
+    "em": "🔢",
+    "ex": "Amy’s family went horse riding on the thirtieth.",
+    "exAr": "ذهبت عائلة إيمي لركوب الخيل في الثلاثين."
+   },
+   {
+    "en": "adventure",
+    "ar": "مغامرة",
+    "em": "🧭",
+    "ex": "Amy had an adventure in England.",
+    "exAr": "خاضت إيمي مغامرة في إنجلترا."
+   },
+   {
+    "en": "burst",
+    "ar": "ينفجر",
+    "em": "🎈",
+    "ex": "Two of the car wheels burst!",
+    "exAr": "انفجر إطاران من إطارات السيارة!"
+   },
+   {
+    "en": "chase",
+    "ar": "يطارد",
+    "em": "🐺",
+    "ex": "A wolf was chasing the sheep.",
+    "exAr": "كان ذئب يطارد الأغنام."
+   },
+   {
+    "en": "turn over",
+    "ar": "ينقلب",
+    "em": "🛶",
+    "ex": "The boat turned over.",
+    "exAr": "انقلب القارب."
+   },
+   {
+    "en": "when",
+    "ar": "عندما",
+    "em": "⏰",
+    "ex": "We were riding when we lost our way.",
+    "exAr": "كنّا نركب عندما ضللنا الطريق."
+   }
+  ],
+  "reading": {
+   "title": "Summer adventures",
+   "paras": [
+    {
+     "en": "Omar’s family stayed at their aunt’s sheep farm from the fifteenth to the twenty-first of July. A wolf was chasing the sheep when they ran away.",
+     "ar": "أقامت عائلة عمر في مزرعة أغنام عمّتهم من الخامس عشر إلى الحادي والعشرين من تمّوز. كان ذئب يطارد الأغنام عندما هربت."
+    },
+    {
+     "en": "Two of the car wheels burst! The first burst on the day they were travelling to the farm, and the second on the day they left the farm.",
+     "ar": "انفجر إطاران من إطارات السيارة! انفجر الأوّل يوم سفرهم إلى المزرعة والثاني يوم غادروا المزرعة."
+    },
+    {
+     "en": "Omar was telling Ben about his biking holiday on the fourteenth of August. He went to Jericho and won a bike race. He was looking at his parents and sister when he fell off his bike. Everyone laughed.",
+     "ar": "كان عمر يخبر بن عن عطلته في ركوب الدرّاجات في الرابع عشر من آب. ذهب إلى أريحا وفاز بسباق دراجات. كان ينظر إلى والديه وأخته عندما سقط عن دراجته. ضحك الجميع."
+    },
+    {
+     "en": "Amy had an adventure on the thirteenth of August in England. They were going down the river when the boat turned over. Her shoes floated in the water!",
+     "ar": "خاضت إيمي مغامرة في الثالث عشر من آب في إنجلترا. كانوا ينزلون في النهر عندما انقلب القارب. طفت حذاؤها على الماء!"
+    },
+    {
+     "en": "Amy’s family went horse riding on the thirtieth of August. They were riding horses in England when they lost their way. The clever horses took them back to the farm.",
+     "ar": "ذهبت عائلة إيمي لركوب الخيل في الثلاثين من آب. كانوا يركبون الخيل في إنجلترا عندما ضلّوا الطريق. فأعادتهم الخيول الذكيّة إلى المزرعة."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the wolf doing to the sheep?",
+     "o": [
+      "Chasing them",
+      "Feeding them",
+      "Washing them"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What burst on Omar’s family car?",
+     "o": [
+      "The door",
+      "Two wheels",
+      "The window"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where did Omar win a bike race?",
+     "o": [
+      "In England",
+      "At the farm",
+      "In Jericho"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What turned over in the river?",
+     "o": [
+      "Amy’s boat",
+      "Omar’s bike",
+      "The car"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What took Amy’s family back to the farm?",
+     "o": [
+      "A taxi",
+      "The clever horses",
+      "A bus"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "Omar’s family stayed at the farm for a month.",
+     "why": "أقاموا من 15 إلى 21 تمّوز، أي حوالي ستة أيّام."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Dates and ordinal numbers",
+    "titleAr": "التواريخ والأعداد الترتيبية",
+    "explain": "نستعمل <b>الأعداد الترتيبية</b> للتواريخ: <b>the thirteenth of August</b> (13 آب). نكتبها بالأرقام هكذا: 13th، 21st، 30th. ونقول <b>from the fifteenth to the twenty-first</b> للفترة.",
+    "form": "the + ordinal + of + month",
+    "examples": [
+     {
+      "en": "Amy had an adventure on **the thirteenth** of August.",
+      "ar": "خاضت إيمي مغامرة في الثالث عشر من آب."
+     },
+     {
+      "en": "They stayed from **the fifteenth** to **the twenty-first** of July.",
+      "ar": "أقاموا من الخامس عشر إلى الحادي والعشرين من تمّوز."
+     },
+     {
+      "en": "We went horse riding on **the thirtieth**.",
+      "ar": "ذهبنا لركوب الخيل في الثلاثين."
+     },
+     {
+      "en": "The day after the sixteenth is **the seventeenth**.",
+      "ar": "اليوم التالي للسادس عشر هو السابع عشر."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The day after the nineteenth is the ___.",
+      "o": [
+       "eighteenth",
+       "thirteenth",
+       "twentieth"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The day before the fifteenth is the ___. (14th)",
+      "a": [
+       "fourteenth"
+      ]
+     },
+     {
+      "q": "21st is written as ___.",
+      "o": [
+       "twenty-first",
+       "twenty-one",
+       "twentieth"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "My",
+       "birthday",
+       "is",
+       "on",
+       "the",
+       "thirtieth",
+       "of",
+       "August."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«Seventeenth» means 17th."
+     }
+    ]
+   },
+   {
+    "title": "Past continuous with «when»",
+    "titleAr": "الماضي المستمر مع when",
+    "explain": "نستعمل <b>الماضي المستمر</b> (was / were + verb-ing) لحدث كان مستمرّاً، ونستعمل <b>when</b> مع الحدث القصير الذي قطعه (بالماضي البسيط): <b>I was riding my bike when I fell.</b>",
+    "form": "was / were + verb-ing + when + past simple",
+    "examples": [
+     {
+      "en": "Amy **was playing** in the boat **when** it turned over.",
+      "ar": "كانت إيمي تلعب في القارب عندما انقلب."
+     },
+     {
+      "en": "Omar **was riding** his bike **when** he fell off.",
+      "ar": "كان عمر يركب دراجته عندما سقط عنها."
+     },
+     {
+      "en": "We **were driving** to the farm **when** the wheel burst.",
+      "ar": "كنّا نقود إلى المزرعة عندما انفجر الإطار."
+     },
+     {
+      "en": "They **were hiking when** they saw baby birds.",
+      "ar": "كانوا يتنزّهون سيراً عندما رأوا فراخ طيور."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Omar ___ his bike when he fell.",
+      "o": [
+       "rode",
+       "was riding",
+       "is riding"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We were driving ___ the wheel burst.",
+      "o": [
+       "but",
+       "because",
+       "when"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The sheep ___ running when the wolf chased them. (be)",
+      "a": [
+       "were"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Amy",
+       "was",
+       "playing",
+       "in",
+       "the",
+       "boat",
+       "when",
+       "it",
+       "turned",
+       "over."
+      ]
+     },
+     {
+      "q": "Choose the correct sentence:",
+      "o": [
+       "I was swimming when it rained.",
+       "I was swim when it rained.",
+       "I swimming when it rained."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "thirteenth",
+      "الثالث عشر"
+     ],
+     [
+      "twentieth",
+      "العشرون"
+     ],
+     [
+      "thirtieth",
+      "الثلاثون"
+     ],
+     [
+      "seventeenth",
+      "السابع عشر"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة burst؟",
+    "o": [
+     "ينقلب",
+     "ينفجر",
+     "يطارد"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Amy’s boat turned over in the river.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "A bear chased the sheep at the farm.",
+    "why": "الذي طارد الأغنام هو ذئب (wolf).",
+    "lv": "easy"
+   },
+   {
+    "q": "«Adventure» means ___.",
+    "o": [
+     "a bad dream",
+     "a long road",
+     "an exciting experience"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "The wolf was ___ the sheep when they ran away. (chase)",
+    "a": [
+     "chasing"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Omar was ___ in Jericho when he fell off his bike.",
+    "o": [
+     "riding",
+     "rode",
+     "ride"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "boat",
+     "turned",
+     "over",
+     "in",
+     "the",
+     "river."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The day after the fourteenth is the ___.",
+    "o": [
+     "thirteenth",
+     "fifteenth",
+     "sixteenth"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "They stayed at the farm from the fifteenth ___ the twenty-first.",
+    "a": [
+     "to"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about a hike is correct?",
+    "o": [
+     "We hiking when we saw the birds.",
+     "We hike when we saw the birds.",
+     "We were hiking when we saw the birds."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "The wheels ___ when the family were driving. (burst)",
+    "a": [
+     "burst"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Omar",
+     "was",
+     "riding",
+     "his",
+     "bike",
+     "when",
+     "he",
+     "fell",
+     "off."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What do we call the 20th and 21st? 20th is ___ and 21st is ___.",
+    "o": [
+     "twentieth, twenty-first",
+     "twenty, twenty-one",
+     "twentieth, twenty-one"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "In «We were driving when the wheel burst», the long action is «burst».",
+    "why": "الحدث الطويل هو were driving، أمّا burst فهو الحدث القصير.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "3-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|ordinal numbers} to say the date: {t|the} + number + {t|of} + month.",
+    "useAr": "نستعمل {t|الأعداد الترتيبية} لنقول التاريخ: {t|the} + الرقم + {t|of} + الشهر.",
+    "signals": [
+     "13th",
+     "21st",
+     "30th",
+     "of August"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|the} {v|thirteenth} {t|of} {s|August}",
+    "examples": [
+     {
+      "en": "It was {t|the} {v|thirteenth} {t|of} August.",
+      "ar": "كان الثالث عشر من آب."
+     },
+     {
+      "en": "We left on {t|the} {v|twenty-first}.",
+      "ar": "غادرنا في الحادي والعشرين."
+     }
+    ],
+    "tip": "13th ← thirteenth، 21st ← twenty-first، 30th ← thirtieth."
+   },
+   {
+    "k": "note",
+    "label": "Two dates",
+    "labelAr": "فترة بين تاريخين",
+    "body": "نقول from the fifteenth to the eighteenth لنذكر البداية والنهاية.",
+    "examples": [
+     {
+      "en": "from the 15th to the 18th",
+      "ar": "من الخامس عشر إلى الثامن عشر"
+     }
+    ]
+   }
+  ],
+  "3-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|past continuous} for an action in progress, and {t|when} for the short action that interrupted it.",
+    "useAr": "نستعمل {t|الماضي المستمر} لحدث كان جارياً، و{t|when} للحدث القصير الذي قاطعه.",
+    "signals": [
+     "was",
+     "were",
+     "when"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|was/were} + {v|verb-ing} + {t|when} + past simple",
+    "examples": [
+     {
+      "en": "Amy {t|was} {v|playing} {t|when} the boat turned over.",
+      "ar": "كانت إيمي تلعب عندما انقلب القارب."
+     },
+     {
+      "en": "They {t|were} {v|riding} {t|when} they lost their way.",
+      "ar": "كانوا يركبون عندما ضلّوا الطريق."
+     }
+    ],
+    "tip": "was مع I / he / she / it، وwere مع we / you / they."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|wasn’t / weren’t} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "Omar {n|wasn’t} {v|looking} at the road.",
+      "ar": "لم يكن عمر ينظر إلى الطريق."
+     }
+    ],
+    "tip": "النفي: wasn’t أو weren’t."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What} + {t|were} + {s|subject} + {v|doing}?",
+    "examples": [
+     {
+      "en": "{t|What} {t|were} they {v|doing}?",
+      "ar": "ماذا كانوا يفعلون؟"
+     }
+    ],
+    "tip": "الجواب: They were hiking."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 3,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Another way to say «fall over» for a boat is ___.",
+      "o": [
+       "burst",
+       "turn over",
+       "chase"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The day after the thirteenth is the ___.",
+      "a": [
+       "fourteenth"
+      ]
+     },
+     {
+      "q": "Which word means «يطارد»؟",
+      "o": [
+       "burst",
+       "miss",
+       "chase"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "A wolf was ___ the sheep.",
+      "a": [
+       "chasing"
+      ]
+     },
+     {
+      "q": "An exciting trip with surprises is an ___.",
+      "o": [
+       "adventure",
+       "order",
+       "accident"
+      ],
+      "a": 0
+     },
+     {
+      "q": "«First» is 1st, «third» is 3rd. The word for 30th is ___.",
+      "o": [
+       "thirteenth",
+       "thirtieth",
+       "thirty"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Amy was swimming ___ she saw a fish.",
+      "o": [
+       "but",
+       "so",
+       "when"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "We ___ walking when it started to rain. (be)",
+      "a": [
+       "were"
+      ]
+     },
+     {
+      "q": "Omar ___ his bike when he fell off.",
+      "o": [
+       "was riding",
+       "rides",
+       "were riding"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "They",
+       "were",
+       "hiking",
+       "in",
+       "a",
+       "beautiful",
+       "valley."
+      ]
+     },
+     {
+      "q": "Which date is correct for 21st?",
+      "o": [
+       "the twenty-one",
+       "the twenty-first",
+       "the twentyth"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "When did Omar’s family stay at the farm?",
+      "o": [
+       "In August",
+       "On the 30th",
+       "From the 15th to the 21st of July"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "Amy’s boat turned over on the thirteenth of August."
+     },
+     {
+      "type": "type",
+      "q": "Amy’s shoes ___ in the water.",
+      "a": [
+       "floated"
+      ]
+     },
+     {
+      "q": "What did Omar do in Jericho?",
+      "o": [
+       "Won a bike race",
+       "Rode a horse",
+       "Sailed a boat"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "مغامرات الصيف",
+  "titleEn": "Summer adventures",
+  "intro": "في هذه الوحدة تقرأ عن مغامرات الأصدقاء في الصيف، وتتعلّم قول التواريخ بالأعداد الترتيبية من thirteenth إلى thirtieth، وتستعمل الماضي المستمر مع when لتصف حدثاً قطعه حدث آخر.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «adventure» mean?",
+    "qAr": "ما معنى adventure؟",
+    "a": "An **adventure** is an exciting experience.",
+    "aAr": "المغامرة تجربة مثيرة.",
+    "ex": [
+     [
+      "Amy had an adventure.",
+      "خاضت إيمي مغامرة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «burst» and «turn over» mean?",
+    "qAr": "ما معنى burst وturn over؟",
+    "a": "**Burst** means to break open, and **turn over** means to fall upside down.",
+    "aAr": "burst تعني ينفجر وturn over تعني ينقلب.",
+    "ex": [
+     [
+      "The wheels burst.",
+      "انفجرت الإطارات."
+     ],
+     [
+      "The boat turned over.",
+      "انقلب القارب."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "How do we say 21st and 30th?",
+    "qAr": "كيف نقول 21st و30th؟",
+    "a": "We say **twenty-first** and **thirtieth**.",
+    "aAr": "نقول twenty-first وthirtieth.",
+    "ex": [
+     [
+      "It was the thirtieth of August.",
+      "كان الثلاثين من آب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say a date?",
+    "qAr": "كيف نقول التاريخ؟",
+    "a": "We say **the** + ordinal number + **of** + month.",
+    "aAr": "نقول the + العدد الترتيبي + of + الشهر.",
+    "ex": [
+     [
+      "the thirteenth of August",
+      "الثالث عشر من آب"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make the past continuous?",
+    "qAr": "كيف نكوّن الماضي المستمر؟",
+    "a": "We use **was / were + verb-ing**.",
+    "aAr": "نستعمل was / were + الفعل مع ing.",
+    "ex": [
+     [
+      "They were riding horses.",
+      "كانوا يركبون الخيل."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «when» join in a story?",
+    "qAr": "ماذا تربط when في القصة؟",
+    "a": "It joins a long action with a short action that interrupted it.",
+    "aAr": "تربط حدثاً طويلاً بحدث قصير قاطعه.",
+    "ex": [
+     [
+      "I was riding my bike when I fell.",
+      "كنتُ أركب دراجتي عندما سقطت."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What happened to the car wheels?",
+    "qAr": "ماذا حدث لإطارات السيارة؟",
+    "a": "Two wheels **burst**.",
+    "aAr": "انفجر إطاران.",
+    "ex": [
+     [
+      "Two of the car wheels burst!",
+      "انفجر إطاران من إطارات السيارة!"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who took Amy’s family back to the farm?",
+    "qAr": "من أعاد عائلة إيمي إلى المزرعة؟",
+    "a": "The clever **horses**.",
+    "aAr": "الخيول الذكيّة.",
+    "ex": [
+     [
+      "The clever horses took us back.",
+      "أعادتنا الخيول الذكيّة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we join two sentences with «when»?",
+    "qAr": "كيف نربط جملتين بـ when؟",
+    "a": "Use **when** between the long and short actions.",
+    "aAr": "نضع when بين الحدث الطويل والقصير.",
+    "ex": [
+     [
+      "Amy was playing in a boat when it turned over.",
+      "كانت إيمي تلعب في قارب عندما انقلب."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask about an adventure?",
+    "qAr": "كيف تسأل عن مغامرة؟",
+    "a": "Ask: **What were you doing when it happened?**",
+    "aAr": "اسأل: What were you doing when it happened؟",
+    "ex": [
+     [
+      "What were you doing?",
+      "ماذا كنتَ تفعل؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

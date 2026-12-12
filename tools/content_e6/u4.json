@@ -1,0 +1,840 @@
+{
+ "n": 4,
+ "title": "أفلام أحبّها",
+ "titleEn": "Films I like",
+ "lesson": {
+  "id": "4-1",
+  "title": "Films I like",
+  "titleAr": "أفلام أحبّها",
+  "vocab": [
+   {
+    "en": "attack",
+    "ar": "يهاجم",
+    "em": "🐅",
+    "ex": "The tiger attacked the young ox.",
+    "exAr": "هاجم النمر الثور الصغير."
+   },
+   {
+    "en": "diver",
+    "ar": "غوّاص",
+    "em": "🤿",
+    "ex": "A dolphin rescued a diver.",
+    "exAr": "أنقذ دلفين غوّاصاً."
+   },
+   {
+    "en": "fight",
+    "ar": "يتقاتل",
+    "em": "🥊",
+    "ex": "The big green fish were fighting.",
+    "exAr": "كانت الأسماك الخضراء الكبيرة تتقاتل."
+   },
+   {
+    "en": "funny",
+    "ar": "مضحك",
+    "em": "😂",
+    "ex": "Amy told Rania about a funny cartoon.",
+    "exAr": "حكت إيمي لرانيا عن رسم متحرّك مضحك."
+   },
+   {
+    "en": "mouse",
+    "ar": "فأر",
+    "em": "🐭",
+    "ex": "The mouse hid and watched.",
+    "exAr": "اختبأ الفأر وراقب."
+   },
+   {
+    "en": "noise",
+    "ar": "ضجيج",
+    "em": "🔊",
+    "ex": "The noise made an angry man get up.",
+    "exAr": "جعل الضجيج رجلاً غاضباً ينهض."
+   },
+   {
+    "en": "other",
+    "ar": "آخر",
+    "em": "👥",
+    "ex": "The ox was not near the other oxen.",
+    "exAr": "لم يكن الثور قرب الثيران الأخرى."
+   },
+   {
+    "en": "ox",
+    "ar": "ثور",
+    "em": "🐂",
+    "ex": "The young ox was eating.",
+    "exAr": "كان الثور الصغير يأكل."
+   },
+   {
+    "en": "push",
+    "ar": "يدفع",
+    "em": "🫸",
+    "ex": "The dolphin pushed the diver to his boat.",
+    "exAr": "دفع الدلفين الغوّاص إلى قاربه."
+   },
+   {
+    "en": "safe",
+    "ar": "آمن",
+    "em": "🛡️",
+    "ex": "The dolphin kept the diver safe.",
+    "exAr": "أبقى الدلفين الغوّاص بأمان."
+   },
+   {
+    "en": "together",
+    "ar": "معاً",
+    "em": "👫",
+    "ex": "Oxen need to stay together.",
+    "exAr": "تحتاج الثيران إلى البقاء معاً."
+   },
+   {
+    "en": "while",
+    "ar": "بينما",
+    "em": "⏱️",
+    "ex": "The tiger attacked while the young ox was eating.",
+    "exAr": "هاجم النمر بينما كان الثور الصغير يأكل."
+   }
+  ],
+  "reading": {
+   "title": "Films I like",
+   "paras": [
+    {
+     "en": "Amy told Rania about a funny cartoon. A dog was chasing a cat and the cat was chasing a mouse. An angry man got up when he heard the noise and chased them all.",
+     "ar": "حكت إيمي لرانيا عن رسم متحرّك مضحك. كان كلب يطارد قطّة وكانت القطّة تطارد فأراً. نهض رجل غاضب عندما سمع الضجيج وطاردهم جميعاً."
+    },
+    {
+     "en": "Omar told Ben about a rescue film. A dolphin rescued a diver when he got tired and stopped swimming. The dolphin pushed the diver to his boat and kept him safe.",
+     "ar": "حكى عمر لبن عن فيلم إنقاذ. أنقذ دلفين غوّاصاً حين تعب وتوقّف عن السباحة. دفع الدلفين الغوّاص إلى قاربه وأبقاه بأمان."
+    },
+    {
+     "en": "Omar’s parents watched a film about tigers. The young ox was not near the other oxen. While the young ox was eating, the tiger attacked it.",
+     "ar": "شاهد والدا عمر فيلماً عن النمور. لم يكن الثور الصغير قرب الثيران الأخرى. بينما كان الثور الصغير يأكل هاجمه النمر."
+    },
+    {
+     "en": "Oxen need to stay together. Then they are safe. Amy said, ‘Oh no, poor ox!’",
+     "ar": "تحتاج الثيران أن تبقى معاً فتكون بأمان. قالت إيمي: «يا إلهي، يا للثور المسكين!»"
+    },
+    {
+     "en": "While the big green fish were fighting, the small orange fish took their food. It hid under a green plant while it was eating. ‘How clever!’ said Omar.",
+     "ar": "بينما كانت الأسماك الخضراء الكبيرة تتقاتل أخذت السمكة البرتقالية الصغيرة طعامها. اختبأت تحت نبتة خضراء وهي تأكل. قال عمر: «يا للذكاء!»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the dog chasing in the cartoon?",
+     "o": [
+      "A cat",
+      "A mouse",
+      "A man"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who rescued the diver?",
+     "o": [
+      "A tiger",
+      "A dolphin",
+      "A fish"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did the tiger attack?",
+     "o": [
+      "The diver",
+      "The mouse",
+      "The young ox"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How do oxen stay safe?",
+     "o": [
+      "They stay together.",
+      "They run away.",
+      "They swim."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the small orange fish take?",
+     "o": [
+      "A plant",
+      "The big fish’s food",
+      "A boat"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "The dolphin pushed the diver away from his boat.",
+     "why": "دفع الدلفين الغوّاص إلى قاربه وليس بعيداً عنه."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Past continuous with «while»",
+    "titleAr": "الماضي المستمر مع while",
+    "explain": "نستعمل <b>while</b> (بينما) لنربط حدثين يجريان في الوقت نفسه، وفيهما غالباً الماضي المستمر: <b>The dog was chasing the cat while the cat was chasing the mouse.</b> ونضع فاصلة إن بدأنا الجملة بـ while.",
+    "form": "clause + while + was/were + verb-ing",
+    "examples": [
+     {
+      "en": "The dog chased the cat **while** the cat **was chasing** the mouse.",
+      "ar": "طارد الكلب القطّة بينما كانت القطّة تطارد الفأر."
+     },
+     {
+      "en": "The tiger attacked **while** the oxen **were eating**.",
+      "ar": "هاجم النمر بينما كانت الثيران تأكل."
+     },
+     {
+      "en": "The mouse hid **while** the dog **was chasing** the cat.",
+      "ar": "اختبأ الفأر بينما كان الكلب يطارد القطّة."
+     },
+     {
+      "en": "Other divers watched **while** the dolphin **was pushing** the diver.",
+      "ar": "راقب غوّاصون آخرون بينما كان الدلفين يدفع الغوّاص."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The cat crashed into a tree ___ it was chasing the mouse.",
+      "o": [
+       "but",
+       "or",
+       "while"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The tiger attacked the ox while the oxen ___ eating. (be)",
+      "a": [
+       "were"
+      ]
+     },
+     {
+      "q": "The fish hid while the green fish ___ fighting.",
+      "o": [
+       "were",
+       "was",
+       "is"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "The",
+       "mouse",
+       "watched",
+       "while",
+       "the",
+       "dog",
+       "was",
+       "chasing",
+       "the",
+       "cat."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "«While» can join two actions that happen at the same time."
+     }
+    ]
+   },
+   {
+    "title": "Questions in the past continuous",
+    "titleAr": "أسئلة الماضي المستمر",
+    "explain": "نسأل عمّا كان يحدث بـ<b>What were you doing?</b> و<b>Where were you going?</b> و<b>Who were you with?</b>. ونجيب: <b>I was playing a game.</b>",
+    "form": "Wh-word + was/were + subject + verb-ing?",
+    "examples": [
+     {
+      "en": "**What were** you **doing**?",
+      "ar": "ماذا كنتَ تفعل؟"
+     },
+     {
+      "en": "**Where were** you **going**?",
+      "ar": "إلى أين كنتَ ذاهباً؟"
+     },
+     {
+      "en": "**What were** you **watching**?",
+      "ar": "ماذا كنتَ تشاهد؟"
+     },
+     {
+      "en": "**Who were** you **with**?",
+      "ar": "مع من كنتَ؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ were you watching? We were watching a great film.",
+      "o": [
+       "Where",
+       "What",
+       "Who"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ were you going? I was going to the cinema.",
+      "o": [
+       "What",
+       "Why",
+       "Where"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "What ___ you doing last night? (be)",
+      "a": [
+       "were"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "What",
+       "were",
+       "they",
+       "doing?"
+      ]
+     },
+     {
+      "q": "How do you answer «What were you doing?»",
+      "o": [
+       "I was playing a game.",
+       "I play a game.",
+       "I will play a game."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "diver",
+      "غوّاص"
+     ],
+     [
+      "mouse",
+      "فأر"
+     ],
+     [
+      "noise",
+      "ضجيج"
+     ],
+     [
+      "safe",
+      "آمن"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة funny؟",
+    "o": [
+     "غاضب",
+     "مضحك",
+     "سريع"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The tiger attacked the young ox.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "The mouse made a noise and the cat was sleeping.",
+    "why": "القطّة كانت تطارد الفأر ولم تكن نائمة.",
+    "lv": "easy"
+   },
+   {
+    "q": "The plural of «ox» is ___.",
+    "o": [
+     "oxes",
+     "oxs",
+     "oxen"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "The orange fish took the food ___ the green fish were fighting.",
+    "a": [
+     "while"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which word means «يدفع»؟",
+    "o": [
+     "push",
+     "attack",
+     "fight"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "dolphin",
+     "pushed",
+     "the",
+     "diver",
+     "to",
+     "his",
+     "boat."
+    ],
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "The dog was ___ the cat. (chase)",
+    "a": [
+     "chasing"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Why did the small orange fish hide?",
+    "o": [
+     "To fight",
+     "To eat safely",
+     "To sleep"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about Amy’s parents is correct?",
+    "o": [
+     "Amy’s parents watched a film while she did her homework were.",
+     "Amy’s parents watching a film while she doing her homework.",
+     "Amy’s parents watched a film while she was doing her homework."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "What ___ you doing when I called? (be)",
+    "a": [
+     "were"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "oxen",
+     "were",
+     "safe",
+     "while",
+     "they",
+     "stayed",
+     "together."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which pair happens at the same time?",
+    "o": [
+     "The cat was chasing the mouse while the dog was chasing the cat.",
+     "The cat ate and then the dog slept.",
+     "The mouse hid yesterday."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": true,
+    "q": "«While» is used with was / were + verb-ing in this unit.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "4-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|while} to join two actions happening at the same time in the past.",
+    "useAr": "نستعمل {t|while} لنربط حدثين يجريان في الوقت نفسه بالماضي.",
+    "signals": [
+     "while",
+     "at the same time"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + verb + {t|while} + {s|subject} + {t|was/were} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "The cat chased the mouse {t|while} the dog {t|was} {v|chasing} it.",
+      "ar": "طاردت القطّة الفأر بينما كان الكلب يطاردها."
+     },
+     {
+      "en": "The tiger attacked {t|while} the ox {t|was} {v|eating}.",
+      "ar": "هاجم النمر بينما كان الثور يأكل."
+     }
+    ],
+    "tip": "الحدث بعد while يكون غالباً بالماضي المستمر."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|wasn’t / weren’t} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "The mouse {n|wasn’t} {v|sleeping}.",
+      "ar": "لم يكن الفأر نائماً."
+     }
+    ],
+    "tip": "النفي: wasn’t وweren’t."
+   }
+  ],
+  "4-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We ask {t|What were you doing?} to ask about an action in progress in the past.",
+    "useAr": "نسأل {t|What were you doing?} لنعرف الفعل الذي كان جارياً في الماضي.",
+    "signals": [
+     "What were you...?",
+     "Where were you...?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|What} {t|were} {s|you} {v|doing}?",
+    "examples": [
+     {
+      "en": "{t|What} {t|were} you {v|watching}?",
+      "ar": "ماذا كنتَ تشاهد؟"
+     },
+     {
+      "en": "{t|Where} {t|were} you {v|going}?",
+      "ar": "إلى أين كنتَ ذاهباً؟"
+     }
+    ],
+    "tip": "نجيب: I was watching a film."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Were} + {s|you} + {v|verb-ing}?",
+    "examples": [
+     {
+      "en": "{t|Were} you {v|playing} a game?",
+      "ar": "هل كنتَ تلعب لعبة؟"
+     }
+    ],
+    "tip": "Yes, I was. / No, I wasn’t."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 4,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A person who swims under the water is a ___.",
+      "o": [
+       "ox",
+       "diver",
+       "mouse"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "The mouse, cat and dog made lots of ___.",
+      "a": [
+       "noise"
+      ]
+     },
+     {
+      "q": "The opposite of «dangerous» is ___.",
+      "o": [
+       "funny",
+       "other",
+       "safe"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «معاً»؟",
+      "o": [
+       "together",
+       "while",
+       "other"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Two fish were ___ for the food. (they were not friends)",
+      "a": [
+       "fighting"
+      ]
+     },
+     {
+      "q": "«Attack» means ___.",
+      "o": [
+       "to help someone",
+       "to hurt someone or something",
+       "to watch a film"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "The man watched ___ the dog was chasing the cat.",
+      "o": [
+       "so",
+       "or",
+       "while"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The dolphin ___ the diver when the other divers watched. (push)",
+      "a": [
+       "was pushing",
+       "pushed"
+      ]
+     },
+     {
+      "q": "Which is a good question about the past?",
+      "o": [
+       "What were you watching?",
+       "What you were watch?",
+       "Were what you watching?"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "was",
+       "going",
+       "to",
+       "the",
+       "cinema",
+       "last",
+       "Saturday."
+      ]
+     },
+     {
+      "q": "The tiger attacked ___ the oxen were eating.",
+      "o": [
+       "but",
+       "while",
+       "than"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What happened to the diver when he got tired?",
+      "o": [
+       "He fell asleep.",
+       "He left the sea.",
+       "The dolphin rescued him."
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "The oxen were eating when the tiger attacked."
+     },
+     {
+      "type": "type",
+      "q": "Amy’s parents watched a film while she was doing her ___.",
+      "a": [
+       "homework"
+      ]
+     },
+     {
+      "q": "What did the mouse do while the cat chased it?",
+      "o": [
+       "Ran away",
+       "Slept",
+       "Sang"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أفلام أحبّها",
+  "titleEn": "Films I like",
+  "intro": "في هذه الوحدة تقرأ عن أفلام تحبّها الشخصيات: دلفين ينقذ غوّاصاً وثيران تبقى معاً، وتتعلّم كلمات مثل attack وsafe وtogether، وتستعمل الماضي المستمر مع while، وتسأل What were you doing؟",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «safe» mean?",
+    "qAr": "ما معنى safe؟",
+    "a": "**Safe** means not in danger.",
+    "aAr": "safe تعني بعيداً عن الخطر.",
+    "ex": [
+     [
+      "The dolphin kept the diver safe.",
+      "أبقى الدلفين الغوّاص بأمان."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is the plural of «ox»?",
+    "qAr": "ما جمع ox؟",
+    "a": "The plural is **oxen**.",
+    "aAr": "الجمع هو oxen.",
+    "ex": [
+     [
+      "Oxen stay together.",
+      "تبقى الثيران معاً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «push» mean?",
+    "qAr": "ما معنى push؟",
+    "a": "**Push** means to move something with your hands or body.",
+    "aAr": "push تعني تحريك شيء بدفعه.",
+    "ex": [
+     [
+      "The dolphin pushed the diver.",
+      "دفع الدلفين الغوّاص."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «while»?",
+    "qAr": "متى نستعمل while؟",
+    "a": "We use **while** for two actions at the same time.",
+    "aAr": "نستعمل while لحدثين في الوقت نفسه.",
+    "ex": [
+     [
+      "The dog chased the cat while the cat was chasing the mouse.",
+      "طارد الكلب القطّة بينما كانت تطارد الفأر."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make a past continuous sentence?",
+    "qAr": "كيف نكوّن جملة الماضي المستمر؟",
+    "a": "Use **was / were + verb-ing**.",
+    "aAr": "نستعمل was / were + الفعل مع ing.",
+    "ex": [
+     [
+      "The tiger was attacking the ox.",
+      "كان النمر يهاجم الثور."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask what someone was doing?",
+    "qAr": "كيف نسأل عمّا كان يفعله شخص؟",
+    "a": "Ask **What were you doing?**",
+    "aAr": "نسأل What were you doing؟",
+    "ex": [
+     [
+      "I was watching a film.",
+      "كنتُ أشاهد فيلماً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why must oxen stay together?",
+    "qAr": "لماذا يجب أن تبقى الثيران معاً؟",
+    "a": "They are **safe** together.",
+    "aAr": "لأنّها تكون بأمان معاً.",
+    "ex": [
+     [
+      "Oxen need to stay together.",
+      "تحتاج الثيران إلى البقاء معاً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did the dolphin do?",
+    "qAr": "ماذا فعل الدلفين؟",
+    "a": "It **pushed** the diver to his boat.",
+    "aAr": "دفع الغوّاص إلى قاربه.",
+    "ex": [
+     [
+      "The dolphin rescued the diver.",
+      "أنقذ الدلفين الغوّاص."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What punctuation do we use before «while»?",
+    "qAr": "ما علامة الترقيم قبل while؟",
+    "a": "We can use a **comma** when the sentence starts with while.",
+    "aAr": "نستعمل فاصلة حين تبدأ الجملة بـ while.",
+    "ex": [
+     [
+      "While the dog ran, the cat hid.",
+      "بينما ركض الكلب اختبأت القطّة."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you tell a friend about a film?",
+    "qAr": "كيف تحكي لصديق عن فيلم؟",
+    "a": "Say what you watched and what happened.",
+    "aAr": "قل ماذا شاهدت وماذا حصل.",
+    "ex": [
+     [
+      "I watched a funny film last night.",
+      "شاهدت فيلماً مضحكاً ليلة أمس."
+     ]
+    ]
+   }
+  ]
+ }
+}

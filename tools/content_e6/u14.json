@@ -1,0 +1,841 @@
+{
+ "n": 14,
+ "title": "آداب سلوك حسنة",
+ "titleEn": "Good manners",
+ "lesson": {
+  "id": "14-1",
+  "title": "Good manners",
+  "titleAr": "آداب سلوك حسنة",
+  "vocab": [
+   {
+    "en": "clearly",
+    "ar": "بوضوح",
+    "em": "🗣️",
+    "ex": "Please speak clearly. I can’t hear you.",
+    "exAr": "من فضلك تكلّم بوضوح. لا أسمعك."
+   },
+   {
+    "en": "complain",
+    "ar": "يشتكي",
+    "em": "😤",
+    "ex": "Our neighbours will complain.",
+    "exAr": "سيشتكي جيراننا."
+   },
+   {
+    "en": "in a hurry",
+    "ar": "على عجل",
+    "em": "🏃",
+    "ex": "Amy is in a hurry.",
+    "exAr": "إيمي على عجل."
+   },
+   {
+    "en": "interrupt",
+    "ar": "يقاطع",
+    "em": "✋",
+    "ex": "You shouldn’t interrupt while others are speaking.",
+    "exAr": "يجب ألّا تقاطع بينما يتكلّم الآخرون."
+   },
+   {
+    "en": "librarian",
+    "ar": "أمين المكتبة",
+    "em": "👩‍🏫",
+    "ex": "The librarian wants the girls to talk quietly.",
+    "exAr": "تريد أمينة المكتبة من الفتاتين أن تتحدّثا بهدوء."
+   },
+   {
+    "en": "library",
+    "ar": "مكتبة",
+    "em": "📚",
+    "ex": "We come to the library to read quietly.",
+    "exAr": "نأتي إلى المكتبة لنقرأ بهدوء."
+   },
+   {
+    "en": "neighbour",
+    "ar": "جار",
+    "em": "🏘️",
+    "ex": "Our neighbours will complain.",
+    "exAr": "سيشتكي جيراننا."
+   },
+   {
+    "en": "notice",
+    "ar": "يلاحظ",
+    "em": "👀",
+    "ex": "We came in quickly and didn’t notice the queue.",
+    "exAr": "دخلنا بسرعة ولم نلاحظ الطابور."
+   },
+   {
+    "en": "push in",
+    "ar": "يتجاوز الطابور",
+    "em": "⏩",
+    "ex": "Please don’t push in!",
+    "exAr": "من فضلك لا تتجاوز الطابور!"
+   },
+   {
+    "en": "queue",
+    "ar": "طابور",
+    "em": "🧍",
+    "ex": "Ben’s family are waiting in a queue.",
+    "exAr": "تنتظر عائلة بن في طابور."
+   },
+   {
+    "en": "quickly",
+    "ar": "بسرعة",
+    "em": "💨",
+    "ex": "We came in quickly.",
+    "exAr": "دخلنا بسرعة."
+   },
+   {
+    "en": "rudely",
+    "ar": "بوقاحة",
+    "em": "😠",
+    "ex": "The boy pushed in rudely.",
+    "exAr": "تجاوز الولد الطابور بوقاحة."
+   },
+   {
+    "en": "take turns",
+    "ar": "يتناوبون",
+    "em": "🔁",
+    "ex": "We should take turns.",
+    "exAr": "يجب أن نتناوب."
+   }
+  ],
+  "reading": {
+   "title": "Good manners",
+   "paras": [
+    {
+     "en": "Ben and his family are waiting in a queue in a restaurant. A small boy and his mother do not notice the queue and push in rudely. Ben’s dad says, ‘Excuse me! Please don’t push in! There’s a queue here.’",
+     "ar": "تنتظر عائلة بن في طابور في مطعم. ولد صغير وأمّه لا يلاحظان الطابور ويتجاوزانه بوقاحة. يقول والد بن: «المعذرة! من فضلكما لا تتجاوزا الطابور! هنا طابور.»"
+    },
+    {
+     "en": "The mother says, ‘Oh dear, we are sorry. We came in quickly and didn’t notice the queue. We’ll go to the back.’",
+     "ar": "تقول الأمّ: «يا للأسف، نحن آسفان. دخلنا بسرعة ولم نلاحظ الطابور. سنذهب إلى الخلف.»"
+    },
+    {
+     "en": "Two girls start to speak loudly in the library. The librarian says, ‘Excuse me, girls. This is a library. Please talk quietly.’ People come to the library to read and work quietly.",
+     "ar": "تبدأ فتاتان بالكلام بصوت عالٍ في المكتبة. تقول أمينة المكتبة: «المعذرة يا فتاتان. هذه مكتبة. من فضلكما تحدّثا بهدوء.» يأتي الناس إلى المكتبة ليقرؤوا ويعملوا بهدوء."
+    },
+    {
+     "en": "Ben and Omar are talking about where to play. Jordan interrupts them. Omar says, ‘Hey Jordan! You shouldn’t interrupt while others are speaking. Mum says we should take turns.’",
+     "ar": "يتحدّث بن وعمر عن مكان اللعب. يقاطعهما جوردان. يقول عمر: «يا جوردان! يجب ألّا تقاطع بينما يتكلّم الآخرون. أمّي تقول إنّه يجب أن نتناوب.»"
+    },
+    {
+     "en": "Amy is in a hurry. She is not doing her work carefully. The teacher says, ‘Amy, please write carefully. I can’t read your writing.’ ‘Amy, I can’t hear you. Please speak clearly.’ Mr Ali thinks we play noisily. Our neighbours will complain.",
+     "ar": "إيمي على عجل. إنّها لا تؤدّي عملها بعناية. تقول المعلّمة: «يا إيمي، اكتبي بعناية من فضلك. لا أستطيع قراءة خطّك.» «يا إيمي، لا أسمعك. تكلّمي بوضوح.» يظنّ السيّد علي أنّنا نلعب بصخب. سيشتكي جيراننا."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Ben’s family waiting in a queue?",
+     "o": [
+      "In a restaurant",
+      "In a library",
+      "At school"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did the boy and his mother push in?",
+     "o": [
+      "They liked to push.",
+      "They didn’t notice the queue.",
+      "They were angry."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the librarian want the girls to do?",
+     "o": [
+      "Sing",
+      "Leave the library",
+      "Talk quietly"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What did Jordan do to Ben and Omar?",
+     "o": [
+      "He interrupted them.",
+      "He helped them.",
+      "He gave them food."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the teacher ask Amy to do about her writing?",
+     "o": [
+      "Write faster",
+      "Write carefully",
+      "Stop writing"
+     ],
+     "a": 1
+    },
+    {
+     "tf": false,
+     "q": "The mother and boy stayed at the front of the queue.",
+     "why": "قالت الأمّ إنّهما سيذهبان إلى الخلف."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Adverbs of manner",
+    "titleAr": "ظروف الحال (الكيفيّة)",
+    "explain": "نكوّن <b>ظرف الكيفيّة</b> غالباً بإضافة <b>-ly</b> إلى الصفة: <b>quiet → quietly</b>، <b>clear → clearly</b>، <b>quick → quickly</b>، <b>careful → carefully</b>، <b>rude → rudely</b>. ويصف الظرف <b>كيف</b> نفعل الشيء (ويأتي غالباً بعد الفعل).",
+    "form": "verb + adverb (adjective + ly)",
+    "examples": [
+     {
+      "en": "Please talk **quietly**.",
+      "ar": "من فضلك تحدّث بهدوء."
+     },
+     {
+      "en": "Please speak **clearly**.",
+      "ar": "من فضلك تكلّم بوضوح."
+     },
+     {
+      "en": "Amy, write **carefully**.",
+      "ar": "اكتبي بعناية يا إيمي."
+     },
+     {
+      "en": "The boy pushed in **rudely**.",
+      "ar": "تجاوز الولد الطابور بوقاحة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "You must speak ___ in the library. (quiet)",
+      "o": [
+       "quiet",
+       "quieter",
+       "quietly"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Please write ___. I can’t read it. (careful)",
+      "a": [
+       "carefully"
+      ]
+     },
+     {
+      "q": "The boy walked in ___ and didn’t see the queue. (quick)",
+      "o": [
+       "quickly",
+       "quick",
+       "quicker"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Please",
+       "speak",
+       "clearly."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "Many adverbs of manner end in -ly."
+     }
+    ]
+   },
+   {
+    "title": "Polite requests and orders",
+    "titleAr": "الطلبات والأوامر المهذّبة",
+    "explain": "نستعمل <b>Please + verb</b> للطلب بأدب: <b>Please talk quietly.</b> وللنهي: <b>Please don’t push in.</b> ونقول <b>Excuse me</b> لنلفت الانتباه و<b>I’m sorry</b> لنعتذر. ونقول <b>You shouldn’t interrupt</b> لننصح.",
+    "form": "Please (don’t) + verb",
+    "examples": [
+     {
+      "en": "**Please don’t** push in!",
+      "ar": "من فضلك لا تتجاوز الطابور!"
+     },
+     {
+      "en": "**Excuse me**, girls.",
+      "ar": "المعذرة يا فتاتان."
+     },
+     {
+      "en": "**I’m sorry**, Miss Smith.",
+      "ar": "أنا آسف يا آنسة سميث."
+     },
+     {
+      "en": "You **shouldn’t interrupt** others.",
+      "ar": "يجب ألّا تقاطع الآخرين."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ me! There’s a queue here.",
+      "o": [
+       "Please",
+       "Excuse",
+       "Sorry"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Please ___ push in! (don’t)",
+      "a": [
+       "don’t"
+      ]
+     },
+     {
+      "q": "You step on someone’s foot. You say:",
+      "o": [
+       "Excuse you.",
+       "Go away.",
+       "I’m sorry."
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "shouldn’t",
+       "interrupt",
+       "while",
+       "others",
+       "are",
+       "speaking."
+      ]
+     },
+     {
+      "q": "Which request to a talking friend is polite?",
+      "o": [
+       "Please talk quietly.",
+       "Talk quiet!",
+       "Quiet you!"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "library",
+      "مكتبة"
+     ],
+     [
+      "queue",
+      "طابور"
+     ],
+     [
+      "neighbour",
+      "جار"
+     ],
+     [
+      "librarian",
+      "أمين المكتبة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة interrupt؟",
+    "o": [
+     "يلاحظ",
+     "يقاطع",
+     "يشتكي"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "A librarian works in a library.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "In a library you should talk loudly.",
+    "why": "في المكتبة يجب أن نتحدّث بهدوء.",
+    "lv": "easy"
+   },
+   {
+    "q": "Which word means «بسرعة»؟",
+    "o": [
+     "clearly",
+     "rudely",
+     "quickly"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "When people take ___, each person has a turn.",
+    "a": [
+     "turns"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The adverb of «quiet» is ___.",
+    "o": [
+     "quietly",
+     "quieter",
+     "quietness"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Please",
+     "don’t",
+     "push",
+     "in!"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "What do neighbours do when you play noisily?",
+    "o": [
+     "They sing.",
+     "They complain.",
+     "They clap."
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Amy is in a ___. She is not doing her work carefully.",
+    "a": [
+     "hurry"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence has an adverb of manner?",
+    "o": [
+     "The boy is quick.",
+     "The quick boy.",
+     "The boy ran quickly."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Please talk ___. This is a library. (quiet)",
+    "a": [
+     "quietly"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "We",
+     "came",
+     "in",
+     "quickly",
+     "and",
+     "didn’t",
+     "notice",
+     "the",
+     "queue."
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "You want a friend to stop talking while you speak. What do you say?",
+    "o": [
+     "Please don’t interrupt me.",
+     "Interrupt me!",
+     "Please interrupts."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": true,
+    "q": "«Rudely» is the adverb of «rude».",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "14-1#0": [
+   {
+    "k": "intro",
+    "useEn": "An {t|adverb of manner} tells us {t|how} we do something. We often add {t|-ly} to an adjective.",
+    "useAr": "يخبرنا {t|ظرف الكيفيّة} {t|كيف} نفعل شيئاً. غالباً نضيف {t|ly} إلى الصفة.",
+    "signals": [
+     "quietly",
+     "clearly",
+     "quickly",
+     "rudely"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {v|verb} + {t|adjective + ly}",
+    "examples": [
+     {
+      "en": "Please talk {t|quietly}.",
+      "ar": "من فضلك تحدّث بهدوء."
+     },
+     {
+      "en": "He pushed in {t|rudely}.",
+      "ar": "تجاوز الطابور بوقاحة."
+     }
+    ],
+    "tip": "الظرف يأتي بعد الفعل غالباً."
+   },
+   {
+    "k": "note",
+    "label": "Spelling",
+    "labelAr": "الإملاء",
+    "body": "careful ← carefully (نضيف ly فقط)، quick ← quickly، clear ← clearly.",
+    "examples": [
+     {
+      "en": "quick → quickly",
+      "ar": "سريع ← بسرعة"
+     },
+     {
+      "en": "careful → carefully",
+      "ar": "حذر ← بحذر"
+     }
+    ]
+   }
+  ],
+  "14-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|Please} and {t|Excuse me} to be polite.",
+    "useAr": "نستعمل {t|Please} و{t|Excuse me} لنكون مهذّبين.",
+    "signals": [
+     "Please",
+     "Excuse me",
+     "I’m sorry"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Please} + {v|verb}",
+    "examples": [
+     {
+      "en": "{t|Please} {v|speak} clearly.",
+      "ar": "من فضلك تكلّم بوضوح."
+     },
+     {
+      "en": "{t|Please} {v|write} carefully.",
+      "ar": "من فضلك اكتب بعناية."
+     }
+    ],
+    "tip": "الجملة أكثر أدباً مع please."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{t|Please} + {n|don’t} + {v|verb}",
+    "examples": [
+     {
+      "en": "{t|Please} {n|don’t} {v|push} in!",
+      "ar": "من فضلك لا تتجاوز الطابور!"
+     }
+    ],
+    "tip": "للنهي بأدب نقول Please don’t."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 14,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "People wait for their turn in a ___.",
+      "o": [
+       "library",
+       "queue",
+       "neighbour"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "A person who lives next to you is a ___.",
+      "a": [
+       "neighbour"
+      ]
+     },
+     {
+      "q": "When you don’t see something, you don’t ___ it.",
+      "o": [
+       "complain",
+       "interrupt",
+       "notice"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which word means «بوقاحة»؟",
+      "o": [
+       "rudely",
+       "clearly",
+       "quickly"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "We borrow books from the ___.",
+      "a": [
+       "library"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Please write ___. I can’t read your writing.",
+      "o": [
+       "careful",
+       "carefully",
+       "more careful"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Please speak ___. I can’t hear you. (clear)",
+      "a": [
+       "clearly"
+      ]
+     },
+     {
+      "q": "Which is the adverb of «quick»?",
+      "o": [
+       "quicker",
+       "quickness",
+       "quickly"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Please",
+       "talk",
+       "quietly",
+       "in",
+       "the",
+       "library."
+      ]
+     },
+     {
+      "q": "«Excuse me» is used to ___.",
+      "o": [
+       "get someone’s attention politely",
+       "say goodbye",
+       "say you are hungry"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Please ___ interrupt me. (don’t)",
+      "a": [
+       "don’t"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Who said, ‘Please talk quietly’?",
+      "o": [
+       "Ben’s dad",
+       "The librarian",
+       "Jordan"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Omar said they should take turns."
+     },
+     {
+      "type": "type",
+      "q": "Ben’s dad said, ‘Please don’t push ___!’",
+      "a": [
+       "in"
+      ]
+     },
+     {
+      "q": "What did the teacher say about Amy’s speaking?",
+      "o": [
+       "Please sing.",
+       "Please go home.",
+       "Please speak clearly."
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "آداب سلوك حسنة",
+  "titleEn": "Good manners",
+  "intro": "في هذه الوحدة تتعلّم آداب المكتبة والطابور والحوار كالتناوب وعدم المقاطعة، وكلمات مثل queue وlibrary وneighbour، وتستعمل ظروف الكيفيّة بنهاية ly مثل quietly وclearly، وتطلب بأدب بـ Please وExcuse me.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a queue?",
+    "qAr": "ما هو الطابور؟",
+    "a": "A **queue** is a line of people waiting for their turn.",
+    "aAr": "الطابور صفّ من الناس ينتظرون دورهم.",
+    "ex": [
+     [
+      "Ben’s family are waiting in a queue.",
+      "تنتظر عائلة بن في طابور."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «take turns» mean?",
+    "qAr": "ما معنى take turns؟",
+    "a": "Each person does something one after the other.",
+    "aAr": "يفعل كلّ شخص شيئاً بعد الآخر.",
+    "ex": [
+     [
+      "We should take turns.",
+      "يجب أن نتناوب."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «interrupt» and «complain» mean?",
+    "qAr": "ما معنى interrupt وcomplain؟",
+    "a": "**Interrupt** is to speak when someone else is speaking, and **complain** is to say you are not happy.",
+    "aAr": "interrupt أن تتكلّم أثناء كلام غيرك وcomplain أن تقول إنّك غير راضٍ.",
+    "ex": [
+     [
+      "Our neighbours will complain.",
+      "سيشتكي جيراننا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is an adverb of manner?",
+    "qAr": "ما هو ظرف الكيفيّة؟",
+    "a": "A word that tells us **how** we do something.",
+    "aAr": "كلمة تخبرنا كيف نفعل شيئاً.",
+    "ex": [
+     [
+      "Please talk quietly.",
+      "تحدّث بهدوء من فضلك."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we make adverbs of manner?",
+    "qAr": "كيف نكوّن ظروف الكيفيّة؟",
+    "a": "We add **-ly** to the adjective.",
+    "aAr": "نضيف ly إلى الصفة.",
+    "ex": [
+     [
+      "quick → quickly",
+      "سريع ← بسرعة"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask politely?",
+    "qAr": "كيف نطلب بأدب؟",
+    "a": "We say **Please ...**",
+    "aAr": "نقول Please ...",
+    "ex": [
+     [
+      "Please speak clearly.",
+      "تكلّم بوضوح من فضلك."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why did the boy push in?",
+    "qAr": "لماذا تجاوز الولد الطابور؟",
+    "a": "He **didn’t notice** the queue.",
+    "aAr": "لأنّه لم يلاحظ الطابور.",
+    "ex": [
+     [
+      "We didn’t notice the queue.",
+      "لم نلاحظ الطابور."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What did the librarian say to the girls?",
+    "qAr": "ماذا قالت أمينة المكتبة للفتاتين؟",
+    "a": "**Please talk quietly.**",
+    "aAr": "تحدّثا بهدوء من فضلكما.",
+    "ex": [
+     [
+      "This is a library.",
+      "هذه مكتبة."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we use after «Please» in a request?",
+    "qAr": "ماذا نستعمل بعد Please في الطلب؟",
+    "a": "The base verb.",
+    "aAr": "الفعل الأصلي.",
+    "ex": [
+     [
+      "Please write carefully.",
+      "اكتب بعناية من فضلك."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you say when you make a mistake?",
+    "qAr": "ماذا تقول حين تخطئ؟",
+    "a": "Say **I’m sorry.**",
+    "aAr": "قل I’m sorry.",
+    "ex": [
+     [
+      "I’m sorry, Miss Smith.",
+      "أنا آسف يا آنسة سميث."
+     ]
+    ]
+   }
+  ]
+ }
+}
