@@ -1,0 +1,25 @@
+{
+"files": [
+"./data/curriculum.js",
+"./icon-192.png",
+"./icon-512.png",
+"./images/durra.webp",
+"./index.html",
+"./manifest.webmanifest",
+"../../shared/update-notify.js",
+"../../shared/durra.js",
+"../../shared/intro.js",
+"../../shared/kinex.jpg",
+"../../shared/covers/islamic.webp",
+"../../shared/mistakes_isl.js",
+"../../shared/fonts/IBMPlexSansArabic-Regular.woff2",
+"../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
+"../../shared/fonts/aref-ruqaa-arabic-700.woff2",
+"../../shared/wisdom.js",
+"../../shared/offline.js",
+"../../shared/motion.js",
+"../../shared/challenges_config.js",
+"../../shared/challenges.js",
+"../../shared/ch_adapter_isl.js"
+]
+}

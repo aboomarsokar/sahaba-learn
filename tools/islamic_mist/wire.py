@@ -74,5 +74,5 @@ def wire(g, bump=False):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    for g in args or ["5", "7", "8", "9", "10"]:
+    for g in args or ["5", "6", "7", "8", "9", "10"]:
         wire(g, "--bump" in sys.argv)

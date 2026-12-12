@@ -28,6 +28,7 @@ for _k in list(EXTRAS):                 # تطبيقات التاسع والثا
         EXTRAS[_k[:-3] + "/8"] = EXTRAS[_k]
         EXTRAS[_k[:-3] + "/7"] = EXTRAS[_k]
         EXTRAS[_k[:-3] + "/5"] = EXTRAS[_k]
+        EXTRAS[_k[:-3] + "/6"] = EXTRAS[_k]
 
 for _k in list(EXTRAS):                 # التحديات 🏆 (tools/challenges/wire_ia.py) للإسلامية والعربية
     if _k.startswith(("islamic/", "arabic/")):

@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MARK = "<!--challenges-->"
-APPS = ["islamic/5", "islamic/7", "islamic/8", "islamic/9", "islamic/10", "arabic/5", "arabic/6", "arabic/8", "arabic/9", "arabic/10"]
+APPS = ["islamic/5", "islamic/6", "islamic/7", "islamic/8", "islamic/9", "islamic/10", "arabic/5", "arabic/6", "arabic/8", "arabic/9", "arabic/10"]
 OFF = '<script src="../../shared/offline.js" defer></script>'
 
 

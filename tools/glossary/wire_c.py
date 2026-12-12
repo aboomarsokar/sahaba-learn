@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 MARK = "<!--gloss-->"
 TAGS = MARK + '<script src="glossary.js" defer></script><script src="../../shared/glossary.js" defer></script>'
-APPS = ["islamic/5", "islamic/7", "islamic/8", "islamic/9", "islamic/10", "arabic/5", "arabic/6", "arabic/8", "arabic/9", "arabic/10",
+APPS = ["islamic/5", "islamic/6", "islamic/7", "islamic/8", "islamic/9", "islamic/10", "arabic/5", "arabic/6", "arabic/8", "arabic/9", "arabic/10",
         "english/5", "english/8", "english/9", "english/10", "physics/10", "chemistry/10", "biology/10"]
 AR = re.compile(r"[ً-ٰۖ-ۭـ]")
 
