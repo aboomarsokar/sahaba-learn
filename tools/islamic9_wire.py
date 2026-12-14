@@ -1,9 +1,9 @@
-"""يربط محتوى التربية الإسلامية للصف التاسع (الفصل الثاني) بالتطبيق: islamic/9.
+"""يربط محتوى التربية الإسلامية للصف التاسع (الفصلان الأول والثاني) بالتطبيق: islamic/9.
 
 الاستعمال:   python3 tools/islamic9_wire.py
-المدخل:      islamic/9/data/u7.js … u12.js (محتوى الدروس) و u<N>.meta.json (عنوان الوحدة وأيقونتها)
-يفعل:        يملأ الفصل الثاني في data/curriculum.js، ويضيف وسوم <script> في index.html، وملفات الوحدات إلى sw.js (CORE) ثم يعيد precache.json ويرفع V.
-آمن للتكرار. الفصل الأول يبقى «قريباً» إلى أن يصل كتابه.
+المدخل:      islamic/9/data/u1.js … u12.js (محتوى الدروس) و u<N>.meta.json (عنوان الوحدة وأيقونتها)
+يفعل:        يملأ الفصلين الأول (وحدات ١–٦) والثاني (٧–١٢) في data/curriculum.js، ويضيف وسوم <script> في index.html، وملفات الوحدات إلى sw.js (CORE) ثم يعيد precache.json ويرفع V.
+آمن للتكرار.
 """
 import json
 import re
@@ -13,8 +13,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "islamic" / "9"
 
-# الفصل الثاني: وحدات ٧–١٢ ← دروس الكتاب (رقم الدرس، عنوانه، صفحة الكتاب)
+# الفصل الأول: وحدات ١–٦ والفصل الثاني: وحدات ٧–١٢ ← دروس الكتاب (رقم الدرس، عنوانه، صفحة الكتاب)
 UNITS = {
+    1: [("1-1", "الوحي", 5), ("1-2", "سورة محمد (1-11)", 10), ("1-3", "سورة محمد (12-24)", 16), ("1-4", "سورة محمد (25-38)", 22)],
+    2: [("2-5", "العقل يدعو إلى الإيمان", 31), ("2-6", "من نواقض الإيمان ونواقصه", 36), ("2-7", "نبذ الخرافات والأساطير", 41)],
+    3: [("3-8", "من أنواع الحديث (1) الصحيح", 46), ("3-9", "الضعيف والموضوع", 49), ("3-10", "الأمانة وتحريم الغش", 52)],
+    4: [("4-11", "غزوة خيبر (7هـ)", 58), ("4-12", "عمرة القضاء (7هـ)", 63), ("4-13", "من صحابة رسول الله ﷺ: جعفر بن أبي طالب", 67)],
+    5: [("5-14", "أحكام اللباس والزينة", 74), ("5-15", "الإجارة", 79), ("5-16", "اللقطة والعارية", 83)],
+    6: [("6-17", "تميّز المسلم", 89), ("6-18", "الإسلام والحضارة", 91), ("6-19", "منهج الدعوة في الإسلام", 96), ("6-20", "الوفاء بالعهد", 100)],
     7: [("7-1", "المثل في القرآن الكريم", 5), ("7-2", "سورة الكهف (32-44)", 11), ("7-3", "سورة آل عمران (45-55)", 17)],
     8: [("8-4", "العبودية والاستخلاف", 26), ("8-5", "التكليف والمسؤولية", 31), ("8-6", "التقليد الأعمى", 35)],
     9: [("9-7", "مؤلفات في الحديث الشريف", 41), ("9-8", "الحلال والحرام", 45), ("9-9", "المحافظة على البيئة", 50)],
@@ -30,16 +36,19 @@ def q(s: str) -> str:
 
 def main() -> None:
     cur = (D / "data" / "curriculum.js").read_text(encoding="utf-8")
-    units = []
-    for n, ls in UNITS.items():
-        meta = json.load(open(D / "data" / f"u{n}.meta.json", encoding="utf-8"))
-        lines = ",\n".join('          { id: %s, t: %s, p: %d }' % (q(i), q(t), p) for i, t, p in ls)
-        units.append('        { id: %d, no: %d, t: %s, ic: %s, lessons: [\n%s] }' % (n, n - 6, q(meta["t"]), q(meta["ic"]), lines))
-    new2 = "units: [\n" + ",\n".join(units) + "\n      ] }"
-    m = re.search(r'(\{ id: 2, name: "الفصل الثاني", book: "[^"]*", )units: \[[^\n]*?\] \}|(\{ id: 2, name: "الفصل الثاني", book: "[^"]*", )units: \[.*?\n      \] \}', cur, re.S)
-    assert m, "لم أجد الفصل الثاني في curriculum.js"
-    head = m.group(1) or m.group(2)
-    cur = cur[:m.start()] + head + new2 + cur[m.end():]
+    for sem, name, rng in ((1, "الفصل الأول", range(1, 7)), (2, "الفصل الثاني", range(7, 13))):
+        units = []
+        for n in rng:
+            ls = UNITS[n]
+            meta = json.load(open(D / "data" / f"u{n}.meta.json", encoding="utf-8"))
+            lines = ",\n".join('          { id: %s, t: %s, p: %d }' % (q(i), q(t), p) for i, t, p in ls)
+            units.append('        { id: %d, no: %d, t: %s, ic: %s, lessons: [\n%s] }' % (n, n - (sem - 1) * 6, q(meta["t"]), q(meta["ic"]), lines))
+        new = "units: [\n" + ",\n".join(units) + "\n      ] }"
+        pre = r'(\{ id: %d, name: "%s", book: "[^"]*", )' % (sem, name)
+        m = re.search(pre + r'units: \[\s*\] \}|' + pre + r'units: \[[^\n]*?\] \}|' + pre + r'units: \[.*?\n      \] \}', cur, re.S)
+        assert m, "لم أجد " + name + " في curriculum.js"
+        head = m.group(1) or m.group(2) or m.group(3)
+        cur = cur[:m.start()] + head + new + cur[m.end():]
     (D / "data" / "curriculum.js").write_text(cur, encoding="utf-8")
 
     idx = D / "index.html"
@@ -59,7 +68,7 @@ def main() -> None:
     subprocess.run(["python3", str(ROOT / "tools" / "gen_precache.py"), "islamic/9"], check=True, cwd=ROOT)
     subprocess.run(["python3", str(ROOT / "tools" / "islamic_mist" / "wire.py"), "9"], check=True, cwd=ROOT)   # حلقة «هيا نصحّح أخطاءنا» (آمن للتكرار)
     subprocess.run(["python3", str(ROOT / "tools" / "challenges" / "wire_ia.py"), "islamic/9"], check=True, cwd=ROOT)   # التحديات 🏆
-    print("▶ التربية الإسلامية (9): الفصل الثاني —", sum(len(v) for v in UNITS.values()), "درساً في", len(UNITS), "وحدات")
+    print("▶ التربية الإسلامية (9): الفصلان —", sum(len(v) for v in UNITS.values()), "درساً في", len(UNITS), "وحدات")
 
 
 if __name__ == "__main__":
