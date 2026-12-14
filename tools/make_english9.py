@@ -89,7 +89,7 @@ def main() -> None:
 
     # ---------- الواجهة ----------
     h = (SRC / "index.html").read_text(encoding="utf-8")
-    for a, b in (("english8", "english9"), ("lex8-", "lex9-"), ("English for Palestine 8", "English for Palestine 9"), ("Grade 8", "Grade 9"), ("الصف الثامن", "الصف التاسع"),
+    for a, b in (("english/8", "english/9"), ("english8", "english9"), ("lex8-", "lex9-"), ("English for Palestine 8", "English for Palestine 9"), ("Grade 8", "Grade 9"), ("الصف الثامن", "الصف التاسع"),
                  ("للصف الثامن", "للصف التاسع"), ("Learn Grade 8", "Learn Grade 9")):
         h = h.replace(a, b)
     old_links = re.search(r"var LINKS=\{.*?\n  \};", h, re.S)

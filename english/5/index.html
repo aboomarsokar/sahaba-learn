@@ -1396,7 +1396,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script src="../../shared/challenges_config.js"></script>
 <script src="../../shared/challenges_en.js"></script>
 <script src="../../shared/challenges.js" defer></script>
-<script>Durra.init({dir:"english/8",frames:".avatar,.av",vars:function(t){var r=document.documentElement;if(r.dataset.mode==="dark"&&!t.dark)return{};var v=t.v;return {"--bg1":v.bg2,"--bg2":v.bg,"--bg3":t.dark?v.soft:"#ffffff","--gold":v.gold,"--gold2":v.gold2,"--g3":v.pri2,"--btn1":v.gold2,"--btn2":v.gold,"--btnText":"#ffffff","--text":v.ink,"--muted":v.mut,"--word":v.pri,"--cardBd":v.bd,"--fieldBd":v.bd};}});</script>
+<script>Durra.init({dir:"english/5",frames:".avatar,.av",vars:function(t){var r=document.documentElement;if(r.dataset.mode==="dark"&&!t.dark)return{};var v=t.v;return {"--bg1":v.bg2,"--bg2":v.bg,"--bg3":t.dark?v.soft:"#ffffff","--gold":v.gold,"--gold2":v.gold2,"--g3":v.pri2,"--btn1":v.gold2,"--btn2":v.gold,"--btnText":"#ffffff","--text":v.ink,"--muted":v.mut,"--word":v.pri,"--cardBd":v.bd,"--fieldBd":v.bd};}});</script>
 <script src="data/lessons.js"></script>
 <script src="data/practice.js"></script>
 <script src="data/rulecards.js"></script>
@@ -1509,7 +1509,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   /* ملخّص الإنجازات للبوابة (إنجازاتي وشهاداتي) */
   function pubAch(){try{var done=0,tot=LESSONS_PER_UNIT.length;for(var n=1;n<=tot;n++)if(unitDone(n))done++;
     var certs=[];Object.keys(prog.lessons).forEach(function(k){var r=prog.lessons[k];if(r&&r.done){var L=findLesson(k);certs.push({t:'اللغة الإنجليزية — '+(L?(L.titleAr||L.title):k),d:''})}});
-    localStorage.setItem('sahaba-ach:english/8',JSON.stringify({pct:pct(),units:{done:done,total:tot},certs:certs,badges:[],extra:(window.EnMis&&EnMis.fixed()?['أخطاء صحّحتُها: '+EnMis.fixed()]:[]),updated:new Date().toISOString()}))}catch(e){}}
+    localStorage.setItem('sahaba-ach:english/5',JSON.stringify({pct:pct(),units:{done:done,total:tot},certs:certs,badges:[],extra:(window.EnMis&&EnMis.fixed()?['أخطاء صحّحتُها: '+EnMis.fixed()]:[]),updated:new Date().toISOString()}))}catch(e){}}
   /* ترتيب الأقسام الجديد: 0 مفردات، 1 قواعد، 2 قراءة، 3 (مخفي)، 4 ورقة عمل. التقدّم القديم يُرحَّل مرّة واحدة */
   if(!prog.v3){Object.keys(prog.lessons).forEach(function(k){var r=prog.lessons[k],o=(r.st||[]).slice();
       r.st=r.done?[true,true,true,true,true]:[!!o[0],!!(o[2]&&o[3]),!!o[1],!!(o[2]&&o[3]),false];r.cur=0;r.sub=null});
