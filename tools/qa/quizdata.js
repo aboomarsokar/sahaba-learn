@@ -1,7 +1,7 @@
 /* سلامة بيانات الأسئلة في تطبيقات القالب المشترك (math/5..9 وscience/5..9): من الصفحة نفسها (SCI) لا من ملفّات المصدر.
    لكلّ سؤال: ٤ خيارات غير فارغة ومختلفة، رقم الجواب 0..3، نصّ السؤال غير فارغ؛ لا سؤال مكرَّر (بالخيارات نفسها) داخل الدرس؛ دروس بلا أسئلة (قريباً) تُتجاوز؛ لكلّ درس ٣ مستويات. */
 const L = require('./lib.js');
-const IDS = ['math5', 'math6', 'math7', 'math8', 'math9', 'science5', 'science6', 'science7', 'science8', 'science9'];
+const IDS = ['math4', 'math5', 'math6', 'math7', 'math8', 'math9', 'science5', 'science6', 'science7', 'science8', 'science9'];
 
 async function runQuizData({ browser, origin }) {
   const out = [];

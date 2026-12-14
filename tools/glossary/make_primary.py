@@ -1,7 +1,9 @@
 """يولّد قاموس المصطلحات للخامس والسادس (علوم ورياضيات) من أسطر التعريف في نصّ الدروس نفسه:
 «- مصطلح: تعريفه» و«! مصطلح: تعريفه». لا تعريفات من خارج الكتاب.
 الاستعمال: python3 tools/glossary/make_primary.py   (يكتب sci5/sci6/math5/math6 .json في هذا المجلّد)"""
-import json, re, sys
+import json
+import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -70,6 +72,11 @@ def extract(units):
 
 def main():
     import make_pack8 as M
+    if "math4" in sys.argv[1:]:   # python3 tools/glossary/make_primary.py math4: يولّد math4.json وحده
+        g = extract(M.math4_units())
+        (ROOT / "tools" / "glossary" / "math4.json").write_text(json.dumps(g, ensure_ascii=False, indent=0), encoding="utf-8")
+        print("math4", len(g))
+        return
     from parse import parse
     import make_sci6
     got = []

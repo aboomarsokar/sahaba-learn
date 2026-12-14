@@ -43,6 +43,8 @@ SUBJ = {
                  "theme": "sci", "primary": True, "key": "sci7:st", "wid": "science", "kxid": "science7", "student": "طالب العلوم", "packT": "رزمة العلوم والحياة", "widgets": True, "pack": LINKS.get("science7"), "pre": "sci7-",
                  "books": [["كتاب العلوم والحياة — الفصل الأول", LINKS.get("science7_b1")], ["كتاب العلوم والحياة — الفصل الثاني", LINKS.get("science7_b2")]],
                  "unitsHint": "خمس وحدات من رزمة العلوم والحياة: الكائنات الحية، والذرة والتفاعلات، والحركة وقوانين نيوتن، والكثافة والضغط والمحاليل، وأجهزة الجسم والحرارة. اضغط وحدة لترى دروسها."},
+    "math4": {"dir": "math/4", "grade": "4", "gradeName": "الصف الرابع", "gradeFor": "للصف الرابع", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "primary": True,
+              "key": "math4:st", "wid": "math", "kxid": "math4", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math4"), "pre": "math4-"},
     "math5": {"dir": "math/5", "grade": "5", "gradeName": "الصف الخامس", "gradeFor": "للصف الخامس", "name": "الرياضيات", "short": "الرياضيات", "hello": "مرحباً", "unitsTitle": "الوحدات الدراسية", "theme": "math", "primary": True,
               "key": "math5:st", "wid": "math", "kxid": "math5", "student": "طالب الرياضيات", "packT": "رزمة الرياضيات", "pack": LINKS.get("math5"), "pre": "math5-",
               "books": [["كتاب الرياضيات — الفصل الأول", LINKS.get("math5_b1")], ["كتاب الرياضيات — الفصل الثاني", LINKS.get("math5_b2")]],
@@ -177,6 +179,25 @@ def math5_units() -> list:
     return units
 
 
+MATH4_SOON = [("المربّع والمستطيل (قريباً)", "tri", ["محيط المربع", "المستطيل وخواصه", "محيط المستطيل", "التحويل بين وحدات القياس"]),
+              ("الاحتمالات (قريباً)", "stat", ["التجربة العشوائية"])]
+
+
+def math4_units() -> list:
+    """وحدات رياضيات الرابع من tools/content4/math4-<1..9>.json (يولّدها tools/content4/gen_math4.py)، ثم وحدتان «قريباً» لدروس ٣٤–٣٨ التي لم تُبنَ."""
+    C4 = ROOT / "tools" / "content4"
+    ICONS = {}
+    units = []
+    for i in range(1, 10):
+        u = json.load(open(C4 / f"math4-{i}.json", encoding="utf-8"))["units"][0]
+        units.append({"title": u["title"], "ic": u["icon"], "color": "#cfe2b0", "uq": u["unit_quiz"],
+                      "lessons": [{"t": l["t"], "e": l["e"], "q": l["q"], "quiz": l["quiz"], "hints": l.get("hints", {}), **({"words": l["words"]} if l.get("words") else {})} for l in u["lessons"]]})
+    for title, ic, toc in MATH4_SOON:
+        units.append({"title": title, "ic": ic, "color": "#cfe2b0", "uq": [],
+                      "lessons": [{"t": l, "e": ["# قريباً", "سيُضاف شرح هذا الدرس وأنشطته بإذن الله."], "q": [], "quiz": [], "hints": {}} for l in toc]})
+    return units
+
+
 def math9_units() -> list:
     """وحدات رياضيات التاسع من tools/content9/math-<1a|1b|2a|2b|3a|3b|4a|4b>.json: كلّ وحدةٍ ملفّان يُدمجان، وتُبنى أسئلة الوحدة من «unit_quiz_pool» لكلٍّ منهما."""
     C9 = ROOT / "tools" / "content9"
@@ -286,7 +307,7 @@ def primary_js(sid):
     return rd("primary_art.js") + (rd("primary_bio.js") if sid == "science5" else "") + rd("primary_fx.js") + rd("primary.js")   # القراءة الصوتية (tts.js) أُزيلت من العربية/العلوم/الرياضيات
 
 
-GLOSS_FILE = {"science5": "sci5", "science6": "sci6", "math5": "math5", "math6": "math6", "science7": "sci7", "science": "sci8", "science9": "sci9", "math": "math8", "math9": "math9"}
+GLOSS_FILE = {"science5": "sci5", "science6": "sci6", "math4": "math4", "math5": "math5", "math6": "math6", "science7": "sci7", "science": "sci8", "science9": "sci9", "math": "math8", "math9": "math9"}
 
 
 def gloss_js(sid: str) -> str:
@@ -353,7 +374,7 @@ def apply_games(key: str, units: list) -> list:
 
 def build(sid: str) -> None:
     c = SUBJ[sid]
-    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math_units()
+    units = science_units() if sid == "science" else science7_units()[0] if sid == "science7" else science5_units()[0] if sid == "science5" else science9_units()[0] if sid == "science9" else math9_units() if sid == "math9" else math5_units() if sid == "math5" else math4_units() if sid == "math4" else math_units()
     cfg = {k: c.get(k, False) for k in ("widgets", "name", "hello", "unitsTitle", "unitsHint", "theme", "key", "wid", "kxid", "student", "packT", "dir", "gradeName", "gradeFor", "primary", "tts")}
     units = apply_games(sid, apply_acts(sid, units))
     imgs, imgsrc = cell_imgs(c)
@@ -382,7 +403,7 @@ def build(sid: str) -> None:
         "background_color": "#FAF6EB", "theme_color": "#0a5230",
         "icons": [{"src": "../../shared/icons/portal-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                   {"src": "../../shared/icons/portal-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v27", "science": "v28", "science9": "v28", "science5": "v27", "math5": "v24", "math": "v25", "math9": "v24"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
+    (out / "sw.js").write_text(SW.replace("sci8-", c["pre"]).replace("العلوم العامة", c["name"]).replace('P + "v4"', 'P + "%s"' % ({"science7": "v27", "science": "v28", "science9": "v28", "science5": "v27", "math5": "v24", "math4": "v1", "math": "v25", "math9": "v24"}.get(sid) or ("v7" if imgs else "v4"))), encoding="utf-8")
     files = ["./index.html", "./manifest.webmanifest", "../../shared/durra.js", "../../shared/wisdom.js", "../../shared/intro.js", "../../shared/kinex.jpg",
              "../../shared/update-notify.js", "../../shared/challenges_config.js", "../../shared/challenges.js", "../../shared/offline.js", "../../shared/motion.js", "../../shared/games.js", "../../shared/fonts/IBMPlexSansArabic-Regular.woff2", "../../shared/fonts/IBMPlexSansArabic-Bold.woff2",
              "../../shared/icons/portal-192.png", "../../shared/icons/portal-512.png"] + [] + [f"./images/{n}.webp" for n in sorted(set(imgs.values()))]

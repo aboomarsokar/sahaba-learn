@@ -2,7 +2,7 @@
    ثم يفتح أول وحدةٍ وأول درس ويتأكّد من ظهور محتوى. يفشل عند pageerror أو console.error غير مسموح أو 404 لملفٍّ محلي. */
 const L = require('./lib.js');
 
-const TEMPLATE = new Set(['math5', 'math6', 'math7', 'math8', 'math9', 'science5', 'science6', 'science7', 'science8', 'science9']);
+const TEMPLATE = new Set(['math4', 'math5', 'math6', 'math7', 'math8', 'math9', 'science5', 'science6', 'science7', 'science8', 'science9']);
 const PCB = new Set(['physics10', 'chemistry10', 'biology10']);
 const textLen = p => p.evaluate(() => document.body.innerText.length);
 const sleep = (p, ms) => p.waitForTimeout(ms);

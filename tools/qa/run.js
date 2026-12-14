@@ -61,6 +61,7 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
     if (want('unit') !== false) { add('tools/tts_data/test_fix.js', 'node', ['tools/tts_data/test_fix.js']); add('tools/check_islamic.js', 'node', ['tools/check_islamic.js']); }
     if (!FAST || want('content')) {
       add('tools/content5/check_math5.py', 'python3', ['tools/content5/check_math5.py']);
+      add('tools/content4/check_math4.py', 'python3', ['tools/content4/check_math4.py']);
       add('tools/content6/check_math6.py', 'python3', ['tools/content6/check_math6.py']);
       for (const s of ['physics', 'chemistry', 'biology']) add('tools/content8/' + s + '.json', 'python3', ['tools/content8/check.py', 'tools/content8/' + s + '.json']);
       for (const s of ['a', 'b', 'c', 'd']) add('tools/content8/math-' + s + '.json', 'python3', ['tools/content8/check.py', 'tools/content8/math-' + s + '.json', '--part']);

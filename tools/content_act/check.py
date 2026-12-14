@@ -45,7 +45,7 @@ def units_of(key):
         import make_math6
         M.math_units = _o   # make_math6 يستبدلها عند الاستيراد
         return make_math6.math6_units()
-    return {"math5": M.math5_units, "math": M.math_units, "math9": M.math9_units, "science5": lambda: M.science5_units()[0], "science7": lambda: M.science7_units()[0], "science": M.science_units, "science9": lambda: M.science9_units()[0]}[key]()
+    return {"math4": M.math4_units, "math5": M.math5_units, "math": M.math_units, "math9": M.math9_units, "science5": lambda: M.science5_units()[0], "science7": lambda: M.science7_units()[0], "science": M.science_units, "science9": lambda: M.science9_units()[0]}[key]()
 
 
 def stem(w):
