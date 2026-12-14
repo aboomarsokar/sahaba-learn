@@ -67,6 +67,7 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
       for (const s of ['u1a', 'u1b', 'u2']) add('tools/content9/' + s + '.json', 'python3', ['tools/content9/check.py', 'tools/content9/' + s + '.json', '--part']);
       for (const s of ['1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b']) add('tools/content9/math-' + s + '.json', 'python3', ['tools/content9/check_math.py', 'tools/content9/math-' + s + '.json']);
       add('tools/content_a5/check.py', 'python3', ['tools/content_a5/check.py']);
+      add('tools/content_a7/check.py', 'python3', ['tools/content_a7/check.py']);
       add('tools/content_cell/check.py', 'python3', ['tools/content_cell/check.py']);
       add('tools/content_e5/check_e5.py', 'python3', ['tools/content_e5/check_e5.py']);
       add('tools/content_e6/check_e6.py', 'python3', ['tools/content_e6/check_e6.py']);

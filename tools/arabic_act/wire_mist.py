@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-GRADES = {"5": "الخامس", "6": "السادس", "8": "الثامن", "9": "التاسع", "10": "العاشر"}
+GRADES = {"5": "الخامس", "6": "السادس", "7": "السابع", "8": "الثامن", "9": "التاسع", "10": "العاشر"}
 MARK, MARK_END = "/*mist-ar*/", "/*mist-ar-end*/"
 ACT_END = "/*act-ar-end*/"
 
