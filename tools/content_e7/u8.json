@@ -1,0 +1,852 @@
+{
+ "n": 8,
+ "title": "التكنولوجيا",
+ "titleEn": "Technology",
+ "lesson": {
+  "id": "8-1",
+  "title": "Technology",
+  "titleAr": "التكنولوجيا",
+  "vocab": [
+   {
+    "en": "century",
+    "ar": "قرن",
+    "em": "📅",
+    "ex": "This century will end in the year 2099.",
+    "exAr": "سينتهي هذا القرن في السنة ٢٠٩٩."
+   },
+   {
+    "en": "children",
+    "ar": "أطفال",
+    "em": "🧒",
+    "ex": "How will technology change the life of children?",
+    "exAr": "كيف ستغيّر التكنولوجيا حياة الأطفال؟"
+   },
+   {
+    "en": "decade",
+    "ar": "عقد (١٠ سنوات)",
+    "em": "🔟",
+    "ex": "In the next decades they will use computers more and more.",
+    "exAr": "في العقود القادمة سيستعملون الحواسيب أكثر فأكثر."
+   },
+   {
+    "en": "hang",
+    "ar": "يعلّق",
+    "em": "🖼️",
+    "ex": "Today large thin TVs hang on walls.",
+    "exAr": "اليوم تُعلَّق أجهزة التلفاز الكبيرة الرفيعة على الجدران."
+   },
+   {
+    "en": "large",
+    "ar": "كبير",
+    "em": "🔲",
+    "ex": "Large thin TVs hang on walls.",
+    "exAr": "أجهزة التلفاز الكبيرة الرفيعة تُعلَّق على الجدران."
+   },
+   {
+    "en": "life",
+    "ar": "حياة",
+    "em": "🌱",
+    "ex": "Technology has changed our life.",
+    "exAr": "غيّرت التكنولوجيا حياتنا."
+   },
+   {
+    "en": "program",
+    "ar": "يبرمج",
+    "em": "⌨️",
+    "ex": "Teachers will only program the computers.",
+    "exAr": "سيقتصر عمل المعلّمين على برمجة الحواسيب."
+   },
+   {
+    "en": "laptop",
+    "ar": "حاسوب محمول",
+    "em": "💻",
+    "ex": "They will take a small laptop with them all day.",
+    "exAr": "سيأخذون معهم حاسوباً محمولاً صغيراً طوال اليوم."
+   },
+   {
+    "en": "pump",
+    "ar": "مضخّة",
+    "em": "⛽",
+    "ex": "We used a pump to move water.",
+    "exAr": "استعملنا مضخّة لنقل الماء."
+   },
+   {
+    "en": "machine",
+    "ar": "آلة",
+    "em": "⚙️",
+    "ex": "We use this machine to make ice cream.",
+    "exAr": "نستعمل هذه الآلة لصنع المثلّجات."
+   },
+   {
+    "en": "radio",
+    "ar": "مذياع",
+    "em": "📻",
+    "ex": "The radio is a machine that brings us news.",
+    "exAr": "المذياع آلة تنقل لنا الأخبار."
+   },
+   {
+    "en": "find out",
+    "ar": "يكتشف / يعرف",
+    "em": "🔍",
+    "ex": "The teacher wants the children to find out what they knew.",
+    "exAr": "يريد المعلّم أن يكتشف الأطفال ما كانوا يعرفونه."
+   }
+  ],
+  "reading": {
+   "title": "Technology: today and tomorrow",
+   "paras": [
+    {
+     "en": "Technology has changed how we live. Today large thin TVs hang on walls. Computers sit on desks at home, school and work and in many other places. In cars, a box can speak to the driver to tell him where to go.",
+     "ar": "غيّرت التكنولوجيا طريقة عيشنا. اليوم تُعلَّق أجهزة تلفاز كبيرة رفيعة على الجدران. وتوضع الحواسيب على المكاتب في البيت والمدرسة والعمل وأماكن أخرى كثيرة. وفي السيّارات يستطيع صندوق أن يكلّم السائق ليخبره أين يذهب."
+    },
+    {
+     "en": "We can use our mobile phones to listen to music, take photos, watch TV or films, use the internet and to send text messages to each other – oh, yes, and talk to people! So what about the future? How will technology change the life of children?",
+     "ar": "نستطيع استعمال هواتفنا المحمولة للاستماع إلى الموسيقى والتقاط الصور ومشاهدة التلفاز أو الأفلام واستعمال الإنترنت وإرسال الرسائل النصّية لبعضنا، ونعم، وللتحدّث إلى الناس! فماذا عن المستقبل؟ كيف ستغيّر التكنولوجيا حياة الأطفال؟"
+    },
+    {
+     "en": "One thing we can be sure about – there will be many more computers. Schools use computers now but in the next decades they will use them more and more. Some people say all children will have one on their desk. Or perhaps they will take a small laptop with them all day.",
+     "ar": "هناك أمر يمكننا أن نكون متأكّدين منه: ستكون هناك حواسيب أكثر بكثير. تستعمل المدارس الحواسيب الآن لكنّها في العقود القادمة ستستعملها أكثر فأكثر. يقول بعض الناس إنّ كلّ طفل سيكون له حاسوب على مكتبه. أو ربّما سيأخذون معهم حاسوباً محمولاً صغيراً طوال اليوم."
+    },
+    {
+     "en": "And what about next century? Some scientists say there will be no schools. Children will stay at home and have their lessons on computers. Teachers will not teach – they will only program the computers.",
+     "ar": "وماذا عن القرن القادم؟ يقول بعض العلماء إنّه لن تكون هناك مدارس. سيبقى الأطفال في البيت ويتلقّون دروسهم على الحواسيب. ولن يعلّم المعلّمون، بل سيبرمجون الحواسيب فقط."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where can we find computers?",
+     "o": [
+      "Only at home",
+      "In many different places",
+      "Only in schools"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can a box in a car do?",
+     "o": [
+      "Speak to the driver",
+      "Drive the car",
+      "Make music only"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How will children learn when there are no schools?",
+     "o": [
+      "In the street",
+      "From TV only",
+      "On computers at home"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What will teachers do when there are no schools?",
+     "o": [
+      "Teach in the park",
+      "Stay at home",
+      "Program the computers"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which sentence says what will happen in the next decades?",
+     "o": [
+      "There will be more computers in schools.",
+      "There will be no computers.",
+      "Children will stop learning."
+     ],
+     "a": 0
+    },
+    {
+     "tf": false,
+     "q": "Today people only use their mobile phones to talk to each other."
+    },
+    {
+     "tf": true,
+     "q": "Some scientists say there will be no schools next century."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Reporting what people say",
+    "titleAr": "نقل أقوال الناس",
+    "explain": "نقول <b>Name says …</b> وننقل كلام الشخص: <b>I</b> تتحوّل إلى <b>he / she</b> و<b>we</b> تتحوّل إلى <b>they</b>. ونقول: <b>Scientists say they think …</b>",
+    "form": "Name says + he / she / they + …",
+    "examples": [
+     {
+      "en": "Hani says **he** has a new computer.",
+      "ar": "يقول هاني إنّ لديه حاسوباً جديداً."
+     },
+     {
+      "en": "Jana says **she** isn’t good at science.",
+      "ar": "تقول جنى إنّها ليست جيّدة في العلوم."
+     },
+     {
+      "en": "Some scientists say **they** think there will be no schools.",
+      "ar": "يقول بعض العلماء إنّهم يظنّون أنّه لن تكون هناك مدارس."
+     },
+     {
+      "en": "My uncle says **he** has a new phone.",
+      "ar": "يقول عمّي إنّ لديه هاتفاً جديداً."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Huda: “I have a new laptop.” → Huda says ___ a new laptop.",
+      "o": [
+       "I have",
+       "she has",
+       "we have"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Omar: “I don’t feel tired.” → Omar says ___ doesn’t feel tired.",
+      "o": [
+       "I",
+       "he",
+       "they"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Scientists: “We think …” → Scientists say ___ think … (they)",
+      "a": [
+       "they"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Hani",
+       "says",
+       "he",
+       "has",
+       "a",
+       "new",
+       "computer."
+      ]
+     },
+     {
+      "q": "Which report of my sister’s words is right?",
+      "o": [
+       "My sister says I am good at science.",
+       "My sister say she good at science.",
+       "My sister says she is good at science."
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Predictions with will",
+    "titleAr": "التوقّعات بـ will",
+    "explain": "نستعمل <b>will + verb</b> للحديث عمّا <b>سيحدث في المستقبل</b>، وننفي بـ <b>will not / won’t</b>.",
+    "form": "Subject + will + verb",
+    "examples": [
+     {
+      "en": "There **will be** many more computers.",
+      "ar": "ستكون هناك حواسيب أكثر بكثير."
+     },
+     {
+      "en": "Children **will stay** at home.",
+      "ar": "سيبقى الأطفال في البيت."
+     },
+     {
+      "en": "Teachers **will not teach**.",
+      "ar": "لن يعلّم المعلّمون."
+     },
+     {
+      "en": "Schools **will use** computers more and more.",
+      "ar": "ستستعمل المدارس الحواسيب أكثر فأكثر."
+     }
+    ],
+    "questions": [
+     {
+      "q": "In the next decades schools ___ computers more.",
+      "o": [
+       "will use",
+       "uses",
+       "used"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Teachers ___ teach – they will program the computers.",
+      "o": [
+       "not will",
+       "will not",
+       "won"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "There ___ be many more computers. (will)",
+      "a": [
+       "will"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Children",
+       "will",
+       "stay",
+       "at",
+       "home."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "‘Will’ is used for the future."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "century",
+      "قرن"
+     ],
+     [
+      "decade",
+      "عقد"
+     ],
+     [
+      "laptop",
+      "حاسوب محمول"
+     ],
+     [
+      "machine",
+      "آلة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة hang؟",
+    "o": [
+     "يعلّق",
+     "يبرمج",
+     "يكتشف"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Computers sit on desks at home, school and work.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "In cars, a box tells the driver nothing.",
+    "why": "في السيّارات يستطيع صندوق أن يكلّم السائق.",
+    "lv": "easy"
+   },
+   {
+    "q": "A pump is used to move ___.",
+    "o": [
+     "phones",
+     "TVs",
+     "water"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Teachers will only ___ the computers. (program)",
+    "a": [
+     "program"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "This ___ will end in the year 2099.",
+    "o": [
+     "laptop",
+     "radio",
+     "century"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Today",
+     "large",
+     "thin",
+     "TVs",
+     "hang",
+     "on",
+     "walls."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Hani says ___ has a new computer.",
+    "o": [
+     "he",
+     "I",
+     "we"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Some people ___ all children will have a computer. (say)",
+    "a": [
+     "say"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Choose the sentence about the future:",
+    "o": [
+     "There were no schools.",
+     "There will be no schools.",
+     "There are no schools."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Children",
+     "will",
+     "have",
+     "their",
+     "lessons",
+     "on",
+     "computers."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Teachers ___ teach – they will only program. (will not)",
+    "a": [
+     "will not",
+     "won’t"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "‘Find out’ means ___.",
+    "o": [
+     "يعلّق",
+     "يكتشف",
+     "يبرمج"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "We use ‘I’ when we report what Jana says.",
+    "why": "ننقل بـ she لا بـ I.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "8-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|says} to report what someone says.",
+    "useAr": "نستعمل {t|says} لننقل ما يقوله شخص.",
+    "signals": [
+     "says",
+     "say"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Name} + {t|says} + {v|he / she / they}",
+    "examples": [
+     {
+      "en": "Jana {t|says} {v|she} isn’t good at science.",
+      "ar": "تقول جنى إنّها ليست جيّدة في العلوم."
+     }
+    ],
+    "tip": "I → he / she، we → they."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|People} + {t|say} + {v|they}",
+    "examples": [
+     {
+      "en": "Some people {t|say} {v|they} will have a laptop.",
+      "ar": "يقول بعض الناس إنّهم سيحصلون على حاسوب."
+     }
+    ],
+    "tip": "مع الجمع نستعمل say."
+   }
+  ],
+  "8-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|will} for predictions about the future.",
+    "useAr": "نستعمل {t|will} لتوقّعات المستقبل.",
+    "signals": [
+     "next century",
+     "in the next decades",
+     "tomorrow"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|will} + {v|verb}",
+    "examples": [
+     {
+      "en": "There {t|will} {v|be} more computers.",
+      "ar": "ستكون هناك حواسيب أكثر."
+     },
+     {
+      "en": "Children {t|will} {v|stay} at home.",
+      "ar": "سيبقى الأطفال في البيت."
+     }
+    ],
+    "tip": "الفعل بعد will في أصله."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|will not / won’t} + {v|verb}",
+    "examples": [
+     {
+      "en": "Teachers {n|will not} {v|teach}.",
+      "ar": "لن يعلّم المعلّمون."
+     }
+    ],
+    "tip": "won’t = will not."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Will} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Will} children {v|stay} at home?",
+      "ar": "هل سيبقى الأطفال في البيت؟"
+     }
+    ],
+    "tip": "Yes, they will. / No, they won’t."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 8,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "We used a ___ to move water.",
+      "o": [
+       "radio",
+       "century",
+       "pump"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "You can ___ this picture on the classroom wall. (hang)",
+      "a": [
+       "hang"
+      ]
+     },
+     {
+      "q": "We use this ___ to make ice cream.",
+      "o": [
+       "machine",
+       "decade",
+       "pump"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "This ___ will end in the year 2099. (century)",
+      "a": [
+       "century"
+      ]
+     },
+     {
+      "q": "A group of ten years is a ___.",
+      "o": [
+       "century",
+       "decade",
+       "life"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A ___ is a small computer you can carry.",
+      "o": [
+       "laptop",
+       "pump",
+       "wall"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Huda says ___ has a new laptop.",
+      "o": [
+       "I",
+       "they",
+       "she"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Omar says ___ doesn’t feel tired of working on the computer.",
+      "o": [
+       "I",
+       "we",
+       "he"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Scientists say ___ think there will be no schools. (they)",
+      "a": [
+       "they"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Scientists",
+       "say",
+       "there",
+       "will",
+       "be",
+       "no",
+       "schools."
+      ]
+     },
+     {
+      "q": "There ___ be many more computers.",
+      "o": [
+       "will",
+       "are",
+       "does"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Children will stay at home and ___ lessons on computers. (have)",
+      "a": [
+       "have"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What can we do with mobile phones?",
+      "o": [
+       "Only talk to people",
+       "Take photos and send text messages",
+       "Nothing"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Schools will use computers more and more."
+     },
+     {
+      "type": "type",
+      "q": "Some people say all children will have one on their ___. (desk)",
+      "a": [
+       "desk"
+      ]
+     },
+     {
+      "q": "Who will only program the computers?",
+      "o": [
+       "Parents",
+       "Teachers",
+       "Children"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "التكنولوجيا",
+  "titleEn": "Technology",
+  "intro": "في هذه الوحدة تقرأ كيف غيّرت التكنولوجيا حياتنا وكيف قد تغيّر المدارس في المستقبل، وتتعلّم كلمات مثل century وdecade وprogram، وتنقل أقوال الناس بـ says وتتوقّع المستقبل بـ will.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «decade»?",
+    "qAr": "ما هو العقد decade؟",
+    "a": "A **decade** is ten years.",
+    "aAr": "العقد عشر سنوات.",
+    "ex": [
+     [
+      "In the next decades …",
+      "في العقود القادمة …"
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «century»?",
+    "qAr": "ما هو القرن century؟",
+    "a": "A **century** is a hundred years.",
+    "aAr": "القرن مئة سنة.",
+    "ex": [
+     [
+      "This century will end in 2099.",
+      "سينتهي هذا القرن في ٢٠٩٩."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «program» mean?",
+    "qAr": "ما معنى program؟",
+    "a": "To **program** a computer is to give it instructions.",
+    "aAr": "أن تبرمج الحاسوب أي أن تعطيه تعليمات.",
+    "ex": [
+     [
+      "Teachers will program the computers.",
+      "سيبرمج المعلّمون الحواسيب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we report what someone says?",
+    "qAr": "كيف ننقل ما يقوله شخص؟",
+    "a": "Use **Name says + he / she / they**.",
+    "aAr": "نستعمل Name says + he / she / they.",
+    "ex": [
+     [
+      "Hani says he has a new computer.",
+      "يقول هاني إنّ لديه حاسوباً جديداً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «I» change to in reported speech?",
+    "qAr": "إلى ماذا تتحوّل I عند النقل؟",
+    "a": "It changes to **he** or **she**.",
+    "aAr": "تتحوّل إلى he أو she.",
+    "ex": [
+     [
+      "Jana says she isn’t good at science.",
+      "تقول جنى إنّها ليست جيّدة في العلوم."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we talk about the future?",
+    "qAr": "كيف نتحدّث عن المستقبل؟",
+    "a": "Use **will + verb**.",
+    "aAr": "نستعمل will + فعل.",
+    "ex": [
+     [
+      "There will be many more computers.",
+      "ستكون حواسيب أكثر."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How has technology changed our life?",
+    "qAr": "كيف غيّرت التكنولوجيا حياتنا؟",
+    "a": "We use computers, mobile phones and large thin TVs.",
+    "aAr": "نستعمل الحواسيب والهواتف المحمولة والتلفاز الكبير الرفيع.",
+    "ex": [
+     [
+      "Computers sit on desks.",
+      "توضع الحواسيب على المكاتب."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What do some scientists say about next century?",
+    "qAr": "ماذا يقول بعض العلماء عن القرن القادم؟",
+    "a": "There will be **no schools**.",
+    "aAr": "لن تكون هناك مدارس.",
+    "ex": [
+     [
+      "Children will stay at home.",
+      "سيبقى الأطفال في البيت."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can you start a report about the future?",
+    "qAr": "كيف تبدأ تقريراً عن المستقبل؟",
+    "a": "Start **We all say …**",
+    "aAr": "نبدأ بـ We all say …",
+    "ex": [
+     [
+      "We all say there will be more computers.",
+      "نقول جميعاً إنّه ستكون هناك حواسيب أكثر."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask a friend about phones?",
+    "qAr": "كيف تسأل صديقاً عن الهاتف؟",
+    "a": "Ask **Do you have a mobile phone?**",
+    "aAr": "اسأل Do you have a mobile phone?",
+    "ex": [
+     [
+      "Yes, I do. / No, I don’t.",
+      "نعم. / لا."
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -70,6 +70,7 @@ const lastLine = r => ((r.stdout || '') + (r.stderr || '')).trim().split('\n').f
       add('tools/content_cell/check.py', 'python3', ['tools/content_cell/check.py']);
       add('tools/content_e5/check_e5.py', 'python3', ['tools/content_e5/check_e5.py']);
       add('tools/content_e6/check_e6.py', 'python3', ['tools/content_e6/check_e6.py']);
+      add('tools/content_e7/check_e7.py', 'python3', ['tools/content_e7/check_e7.py']);
       add('tools/content_i5/check.js', 'node', ['tools/content_i5/check.js']);
     }
     for (const [name, cmd, a] of jobs) {

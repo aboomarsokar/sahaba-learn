@@ -1,0 +1,900 @@
+{
+ "n": 1,
+ "title": "أهلاً ومرحباً",
+ "titleEn": "Oh, hello!",
+ "lesson": {
+  "id": "1-1",
+  "title": "Oh, hello!",
+  "titleAr": "أهلاً ومرحباً",
+  "vocab": [
+   {
+    "en": "hug",
+    "ar": "يعانق",
+    "em": "🤗",
+    "ex": "In some countries people always kiss and hug their friends.",
+    "exAr": "في بعض البلدان يقبّل الناس أصدقاءهم ويعانقونهم دائماً."
+   },
+   {
+    "en": "kiss",
+    "ar": "يقبّل",
+    "em": "😘",
+    "ex": "When I meet my best friend I always give her a kiss.",
+    "exAr": "حين ألقى صديقتي المقرّبة أعطيها قبلة دائماً."
+   },
+   {
+    "en": "often",
+    "ar": "غالباً",
+    "em": "🔁",
+    "ex": "Young people don’t often shake hands.",
+    "exAr": "الشباب لا يصافحون غالباً."
+   },
+   {
+    "en": "perhaps",
+    "ar": "ربّما",
+    "em": "🤔",
+    "ex": "Perhaps my friend is happy to see me.",
+    "exAr": "ربّما صديقي سعيد برؤيتي."
+   },
+   {
+    "en": "pleased",
+    "ar": "مسرور",
+    "em": "😊",
+    "ex": "You can say ‘pleased to meet you’.",
+    "exAr": "يمكنك أن تقول «مسرور بلقائك»."
+   },
+   {
+    "en": "smile",
+    "ar": "يبتسم",
+    "em": "🙂",
+    "ex": "I usually smile when I meet new people.",
+    "exAr": "أبتسم عادةً حين ألقى أشخاصاً جدداً."
+   },
+   {
+    "en": "surprised",
+    "ar": "متفاجئ",
+    "em": "😲",
+    "ex": "I’m really surprised to see you here!",
+    "exAr": "أنا متفاجئ حقّاً برؤيتك هنا!"
+   },
+   {
+    "en": "bored",
+    "ar": "يشعر بالملل",
+    "em": "🥱",
+    "ex": "I’m bored, the film is very long.",
+    "exAr": "أشعر بالملل، الفيلم طويل جدّاً."
+   },
+   {
+    "en": "bow",
+    "ar": "ينحني",
+    "em": "🙇",
+    "ex": "People often bow or nod when they meet new people.",
+    "exAr": "غالباً ينحني الناس أو يومئون برؤوسهم حين يلاقون أشخاصاً جدداً."
+   },
+   {
+    "en": "fold",
+    "ar": "يعقد / يطوي",
+    "em": "🙅",
+    "ex": "If you fold your arms, you can look bored.",
+    "exAr": "إن عقدتَ ذراعيك فقد تبدو ضجراً."
+   },
+   {
+    "en": "arms",
+    "ar": "ذراعان",
+    "em": "💪",
+    "ex": "Folding your arms will make you look bored.",
+    "exAr": "عقد ذراعيك يجعلك تبدو ضجراً."
+   },
+   {
+    "en": "important",
+    "ar": "مهمّ",
+    "em": "⭐",
+    "ex": "Body language is important when you meet someone.",
+    "exAr": "لغة الجسد مهمّة حين تلاقي أحداً."
+   },
+   {
+    "en": "nod",
+    "ar": "يومئ برأسه",
+    "em": "🙆",
+    "ex": "In some countries, people nod when they meet new people.",
+    "exAr": "في بعض البلدان يومئ الناس برؤوسهم حين يلاقون أشخاصاً جدداً."
+   },
+   {
+    "en": "shake hands",
+    "ar": "يصافح",
+    "em": "🤝",
+    "ex": "Men often shake hands and women sometimes do too.",
+    "exAr": "الرجال غالباً يتصافحون والنساء أحياناً كذلك."
+   },
+   {
+    "en": "upset",
+    "ar": "منزعج / حزين",
+    "em": "😢",
+    "ex": "Ali is crying, he must be upset.",
+    "exAr": "عليّ يبكي، لا بدّ أنّه حزين."
+   },
+   {
+    "en": "way",
+    "ar": "طريقة",
+    "em": "🛤️",
+    "ex": "A smile is the best way to say hello in any language!",
+    "exAr": "الابتسامة أفضل طريقة لقول مرحباً بأيّ لغة!"
+   }
+  ],
+  "reading": {
+   "title": "Saying hello around the world",
+   "paras": [
+    {
+     "en": "Men often shake hands and women sometimes do too. In the UK, men don’t often shake hands when they meet friends but they always do when they meet new people. Do you sometimes shake hands with new people?",
+     "ar": "غالباً يتصافح الرجال وتفعل النساء ذلك أحياناً أيضاً. في بريطانيا لا يتصافح الرجال غالباً حين يلاقون أصدقاءهم لكنّهم يفعلون ذلك دائماً حين يلاقون أشخاصاً جدداً. هل تصافح أحياناً أشخاصاً جدداً؟"
+    },
+    {
+     "en": "In some countries, they never shake hands. They don’t usually touch and they can be upset if you touch them. In those countries, people often bow or nod when they meet new people.",
+     "ar": "في بعض البلدان لا يتصافحون أبداً. لا يلمسون بعضهم عادةً وقد ينزعجون إن لمستهم. في تلك البلدان غالباً ينحني الناس أو يومئون برؤوسهم حين يلاقون أشخاصاً جدداً."
+    },
+    {
+     "en": "Mr. Lee: Mr. Angchuang! Nice to see you again! How are you? Mr. Angchuang: It’s great to see you again too. I’m not too bad. How are you? Mr. Lee: Very well, thank you. You must come and visit some time. Mr. Angchuang: I’d like that, thank you.",
+     "ar": "السيّد لي: سيّد أنغتشوانغ! سعيد برؤيتك مجدّداً! كيف حالك؟ السيّد أنغتشوانغ: من الرائع أن أراك مجدّداً أنت أيضاً. لستُ بحال سيّئة. كيف حالك؟ السيّد لي: بخير جدّاً، شكراً. يجب أن تأتي لزيارتنا في وقتٍ ما. السيّد أنغتشوانغ: يسعدني ذلك، شكراً."
+    },
+    {
+     "en": "Body language is important when you meet someone. Folding your arms or not smiling will make you look bored. Not looking at the other person can make you look bored too. A smile is always very important. It’s the best way to say hello in any language!",
+     "ar": "لغة الجسد مهمّة حين تلاقي أحداً. عقد ذراعيك أو عدم الابتسام يجعلك تبدو ضجراً. وعدم النظر إلى الشخص الآخر قد يجعلك تبدو ضجراً أيضاً. الابتسامة مهمّة جدّاً دائماً. إنّها أفضل طريقة لقول مرحباً بأيّ لغة!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "In the UK, when do men always shake hands?",
+     "o": [
+      "When they meet friends.",
+      "When they meet new people.",
+      "When they say goodbye."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can happen if you touch people in some countries?",
+     "o": [
+      "They can be upset.",
+      "They always shake hands.",
+      "They always smile."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do people often do in those countries?",
+     "o": [
+      "They kiss their friends.",
+      "They fold their arms.",
+      "They bow or nod."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What can make you look bored?",
+     "o": [
+      "Smiling",
+      "Shaking hands",
+      "Folding your arms"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Mr. Lee say to Mr. Angchuang at the end?",
+     "o": [
+      "You must come and visit some time.",
+      "Please sit down.",
+      "Go home now."
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "A smile is always very important."
+    },
+    {
+     "tf": false,
+     "q": "In the UK, men never shake hands with new people."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Adverbs of frequency",
+    "titleAr": "ظروف التكرار",
+    "explain": "نستعمل <b>always, usually, often, sometimes, never</b> لنقول <b>كم مرّة</b> يحدث الشيء. نضعها <b>بعد</b> am / is / are لكن <b>قبل</b> الأفعال الأخرى.",
+    "form": "Subject + adverb + verb  |  Subject + be + adverb",
+    "examples": [
+     {
+      "en": "I **usually** smile when I meet new people.",
+      "ar": "أبتسم عادةً حين ألقى أشخاصاً جدداً."
+     },
+     {
+      "en": "She **sometimes** hugs her friends.",
+      "ar": "تعانق صديقاتها أحياناً."
+     },
+     {
+      "en": "I am **often** quiet when I meet new people.",
+      "ar": "أكون هادئاً غالباً حين ألقى أشخاصاً جدداً."
+     },
+     {
+      "en": "They aren’t **usually** happy to meet new people.",
+      "ar": "ليسوا سعداء عادةً بلقاء أشخاص جدد."
+     }
+    ],
+    "questions": [
+     {
+      "q": "He ___ in the park on Fridays.",
+      "o": [
+       "often plays",
+       "plays often",
+       "often play"
+      ],
+      "a": 0
+     },
+     {
+      "q": "She is ___ late for school.",
+      "o": [
+       "never is",
+       "never",
+       "is never"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "We ___ kiss our friends. (always)",
+      "a": [
+       "always"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "usually",
+       "go",
+       "to",
+       "school",
+       "by",
+       "bus."
+      ]
+     },
+     {
+      "q": "Which sentence is correct?",
+      "o": [
+       "I smile always at my friends.",
+       "Always I smile at my friends.",
+       "I always smile at my friends."
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Question mark and full stop",
+    "titleAr": "علامة الاستفهام والنقطة",
+    "explain": "كل <b>سؤال</b> ينتهي بعلامة استفهام <b>?</b> وكل <b>جملة خبرية</b> تنتهي بنقطة <b>.</b> ونبدأ كل جملة بحرف كبير.",
+    "form": "Statement.  |  Question?",
+    "examples": [
+     {
+      "en": "Do you often see your cousin**?**",
+      "ar": "هل ترى ابن عمّك كثيراً؟"
+     },
+     {
+      "en": "I always stay with him in the summer**.**",
+      "ar": "أبقى معه دائماً في الصيف."
+     },
+     {
+      "en": "How do you usually go to school**?**",
+      "ar": "كيف تذهب إلى المدرسة عادةً؟"
+     },
+     {
+      "en": "I usually go by bus**.**",
+      "ar": "أذهب عادةً بالحافلة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "How do we end a question?",
+      "o": [
+       "With a full stop",
+       "With a question mark",
+       "With a comma"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How do we end a sentence that is not a question?",
+      "o": [
+       "With a full stop",
+       "With a question mark",
+       "With a capital letter"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Write the mark at the end of ‘Where do you live’: ___",
+      "a": [
+       "?"
+      ]
+     },
+     {
+      "tf": true,
+      "q": "A question ends with a question mark."
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "How",
+       "often",
+       "do",
+       "you",
+       "see",
+       "your",
+       "grandparents?"
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "hug",
+      "يعانق"
+     ],
+     [
+      "smile",
+      "يبتسم"
+     ],
+     [
+      "bow",
+      "ينحني"
+     ],
+     [
+      "nod",
+      "يومئ برأسه"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة upset؟",
+    "o": [
+     "مسرور",
+     "مهمّ",
+     "منزعج / حزين"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "People in some countries bow or nod when they meet new people.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Folding your arms makes you look happy.",
+    "why": "عقد الذراعين يجعلك تبدو ضجراً.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Perhaps’ means ___.",
+    "o": [
+     "دائماً",
+     "أبداً",
+     "ربّما"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "A smile is the best ___ to say hello.",
+    "a": [
+     "way"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "She ___ hugs her friends. (sometimes)",
+    "o": [
+     "sometimes",
+     "is sometimes",
+     "does sometimes"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Young",
+     "people",
+     "don’t",
+     "often",
+     "shake",
+     "hands."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The word for the opposite of «always» is ___.",
+    "o": [
+     "often",
+     "never",
+     "usually"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "I’m really ___ to see you here! (surprised / pleased)",
+    "a": [
+     "surprised",
+     "pleased"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Choose the correct sentence:",
+    "o": [
+     "He never is bored.",
+     "He is never bored.",
+     "Never he is bored."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "What",
+     "do",
+     "you",
+     "usually",
+     "do",
+     "when",
+     "you",
+     "meet",
+     "a",
+     "friend?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "The plural of «woman» is ___.",
+    "a": [
+     "women"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Which is true about body language?",
+    "o": [
+     "You should always fold your arms.",
+     "Never look at the other person.",
+     "A smile is the best way to say hello."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "In the UK, men always shake hands with friends.",
+    "why": "في بريطانيا لا يتصافح الرجال غالباً مع الأصدقاء.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "1-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|adverbs of frequency} to say how often something happens.",
+    "useAr": "نستعمل {t|ظروف التكرار} لنقول كم مرّة يحدث الشيء.",
+    "signals": [
+     "always",
+     "usually",
+     "often",
+     "sometimes",
+     "never"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|adverb} + {v|verb}",
+    "examples": [
+     {
+      "en": "I {t|usually} {v|smile} at new people.",
+      "ar": "أبتسم عادةً لأشخاص جدد."
+     },
+     {
+      "en": "She {t|sometimes} {v|hugs} her friends.",
+      "ar": "تعانق صديقاتها أحياناً."
+     }
+    ],
+    "tip": "الظرف قبل الفعل العادي."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {v|be} + {t|adverb}",
+    "examples": [
+     {
+      "en": "I am {t|often} quiet.",
+      "ar": "أنا هادئ غالباً."
+     },
+     {
+      "en": "They aren’t {t|usually} happy.",
+      "ar": "ليسوا سعداء عادةً."
+     }
+    ],
+    "tip": "بعد am / is / are نضع الظرف بعدها."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|How often} + do + {s|you} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|How often} do you see your cousin?",
+      "ar": "كم مرّة ترى ابن عمّك؟"
+     },
+     {
+      "en": "Do you {t|often} go to the beach?",
+      "ar": "هل تذهب إلى الشاطئ غالباً؟"
+     }
+    ],
+    "tip": "Yes, I always do. / No, I never do."
+   },
+   {
+    "k": "note",
+    "label": "Word formation",
+    "labelAr": "تكوين الجمع",
+    "body": "الجمع الشاذّ: <b>man → men</b> و<b>woman → women</b>.",
+    "examples": [
+     {
+      "en": "Men often shake hands.",
+      "ar": "غالباً يتصافح الرجال."
+     },
+     {
+      "en": "Women sometimes do too.",
+      "ar": "والنساء أحياناً كذلك."
+     }
+    ]
+   }
+  ],
+  "1-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We end a {t|question} with ? and a {t|sentence} with a full stop.",
+    "useAr": "ننهي {t|السؤال} بعلامة ? و{t|الجملة} بنقطة.",
+    "signals": [
+     "?",
+     "."
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Statement} + {t|.}",
+    "examples": [
+     {
+      "en": "I usually go by bus{t|.}",
+      "ar": "أذهب عادةً بالحافلة."
+     }
+    ],
+    "tip": "ابدأ بحرف كبير وانتهِ بنقطة."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{s|Question} + {t|?}",
+    "examples": [
+     {
+      "en": "Do you often go to the beach{t|?}",
+      "ar": "هل تذهب إلى الشاطئ غالباً؟"
+     }
+    ],
+    "tip": "السؤال ينتهي بعلامة استفهام."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 1,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Ali is crying. He must be ___.",
+      "o": [
+       "upset",
+       "pleased",
+       "important"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We often ___ when we meet new people.",
+      "o": [
+       "fold arms",
+       "shake hands",
+       "sweep up"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "English is an ___ subject. (important)",
+      "a": [
+       "important"
+      ]
+     },
+     {
+      "q": "The film is very long. I am ___.",
+      "o": [
+       "bored",
+       "surprised",
+       "kind"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Another word for «good morning» in a gesture is a ___.",
+      "o": [
+       "fold",
+       "perhaps",
+       "smile"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "type": "type",
+      "q": "Soha doesn’t go to school on Fridays. (usually) Soha doesn’t ___ go to school on Fridays.",
+      "a": [
+       "usually"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "We",
+       "are",
+       "never",
+       "bored."
+      ]
+     },
+     {
+      "q": "He ___ late. (never)",
+      "o": [
+       "never is",
+       "does never",
+       "is never"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is correct?",
+      "o": [
+       "I often see my cousin.",
+       "I see often my cousin.",
+       "Often see I my cousin."
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Do you ___ shake hands with new people? (sometimes)",
+      "a": [
+       "sometimes"
+      ]
+     },
+     {
+      "q": "Which sentence is a question?",
+      "o": [
+       "I usually play with my friends.",
+       "What do you usually do after school?",
+       "She never goes there."
+      ],
+      "a": 1
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where do people often bow or nod?",
+      "o": [
+       "In the UK",
+       "In some countries",
+       "At home"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "People can be upset if you touch them in some countries."
+     },
+     {
+      "type": "type",
+      "q": "A smile is the best way to say ___ in any language.",
+      "a": [
+       "hello"
+      ]
+     },
+     {
+      "q": "Not looking at the other person can make you look ___.",
+      "o": [
+       "pleased",
+       "upset",
+       "bored"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "أهلاً ومرحباً",
+  "titleEn": "Oh, hello!",
+  "intro": "في هذه الوحدة تتعرّف كيف يحيّي الناس بعضهم في العالم، وتتعلّم كلمات مثل hug وbow وnod، وتستعمل ظروف التكرار always وusually وoften وsometimes وnever، وتتذكّر علامة الاستفهام والنقطة.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «bow» mean?",
+    "qAr": "ما معنى bow؟",
+    "a": "To **bow** is to bend your body forward to say hello.",
+    "aAr": "ينحني أي يميل بجسده إلى الأمام للتحيّة.",
+    "ex": [
+     [
+      "People often bow in some countries.",
+      "غالباً ينحني الناس في بعض البلدان."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «nod» mean?",
+    "qAr": "ما معنى nod؟",
+    "a": "To **nod** is to move your head up and down.",
+    "aAr": "يومئ أي يحرّك رأسه إلى الأعلى والأسفل.",
+    "ex": [
+     [
+      "They nod when they meet new people.",
+      "يومئون برؤوسهم حين يلاقون أشخاصاً جدداً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do we say for «يعقد ذراعيه»؟",
+    "qAr": "كيف نقول يعقد ذراعيه؟",
+    "a": "We say **fold your arms**.",
+    "aAr": "نقول fold your arms.",
+    "ex": [
+     [
+      "Folding your arms makes you look bored.",
+      "عقد ذراعيك يجعلك تبدو ضجراً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Where do we put «always» in a sentence?",
+    "qAr": "أين نضع always في الجملة؟",
+    "a": "We put it **before** most verbs but **after** am / is / are.",
+    "aAr": "نضعها قبل معظم الأفعال وبعد am / is / are.",
+    "ex": [
+     [
+      "I always smile. She is always happy.",
+      "أبتسم دائماً. هي سعيدة دائماً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Name five adverbs of frequency.",
+    "qAr": "اذكر خمسة من ظروف التكرار.",
+    "a": "**always, usually, often, sometimes, never**.",
+    "aAr": "always وusually وoften وsometimes وnever.",
+    "ex": [
+     [
+      "He never smiles.",
+      "هو لا يبتسم أبداً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is the plural of «man»?",
+    "qAr": "ما جمع man؟",
+    "a": "The plural is **men**.",
+    "aAr": "الجمع men.",
+    "ex": [
+     [
+      "Men often shake hands.",
+      "غالباً يتصافح الرجال."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What can happen if you touch people in some countries?",
+    "qAr": "ماذا قد يحدث إن لمست الناس في بعض البلدان؟",
+    "a": "They can be **upset**.",
+    "aAr": "قد ينزعجون.",
+    "ex": [
+     [
+      "They don’t usually touch.",
+      "لا يلمسون بعضهم عادةً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What is the best way to say hello in any language?",
+    "qAr": "ما أفضل طريقة لقول مرحباً بأيّ لغة؟",
+    "a": "A **smile**.",
+    "aAr": "الابتسامة.",
+    "ex": [
+     [
+      "A smile is very important.",
+      "الابتسامة مهمّة جدّاً."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we end a question?",
+    "qAr": "كيف ننهي السؤال؟",
+    "a": "With a **question mark ?**",
+    "aAr": "بعلامة استفهام ؟",
+    "ex": [
+     [
+      "Do you speak English in class?",
+      "هل تتكلّم الإنجليزية في الصفّ؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask about someone’s habits?",
+    "qAr": "كيف تسأل عن عادات شخص؟",
+    "a": "Say **What do you usually do …?**",
+    "aAr": "قل What do you usually do …?",
+    "ex": [
+     [
+      "What do you usually do after school?",
+      "ماذا تفعل عادةً بعد المدرسة؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

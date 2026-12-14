@@ -1,0 +1,876 @@
+{
+ "n": 3,
+ "title": "حيوانات مدهشة",
+ "titleEn": "Animal magic",
+ "lesson": {
+  "id": "3-1",
+  "title": "Animal magic",
+  "titleAr": "حيوانات مدهشة",
+  "vocab": [
+   {
+    "en": "afraid",
+    "ar": "خائف",
+    "em": "😨",
+    "ex": "Julia is afraid of dogs. She doesn’t like them.",
+    "exAr": "جوليا تخاف من الكلاب. لا تحبّها."
+   },
+   {
+    "en": "bark",
+    "ar": "ينبح",
+    "em": "🐕",
+    "ex": "Those dogs bark every night!",
+    "exAr": "تلك الكلاب تنبح كلّ ليلة!"
+   },
+   {
+    "en": "common",
+    "ar": "شائع",
+    "em": "👥",
+    "ex": "Singing isn’t common in the animal world.",
+    "exAr": "الغناء ليس شائعاً في عالم الحيوان."
+   },
+   {
+    "en": "maybe",
+    "ar": "ربّما",
+    "em": "🤷",
+    "ex": "Maybe the dog is barking because it’s happy to see Karama.",
+    "exAr": "ربّما ينبح الكلب لأنّه سعيد برؤية كرامة."
+   },
+   {
+    "en": "neck",
+    "ar": "رقبة",
+    "em": "🦒",
+    "ex": "Cool! It’s got a very long neck.",
+    "exAr": "رائع! لها رقبة طويلة جدّاً."
+   },
+   {
+    "en": "rub",
+    "ar": "يفرك / يحتكّ",
+    "em": "🐱",
+    "ex": "The cat is rubbing Alice’s leg.",
+    "exAr": "القطّة تحتكّ بساق أليس."
+   },
+   {
+    "en": "tail",
+    "ar": "ذيل",
+    "em": "🐕‍🦺",
+    "ex": "Look at his tail. I know he likes it.",
+    "exAr": "انظر إلى ذيله. أعرف أنّه يحبّها."
+   },
+   {
+    "en": "warning",
+    "ar": "تحذير",
+    "em": "⚠️",
+    "ex": "Dogs often bark as a warning.",
+    "exAr": "غالباً تنبح الكلاب كتحذير."
+   },
+   {
+    "en": "distance",
+    "ar": "مسافة",
+    "em": "📏",
+    "ex": "Some animals communicate over a long distance.",
+    "exAr": "بعض الحيوانات تتواصل عبر مسافة طويلة."
+   },
+   {
+    "en": "gorilla",
+    "ar": "غوريلا",
+    "em": "🦍",
+    "ex": "Koko is a very intelligent gorilla.",
+    "exAr": "كوكو غوريلا ذكيّة جدّاً."
+   },
+   {
+    "en": "intelligent",
+    "ar": "ذكيّ",
+    "em": "🧠",
+    "ex": "Heba is an intelligent student. She is the first in her class.",
+    "exAr": "هبة طالبة ذكيّة. هي الأولى في صفّها."
+   },
+   {
+    "en": "kilometre",
+    "ar": "كيلومتر",
+    "em": "🛣️",
+    "ex": "The noise travels hundreds of kilometres under the sea.",
+    "exAr": "يقطع الصوت مئات الكيلومترات تحت البحر."
+   },
+   {
+    "en": "know",
+    "ar": "يعرف",
+    "em": "💡",
+    "ex": "Koko knows about one thousand signs.",
+    "exAr": "تعرف كوكو نحو ألف إشارة."
+   },
+   {
+    "en": "popular",
+    "ar": "شائع / محبوب",
+    "em": "🌟",
+    "ex": "Stories about people talking to animals are popular in English.",
+    "exAr": "القصص عن أناس يكلّمون الحيوانات شائعة في الإنجليزية."
+   },
+   {
+    "en": "story",
+    "ar": "قصّة",
+    "em": "📖",
+    "ex": "Yesterday, I read an interesting story.",
+    "exAr": "بالأمس قرأت قصّة مشوّقة."
+   }
+  ],
+  "reading": {
+   "title": "How animals communicate",
+   "paras": [
+    {
+     "en": "Animals talk to people in different ways and some people learn to understand. Koko is a very intelligent gorilla. She lives with some scientists in the United States. She knows about one thousand signs and she understands about two thousand words in English.",
+     "ar": "تتحدّث الحيوانات إلى الناس بطرق مختلفة وبعض الناس يتعلّمون أن يفهموها. كوكو غوريلا ذكيّة جدّاً. تعيش مع بعض العلماء في الولايات المتّحدة. تعرف نحو ألف إشارة وتفهم نحو ألفي كلمة بالإنجليزية."
+    },
+    {
+     "en": "Many animals, like dogs, cats and elephants, make a noise to communicate and some animals communicate over a long distance. Whales make a sound like singing and the noise travels hundreds of kilometres under the sea to other whales.",
+     "ar": "كثير من الحيوانات مثل الكلاب والقطط والفيلة تُصدر صوتاً لتتواصل، وبعضها يتواصل عبر مسافة طويلة. تُصدر الحيتان صوتاً يشبه الغناء ويقطع الصوت مئات الكيلومترات تحت البحر إلى حيتان أخرى."
+    },
+    {
+     "en": "Some animals communicate in other ways. Bees dance when they find food. Then other bees know what direction to go in.",
+     "ar": "بعض الحيوانات تتواصل بطرق أخرى. ترقص النحل حين تجد الطعام. عندها تعرف النحلات الأخرى أيّ اتّجاه تسلك."
+    },
+    {
+     "en": "Stories about people talking to and understanding animals are popular in English. Three famous stories are Tarzan, The Jungle Book and the Doctor Dolittle books. Doctor Dolittle is a scientist with many animal friends. He talks to them in their languages.",
+     "ar": "القصص عن أناس يتحدّثون إلى الحيوانات ويفهمونها شائعة في الإنجليزية. ومن القصص الشهيرة طرزان وكتاب الغابة وكتب الدكتور دوليتل. الدكتور دوليتل عالِم له أصدقاء كثيرون من الحيوانات. يكلّمهم بلغاتهم."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does Koko live?",
+     "o": [
+      "In a school in Palestine",
+      "With scientists in the United States",
+      "In a jungle in Africa"
+     ],
+     "a": 1
+    },
+    {
+     "q": "About how many English words does Koko understand?",
+     "o": [
+      "Two thousand",
+      "Ten",
+      "One hundred"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How far does a whale’s noise travel?",
+     "o": [
+      "A few metres",
+      "Thousands of kilometres",
+      "Hundreds of kilometres"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why do bees dance?",
+     "o": [
+      "They are happy to see people.",
+      "They are afraid.",
+      "They find food."
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who is Doctor Dolittle?",
+     "o": [
+      "A scientist with many animal friends",
+      "A very intelligent gorilla",
+      "A famous singer"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "Elephants make a noise to communicate."
+    },
+    {
+     "tf": false,
+     "q": "The noise that whales make travels thousands of kilometres."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Stative verbs (thinking and liking)",
+    "titleAr": "أفعال الحالة (التفكير والحبّ)",
+    "explain": "أفعال <b>think, know, understand, like, love, want, hear, mean</b> نادراً ما تأتي في المضارع المستمر، بل نستعمل <b>المضارع البسيط</b> حتى لو حدث الأمر الآن.",
+    "form": "I + like / know / want (not I’m liking)",
+    "examples": [
+     {
+      "en": "I **think** it’s angry!",
+      "ar": "أظنّ أنّه غاضب!"
+     },
+     {
+      "en": "We don’t always **know** what they’re saying.",
+      "ar": "لا نعرف دائماً ماذا يقولون."
+     },
+     {
+      "en": "She **loves** cats.",
+      "ar": "هي تحبّ القطط."
+     },
+     {
+      "en": "Do you **hear** that noise?",
+      "ar": "هل تسمع ذلك الصوت؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "I ___ dogs very much. (don’t like)",
+      "o": [
+       "’m not liking",
+       "don’t like",
+       "am not like"
+      ],
+      "a": 1
+     },
+     {
+      "q": "She ___ cats.",
+      "o": [
+       "is loving",
+       "loves",
+       "love"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Do you ___ that noise? (hear)",
+      "a": [
+       "hear"
+      ]
+     },
+     {
+      "q": "We’re watching a film and we ___ it. It’s good.",
+      "o": [
+       "’re loving",
+       "love",
+       "loving"
+      ],
+      "a": 1
+     },
+     {
+      "q": "He ___ a book in English but he doesn’t understand much.",
+      "o": [
+       "’s reading",
+       "is read",
+       "reading"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "Giving an opinion",
+    "titleAr": "إبداء الرأي",
+    "explain": "نقول <b>I think …</b> لنعبّر عن رأينا، ونجيب بـ <b>I think so</b> أو <b>I don’t think so</b>، ونسأل <b>What do you think of …?</b> و<b>What do you mean?</b>",
+    "form": "I think + sentence",
+    "examples": [
+     {
+      "en": "I **think** it’s interesting.",
+      "ar": "أظنّ أنّه مثير للاهتمام."
+     },
+     {
+      "en": "What do you **think** of this?",
+      "ar": "ما رأيك في هذا؟"
+     },
+     {
+      "en": "I **don’t think** so.",
+      "ar": "لا أظنّ ذلك."
+     },
+     {
+      "en": "What do you **mean**?",
+      "ar": "ماذا تقصد؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "‘What do you think of this song?’ A good answer is ___.",
+      "o": [
+       "I think it’s great.",
+       "I thinking so.",
+       "It’s thinks great."
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Do you think the dog likes the ball? – I ___ so. (think)",
+      "a": [
+       "think"
+      ]
+     },
+     {
+      "q": "To ask for the meaning you say ‘What do you ___?’",
+      "o": [
+       "means",
+       "meaning",
+       "mean"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "don’t",
+       "think",
+       "so."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "‘I don’t think so’ means ‘أظنّ أنّ الجواب لا’."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "neck",
+      "رقبة"
+     ],
+     [
+      "tail",
+      "ذيل"
+     ],
+     [
+      "afraid",
+      "خائف"
+     ],
+     [
+      "story",
+      "قصّة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة bark؟",
+    "o": [
+     "يفرك",
+     "يعرف",
+     "ينبح"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Koko is a very intelligent gorilla.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Bees dance when they are afraid.",
+    "why": "ترقص النحل حين تجد الطعام.",
+    "lv": "easy"
+   },
+   {
+    "q": "A giraffe is a tall animal with a long ___.",
+    "o": [
+     "neck",
+     "story",
+     "warning"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Dogs often bark as a ___. (warning)",
+    "a": [
+     "warning"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Singing isn’t ___ in the animal world.",
+    "o": [
+     "popular here",
+     "common",
+     "afraid"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Whales",
+     "make",
+     "a",
+     "sound",
+     "like",
+     "singing."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The baby is crying, ___ he is hungry.",
+    "o": [
+     "but",
+     "because",
+     "or"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "She ___ cats. (love)",
+    "a": [
+     "loves"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence is right?",
+    "o": [
+     "We are loving our country.",
+     "We loves our country.",
+     "We love our country."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "What",
+     "do",
+     "you",
+     "mean?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Many animals communicate over a long ___. (distance)",
+    "a": [
+     "distance"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "The noise that whales make travels ___ under the sea.",
+    "o": [
+     "hundreds of kilometres",
+     "a few metres",
+     "thousands of hours"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "We say ‘I’m knowing’ in English.",
+    "why": "know من أفعال الحالة ولا تأتي في المستمر: نقول I know.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "3-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present simple} with verbs of thinking, feeling and liking.",
+    "useAr": "نستعمل {t|المضارع البسيط} مع أفعال التفكير والشعور والحبّ.",
+    "signals": [
+     "think",
+     "know",
+     "like",
+     "love",
+     "want"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {v|think / know / like / want}",
+    "examples": [
+     {
+      "en": "I {v|think} it’s angry.",
+      "ar": "أظنّ أنّه غاضب."
+     },
+     {
+      "en": "It {v|wants} food.",
+      "ar": "هو يريد طعاماً."
+     }
+    ],
+    "tip": "لا نقول I’m knowing ولا I’m liking."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|don’t / doesn’t} + {v|verb}",
+    "examples": [
+     {
+      "en": "I {n|don’t} {v|like} dogs very much.",
+      "ar": "لا أحبّ الكلاب كثيراً."
+     }
+    ],
+    "tip": "للمفرد الغائب نستعمل doesn’t."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Do / Does} + {s|subject} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Do} you {v|understand} dogs?",
+      "ar": "هل تفهم الكلاب؟"
+     },
+     {
+      "en": "{t|Do} you {v|hear} that noise?",
+      "ar": "هل تسمع ذلك الصوت؟"
+     }
+    ],
+    "tip": "Yes, I do. / No, I don’t."
+   }
+  ],
+  "3-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|I think} to give an opinion.",
+    "useAr": "نستعمل {t|I think} لإبداء الرأي.",
+    "signals": [
+     "I think",
+     "I don’t think so",
+     "What do you mean?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|I think} + {s|sentence}",
+    "examples": [
+     {
+      "en": "{t|I think} it’s {v|interesting}.",
+      "ar": "أظنّه مثيراً للاهتمام."
+     },
+     {
+      "en": "{t|I think} he {v|likes} it.",
+      "ar": "أظنّه يحبّه."
+     }
+    ],
+    "tip": "نضيف so في الجواب القصير."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|What do you think of} + {s|this}?",
+    "examples": [
+     {
+      "en": "{t|What do you think of} this?",
+      "ar": "ما رأيك بهذا؟"
+     }
+    ],
+    "tip": "I like it. / I don’t think so."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 3,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A giraffe has a long ___.",
+      "o": [
+       "bark",
+       "neck",
+       "story"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Heba is an ___ student. She is the first in her class. (intelligent)",
+      "a": [
+       "intelligent"
+      ]
+     },
+     {
+      "q": "The baby cries, so maybe he is ___.",
+      "o": [
+       "hungry",
+       "gorilla",
+       "popular"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Yesterday, I read an interesting ___. (story)",
+      "a": [
+       "story"
+      ]
+     },
+     {
+      "q": "Julia is ___ of dogs. She doesn’t like them.",
+      "o": [
+       "common",
+       "popular",
+       "afraid"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Look at the dog’s ___! It is moving. (tail)",
+      "a": [
+       "tail"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I ___ animals.",
+      "o": [
+       "am liking",
+       "likes",
+       "like"
+      ],
+      "a": 2
+     },
+     {
+      "q": "He ___ the story now.",
+      "o": [
+       "is reading",
+       "reads",
+       "read"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We ___ our country.",
+      "o": [
+       "loves",
+       "love",
+       "are love"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "think",
+       "so",
+       "too."
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "We",
+       "don’t",
+       "always",
+       "know",
+       "what",
+       "they",
+       "are",
+       "saying."
+      ]
+     },
+     {
+      "type": "type",
+      "q": "My father was ill ___ he didn’t go to his work. (so)",
+      "a": [
+       "so"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Which animal makes a noise like singing?",
+      "o": [
+       "The bee",
+       "The whale",
+       "The elephant"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Doctor Dolittle talks to animals in their languages."
+     },
+     {
+      "type": "type",
+      "q": "Bees ___ when they find food. (dance)",
+      "a": [
+       "dance"
+      ]
+     },
+     {
+      "q": "Three famous stories are Tarzan, The Jungle Book and ___.",
+      "o": [
+       "The Hike",
+       "The Craft Show",
+       "the Doctor Dolittle books"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "حيوانات مدهشة",
+  "titleEn": "Animal magic",
+  "intro": "في هذه الوحدة تقرأ كيف تتواصل الحيوانات مع بعضها ومع الناس، وتتعلّم كلمات مثل bark وtail وintelligent، وتستعمل أفعال الحالة مع المضارع البسيط وتبدي رأيك بـ I think.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «tail»?",
+    "qAr": "ما هو الـ tail؟",
+    "a": "A **tail** is the part at the back of an animal’s body.",
+    "aAr": "الذيل جزء في مؤخّرة جسم الحيوان.",
+    "ex": [
+     [
+      "The dog moves its tail.",
+      "الكلب يحرّك ذيله."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «intelligent» mean?",
+    "qAr": "ما معنى intelligent؟",
+    "a": "An **intelligent** person understands and learns things quickly.",
+    "aAr": "الذكيّ يفهم الأشياء ويتعلّمها بسرعة.",
+    "ex": [
+     [
+      "Koko is an intelligent gorilla.",
+      "كوكو غوريلا ذكيّة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «common» mean?",
+    "qAr": "ما معنى common؟",
+    "a": "**Common** means you see it or find it often.",
+    "aAr": "شائع أي تراه أو تجده كثيراً.",
+    "ex": [
+     [
+      "Barking is common for dogs.",
+      "النباح شائع عند الكلاب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Which verbs do we not use in the present continuous?",
+    "qAr": "أيّ أفعال لا نستعملها في المضارع المستمر؟",
+    "a": "Verbs of **thinking, feeling and liking**: think, know, like, love, want.",
+    "aAr": "أفعال التفكير والشعور والحبّ: think وknow وlike وlove وwant.",
+    "ex": [
+     [
+      "I like dogs.",
+      "أحبّ الكلاب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say we don’t like something?",
+    "qAr": "كيف نقول إنّنا لا نحبّ شيئاً؟",
+    "a": "Use **don’t / doesn’t like**.",
+    "aAr": "نستعمل don’t / doesn’t like.",
+    "ex": [
+     [
+      "I don’t like dogs very much.",
+      "لا أحبّ الكلاب كثيراً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give an opinion?",
+    "qAr": "كيف نُبدي رأياً؟",
+    "a": "Say **I think …**",
+    "aAr": "نقول I think …",
+    "ex": [
+     [
+      "I think it’s interesting.",
+      "أظنّه مثيراً للاهتمام."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How do whales communicate?",
+    "qAr": "كيف تتواصل الحيتان؟",
+    "a": "They make a sound like **singing**.",
+    "aAr": "تُصدر صوتاً يشبه الغناء.",
+    "ex": [
+     [
+      "The noise travels hundreds of kilometres.",
+      "يقطع الصوت مئات الكيلومترات."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How do bees tell other bees about food?",
+    "qAr": "كيف تخبر النحلات بعضها عن الطعام؟",
+    "a": "They **dance**.",
+    "aAr": "ترقص.",
+    "ex": [
+     [
+      "Bees dance when they find food.",
+      "ترقص النحل حين تجد الطعام."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can we join two ideas with a reason?",
+    "qAr": "كيف نربط فكرتين بسبب؟",
+    "a": "Use **because**.",
+    "aAr": "نستعمل because.",
+    "ex": [
+     [
+      "The dog is barking because it is hungry.",
+      "ينبح الكلب لأنّه جائع."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask what someone means?",
+    "qAr": "كيف تسأل عن مقصود شخص؟",
+    "a": "Say **What do you mean?**",
+    "aAr": "قل What do you mean?",
+    "ex": [
+     [
+      "What do you mean?",
+      "ماذا تقصد؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

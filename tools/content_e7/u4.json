@@ -1,0 +1,953 @@
+{
+ "n": 4,
+ "title": "ابقَ على اتصال",
+ "titleEn": "Keep in touch!",
+ "lesson": {
+  "id": "4-1",
+  "title": "Keep in touch!",
+  "titleAr": "ابقَ على اتصال",
+  "vocab": [
+   {
+    "en": "chat",
+    "ar": "يدردش",
+    "em": "💬",
+    "ex": "She loves to chat with her friends.",
+    "exAr": "تحبّ أن تدردش مع صديقاتها."
+   },
+   {
+    "en": "come over",
+    "ar": "يأتي للزيارة",
+    "em": "🚪",
+    "ex": "Please come over to see me on my birthday.",
+    "exAr": "من فضلك تعال لزيارتي في عيد ميلادي."
+   },
+   {
+    "en": "double",
+    "ar": "مضاعف / مكرّر",
+    "em": "2️⃣",
+    "ex": "My phone number is double six.",
+    "exAr": "رقم هاتفي فيه ستّة مكرّرة."
+   },
+   {
+    "en": "half",
+    "ar": "نصف",
+    "em": "½",
+    "ex": "I’ll be there in half an hour.",
+    "exAr": "سأكون هناك بعد نصف ساعة."
+   },
+   {
+    "en": "message",
+    "ar": "رسالة",
+    "em": "✉️",
+    "ex": "There’s a message for you from Sara.",
+    "exAr": "هناك رسالة لك من سارة."
+   },
+   {
+    "en": "moment",
+    "ar": "لحظة",
+    "em": "⏳",
+    "ex": "Wait a moment, please.",
+    "exAr": "انتظر لحظة من فضلك."
+   },
+   {
+    "en": "postcard",
+    "ar": "بطاقة بريدية",
+    "em": "📮",
+    "ex": "She’s sending me a postcard from France!",
+    "exAr": "هي ترسل لي بطاقة بريدية من فرنسا!"
+   },
+   {
+    "en": "wrong",
+    "ar": "خاطئ",
+    "em": "❌",
+    "ex": "The woman says Rania has the wrong number.",
+    "exAr": "تقول المرأة إنّ رانيا اتّصلت برقم خاطئ."
+   },
+   {
+    "en": "address",
+    "ar": "عنوان",
+    "em": "🏠",
+    "ex": "I don’t have her address so I can’t send her a postcard.",
+    "exAr": "ليس لديّ عنوانها فلا أستطيع أن أرسل لها بطاقة."
+   },
+   {
+    "en": "contacts",
+    "ar": "جهات الاتصال",
+    "em": "📒",
+    "ex": "Please save it in the contacts on your phone.",
+    "exAr": "من فضلك احفظه في جهات الاتصال في هاتفك."
+   },
+   {
+    "en": "save",
+    "ar": "يحفظ",
+    "em": "💾",
+    "ex": "Both girls save Iqbal’s number on their phones.",
+    "exAr": "تحفظ الفتاتان رقم إقبال في هاتفيهما."
+   },
+   {
+    "en": "call",
+    "ar": "يتّصل / مكالمة",
+    "em": "📞",
+    "ex": "Talk to her and then give me a call.",
+    "exAr": "تحدّثي معها ثمّ اتّصلي بي."
+   }
+  ],
+  "reading": {
+   "title": "A postcard from Iqbal",
+   "paras": [
+    {
+     "en": "Rania is visiting Huda at her home. They are reading a postcard from their friend Iqbal to Huda. Rania wants to know why Iqbal didn’t send her a postcard.",
+     "ar": "رانيا تزور هدى في بيتها. وهما تقرآن بطاقة بريدية من صديقتهما إقبال إلى هدى. تريد رانيا أن تعرف لماذا لم يرسل لها إقبال بطاقة."
+    },
+    {
+     "en": "Dear Huda, How are things? I hope your family is well. We’re in our new house now so I’m sending you my new phone number. Please save it in the contacts on your phone. This way you don’t lose it.",
+     "ar": "عزيزتي هدى، كيف الأحوال؟ آمل أن تكون عائلتك بخير. نحن في بيتنا الجديد الآن لذلك أرسل لك رقم هاتفي الجديد. من فضلك احفظيه في جهات الاتصال في هاتفك. بهذه الطريقة لا تضيّعينه."
+    },
+    {
+     "en": "Please give my number to Rania too. I don’t have her address so I can’t send her a postcard. Why don’t you and Rania come over here to see me? How about next Saturday? Talk to her and then give me a call. See you soon. Love, Iqbal",
+     "ar": "من فضلك أعطي رقمي لرانيا أيضاً. ليس لديّ عنوانها فلا أستطيع أن أرسل لها بطاقة. لماذا لا تأتيان أنتِ ورانيا لزيارتي؟ ما رأيكما بيوم السبت القادم؟ تحدّثي معها ثمّ اتّصلي بي. أراكما قريباً. مع الحبّ، إقبال"
+    },
+    {
+     "en": "Now Rania understands – Iqbal didn’t have her address! Both girls save Iqbal’s number in the contacts on their mobile phones. When Rania gets home she will send her address to Iqbal in a text message. Now they are going to phone Iqbal together so they can talk about next Saturday.",
+     "ar": "الآن فهمت رانيا: لم يكن لدى إقبال عنوانها! تحفظ الفتاتان رقم إقبال في جهات الاتصال في هاتفيهما. وحين تصل رانيا إلى البيت سترسل عنوانها إلى إقبال برسالة نصّية. والآن ستتّصلان بإقبال معاً لتتحدّثا عن يوم السبت القادم."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why didn’t Iqbal send Rania a postcard?",
+     "o": [
+      "He forgot her name.",
+      "He didn’t have her address.",
+      "He lost the postcard."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who is the postcard to?",
+     "o": [
+      "Huda",
+      "Rania",
+      "Aunt Alia"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where should Huda save Iqbal’s number?",
+     "o": [
+      "On a postcard",
+      "In a book",
+      "In the contacts on her phone"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Iqbal want the girls to do next Saturday?",
+     "o": [
+      "Send him a message",
+      "Visit his school",
+      "Come over to see him"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How will Rania send her address to Iqbal?",
+     "o": [
+      "In a text message",
+      "In a postcard",
+      "On the telephone only"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "Iqbal and his family are in a new house."
+    },
+    {
+     "tf": false,
+     "q": "Rania gives Iqbal her address in the postcard."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Intentions with going to",
+    "titleAr": "التعبير عن النيّة بـ going to",
+    "explain": "نستعمل <b>am / is / are + going to + verb</b> للتعبير عمّا <b>ننوي</b> أن نفعله قريباً.",
+    "form": "Subject + am / is / are + going to + verb",
+    "examples": [
+     {
+      "en": "They are **going to** phone Iqbal together.",
+      "ar": "سوف تتّصلان بإقبال معاً."
+     },
+     {
+      "en": "I am **going to** save his number.",
+      "ar": "سأحفظ رقمه."
+     },
+     {
+      "en": "She is **going to** send a message.",
+      "ar": "ستُرسل رسالة."
+     },
+     {
+      "en": "We are **going to** visit him on Saturday.",
+      "ar": "سنزوره يوم السبت."
+     }
+    ],
+    "questions": [
+     {
+      "q": "They ___ going to phone Iqbal.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 1
+     },
+     {
+      "q": "She is going to ___ a postcard.",
+      "o": [
+       "sends",
+       "send",
+       "sending"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I am going ___ call him tonight. (to)",
+      "a": [
+       "to"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "We",
+       "are",
+       "going",
+       "to",
+       "visit",
+       "Iqbal",
+       "on",
+       "Saturday."
+      ]
+     },
+     {
+      "q": "Which sentence shows an intention?",
+      "o": [
+       "I chat with Sara yesterday.",
+       "I chatted going Sara.",
+       "I’m going to chat with Sara."
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Saying phone numbers",
+    "titleAr": "قراءة أرقام الهاتف",
+    "explain": "نقرأ كلّ رقم وحده. نقرأ <b>0</b> بـ <b>oh</b> أو <b>zero</b>، ونقول <b>double</b> حين يتكرّر الرقم مرّتين.",
+    "form": "66 → double six  |  0 → oh / zero",
+    "examples": [
+     {
+      "en": "2265094 → **two two six five zero nine four**",
+      "ar": "2265094 تُقرأ: two two six five zero nine four"
+     },
+     {
+      "en": "0066924 → **oh oh double six nine two four**",
+      "ar": "0066924 تُقرأ: oh oh double six nine two four"
+     },
+     {
+      "en": "9003453 → **nine double oh three four five three**",
+      "ar": "9003453 تُقرأ: nine double oh three four five three"
+     }
+    ],
+    "questions": [
+     {
+      "q": "66 is read ___.",
+      "o": [
+       "double six",
+       "six one",
+       "six six two"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do we read 00?",
+      "o": [
+       "oh one",
+       "double oh",
+       "zero two"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "77 → ___ seven",
+      "a": [
+       "double"
+      ]
+     },
+     {
+      "q": "How do we read 9003453?",
+      "o": [
+       "nine double oh three four five three",
+       "nine zero three four five three",
+       "nine oh oh three four five"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "We can say ‘oh’ for the number 0."
+     }
+    ]
+   },
+   {
+    "title": "Punctuation in messages",
+    "titleAr": "علامات الترقيم في الرسائل",
+    "explain": "نبدأ الجملة <b>بحرف كبير</b> ونكتب أسماء الأشخاص بحرف كبير، ونضع <b>الفاصلة ,</b> بعد التحيّة ونستعمل <b>علامة الاستفهام ؟</b> في السؤال و<b>علامة التعجّب !</b> للدهشة.",
+    "form": "Capital letter … , ? !",
+    "examples": [
+     {
+      "en": "Good morning, Mrs Kamal. Can I speak to Ali, please?",
+      "ar": "صباح الخير يا سيّدة كمال. هل أستطيع التحدّث إلى عليّ من فضلك؟"
+     },
+     {
+      "en": "Great idea! We will go to Ahmed’s house.",
+      "ar": "فكرة رائعة! سنذهب إلى بيت أحمد."
+     },
+     {
+      "en": "Dear Huda, How are things?",
+      "ar": "عزيزتي هدى، كيف الأحوال؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Which sentence is written correctly?",
+      "o": [
+       "Great idea! We will go on Ahmed’s house.",
+       "Great idea! We Ahmed’s will house go to.",
+       "Great idea! We will go to Ahmed’s house."
+      ],
+      "a": 2
+     },
+     {
+      "q": "Names of people begin with a ___ letter.",
+      "o": [
+       "small",
+       "double",
+       "capital"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Can I speak to Ali, please___",
+      "a": [
+       "?"
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We put a question mark at the end of a question."
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Good",
+       "morning,",
+       "Mrs",
+       "Kamal."
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "postcard",
+      "بطاقة بريدية"
+     ],
+     [
+      "address",
+      "عنوان"
+     ],
+     [
+      "message",
+      "رسالة"
+     ],
+     [
+      "save",
+      "يحفظ"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة wrong؟",
+    "o": [
+     "خاطئ",
+     "مضاعف",
+     "نصف"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Iqbal sent Huda a postcard.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Huda’s phone number is half two.",
+    "why": "الرقم في النصّ double two.",
+    "lv": "easy"
+   },
+   {
+    "q": "I’ll be there in ___ an hour. (½)",
+    "o": [
+     "double",
+     "half",
+     "wrong"
+    ],
+    "a": 1,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Please ___ over to see me on my birthday. (come)",
+    "a": [
+     "come"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "I don’t have her ___ so I can’t send her a postcard.",
+    "o": [
+     "moment",
+     "address",
+     "half"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Please",
+     "save",
+     "it",
+     "in",
+     "the",
+     "contacts",
+     "on",
+     "your",
+     "phone."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which is the correct way to read 77?",
+    "o": [
+     "seven one",
+     "seven seven seven",
+     "double seven"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "She loves to ___ with her friends. (chat)",
+    "a": [
+     "chat"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence is about a plan?",
+    "o": [
+     "We are going to call Iqbal.",
+     "We called Iqbal yesterday.",
+     "We call Iqbal always."
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Huda",
+     "sent",
+     "this",
+     "postcard",
+     "to",
+     "her",
+     "friend."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "When Rania gets home she ___ send her address. (will)",
+    "a": [
+     "will"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What does ‘Wait a moment’ mean?",
+    "o": [
+     "اذهب الآن",
+     "انتظر لحظة",
+     "تعال غداً"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Rania will send her address in a postcard.",
+    "why": "سترسل عنوانها برسالة نصّية.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "4-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|going to} to say what we intend to do.",
+    "useAr": "نستعمل {t|going to} لنقول ما ننوي فعله.",
+    "signals": [
+     "tonight",
+     "tomorrow",
+     "next Saturday",
+     "soon"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|am / is / are going to} + {v|verb}",
+    "examples": [
+     {
+      "en": "They are {t|going to} {v|phone} Iqbal.",
+      "ar": "سوف تتّصلان بإقبال."
+     },
+     {
+      "en": "I am {t|going to} {v|save} his number.",
+      "ar": "سأحفظ رقمه."
+     }
+    ],
+    "tip": "بعد going to نضع الفعل الأصلي."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|am / is / are} + {n|not} + {t|going to} + {v|verb}",
+    "examples": [
+     {
+      "en": "I am {n|not} {t|going to} {v|call} now.",
+      "ar": "لن أتّصل الآن."
+     }
+    ],
+    "tip": "نضع not بعد am / is / are."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Is / Are} + {s|subject} + {t|going to} + {v|verb}?",
+    "examples": [
+     {
+      "en": "{t|Are} you {t|going to} {v|come} over?",
+      "ar": "هل ستأتي للزيارة؟"
+     }
+    ],
+    "tip": "Yes, I am. / No, I’m not."
+   }
+  ],
+  "4-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We read phone numbers {t|one number at a time}.",
+    "useAr": "نقرأ أرقام الهاتف {t|رقماً رقماً}.",
+    "signals": [
+     "oh",
+     "zero",
+     "double"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|double} + {s|number}",
+    "examples": [
+     {
+      "en": "66 → {t|double} {s|six}",
+      "ar": "66 تُقرأ double six"
+     },
+     {
+      "en": "00 → {t|double} {s|oh}",
+      "ar": "00 تُقرأ double oh"
+     }
+    ],
+    "tip": "double للرقم المكرّر مرّتين."
+   },
+   {
+    "k": "note",
+    "label": "Remember",
+    "labelAr": "تذكّر",
+    "body": "نقرأ 0 بـ oh أو zero.",
+    "examples": [
+     {
+      "en": "0 → oh",
+      "ar": "الصفر تُقرأ oh"
+     }
+    ]
+   }
+  ],
+  "4-1#2": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|capital letters} and {t|punctuation} in messages.",
+    "useAr": "نستعمل {t|الحروف الكبيرة} و{t|علامات الترقيم} في الرسائل.",
+    "signals": [
+     "Dear",
+     "?",
+     "!"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Capital} {s|letter} … {t|.}",
+    "examples": [
+     {
+      "en": "{t|G}ood morning, Mrs Kamal{t|.}",
+      "ar": "صباح الخير يا سيّدة كمال."
+     }
+    ],
+    "tip": "ابدأ بحرف كبير وانتهِ بعلامة."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{s|Question} {t|?}",
+    "examples": [
+     {
+      "en": "Can I speak to Ali, please{t|?}",
+      "ar": "هل أستطيع التحدّث إلى عليّ؟"
+     }
+    ],
+    "tip": "السؤال بعلامة استفهام."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 4,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A card with a picture that you send from another place is a ___.",
+      "o": [
+       "postcard",
+       "contact",
+       "moment"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "I want to send you a text ___. (message)",
+      "a": [
+       "message"
+      ]
+     },
+     {
+      "q": "Please give me a ___ when you arrive.",
+      "o": [
+       "half",
+       "double",
+       "call"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Your phone ___ is in my contacts. (address / number)",
+      "a": [
+       "number",
+       "address"
+      ]
+     },
+     {
+      "q": "The woman says Rania has the ___ number.",
+      "o": [
+       "double",
+       "half",
+       "wrong"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Wait a ___, please. (moment)",
+      "a": [
+       "moment"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "She ___ going to send a message.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 0
+     },
+     {
+      "q": "They are going to ___ Iqbal.",
+      "o": [
+       "phones",
+       "phone",
+       "phoning"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "We are ___ to visit him. (going)",
+      "a": [
+       "going"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Rania",
+       "is",
+       "going",
+       "to",
+       "send",
+       "a",
+       "text",
+       "message."
+      ]
+     },
+     {
+      "q": "How do we read 99?",
+      "o": [
+       "nine one",
+       "double nine",
+       "nine nine nine"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Write the full word for 0 in a phone number: ___ (oh / zero)",
+      "a": [
+       "oh",
+       "zero"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Iqbal send in his postcard?",
+      "o": [
+       "His school report",
+       "A map",
+       "His new phone number"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "Iqbal asks Huda to give his number to Rania."
+     },
+     {
+      "type": "type",
+      "q": "Iqbal says: ‘See you ___.’ (soon)",
+      "a": [
+       "soon"
+      ]
+     },
+     {
+      "q": "When do the girls plan to see Iqbal?",
+      "o": [
+       "Next Saturday",
+       "Next Friday",
+       "Tomorrow morning"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "ابقَ على اتصال",
+  "titleEn": "Keep in touch!",
+  "intro": "في هذه الوحدة تقرأ بطاقة بريدية من صديق وتتعلّم كيف تحفظ الأرقام وتتّصل وترسل الرسائل، وتتعلّم كلمات مثل postcard وaddress وmessage، وتعبّر عن نيّتك بـ going to وتقرأ أرقام الهاتف.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «postcard»?",
+    "qAr": "ما هي الـ postcard؟",
+    "a": "A **postcard** is a card with a picture that you send to someone.",
+    "aAr": "بطاقة بصورة ترسلها إلى شخص.",
+    "ex": [
+     [
+      "She’s sending me a postcard.",
+      "هي ترسل لي بطاقة بريدية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is an «address»?",
+    "qAr": "ما هو العنوان address؟",
+    "a": "An **address** tells us where someone lives.",
+    "aAr": "العنوان يخبرنا أين يسكن شخص.",
+    "ex": [
+     [
+      "I don’t have her address.",
+      "ليس لديّ عنوانها."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «save» mean on a phone?",
+    "qAr": "ما معنى save في الهاتف؟",
+    "a": "To **save** a number is to keep it in your contacts.",
+    "aAr": "حفظ الرقم أي إبقاؤه في جهات الاتصال.",
+    "ex": [
+     [
+      "Please save it in your contacts.",
+      "من فضلك احفظه في جهات الاتصال."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say what we intend to do?",
+    "qAr": "كيف نقول ما ننوي فعله؟",
+    "a": "Use **am / is / are going to + verb**.",
+    "aAr": "نستعمل am / is / are going to + فعل.",
+    "ex": [
+     [
+      "They are going to phone Iqbal.",
+      "سوف تتّصلان بإقبال."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we read the number 66?",
+    "qAr": "كيف نقرأ الرقم 66؟",
+    "a": "We say **double six**.",
+    "aAr": "نقول double six.",
+    "ex": [
+     [
+      "My number is double six two four.",
+      "رقمي double six two four."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we read 0 in a phone number?",
+    "qAr": "كيف نقرأ 0 في رقم هاتف؟",
+    "a": "We say **oh** or **zero**.",
+    "aAr": "نقول oh أو zero.",
+    "ex": [
+     [
+      "Oh oh double six nine two four.",
+      "oh oh double six nine two four."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why did Rania think Iqbal forgot her?",
+    "qAr": "لماذا ظنّت رانيا أنّ إقبال نسيها؟",
+    "a": "He didn’t send her a postcard.",
+    "aAr": "لأنّه لم يرسل لها بطاقة.",
+    "ex": [
+     [
+      "Rania wants to know why.",
+      "تريد رانيا أن تعرف السبب."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What will Rania do when she gets home?",
+    "qAr": "ماذا ستفعل رانيا حين تصل إلى البيت؟",
+    "a": "She will send her address in a **text message**.",
+    "aAr": "سترسل عنوانها برسالة نصّية.",
+    "ex": [
+     [
+      "She will send a text message.",
+      "سترسل رسالة نصّية."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we write at the start of a letter?",
+    "qAr": "ماذا نكتب في بداية الرسالة؟",
+    "a": "**Dear** + the name.",
+    "aAr": "Dear ثم الاسم.",
+    "ex": [
+     [
+      "Dear Huda,",
+      "عزيزتي هدى،"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask to speak to someone on the phone?",
+    "qAr": "كيف تطلب التحدّث إلى شخص في الهاتف؟",
+    "a": "Say **Can I speak to …, please?**",
+    "aAr": "قل Can I speak to …, please?",
+    "ex": [
+     [
+      "Can I speak to Ali, please?",
+      "هل أستطيع التحدّث إلى عليّ من فضلك؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

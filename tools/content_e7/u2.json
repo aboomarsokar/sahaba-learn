@@ -1,0 +1,875 @@
+{
+ "n": 2,
+ "title": "لغات العالم",
+ "titleEn": "World languages",
+ "lesson": {
+  "id": "2-1",
+  "title": "World languages",
+  "titleAr": "لغات العالم",
+  "vocab": [
+   {
+    "en": "Chinese",
+    "ar": "الصينية",
+    "em": "🇨🇳",
+    "ex": "I think learning Chinese is really hard.",
+    "exAr": "أظنّ أنّ تعلّم الصينية صعب حقّاً."
+   },
+   {
+    "en": "communicate",
+    "ar": "يتواصل",
+    "em": "💬",
+    "ex": "Jake is learning Arabic to communicate with lots of people.",
+    "exAr": "يتعلّم جيك العربية ليتواصل مع كثيرين."
+   },
+   {
+    "en": "different",
+    "ar": "مختلف",
+    "em": "🔀",
+    "ex": "People in Palestine speak different Arabic from people in Egypt.",
+    "exAr": "يتكلّم الناس في فلسطين عربية مختلفة عن الناس في مصر."
+   },
+   {
+    "en": "hard",
+    "ar": "صعب",
+    "em": "💪",
+    "ex": "I think learning Chinese is really hard.",
+    "exAr": "أظنّ أنّ تعلّم الصينية صعب حقّاً."
+   },
+   {
+    "en": "learn",
+    "ar": "يتعلّم",
+    "em": "📚",
+    "ex": "What languages are you learning?",
+    "exAr": "ما اللغات التي تتعلّمها؟"
+   },
+   {
+    "en": "number",
+    "ar": "عدد / رقم",
+    "em": "🔢",
+    "ex": "The number of Arabic speakers is rising all over the world.",
+    "exAr": "عدد الناطقين بالعربية يرتفع في العالم كلّه."
+   },
+   {
+    "en": "prepare",
+    "ar": "يُعِدّ / يهيّئ",
+    "em": "🧰",
+    "ex": "Learning Arabic will prepare me for the future!",
+    "exAr": "تعلّم العربية سيُعِدّني للمستقبل!"
+   },
+   {
+    "en": "standard",
+    "ar": "فصيح / معياري",
+    "em": "📏",
+    "ex": "Jake is studying standard Arabic.",
+    "exAr": "يدرس جيك العربية الفصحى."
+   },
+   {
+    "en": "United Nations",
+    "ar": "الأمم المتّحدة",
+    "em": "🇺🇳",
+    "ex": "The United Nations uses six different languages.",
+    "exAr": "تستعمل الأمم المتّحدة ستّ لغات مختلفة."
+   },
+   {
+    "en": "artist",
+    "ar": "فنّان",
+    "em": "🎨",
+    "ex": "Scientists, doctors, businessmen and artists use English.",
+    "exAr": "العلماء والأطبّاء ورجال الأعمال والفنّانون يستعملون الإنجليزية."
+   },
+   {
+    "en": "billion",
+    "ar": "مليار",
+    "em": "💯",
+    "ex": "About two billion people speak English.",
+    "exAr": "نحو ملياري شخص يتكلّمون الإنجليزية."
+   },
+   {
+    "en": "businessman",
+    "ar": "رجل أعمال",
+    "em": "💼",
+    "ex": "A businessman often speaks English when he meets people from other countries.",
+    "exAr": "غالباً يتكلّم رجل الأعمال الإنجليزية حين يلاقي أناساً من بلدان أخرى."
+   },
+   {
+    "en": "leader",
+    "ar": "قائد / زعيم",
+    "em": "🧑‍💼",
+    "ex": "Palestinian leaders speak English when they meet to talk about our country.",
+    "exAr": "يتكلّم القادة الفلسطينيون الإنجليزية حين يلتقون للحديث عن بلدنا."
+   },
+   {
+    "en": "Middle East",
+    "ar": "الشرق الأوسط",
+    "em": "🗺️",
+    "ex": "Arabic is spoken in the Middle East and North Africa.",
+    "exAr": "تُتكلَّم العربية في الشرق الأوسط وشمال أفريقيا."
+   },
+   {
+    "en": "Russian",
+    "ar": "الروسية",
+    "em": "🇷🇺",
+    "ex": "The number of Russian speakers is falling.",
+    "exAr": "عدد الناطقين بالروسية يتناقص."
+   },
+   {
+    "en": "technology",
+    "ar": "التكنولوجيا",
+    "em": "💻",
+    "ex": "English is the language of science and technology.",
+    "exAr": "الإنجليزية لغة العلم والتكنولوجيا."
+   }
+  ],
+  "reading": {
+   "title": "Arabic and English in the world",
+   "paras": [
+    {
+     "en": "Arabic is a world language. About 400 million people speak Arabic in the countries of the Middle East and North Africa. Many millions more around the world understand some Arabic because it is the language of the Holy Qur’an.",
+     "ar": "العربية لغة عالمية. يتكلّم العربية نحو ٤٠٠ مليون شخص في بلدان الشرق الأوسط وشمال أفريقيا. وملايين آخرون حول العالم يفهمون بعض العربية لأنها لغة القرآن الكريم."
+    },
+    {
+     "en": "The number of speakers of a world language is always changing because the world is changing. The number of Arabic speakers is rising every year. But the number of Russian speakers is falling. English is like Arabic: the number is rising.",
+     "ar": "عدد الناطقين بلغة عالمية يتغيّر دائماً لأنّ العالم يتغيّر. عدد الناطقين بالعربية يرتفع كلّ سنة. لكنّ عدد الناطقين بالروسية يتناقص. والإنجليزية مثل العربية: العدد يرتفع."
+    },
+    {
+     "en": "More and more people are communicating in English every day. Why? Because people from different countries often speak English when they meet. Palestinian leaders speak English when they meet to talk about our country.",
+     "ar": "يتواصل المزيد من الناس بالإنجليزية كلّ يوم. لماذا؟ لأنّ الناس من بلدان مختلفة يتكلّمون الإنجليزية غالباً حين يلتقون. ويتكلّم القادة الفلسطينيون الإنجليزية حين يلتقون للحديث عن بلدنا."
+    },
+    {
+     "en": "It is the language of science and technology – the language scientists, doctors, businessmen and artists use. About two billion people speak English in countries like Britain, the United States, Australia and India. Many more are learning it in schools all over the world.",
+     "ar": "إنّها لغة العلم والتكنولوجيا؛ لغة يستعملها العلماء والأطبّاء ورجال الأعمال والفنّانون. يتكلّم الإنجليزية نحو ملياري شخص في بلدان مثل بريطانيا والولايات المتّحدة وأستراليا والهند. والمزيد يتعلّمونها في المدارس حول العالم."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the language of the Holy Qur’an?",
+     "o": [
+      "English",
+      "Arabic",
+      "Russian"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why is the number of speakers of a world language always changing?",
+     "o": [
+      "Because the world is changing.",
+      "Because people forget languages.",
+      "Because schools are closed."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which number is falling?",
+     "o": [
+      "The number of Arabic speakers",
+      "The number of English speakers",
+      "The number of Russian speakers"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who speaks English when they meet to talk about Palestine?",
+     "o": [
+      "Only teachers",
+      "Only tourists",
+      "Palestinian leaders"
+     ],
+     "a": 2
+    },
+    {
+     "q": "About how many people speak English?",
+     "o": [
+      "Two billion",
+      "Two hundred",
+      "Two thousand"
+     ],
+     "a": 0
+    },
+    {
+     "tf": false,
+     "q": "The language of technology is Arabic."
+    },
+    {
+     "tf": true,
+     "q": "The number of Arabic speakers is rising every year."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present continuous",
+    "titleAr": "المضارع المستمر",
+    "explain": "نستعمل <b>am / is / are + verb-ing</b> لفعل يحدث <b>الآن</b> ولشيء <b>يتغيّر</b> هذه الأيّام.",
+    "form": "Subject + am / is / are + verb-ing",
+    "examples": [
+     {
+      "en": "I’m **learning** standard Arabic these days.",
+      "ar": "أتعلّم العربية الفصحى هذه الأيّام."
+     },
+     {
+      "en": "The number of English speakers is **increasing**.",
+      "ar": "عدد الناطقين بالإنجليزية يزداد."
+     },
+     {
+      "en": "We’re **preparing** our future!",
+      "ar": "نحن نُعِدّ مستقبلنا!"
+     },
+     {
+      "en": "Is he **visiting** more countries?",
+      "ar": "هل يزور بلداناً أكثر؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "We ___ learning English and Arabic.",
+      "o": [
+       "is",
+       "are",
+       "am"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The world ___ changing very quickly.",
+      "o": [
+       "are",
+       "is",
+       "am"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "My sister ___ growing up quickly! (is / are)",
+      "a": [
+       "is"
+      ]
+     },
+     {
+      "q": "Which sentence about languages is right?",
+      "o": [
+       "They is learning Chinese.",
+       "They learning are Chinese.",
+       "They are learning Chinese."
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Are",
+       "you",
+       "using",
+       "English",
+       "outside",
+       "school?"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Contractions",
+    "titleAr": "الاختصارات",
+    "explain": "نستعمل الاختصارات <b>I’m, you’re, he’s, she’s, we’re, they’re</b> في الكلام وحين نكتب كلام شخص يتحدّث.",
+    "form": "I am → I’m  |  they are → they’re",
+    "examples": [
+     {
+      "en": "**I’m** listening to different kinds of music.",
+      "ar": "أستمع إلى أنواع مختلفة من الموسيقى."
+     },
+     {
+      "en": "**They’re** learning English at school.",
+      "ar": "إنّهم يتعلّمون الإنجليزية في المدرسة."
+     },
+     {
+      "en": "**We’re** speaking more languages.",
+      "ar": "نتكلّم لغات أكثر."
+     },
+     {
+      "en": "**She’s** studying Chinese.",
+      "ar": "هي تدرس الصينية."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The short form of «they are» is ___.",
+      "o": [
+       "they’re",
+       "their",
+       "there’s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The short form of «I am» is ___.",
+      "o": [
+       "I’ll",
+       "I’m",
+       "I’d"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "we are → ___",
+      "a": [
+       "we’re"
+      ]
+     },
+     {
+      "q": "Which is written correctly?",
+      "o": [
+       "They’re learning English.",
+       "Theyre learning English.",
+       "They’are learning English."
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "We write ‘you’re’ for ‘you are’."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "billion",
+      "مليار"
+     ],
+     [
+      "leader",
+      "قائد"
+     ],
+     [
+      "artist",
+      "فنّان"
+     ],
+     [
+      "technology",
+      "التكنولوجيا"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة communicate؟",
+    "o": [
+     "يُعِدّ",
+     "يتعلّم",
+     "يتواصل"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "English is like Arabic: the number of speakers is rising.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Arabic is the language of technology in the world.",
+    "why": "في النصّ أنّ الإنجليزية لغة العلم والتكنولوجيا.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Standard Arabic’ means ___.",
+    "o": [
+     "العربية الدارجة",
+     "اللغة الصينية",
+     "العربية الفصحى"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "We ___ learning English now. (are)",
+    "a": [
+     "are"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The number of Russian speakers is ___.",
+    "o": [
+     "falling",
+     "rising",
+     "growing"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "world",
+     "is",
+     "changing",
+     "very",
+     "quickly."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which means the opposite of «easy»?",
+    "o": [
+     "different",
+     "hard",
+     "standard"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "They’re = they ___",
+    "a": [
+     "are"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Choose the correct question:",
+    "o": [
+     "Is the number of people goes up?",
+     "Is the number of people going up?",
+     "Are the number of people going up?"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "More",
+     "and",
+     "more",
+     "people",
+     "are",
+     "communicating",
+     "in",
+     "English."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Many people are learning Chinese. Learning it is really ___.",
+    "a": [
+     "hard"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "The United Nations uses ___.",
+    "o": [
+     "one language",
+     "no languages",
+     "six different languages"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Only people in Britain speak English.",
+    "why": "ينطق الإنجليزية ناس في بريطانيا والولايات المتّحدة وأستراليا والهند وغيرها.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "2-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present continuous} for actions happening now and for change.",
+    "useAr": "نستعمل {t|المضارع المستمر} لأفعال تحدث الآن ولما يتغيّر.",
+    "signals": [
+     "now",
+     "these days",
+     "every year"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|am / is / are} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "I’m {v|learning} standard Arabic.",
+      "ar": "أتعلّم الفصحى."
+     },
+     {
+      "en": "The world is {v|changing}.",
+      "ar": "العالم يتغيّر."
+     }
+    ],
+    "tip": "نضيف ing إلى الفعل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|am / is / are} + {n|not} + {v|verb-ing}",
+    "examples": [
+     {
+      "en": "The number is {n|not} {v|falling}.",
+      "ar": "العدد لا يتناقص."
+     }
+    ],
+    "tip": "النفي بإضافة not بعد am / is / are."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Am / Is / Are} + {s|subject} + {v|verb-ing}?",
+    "examples": [
+     {
+      "en": "{t|Are} you {v|learning} Palestinian Arabic?",
+      "ar": "هل تتعلّم العربية الفلسطينية؟"
+     },
+     {
+      "en": "{t|Is} he {v|visiting} more countries?",
+      "ar": "هل يزور بلداناً أكثر؟"
+     }
+    ],
+    "tip": "Yes, I am. / No, he isn’t."
+   }
+  ],
+  "2-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We write {t|contractions} such as I’m and they’re when we speak.",
+    "useAr": "نكتب {t|الاختصارات} مثل I’m وthey’re في الكلام.",
+    "signals": [
+     "I’m",
+     "you’re",
+     "we’re",
+     "they’re"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Pronoun} + {t|’m / ’re / ’s}",
+    "examples": [
+     {
+      "en": "{s|They}{t|’re} learning English.",
+      "ar": "إنّهم يتعلّمون الإنجليزية."
+     },
+     {
+      "en": "{s|We}{t|’re} speaking more languages.",
+      "ar": "نتكلّم لغات أكثر."
+     }
+    ],
+    "tip": "الفاصلة العليا مكان الحرف المحذوف."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 2,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "A world language is a language used by many ___.",
+      "o": [
+       "countries",
+       "bridges",
+       "hats"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Teachers, doctors and ___ use English. (artist)",
+      "a": [
+       "artists"
+      ]
+     },
+     {
+      "q": "The language of the Holy Qur’an is ___.",
+      "o": [
+       "Chinese",
+       "Arabic",
+       "Russian"
+      ],
+      "a": 1
+     },
+     {
+      "q": "‘Different’ means ___.",
+      "o": [
+       "not the same",
+       "very big",
+       "very hard"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "I will ___ for my exam tomorrow. (prepare)",
+      "a": [
+       "prepare"
+      ]
+     },
+     {
+      "q": "Jake studies Arabic to ___ with lots of people.",
+      "o": [
+       "prepare",
+       "hang",
+       "communicate"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "The boys ___ getting better these days.",
+      "o": [
+       "is",
+       "am",
+       "are"
+      ],
+      "a": 2
+     },
+     {
+      "q": "They ___ learning standard Arabic these days.",
+      "o": [
+       "are",
+       "is",
+       "does"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The world ___ growing. (is)",
+      "a": [
+       "is"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Is",
+       "the",
+       "number",
+       "of",
+       "people",
+       "in",
+       "your",
+       "class",
+       "growing?"
+      ]
+     },
+     {
+      "q": "Which question is right?",
+      "o": [
+       "Is you reading more books in English?",
+       "Are you reading more books in English?",
+       "Are you read more books in English?"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "she’s = she ___",
+      "a": [
+       "is"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Where do about two billion people speak English?",
+      "o": [
+       "Only in Palestine",
+       "In countries like Britain and the United States",
+       "Only in Russia"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "English is the language of science and technology."
+     },
+     {
+      "type": "type",
+      "q": "Many millions more understand Arabic because it is the language of the Holy ___.",
+      "a": [
+       "Qur’an"
+      ]
+     },
+     {
+      "q": "What do scientists, doctors and artists use?",
+      "o": [
+       "Chinese",
+       "Sign language",
+       "English"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "لغات العالم",
+  "titleEn": "World languages",
+  "intro": "في هذه الوحدة تقرأ عن لغات العالم وكيف يتغيّر عدد الناطقين بها، وتتعلّم كلمات مثل communicate وbillion وleader، وتستعمل المضارع المستمر والاختصارات مثل I’m وthey’re.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «billion»?",
+    "qAr": "ما هو المليار billion؟",
+    "a": "A **billion** is a very big number: a thousand million.",
+    "aAr": "المليار رقم كبير جدّاً: ألف مليون.",
+    "ex": [
+     [
+      "About two billion people speak English.",
+      "نحو ملياري شخص يتكلّمون الإنجليزية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «communicate» mean?",
+    "qAr": "ما معنى communicate؟",
+    "a": "To **communicate** is to talk or write to other people.",
+    "aAr": "أن تتواصل أي أن تتحدّث أو تكتب إلى الآخرين.",
+    "ex": [
+     [
+      "We can communicate in Arabic and in English.",
+      "نستطيع أن نتواصل بالعربية وبالإنجليزية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «leader»?",
+    "qAr": "ما معنى leader؟",
+    "a": "A **leader** is a person who leads a group or a country.",
+    "aAr": "القائد شخص يقود مجموعة أو بلداً.",
+    "ex": [
+     [
+      "Palestinian leaders speak English.",
+      "القادة الفلسطينيون يتكلّمون الإنجليزية."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use the present continuous?",
+    "qAr": "متى نستعمل المضارع المستمر؟",
+    "a": "For actions happening **now** and for things that are **changing**.",
+    "aAr": "لأفعال تحدث الآن ولأشياء تتغيّر.",
+    "ex": [
+     [
+      "The world is changing very quickly.",
+      "العالم يتغيّر بسرعة كبيرة."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we form the present continuous?",
+    "qAr": "كيف نكوّن المضارع المستمر؟",
+    "a": "With **am / is / are + verb-ing**.",
+    "aAr": "بـ am / is / are + فعل-ing.",
+    "ex": [
+     [
+      "We’re preparing our future!",
+      "نحن نُعِدّ مستقبلنا!"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is the short form of «we are»?",
+    "qAr": "ما اختصار we are؟",
+    "a": "It is **we’re**.",
+    "aAr": "هو we’re.",
+    "ex": [
+     [
+      "We’re speaking more languages.",
+      "نتكلّم لغات أكثر."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why is English used when people from different countries meet?",
+    "qAr": "لماذا تُستعمل الإنجليزية حين يلتقي ناس من بلدان مختلفة؟",
+    "a": "Because people from different countries often **speak English** when they meet.",
+    "aAr": "لأنّ الناس من بلدان مختلفة غالباً يتكلّمون الإنجليزية حين يلتقون.",
+    "ex": [
+     [
+      "People often speak English when they meet.",
+      "غالباً يتكلّم الناس الإنجليزية حين يلتقون."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What is happening to the number of Russian speakers?",
+    "qAr": "ماذا يحدث لعدد الناطقين بالروسية؟",
+    "a": "It is **falling**.",
+    "aAr": "إنّه يتناقص.",
+    "ex": [
+     [
+      "The number of Russian speakers is falling.",
+      "عدد الناطقين بالروسية يتناقص."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we write about a change in our life?",
+    "qAr": "كيف نكتب عن تغيّر في حياتنا؟",
+    "a": "Use the present continuous: **I’m listening to …**",
+    "aAr": "نستعمل المضارع المستمر: I’m listening to …",
+    "ex": [
+     [
+      "I’m listening to different kinds of music.",
+      "أستمع إلى أنواع مختلفة من الموسيقى."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask a friend about their music?",
+    "qAr": "كيف تسأل صديقاً عن موسيقاه؟",
+    "a": "Ask **What kinds of music are you listening to?**",
+    "aAr": "اسأل What kinds of music are you listening to?",
+    "ex": [
+     [
+      "Are you listening to English music?",
+      "هل تستمع إلى موسيقى إنجليزية؟"
+     ]
+    ]
+   }
+  ]
+ }
+}

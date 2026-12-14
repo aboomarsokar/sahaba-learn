@@ -1,0 +1,865 @@
+{
+ "n": 14,
+ "title": "هيّا نذهب في نزهة",
+ "titleEn": "Let’s go for a picnic!",
+ "lesson": {
+  "id": "14-1",
+  "title": "Let’s go for a picnic!",
+  "titleAr": "هيّا نذهب في نزهة",
+  "vocab": [
+   {
+    "en": "carry",
+    "ar": "يحمل",
+    "em": "🎒",
+    "ex": "This picnic bag is very heavy – I can’t carry it.",
+    "exAr": "حقيبة النزهة هذه ثقيلة جدّاً؛ لا أستطيع حملها."
+   },
+   {
+    "en": "catch",
+    "ar": "يستقلّ / يلحق",
+    "em": "🚌",
+    "ex": "We can go by taxi or catch a bus.",
+    "exAr": "نستطيع الذهاب بسيّارة أجرة أو استقلال حافلة."
+   },
+   {
+    "en": "decide",
+    "ar": "يقرّر",
+    "em": "🤔",
+    "ex": "I can’t decide what I want to do this weekend.",
+    "exAr": "لا أستطيع أن أقرّر ماذا أريد أن أفعل في عطلة هذا الأسبوع."
+   },
+   {
+    "en": "forget",
+    "ar": "ينسى",
+    "em": "🙈",
+    "ex": "Please don’t forget your homework tomorrow.",
+    "exAr": "من فضلك لا تنسَ واجبك غداً."
+   },
+   {
+    "en": "same",
+    "ar": "نفسه",
+    "em": "🟰",
+    "ex": "Majed’s family always go to the same picnic place.",
+    "exAr": "تذهب عائلة ماجد دائماً إلى مكان النزهة نفسه."
+   },
+   {
+    "en": "sandwich",
+    "ar": "شطيرة",
+    "em": "🥪",
+    "ex": "We have lots of bread so I will make some sandwiches.",
+    "exAr": "لدينا خبز كثير لذلك سأصنع بعض الشطائر."
+   },
+   {
+    "en": "suggestion",
+    "ar": "اقتراح",
+    "em": "💡",
+    "ex": "Can you give me a suggestion for what we can do?",
+    "exAr": "هل تعطيني اقتراحاً لما نستطيع فعله؟"
+   },
+   {
+    "en": "weekend",
+    "ar": "عطلة نهاية الأسبوع",
+    "em": "📆",
+    "ex": "People often ask me what I like to do at weekends.",
+    "exAr": "كثيراً ما يسألني الناس ماذا أحبّ أن أفعل في عطلة نهاية الأسبوع."
+   },
+   {
+    "en": "bring",
+    "ar": "يُحضر",
+    "em": "🧺",
+    "ex": "Nature brings you great happiness.",
+    "exAr": "تجلب لك الطبيعة سعادة عظيمة."
+   },
+   {
+    "en": "huge",
+    "ar": "ضخم",
+    "em": "🌲",
+    "ex": "At the end there are some woods with huge old trees.",
+    "exAr": "في النهاية هناك غابة فيها أشجار قديمة ضخمة."
+   },
+   {
+    "en": "narrow",
+    "ar": "ضيّق",
+    "em": "🚶",
+    "ex": "The narrow path takes you along a valley.",
+    "exAr": "يأخذك الممرّ الضيّق على امتداد وادٍ."
+   },
+   {
+    "en": "nature",
+    "ar": "الطبيعة",
+    "em": "🌿",
+    "ex": "You enjoy nature with your family.",
+    "exAr": "تستمتع بالطبيعة مع عائلتك."
+   },
+   {
+    "en": "path",
+    "ar": "ممرّ",
+    "em": "🥾",
+    "ex": "You leave the car and walk along a small path.",
+    "exAr": "تترك السيّارة وتمشي على ممرّ صغير."
+   },
+   {
+    "en": "protect",
+    "ar": "يحمي",
+    "em": "🛡️",
+    "ex": "The huge old trees protect you from the wind and the sun.",
+    "exAr": "تحميك الأشجار القديمة الضخمة من الريح والشمس."
+   },
+   {
+    "en": "route",
+    "ar": "طريق / مسار",
+    "em": "🛣️",
+    "ex": "I tell them about the route that takes you between two mountains.",
+    "exAr": "أخبرهم عن الطريق الذي يأخذك بين جبلين."
+   },
+   {
+    "en": "woods",
+    "ar": "غابة صغيرة",
+    "em": "🌳",
+    "ex": "At the end there are some woods.",
+    "exAr": "في النهاية هناك غابة صغيرة."
+   }
+  ],
+  "reading": {
+   "title": "Majed’s favourite picnic place",
+   "paras": [
+    {
+     "en": "People often ask me what I like to do at weekends. My answer is always the same: I like to go for a picnic with my family. ‘Oh, do you have a favourite place?’ they ask.",
+     "ar": "كثيراً ما يسألني الناس ماذا أحبّ أن أفعل في عطلة نهاية الأسبوع. جوابي دائماً هو نفسه: أحبّ أن أذهب في نزهة مع عائلتي. «آه، هل لديك مكان مفضّل؟» يسألون."
+    },
+    {
+     "en": "So I tell them about a beautiful quiet place we know. I tell them about the route that takes you between two mountains. You leave the car and walk along a small path.",
+     "ar": "فأخبرهم عن مكان جميل هادئ نعرفه. أخبرهم عن الطريق الذي يأخذك بين جبلين. تترك السيّارة وتمشي على ممرّ صغير."
+    },
+    {
+     "en": "The narrow path takes you along a valley where there are always lots of flowers. At the end there are some woods with huge old trees. They protect you from the wind and the sun. There you eat your picnic. You listen to the birds singing and smell the flowers. You enjoy nature with your family. It brings you great happiness.",
+     "ar": "يأخذك الممرّ الضيّق على امتداد وادٍ فيه دائماً أزهار كثيرة. وفي النهاية توجد غابة فيها أشجار قديمة ضخمة. إنّها تحميك من الريح والشمس. هناك تأكل نزهتك. تستمع إلى غناء العصافير وتشمّ الأزهار. تستمتع بالطبيعة مع عائلتك. إنّها تجلب لك سعادة عظيمة."
+    },
+    {
+     "en": "‘Oh,’ they say. ‘It sounds wonderful. Where is it?’ But I don’t tell them. I don’t want it to be popular. It is my place. So no, I won’t tell you where it is.",
+     "ar": "«آه،» يقولون. «يبدو رائعاً. أين هو؟» لكنّي لا أخبرهم. لا أريده أن يصبح مشهوراً. إنّه مكاني. لذلك لا، لن أخبرك أين هو."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the path from the car park take you?",
+     "o": [
+      "To a big city",
+      "Along a valley with lots of flowers",
+      "To the sea"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What protects you from the wind and the sun?",
+     "o": [
+      "The woods with huge old trees",
+      "A hat",
+      "A tent"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why doesn’t Majed tell people about the picnic place?",
+     "o": [
+      "He forgot where it is.",
+      "It is very far.",
+      "He doesn’t want it to be popular."
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who does Majed go for a picnic with?",
+     "o": [
+      "His friends",
+      "His teacher",
+      "His family"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do you listen to at the picnic place?",
+     "o": [
+      "Birds singing",
+      "Cars",
+      "Music"
+     ],
+     "a": 0
+    },
+    {
+     "tf": false,
+     "q": "The picnic place is usually windy."
+    },
+    {
+     "tf": true,
+     "q": "Majed likes nature."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "may and might",
+    "titleAr": "may وmight",
+    "explain": "نستعمل <b>may</b> و<b>might</b> لنقول إنّ شيئاً <b>ممكن</b> الحدوث وليس مؤكّداً. لهما المعنى نفسه، ونضعهما <b>قبل الفعل</b>. وننفي بـ <b>may not / might not</b>.",
+    "form": "Subject + may / might (not) + verb",
+    "examples": [
+     {
+      "en": "It **may** rain.",
+      "ar": "قد تمطر."
+     },
+     {
+      "en": "It **might** rain but it might not.",
+      "ar": "قد تمطر وقد لا تمطر."
+     },
+     {
+      "en": "Fatima **may not** be feeling well.",
+      "ar": "قد لا تكون فاطمة بخير."
+     },
+     {
+      "en": "We **might** have a picnic.",
+      "ar": "قد نذهب في نزهة."
+     }
+    ],
+    "questions": [
+     {
+      "q": "It ___ be sunny tomorrow.",
+      "o": [
+       "may is",
+       "may",
+       "maying"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I ___ not want to eat tonight.",
+      "o": [
+       "might is",
+       "might",
+       "mights"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Maybe Fatima isn’t feeling well. → Fatima ___ not be feeling well. (may)",
+      "a": [
+       "may"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "It",
+       "may",
+       "be",
+       "windy",
+       "tomorrow."
+      ]
+     },
+     {
+      "q": "Which sentence uses might correctly?",
+      "o": [
+       "You miss might the lesson.",
+       "You might to miss the lesson.",
+       "You might miss the lesson."
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "before and after",
+    "titleAr": "before وafter",
+    "explain": "<b>before</b> = قبل و<b>after</b> = بعد. نستعملهما مع الأيّام والأحداث: <b>Tomorrow is the day after today.</b>",
+    "form": "before = قبل  |  after = بعد",
+    "examples": [
+     {
+      "en": "Yesterday is the day **before** today.",
+      "ar": "أمس هو اليوم الذي قبل اليوم."
+     },
+     {
+      "en": "Tomorrow is the day **after** today.",
+      "ar": "غداً هو اليوم الذي بعد اليوم."
+     },
+     {
+      "en": "Father will take us to school **before** he starts work.",
+      "ar": "سيوصلنا أبي إلى المدرسة قبل أن يبدأ عمله."
+     },
+     {
+      "en": "He will pick us up **after** he finishes.",
+      "ar": "سيأخذنا بعد أن ينتهي."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Tomorrow is the day ___ today.",
+      "o": [
+       "after",
+       "before",
+       "along"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Yesterday is the day ___ today.",
+      "o": [
+       "after",
+       "before",
+       "same"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I eat breakfast ___ I go to school. (before)",
+      "a": [
+       "before"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "do",
+       "my",
+       "homework",
+       "after",
+       "school."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "‘After’ means ‘بعد’."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "path",
+      "ممرّ"
+     ],
+     [
+      "nature",
+      "الطبيعة"
+     ],
+     [
+      "protect",
+      "يحمي"
+     ],
+     [
+      "sandwich",
+      "شطيرة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة weekend؟",
+    "o": [
+     "عطلة نهاية الأسبوع",
+     "اقتراح",
+     "ممرّ"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Majed likes to go for a picnic with his family.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Majed’s family go to a different place every weekend.",
+    "why": "يذهبون دائماً إلى المكان نفسه.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Huge’ means ___.",
+    "o": [
+     "ضيّق",
+     "هادئ",
+     "ضخم"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Please don’t ___ your homework tomorrow. (forget)",
+    "a": [
+     "forget"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The ___ path takes you along a valley.",
+    "o": [
+     "huge",
+     "same",
+     "narrow"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "I",
+     "tell",
+     "them",
+     "about",
+     "the",
+     "route."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "It ___ rain but it might not.",
+    "o": [
+     "may",
+     "is may",
+     "might to"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "It’s a long distance. We can go by taxi or ___ a bus. (catch)",
+    "a": [
+     "catch"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "‘It might rain’ means ___.",
+    "o": [
+     "it will certainly rain",
+     "it is possible that it rains",
+     "it can never rain"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "It",
+     "might",
+     "rain",
+     "but",
+     "it",
+     "might",
+     "not."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Perhaps she’ll feel better. → She ___ feel better. (might)",
+    "a": [
+     "might"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What do you do ‘after’ breakfast?",
+    "o": [
+     "Something earlier",
+     "Something later",
+     "Nothing"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "We put may and might after the verb.",
+    "why": "نضعهما قبل الفعل.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "14-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|may} and {t|might} for things that are possible.",
+    "useAr": "نستعمل {t|may} و{t|might} لما هو ممكن.",
+    "signals": [
+     "maybe",
+     "perhaps",
+     "tomorrow"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|may / might} + {v|verb}",
+    "examples": [
+     {
+      "en": "It {t|may} {v|rain}.",
+      "ar": "قد تمطر."
+     },
+     {
+      "en": "We {t|might} {v|have} a picnic.",
+      "ar": "قد نذهب في نزهة."
+     }
+    ],
+    "tip": "may وmight بالمعنى نفسه."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|may / might} + {n|not} + {v|verb}",
+    "examples": [
+     {
+      "en": "Fatima {t|may} {n|not} {v|be} well.",
+      "ar": "قد لا تكون فاطمة بخير."
+     }
+    ],
+    "tip": "النفي بإضافة not بعدهما."
+   }
+  ],
+  "14-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|before} and {t|after} to put things in time order.",
+    "useAr": "نستعمل {t|before} و{t|after} لترتيب الأحداث زمنياً.",
+    "signals": [
+     "before",
+     "after"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Event 1} + {t|before} + {s|event 2}",
+    "examples": [
+     {
+      "en": "Father takes us to school {t|before} he starts work.",
+      "ar": "يوصلنا أبي إلى المدرسة قبل أن يبدأ عمله."
+     }
+    ],
+    "tip": "before = قبل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Event 1} + {t|after} + {s|event 2}",
+    "examples": [
+     {
+      "en": "He picks us up {t|after} he finishes.",
+      "ar": "يأخذنا بعد أن ينتهي."
+     }
+    ],
+    "tip": "after = بعد."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 14,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "This bag is too heavy, I can’t ___ it.",
+      "o": [
+       "decide",
+       "forget",
+       "carry"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Can you give me a ___ for what we can do?",
+      "o": [
+       "suggestion",
+       "path",
+       "weekend"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Majed’s family always go to the ___ picnic place. (same)",
+      "a": [
+       "same"
+      ]
+     },
+     {
+      "q": "We have lots of bread so I will make some ___.",
+      "o": [
+       "routes",
+       "sandwiches",
+       "woods"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I can’t ___ what to do this weekend. (decide)",
+      "a": [
+       "decide"
+      ]
+     },
+     {
+      "q": "A ___ is a small way for walking.",
+      "o": [
+       "path",
+       "route",
+       "protect"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "type": "type",
+      "q": "Maybe Fatima isn’t feeling well. → Fatima ___ not be feeling well. (might)",
+      "a": [
+       "might"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "It",
+       "may",
+       "rain",
+       "tomorrow",
+       "afternoon."
+      ]
+     },
+     {
+      "q": "Perhaps the weather will be bad tomorrow. → The weather ___ be bad tomorrow.",
+      "o": [
+       "may is",
+       "maying",
+       "may"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The day before today is ___.",
+      "o": [
+       "tomorrow",
+       "Friday",
+       "yesterday"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Mum cooks lunch ___ we come home. (before)",
+      "a": [
+       "before"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Tomorrow",
+       "is",
+       "the",
+       "day",
+       "after",
+       "today."
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What do the huge old trees do?",
+      "o": [
+       "Protect you from the wind and the sun",
+       "Hide the path",
+       "Give you food"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "Majed tells people about a beautiful quiet place."
+     },
+     {
+      "type": "type",
+      "q": "You listen to the birds ___. (singing)",
+      "a": [
+       "singing"
+      ]
+     },
+     {
+      "q": "What is always in the valley?",
+      "o": [
+       "Lots of cars",
+       "Lots of flowers",
+       "Lots of snow"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "هيّا نذهب في نزهة",
+  "titleEn": "Let’s go for a picnic!",
+  "intro": "في هذه الوحدة تقرأ عن مكان نزهة هادئ جميل في الطبيعة، وتتعلّم كلمات مثل path وprotect وsandwich، وتستعمل may وmight للممكن وbefore وafter لترتيب الأحداث.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «protect» mean?",
+    "qAr": "ما معنى protect؟",
+    "a": "To **protect** is to keep safe.",
+    "aAr": "أن تحمي أي أن تُبقي آمناً.",
+    "ex": [
+     [
+      "The woods protect you from the sun.",
+      "الغابة تحميك من الشمس."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «path»?",
+    "qAr": "ما هو الـ path؟",
+    "a": "A **path** is a small way for walking.",
+    "aAr": "الممرّ طريق صغير للمشي.",
+    "ex": [
+     [
+      "Walk along a small path.",
+      "امشِ على ممرّ صغير."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «decide» mean?",
+    "qAr": "ما معنى decide؟",
+    "a": "To **decide** is to choose.",
+    "aAr": "أن تقرّر أي أن تختار.",
+    "ex": [
+     [
+      "I can’t decide what to do.",
+      "لا أستطيع أن أقرّر ماذا أفعل."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «may» and «might»?",
+    "qAr": "متى نستعمل may وmight؟",
+    "a": "For things that are **possible**.",
+    "aAr": "لما هو ممكن.",
+    "ex": [
+     [
+      "It may rain.",
+      "قد تمطر."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Where do we put «may» in a sentence?",
+    "qAr": "أين نضع may في الجملة؟",
+    "a": "**Before the verb**.",
+    "aAr": "قبل الفعل.",
+    "ex": [
+     [
+      "It may be sunny tomorrow.",
+      "قد يكون الجوّ مشمساً غداً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What do «before» and «after» mean?",
+    "qAr": "ماذا تعنيان before وafter؟",
+    "a": "**Before** = earlier, **after** = later.",
+    "aAr": "before = قبل، after = بعد.",
+    "ex": [
+     [
+      "Tomorrow is the day after today.",
+      "غداً هو اليوم بعد اليوم."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What do people ask Majed?",
+    "qAr": "ماذا يسأل الناس ماجداً؟",
+    "a": "What he likes to do at **weekends**.",
+    "aAr": "ماذا يحبّ أن يفعل في عطلة نهاية الأسبوع.",
+    "ex": [
+     [
+      "I like to go for a picnic.",
+      "أحبّ أن أذهب في نزهة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why won’t Majed tell people where the place is?",
+    "qAr": "لماذا لا يخبر ماجد الناس أين المكان؟",
+    "a": "He doesn’t want it to be **popular**.",
+    "aAr": "لا يريده أن يصبح مشهوراً.",
+    "ex": [
+     [
+      "It is my place.",
+      "إنّه مكاني."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can you write about what you may do in the holidays?",
+    "qAr": "كيف تكتب عمّا قد تفعله في العطلة؟",
+    "a": "Use **I may … / I might …**",
+    "aAr": "نستعمل I may … / I might …",
+    "ex": [
+     [
+      "I might help my father in his shop.",
+      "قد أساعد أبي في متجره."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you make a suggestion?",
+    "qAr": "كيف تقترح شيئاً؟",
+    "a": "Say **Let’s go for a picnic!**",
+    "aAr": "قل Let’s go for a picnic!",
+    "ex": [
+     [
+      "Let’s go for a picnic!",
+      "هيّا نذهب في نزهة!"
+     ]
+    ]
+   }
+  ]
+ }
+}

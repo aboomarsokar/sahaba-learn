@@ -1,0 +1,852 @@
+{
+ "n": 10,
+ "title": "فنون فلسطين وحِرَفها",
+ "titleEn": "The arts and crafts of Palestine",
+ "lesson": {
+  "id": "10-1",
+  "title": "The arts and crafts of Palestine",
+  "titleAr": "فنون فلسطين وحِرَفها",
+  "vocab": [
+   {
+    "en": "along",
+    "ar": "على طول",
+    "em": "↔️",
+    "ex": "Go along this road and then turn left.",
+    "exAr": "سِرْ على طول هذا الطريق ثمّ انعطف يساراً."
+   },
+   {
+    "en": "corner",
+    "ar": "زاوية / ناصية",
+    "em": "📐",
+    "ex": "The mosque is on the corner.",
+    "exAr": "المسجد عند الناصية."
+   },
+   {
+    "en": "finally",
+    "ar": "وأخيراً",
+    "em": "🏁",
+    "ex": "Finally, you’ll find the gift shop on the right.",
+    "exAr": "وأخيراً ستجد متجر الهدايا على اليمين."
+   },
+   {
+    "en": "gift",
+    "ar": "هدية",
+    "em": "🎁",
+    "ex": "I want a gift to take home to my family.",
+    "exAr": "أريد هدية آخذها إلى أهلي."
+   },
+   {
+    "en": "sell",
+    "ar": "يبيع",
+    "em": "🛒",
+    "ex": "They sell nice things there.",
+    "exAr": "يبيعون أشياء جميلة هناك."
+   },
+   {
+    "en": "straight ahead",
+    "ar": "إلى الأمام مباشرةً",
+    "em": "⬆️",
+    "ex": "There’s a market straight ahead on this road.",
+    "exAr": "هناك سوق أمامك مباشرةً على هذا الطريق."
+   },
+   {
+    "en": "turn",
+    "ar": "ينعطف",
+    "em": "↩️",
+    "ex": "Turn left at the mosque.",
+    "exAr": "انعطف يساراً عند المسجد."
+   },
+   {
+    "en": "map",
+    "ar": "خريطة",
+    "em": "🗺️",
+    "ex": "Do you have a map?",
+    "exAr": "هل معك خريطة؟"
+   },
+   {
+    "en": "mosque",
+    "ar": "مسجد",
+    "em": "🕌",
+    "ex": "Where is the mosque?",
+    "exAr": "أين المسجد؟"
+   },
+   {
+    "en": "craftsmen",
+    "ar": "حِرَفيّون",
+    "em": "👷",
+    "ex": "The craftsmen sell their beautiful ceramics in the old city.",
+    "exAr": "يبيع الحِرَفيّون خزفيّاتهم الجميلة في البلدة القديمة."
+   },
+   {
+    "en": "opposite",
+    "ar": "مقابل",
+    "em": "↔️",
+    "ex": "The shop is opposite the hospital.",
+    "exAr": "المتجر مقابل المستشفى."
+   },
+   {
+    "en": "next to",
+    "ar": "بجانب",
+    "em": "🔜",
+    "ex": "It’s next to the cinema.",
+    "exAr": "إنّه بجانب السينما."
+   },
+   {
+    "en": "soap",
+    "ar": "صابون",
+    "em": "🧼",
+    "ex": "Soap made from olive oil comes from Nablus.",
+    "exAr": "صابون زيت الزيتون يأتي من نابلس."
+   },
+   {
+    "en": "wood",
+    "ar": "خشب",
+    "em": "🪵",
+    "ex": "They use wood from the olive tree.",
+    "exAr": "يستعملون خشب شجرة الزيتون."
+   }
+  ],
+  "reading": {
+   "title": "Where is the gift shop?",
+   "paras": [
+    {
+     "en": "Jade: Excuse me, is there a shop or market near here? Nisreen: Yes, there’s a market straight ahead on this road. But what do you want to buy? Jade: I want a gift to take home to my family.",
+     "ar": "جايد: عذراً، هل هناك متجر أو سوق قريب من هنا؟ نسرين: نعم، هناك سوق أمامك مباشرةً على هذا الطريق. لكن ماذا تريدين أن تشتري؟ جايد: أريد هديّة آخذها إلى أهلي."
+    },
+    {
+     "en": "Nisreen: Oh! There’s a very good gift shop near the mosque. Jade: That sounds good but where is the mosque? I’m a visitor here. Nisreen: I’d like to show you the way but I’m going to school now. Do you have a map? Jade: Yes, I do.",
+     "ar": "نسرين: آه! هناك متجر هدايا جيّد جدّاً قرب المسجد. جايد: هذا جيّد لكن أين المسجد؟ أنا زائرة هنا. نسرين: أودّ أن أدلّكِ على الطريق لكنّي ذاهبة إلى المدرسة الآن. هل معكِ خريطة؟ جايد: نعم."
+    },
+    {
+     "en": "Nisreen: Then I can show you the way on the map. Let me have a look at it. OK. We’re here. Go along this road and then turn left. The mosque is on the corner. Jade: I’m sure I’ll see that. Nisreen: You will. You should stop and take a look at it. It’s very beautiful.",
+     "ar": "نسرين: إذاً أستطيع أن أدلّكِ على الطريق على الخريطة. دعيني ألقِ نظرة عليها. حسناً. نحن هنا. سيري على طول هذا الطريق ثمّ انعطفي يساراً. المسجد عند الناصية. جايد: أنا متأكّدة أنّي سأراه. نسرين: ستَرَينه. يجب أن تتوقّفي وتنظري إليه. إنّه جميل جدّاً."
+    },
+    {
+     "en": "Jade: That’s a great idea. I’ll do that. Nisreen: OK. Turn left at the mosque. Finally, you’ll find the gift shop on the right. They sell nice things there. You’ll find what you want. Jade: Thank you very much. You’ve been a great help. Nisreen: You’re welcome. Goodbye. Jade: Goodbye.",
+     "ar": "جايد: هذه فكرة رائعة. سأفعل ذلك. نسرين: حسناً. انعطفي يساراً عند المسجد. وأخيراً ستجدين متجر الهدايا على اليمين. يبيعون أشياء جميلة هناك. ستجدين ما تريدين. جايد: شكراً جزيلاً. لقد ساعدتِني كثيراً. نسرين: عفواً. إلى اللقاء. جايد: إلى اللقاء."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the market?",
+     "o": [
+      "Behind the mosque",
+      "Straight ahead on the road",
+      "Next to the school"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Nisreen ask Jade?",
+     "o": [
+      "Do you have a map?",
+      "Do you have a gift?",
+      "Do you have a pen?"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does Nisreen send Jade to buy her gifts?",
+     "o": [
+      "To the market only",
+      "To the school",
+      "To a gift shop near the mosque"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why doesn’t Jade know where the mosque is?",
+     "o": [
+      "She is tired.",
+      "She has no map.",
+      "She is a visitor."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Nisreen want Jade to look at?",
+     "o": [
+      "The mosque",
+      "The school",
+      "The market"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "The gift shop is on the right."
+    },
+    {
+     "tf": false,
+     "q": "Nisreen takes Jade to the shop."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Asking for and giving directions",
+    "titleAr": "طلب الاتّجاهات وإعطاؤها",
+    "explain": "نسأل <b>Can you tell me the way to …, please?</b> ونجيب بأفعال الأمر: <b>Go along this road. Turn left. It’s on the right.</b>",
+    "form": "Can you tell me the way to …? → Go along … Turn left/right …",
+    "examples": [
+     {
+      "en": "**Can you tell me the way to** the book shop, please?",
+      "ar": "هل تدلّني على الطريق إلى مكتبة الكتب من فضلك؟"
+     },
+     {
+      "en": "**Go along** this road.",
+      "ar": "سِرْ على طول هذا الطريق."
+     },
+     {
+      "en": "**Turn left** at the mosque.",
+      "ar": "انعطف يساراً عند المسجد."
+     },
+     {
+      "en": "It’s **on the right**.",
+      "ar": "إنّه على اليمين."
+     }
+    ],
+    "questions": [
+     {
+      "q": "‘Can you tell me the ___ to the market?’",
+      "o": [
+       "wood",
+       "way",
+       "soap"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Go ___ this road and then turn left.",
+      "o": [
+       "after",
+       "along",
+       "across a"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "___ left at the mosque. (turn)",
+      "a": [
+       "Turn"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Go",
+       "along",
+       "this",
+       "road",
+       "and",
+       "turn",
+       "left."
+      ]
+     },
+     {
+      "q": "When you ask for directions you say ___.",
+      "o": [
+       "Can you tell me the way shoe shop, the to?",
+       "Tell me please way the shop.",
+       "Can you tell me the way to the shoe shop, please?"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Describing where places are",
+    "titleAr": "وصف مكان الأماكن",
+    "explain": "نستعمل <b>next to</b> (بجانب) و<b>opposite</b> (مقابل) و<b>after</b> (بعد) و<b>on the corner</b> (عند الناصية) و<b>on the left / right</b> لوصف مكان المبنى.",
+    "form": "It’s next to … / opposite … / after …",
+    "examples": [
+     {
+      "en": "It’s **next to** the cinema.",
+      "ar": "إنّه بجانب السينما."
+     },
+     {
+      "en": "It’s **opposite** the hospital.",
+      "ar": "إنّه مقابل المستشفى."
+     },
+     {
+      "en": "It’s **after** the hospital.",
+      "ar": "إنّه بعد المستشفى."
+     },
+     {
+      "en": "It’s **on the corner**.",
+      "ar": "إنّه عند الناصية."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The shop is ___ the hospital. (on the other side of the road)",
+      "o": [
+       "opposite",
+       "along",
+       "finally"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The shoe shop is ___ the cinema. (beside)",
+      "o": [
+       "turn",
+       "next to",
+       "sell"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "It’s on the ___. (the place where two roads meet)",
+      "a": [
+       "corner"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "The",
+       "food",
+       "shop",
+       "is",
+       "opposite",
+       "the",
+       "hospital."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "‘On the left’ and ‘on the right’ tell us the side of the road."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "gift",
+      "هدية"
+     ],
+     [
+      "map",
+      "خريطة"
+     ],
+     [
+      "mosque",
+      "مسجد"
+     ],
+     [
+      "sell",
+      "يبيع"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة finally؟",
+    "o": [
+     "وأخيراً",
+     "بجانب",
+     "هدية"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Jade wants a gift to take home to her family.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Nisreen goes to the gift shop with Jade.",
+    "why": "هي ذاهبة إلى المدرسة.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Turn left’ means ___.",
+    "o": [
+     "انعطف يميناً",
+     "سِرْ إلى الخلف",
+     "انعطف يساراً"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Soap made from ___ oil comes from Nablus. (olive)",
+    "a": [
+     "olive"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The craftsmen ___ their ceramics in the old city.",
+    "o": [
+     "turn",
+     "hang",
+     "sell"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "mosque",
+     "is",
+     "on",
+     "the",
+     "corner."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Please walk ___ this road to reach the market.",
+    "o": [
+     "along",
+     "opposite",
+     "finally"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "It’s ___ to the cinema. (next)",
+    "a": [
+     "next"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "‘You’ve been a great help’ means ___.",
+    "o": [
+     "لن أساعدك",
+     "لقد ساعدتَني كثيراً",
+     "أنا لا أحتاج مساعدة"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Can",
+     "you",
+     "tell",
+     "me",
+     "the",
+     "way",
+     "to",
+     "the",
+     "book",
+     "shop?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "They use ___ from the olive tree. (wood)",
+    "a": [
+     "wood"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "What does ‘You’re welcome’ answer?",
+    "o": [
+     "Goodbye.",
+     "Thank you very much.",
+     "Excuse me."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "‘Opposite’ means beside.",
+    "why": "opposite تعني مقابل لا بجانب.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "10-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|directions} to help people find places.",
+    "useAr": "نستعمل {t|الاتّجاهات} لنساعد الناس على إيجاد الأماكن.",
+    "signals": [
+     "go along",
+     "turn left",
+     "turn right",
+     "straight ahead"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Can you tell me the way to} + {s|place}, please?",
+    "examples": [
+     {
+      "en": "{t|Can you tell me the way to} the book shop, please?",
+      "ar": "هل تدلّني على الطريق إلى المكتبة؟"
+     }
+    ],
+    "tip": "سؤال مهذّب."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{v|Go along} … {v|Turn left / right} … It’s {t|on the right}.",
+    "examples": [
+     {
+      "en": "{v|Go along} this road.",
+      "ar": "سِرْ على طول الطريق."
+     },
+     {
+      "en": "{v|Turn left} at the mosque.",
+      "ar": "انعطف يساراً عند المسجد."
+     }
+    ],
+    "tip": "نعطي الاتّجاهات بفعل الأمر."
+   }
+  ],
+  "10-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We say where a place is with {t|next to}, {t|opposite} and {t|after}.",
+    "useAr": "نقول أين المكان بـ {t|next to} و{t|opposite} و{t|after}.",
+    "signals": [
+     "next to",
+     "opposite",
+     "after",
+     "on the corner"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|It’s} + {t|next to / opposite / after} + {s|place}",
+    "examples": [
+     {
+      "en": "It’s {t|next to} the cinema.",
+      "ar": "إنّه بجانب السينما."
+     },
+     {
+      "en": "It’s {t|opposite} the hospital.",
+      "ar": "إنّه مقابل المستشفى."
+     }
+    ],
+    "tip": "نذكر معلماً قريباً."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 10,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Where can I buy a ___ near here?",
+      "o": [
+       "corner",
+       "way",
+       "gift"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "The market is on the ___ near the bridge. (corner)",
+      "a": [
+       "corner"
+      ]
+     },
+     {
+      "q": "The craftsmen ___ ceramics in the old city.",
+      "o": [
+       "sell",
+       "turn",
+       "hang"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Where do I ___ left?",
+      "o": [
+       "sell",
+       "turn",
+       "wood"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Go ___ ahead to the end of the road. (straight)",
+      "a": [
+       "straight"
+      ]
+     },
+     {
+      "q": "I want a ___ to find the way.",
+      "o": [
+       "map",
+       "soap",
+       "gift"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Can you tell me the ___ to the clothes shop?",
+      "o": [
+       "wood",
+       "sell",
+       "way"
+      ],
+      "a": 2
+     },
+     {
+      "q": "It’s on the left. It’s ___ the mosque.",
+      "o": [
+       "finally",
+       "gift",
+       "after"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "It’s on the right. It’s next ___ the cinema. (to)",
+      "a": [
+       "to"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "It",
+       "is",
+       "on",
+       "the",
+       "left",
+       "next",
+       "to",
+       "the",
+       "mosque."
+      ]
+     },
+     {
+      "q": "The hospital is ___ the shoe shop. (on the other side)",
+      "o": [
+       "opposite",
+       "straight",
+       "along"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "___ left at the corner. (turn)",
+      "a": [
+       "Turn"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Nisreen use to show the way?",
+      "o": [
+       "A phone",
+       "The map",
+       "A car"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Nisreen says the mosque is very beautiful."
+     },
+     {
+      "type": "type",
+      "q": "Jade says: ‘Thank you very ___.’ (much)",
+      "a": [
+       "much"
+      ]
+     },
+     {
+      "q": "Where is the gift shop at the end?",
+      "o": [
+       "On the left",
+       "On the right",
+       "Behind the school"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "فنون فلسطين وحِرَفها",
+  "titleEn": "The arts and crafts of Palestine",
+  "intro": "في هذه الوحدة تقرأ حواراً تسأل فيه زائرة عن الطريق إلى متجر هدايا، وتتعلّم كلمات مثل along وcorner وgift، وتسأل عن الاتّجاهات وتعطيها وتصف أماكن المباني بـ next to وopposite.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «sell» mean?",
+    "qAr": "ما معنى sell؟",
+    "a": "To **sell** is to give something for money.",
+    "aAr": "أن تبيع أي أن تعطي شيئاً مقابل مال.",
+    "ex": [
+     [
+      "They sell nice things there.",
+      "يبيعون أشياء جميلة هناك."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «corner»?",
+    "qAr": "ما هي الـ corner؟",
+    "a": "A **corner** is where two roads or walls meet.",
+    "aAr": "الناصية مكان يلتقي فيه طريقان أو جداران.",
+    "ex": [
+     [
+      "The mosque is on the corner.",
+      "المسجد عند الناصية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «opposite» mean?",
+    "qAr": "ما معنى opposite؟",
+    "a": "**Opposite** means on the other side, facing it.",
+    "aAr": "مقابل أي على الجهة الأخرى.",
+    "ex": [
+     [
+      "It’s opposite the hospital.",
+      "إنّه مقابل المستشفى."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we ask for directions?",
+    "qAr": "كيف نسأل عن الاتّجاهات؟",
+    "a": "Say **Can you tell me the way to …, please?**",
+    "aAr": "نقول Can you tell me the way to …, please?",
+    "ex": [
+     [
+      "Can you tell me the way to the book shop, please?",
+      "هل تدلّني على الطريق إلى المكتبة؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give directions?",
+    "qAr": "كيف نعطي الاتّجاهات؟",
+    "a": "Use **go along … turn left / right …**",
+    "aAr": "نستعمل go along … turn left / right …",
+    "ex": [
+     [
+      "Go along this road. Turn left.",
+      "سِرْ على طول الطريق. انعطف يساراً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we say where a building is?",
+    "qAr": "كيف نقول أين المبنى؟",
+    "a": "Use **next to, opposite, after, on the corner**.",
+    "aAr": "نستعمل next to وopposite وafter وon the corner.",
+    "ex": [
+     [
+      "It’s next to the cinema.",
+      "إنّه بجانب السينما."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What does Jade want to buy?",
+    "qAr": "ماذا تريد جايد أن تشتري؟",
+    "a": "A **gift** for her family.",
+    "aAr": "هدية لأهلها.",
+    "ex": [
+     [
+      "I want a gift to take home.",
+      "أريد هدية آخذها إلى البيت."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How does Nisreen show Jade the way?",
+    "qAr": "كيف تدلّ نسرين جايد على الطريق؟",
+    "a": "On the **map**.",
+    "aAr": "على الخريطة.",
+    "ex": [
+     [
+      "Let me have a look at it.",
+      "دعيني ألقِ نظرة عليها."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What is the first sentence about a craft?",
+    "qAr": "ما أوّل جملة عن حرفة؟",
+    "a": "It names the **craft** and says where it is from.",
+    "aAr": "تذكر اسم الحرفة وأين هي.",
+    "ex": [
+     [
+      "Soap made from olive oil comes from Nablus.",
+      "صابون زيت الزيتون يأتي من نابلس."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What do you say when someone thanks you?",
+    "qAr": "ماذا تقول حين يشكرك أحد؟",
+    "a": "Say **You’re welcome.**",
+    "aAr": "قل You’re welcome.",
+    "ex": [
+     [
+      "You’re welcome. Goodbye.",
+      "عفواً. إلى اللقاء."
+     ]
+    ]
+   }
+  ]
+ }
+}

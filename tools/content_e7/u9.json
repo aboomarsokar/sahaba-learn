@@ -1,0 +1,872 @@
+{
+ "n": 9,
+ "title": "زيارة مدينة",
+ "titleEn": "Visiting a city",
+ "lesson": {
+  "id": "9-1",
+  "title": "Visiting a city",
+  "titleAr": "زيارة مدينة",
+  "vocab": [
+   {
+    "en": "bridge",
+    "ar": "جسر",
+    "em": "🌉",
+    "ex": "Look at this beautiful bridge over the river.",
+    "exAr": "انظر إلى هذا الجسر الجميل فوق النهر."
+   },
+   {
+    "en": "centre",
+    "ar": "مركز",
+    "em": "🏙️",
+    "ex": "Interesting shopping centres are in the city.",
+    "exAr": "توجد مراكز تسوّق مثيرة في المدينة."
+   },
+   {
+    "en": "modern",
+    "ar": "حديث",
+    "em": "🏢",
+    "ex": "That’s the problem with many modern cities.",
+    "exAr": "تلك هي المشكلة في كثير من المدن الحديثة."
+   },
+   {
+    "en": "spend",
+    "ar": "يقضي (وقتاً) / ينفق",
+    "em": "⌛",
+    "ex": "My father spends a lot of time visiting big cities.",
+    "exAr": "يقضي أبي وقتاً طويلاً في زيارة مدن كبيرة."
+   },
+   {
+    "en": "stop",
+    "ar": "يتوقّف",
+    "em": "🛑",
+    "ex": "He is in a taxi. It is going very slowly. Then it stops.",
+    "exAr": "هو في سيّارة أجرة. تسير ببطء شديد. ثمّ تتوقّف."
+   },
+   {
+    "en": "traffic",
+    "ar": "ازدحام السير",
+    "em": "🚦",
+    "ex": "We’ll be late – there is a lot of traffic in the streets.",
+    "exAr": "سنتأخّر؛ هناك ازدحام كبير في الشوارع."
+   },
+   {
+    "en": "ugly",
+    "ar": "قبيح",
+    "em": "👎",
+    "ex": "That old building is not beautiful – it is very ugly.",
+    "exAr": "ذلك المبنى القديم ليس جميلاً؛ إنّه قبيح جدّاً."
+   },
+   {
+    "en": "untidy",
+    "ar": "غير مرتّب",
+    "em": "🧦",
+    "ex": "This classroom is untidy. Please tidy it up now.",
+    "exAr": "هذا الصفّ غير مرتّب. من فضلك رتّبه الآن."
+   },
+   {
+    "en": "visitor",
+    "ar": "زائر",
+    "em": "🧳",
+    "ex": "There are a lot of visitors to this city.",
+    "exAr": "هناك كثير من الزوّار في هذه المدينة."
+   },
+   {
+    "en": "taxi",
+    "ar": "سيّارة أجرة",
+    "em": "🚕",
+    "ex": "Peter is in a taxi and it is going very slowly.",
+    "exAr": "بيتر في سيّارة أجرة وهي تسير ببطء شديد."
+   },
+   {
+    "en": "plastic",
+    "ar": "بلاستيك",
+    "em": "🛍️",
+    "ex": "Many things are made of plastic these days.",
+    "exAr": "كثير من الأشياء تُصنع من البلاستيك هذه الأيّام."
+   },
+   {
+    "en": "pollution",
+    "ar": "تلوّث",
+    "em": "🏭",
+    "ex": "Traffic makes the air dirty.",
+    "exAr": "يجعل ازدحام السير الهواء ملوّثاً."
+   },
+   {
+    "en": "almost",
+    "ar": "تقريباً",
+    "em": "🕰️",
+    "ex": "In a city you can almost always find a kind man to help you.",
+    "exAr": "في المدينة تستطيع تقريباً دائماً أن تجد رجلاً طيّباً يساعدك."
+   },
+   {
+    "en": "wait",
+    "ar": "ينتظر",
+    "em": "⏳",
+    "ex": "Let’s wait here for a taxi.",
+    "exAr": "لننتظر هنا سيّارة أجرة."
+   }
+  ],
+  "reading": {
+   "title": "A taxi in a big city",
+   "paras": [
+    {
+     "en": "Peter is visiting a big city. He wants to see the city and find out more about it. He is in a taxi. It is going very slowly. Then it stops.",
+     "ar": "بيتر يزور مدينة كبيرة. يريد أن يرى المدينة ويعرف المزيد عنها. هو في سيّارة أجرة. تسير ببطء شديد. ثمّ تتوقّف."
+    },
+    {
+     "en": "Peter: I don’t think we’re moving at all. We can’t go any faster, can we? Taxi driver: I’m sorry but we can’t. There’s a lot of traffic today. Peter: Why is it busy today? It’s not always like this, is it? Taxi driver: It is in summer. There are a lot of visitors to this city.",
+     "ar": "بيتر: لا أظنّنا نتحرّك أبداً. لا نستطيع أن نسير أسرع، أليس كذلك؟ سائق التاكسي: آسف لكنّنا لا نستطيع. هناك ازدحام كبير اليوم. بيتر: لماذا هو مزدحم اليوم؟ ليس دائماً هكذا، أليس كذلك؟ السائق: إنّه كذلك في الصيف. هناك كثير من الزوّار في هذه المدينة."
+    },
+    {
+     "en": "Peter: That’s the problem with many modern cities. They are beautiful and interesting. They have beautiful buildings, nice restaurants, modern buildings and interesting shopping centres, but there are lots of visitors. Taxi driver: For us, that’s not a problem. We like to have visitors. We want people to enjoy our city.",
+     "ar": "بيتر: هذه هي المشكلة في كثير من المدن الحديثة. إنّها جميلة ومثيرة للاهتمام. فيها مبانٍ جميلة ومطاعم لطيفة ومبانٍ حديثة ومراكز تسوّق مثيرة، لكنّ فيها زوّاراً كثيرين. السائق: بالنسبة إلينا هذه ليست مشكلة. نحبّ أن يزورنا الناس. نريد أن يستمتع الناس بمدينتنا."
+    },
+    {
+     "en": "Peter: Yes, but when visitors spend time in a city there is always a lot of traffic. And the traffic makes the air dirty and the streets untidy. Taxi driver: I think this city is amazing. For example, look at this beautiful bridge over the river in front of us. That isn’t ugly, is it?",
+     "ar": "بيتر: نعم، لكن حين يقضي الزوّار وقتاً في المدينة يكون هناك دائماً ازدحام كبير. والازدحام يجعل الهواء ملوّثاً والشوارع غير مرتّبة. السائق: أظنّ أنّ هذه المدينة مذهلة. مثلاً انظر إلى هذا الجسر الجميل فوق النهر أمامنا. هذا ليس قبيحاً، أليس كذلك؟"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why has the taxi stopped?",
+     "o": [
+      "The driver is tired.",
+      "There is a lot of traffic.",
+      "There is a bridge."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why are there many visitors in summer?",
+     "o": [
+      "Because many people visit the city in summer.",
+      "Because the city is new.",
+      "Because it is closed."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Peter like about modern cities?",
+     "o": [
+      "The traffic",
+      "The dirty air",
+      "Beautiful buildings and shopping centres"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does traffic do to a city?",
+     "o": [
+      "It makes the streets clean.",
+      "It stops visitors.",
+      "It makes the air dirty and the streets untidy."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the driver say is not ugly?",
+     "o": [
+      "The bridge over the river",
+      "The traffic",
+      "The taxi"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "The driver likes to have visitors in the city."
+    },
+    {
+     "tf": false,
+     "q": "Peter thinks traffic is not a problem."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Question tags",
+    "titleAr": "أسئلة الذيل (Question tags)",
+    "explain": "نضيف <b>question tag</b> في آخر الجملة حين نظنّ أنّنا نعرف الجواب. <b>جملة مثبتة + tag منفي</b> و<b>جملة منفية + tag مثبت</b>.",
+    "form": "Positive sentence, negative tag?  |  Negative sentence, positive tag?",
+    "examples": [
+     {
+      "en": "Some people are awful, **aren’t they**?",
+      "ar": "بعض الناس سيّئون، أليس كذلك؟"
+     },
+     {
+      "en": "That isn’t ugly, **is it**?",
+      "ar": "هذا ليس قبيحاً، أليس كذلك؟"
+     },
+     {
+      "en": "It’s not always like this, **is it**?",
+      "ar": "ليس دائماً هكذا، أليس كذلك؟"
+     },
+     {
+      "en": "You can wait for me, **can’t you**?",
+      "ar": "تستطيع أن تنتظرني، أليس كذلك؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "You’re not well, ___?",
+      "o": [
+       "aren’t you",
+       "are you",
+       "is it"
+      ],
+      "a": 1
+     },
+     {
+      "q": "She’s your mother, ___?",
+      "o": [
+       "is she",
+       "isn’t she",
+       "aren’t she"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "They aren’t here yet, ___ they? (are)",
+      "a": [
+       "are"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "That",
+       "isn’t",
+       "ugly,",
+       "is",
+       "it?"
+      ]
+     },
+     {
+      "q": "After a positive sentence the tag is ___.",
+      "o": [
+       "positive",
+       "a number",
+       "negative"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Choosing the tag",
+    "titleAr": "اختيار الـ tag المناسب",
+    "explain": "نكرّر في الـ tag فعل <b>be</b> إن وُجد في الجملة (am, is, are, was, were)، وإن وُجد فعل مساعد أو ناقص (have, do, can, must, will) نكرّره هو في الـ tag.",
+    "form": "be / have / do / can / must / will → same verb in the tag",
+    "examples": [
+     {
+      "en": "They were here yesterday, **weren’t they**?",
+      "ar": "كانوا هنا بالأمس، أليس كذلك؟"
+     },
+     {
+      "en": "She won’t be long, **will she**?",
+      "ar": "لن تتأخّر، أليس كذلك؟"
+     },
+     {
+      "en": "I must come back tomorrow, **mustn’t I**?",
+      "ar": "يجب أن أعود غداً، أليس كذلك؟"
+     },
+     {
+      "en": "It wasn’t always like this, **was it**?",
+      "ar": "لم يكن دائماً هكذا، أليس كذلك؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "You will help me, ___?",
+      "o": [
+       "won’t you",
+       "will you",
+       "aren’t you"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sawsan can’t find the bridge, ___?",
+      "o": [
+       "can’t she",
+       "can she",
+       "is she"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "We must take a taxi, ___ we? (mustn’t)",
+      "a": [
+       "mustn’t"
+      ]
+     },
+     {
+      "q": "There are too many plastic bags, ___?",
+      "o": [
+       "aren’t there",
+       "are there",
+       "isn’t there"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "She",
+       "won’t",
+       "be",
+       "long,",
+       "will",
+       "she?"
+      ]
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "bridge",
+      "جسر"
+     ],
+     [
+      "traffic",
+      "ازدحام السير"
+     ],
+     [
+      "visitor",
+      "زائر"
+     ],
+     [
+      "pollution",
+      "تلوّث"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة ugly؟",
+    "o": [
+     "حديث",
+     "جميل",
+     "قبيح"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Peter is visiting a big city.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "The taxi is going very fast.",
+    "why": "السيّارة تسير ببطء شديد ثمّ تتوقّف.",
+    "lv": "easy"
+   },
+   {
+    "q": "The opposite of ‘tidy’ is ___.",
+    "o": [
+     "modern",
+     "ugly",
+     "untidy"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "Many things are made of ___ these days. (plastic)",
+    "a": [
+     "plastic"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Let’s ___ here for a taxi.",
+    "o": [
+     "wait",
+     "spend",
+     "stop"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "traffic",
+     "makes",
+     "the",
+     "air",
+     "dirty."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "There is a lot of ___ in the streets.",
+    "o": [
+     "bridge",
+     "traffic",
+     "visitor"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "My father ___ a lot of time visiting big cities. (spend)",
+    "a": [
+     "spends"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "We can’t go any faster, ___?",
+    "o": [
+     "can’t we",
+     "can we",
+     "are we"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "There",
+     "are",
+     "a",
+     "lot",
+     "of",
+     "visitors",
+     "to",
+     "this",
+     "city."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "It’s not always like this, ___ it? (is)",
+    "a": [
+     "is"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "‘That’s not a problem’ means ___.",
+    "o": [
+     "هذه مشكلة كبيرة",
+     "لا أفهم",
+     "هذه ليست مشكلة"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "After a negative sentence the tag is negative.",
+    "why": "بعد الجملة المنفية يكون الـ tag مثبتاً.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "9-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|question tags} when we think we know the answer.",
+    "useAr": "نستعمل {t|question tags} حين نظنّ أنّنا نعرف الجواب.",
+    "signals": [
+     "isn’t it?",
+     "aren’t they?",
+     "is it?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Positive sentence}, {t|negative tag}?",
+    "examples": [
+     {
+      "en": "Some people are awful, {t|aren’t they}?",
+      "ar": "بعض الناس سيّئون، أليس كذلك؟"
+     }
+    ],
+    "tip": "نتوقّع الجواب نعم."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Negative sentence}, {t|positive tag}?",
+    "examples": [
+     {
+      "en": "That isn’t ugly, {t|is it}?",
+      "ar": "هذا ليس قبيحاً، أليس كذلك؟"
+     }
+    ],
+    "tip": "نتوقّع الجواب لا."
+   },
+   {
+    "k": "note",
+    "label": "Punctuation",
+    "labelAr": "علامات الترقيم",
+    "body": "نضع فاصلة قبل الـ tag وعلامة استفهام بعده.",
+    "examples": [
+     {
+      "en": "It’s great, {t|isn’t it}?",
+      "ar": "إنّه رائع، أليس كذلك؟"
+     }
+    ]
+   }
+  ],
+  "9-1#1": [
+   {
+    "k": "intro",
+    "useEn": "The tag repeats the {t|helping verb} or the verb {t|be}.",
+    "useAr": "يكرّر الـ tag {t|الفعل المساعد} أو الفعل {t|be}.",
+    "signals": [
+     "can’t you?",
+     "won’t she?",
+     "mustn’t I?"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Sentence with be} → {t|be} in the tag",
+    "examples": [
+     {
+      "en": "They were here, {t|weren’t they}?",
+      "ar": "كانوا هنا، أليس كذلك؟"
+     }
+    ],
+    "tip": "was → wasn’t، were → weren’t."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Modal verb} → {t|same verb} in the tag",
+    "examples": [
+     {
+      "en": "You can wait, {t|can’t you}?",
+      "ar": "تستطيع الانتظار، أليس كذلك؟"
+     },
+     {
+      "en": "She won’t be long, {t|will she}?",
+      "ar": "لن تتأخّر، أليس كذلك؟"
+     }
+    ],
+    "tip": "can / will / must تتكرّر."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 9,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Many things are made of ___ these days.",
+      "o": [
+       "plastic",
+       "traffic",
+       "centre"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I’ll be late – there is a lot of ___ in the streets.",
+      "o": [
+       "taxis",
+       "traffic",
+       "bridges"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What’s the name of the ___ over this river?",
+      "o": [
+       "bridge",
+       "visitor",
+       "pollution"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "When you are in a city you can ___ always find a kind man. (almost)",
+      "a": [
+       "almost"
+      ]
+     },
+     {
+      "q": "This classroom is ___. Please tidy it up now.",
+      "o": [
+       "modern",
+       "ugly",
+       "untidy"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Let’s ___ here for a taxi. (wait)",
+      "a": [
+       "wait"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "type": "type",
+      "q": "You must take a bus, ___ you? (mustn’t)",
+      "a": [
+       "mustn’t"
+      ]
+     },
+     {
+      "q": "He’s not a taxi driver, ___?",
+      "o": [
+       "isn’t he",
+       "does he",
+       "is he"
+      ],
+      "a": 2
+     },
+     {
+      "q": "There are some cars outside, ___?",
+      "o": [
+       "aren’t there",
+       "are there",
+       "is there"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Lina isn’t very kind, ___?",
+      "o": [
+       "isn’t she",
+       "is she",
+       "are they"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "will",
+       "find",
+       "a",
+       "bank",
+       "for",
+       "me,",
+       "won’t",
+       "you?"
+      ]
+     },
+     {
+      "type": "type",
+      "q": "They were here yesterday, ___ they? (weren’t)",
+      "a": [
+       "weren’t"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "Why does Peter say the traffic is a problem?",
+      "o": [
+       "It makes the city beautiful.",
+       "It makes the air dirty.",
+       "It stops the bridge."
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "The driver thinks the city is amazing."
+     },
+     {
+      "type": "type",
+      "q": "Peter wants to see the city and find ___ more about it. (out)",
+      "a": [
+       "out"
+      ]
+     },
+     {
+      "q": "Where is the beautiful bridge?",
+      "o": [
+       "In the shopping centre",
+       "Behind the taxi",
+       "Over the river in front of them"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "زيارة مدينة",
+  "titleEn": "Visiting a city",
+  "intro": "في هذه الوحدة تقرأ حواراً بين سائق تاكسي وزائر في مدينة مزدحمة، وتتعلّم كلمات مثل traffic وbridge وmodern، وتستعمل question tags مثل isn’t it? وwill you?",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is «traffic»?",
+    "qAr": "ما هو الـ traffic؟",
+    "a": "**Traffic** is the cars on the road.",
+    "aAr": "ازدحام السيّارات على الطريق.",
+    "ex": [
+     [
+      "There is a lot of traffic today.",
+      "هناك ازدحام كبير اليوم."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «untidy» mean?",
+    "qAr": "ما معنى untidy؟",
+    "a": "**Untidy** means not in order.",
+    "aAr": "غير مرتّب أي ليس منظّماً.",
+    "ex": [
+     [
+      "The streets are untidy.",
+      "الشوارع غير مرتّبة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «modern» mean?",
+    "qAr": "ما معنى modern؟",
+    "a": "**Modern** means new, not old.",
+    "aAr": "حديث أي جديد وليس قديماً.",
+    "ex": [
+     [
+      "Modern cities have shopping centres.",
+      "المدن الحديثة فيها مراكز تسوّق."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is a question tag?",
+    "qAr": "ما هو الـ question tag؟",
+    "a": "A short question at the **end** of a sentence.",
+    "aAr": "سؤال قصير في آخر الجملة.",
+    "ex": [
+     [
+      "It’s great, isn’t it?",
+      "إنّه رائع، أليس كذلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What tag do we use after a positive sentence?",
+    "qAr": "أيّ tag نستعمل بعد الجملة المثبتة؟",
+    "a": "A **negative** tag.",
+    "aAr": "tag منفي.",
+    "ex": [
+     [
+      "They’re here, aren’t they?",
+      "هم هنا، أليس كذلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What tag do we use after a negative sentence?",
+    "qAr": "أيّ tag نستعمل بعد الجملة المنفية؟",
+    "a": "A **positive** tag.",
+    "aAr": "tag مثبت.",
+    "ex": [
+     [
+      "That isn’t ugly, is it?",
+      "هذا ليس قبيحاً، أليس كذلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What is the problem with modern cities?",
+    "qAr": "ما المشكلة في المدن الحديثة؟",
+    "a": "There are lots of visitors and **traffic**.",
+    "aAr": "فيها زوّار كثيرون وازدحام سير.",
+    "ex": [
+     [
+      "The traffic makes the air dirty.",
+      "الازدحام يجعل الهواء ملوّثاً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What does the driver say about visitors?",
+    "qAr": "ماذا يقول السائق عن الزوّار؟",
+    "a": "He says **we like to have visitors**.",
+    "aAr": "يقول إنّنا نحبّ أن يزورنا الناس.",
+    "ex": [
+     [
+      "We want people to enjoy our city.",
+      "نريد أن يستمتع الناس بمدينتنا."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How do we punctuate a question tag?",
+    "qAr": "كيف نضع الترقيم مع الـ tag؟",
+    "a": "Put a **comma** before it and a **question mark** after it.",
+    "aAr": "فاصلة قبله وعلامة استفهام بعده.",
+    "ex": [
+     [
+      "It’s great, isn’t it?",
+      "إنّه رائع، أليس كذلك؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you say to disagree politely?",
+    "qAr": "ماذا تقول لتخالف بأدب؟",
+    "a": "Say **Yes, but …**",
+    "aAr": "قل Yes, but …",
+    "ex": [
+     [
+      "Yes, but there is a lot of traffic.",
+      "نعم، لكنّ هناك ازدحاماً كبيراً."
+     ]
+    ]
+   }
+  ]
+ }
+}

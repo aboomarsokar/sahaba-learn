@@ -1,0 +1,863 @@
+{
+ "n": 7,
+ "title": "الرحلة",
+ "titleEn": "The hike",
+ "lesson": {
+  "id": "7-1",
+  "title": "The hike",
+  "titleAr": "الرحلة",
+  "vocab": [
+   {
+    "en": "differences",
+    "ar": "فروق",
+    "em": "↔️",
+    "ex": "There are some big differences on the hike.",
+    "exAr": "هناك فروق كبيرة في الرحلة."
+   },
+   {
+    "en": "group",
+    "ar": "مجموعة",
+    "em": "👥",
+    "ex": "Tell the group leader if someone hurts himself.",
+    "exAr": "أخبر قائد المجموعة إن أصاب أحدٌ نفسه."
+   },
+   {
+    "en": "instructions",
+    "ar": "تعليمات",
+    "em": "📋",
+    "ex": "I think we need to read the instructions first.",
+    "exAr": "أظنّ أنّنا بحاجة إلى قراءة التعليمات أوّلاً."
+   },
+   {
+    "en": "part",
+    "ar": "جزء",
+    "em": "🧩",
+    "ex": "Some parts of the hike have lots of rocks.",
+    "exAr": "بعض أجزاء الرحلة فيها صخور كثيرة."
+   },
+   {
+    "en": "put on",
+    "ar": "يرتدي",
+    "em": "🧢",
+    "ex": "You should put on clean shoes.",
+    "exAr": "يجب أن ترتدي حذاءً نظيفاً."
+   },
+   {
+    "en": "remember",
+    "ar": "يتذكّر",
+    "em": "🧠",
+    "ex": "Dad, dad! Remember to take your book!",
+    "exAr": "يا أبي! تذكّر أن تأخذ كتابك!"
+   },
+   {
+    "en": "shade",
+    "ar": "ظلّ",
+    "em": "🌳",
+    "ex": "We should sit in the shade. It’s too hot.",
+    "exAr": "يجب أن نجلس في الظلّ. الجوّ حارّ جدّاً."
+   },
+   {
+    "en": "strange",
+    "ar": "غريب",
+    "em": "🕵️",
+    "ex": "Don’t look now, but there’s a strange man behind us!",
+    "exAr": "لا تنظر الآن لكن هناك رجلاً غريباً خلفنا!"
+   },
+   {
+    "en": "carry on",
+    "ar": "يستمرّ",
+    "em": "➡️",
+    "ex": "We were soon hot and tired but we carried on.",
+    "exAr": "سرعان ما أصابنا الحرّ والتعب لكنّنا واصلنا."
+   },
+   {
+    "en": "dark",
+    "ar": "مظلم",
+    "em": "🌑",
+    "ex": "It is getting dark.",
+    "exAr": "الجوّ يصبح مظلماً."
+   },
+   {
+    "en": "each other",
+    "ar": "بعضنا بعضاً",
+    "em": "🤝",
+    "ex": "We plan to see each other again.",
+    "exAr": "نخطّط لنرى بعضنا بعضاً مجدّداً."
+   },
+   {
+    "en": "excellent",
+    "ar": "ممتاز",
+    "em": "🥇",
+    "ex": "It was an excellent hike.",
+    "exAr": "كانت رحلة ممتازة."
+   },
+   {
+    "en": "go on",
+    "ar": "يذهب / يستمرّ",
+    "em": "🥾",
+    "ex": "Do you like going on hikes?",
+    "exAr": "هل تحبّ الذهاب في رحلات مشي؟"
+   },
+   {
+    "en": "plan",
+    "ar": "يخطّط",
+    "em": "🗓️",
+    "ex": "The parents plan to start looking for the boys soon.",
+    "exAr": "يخطّط الأهالي لبدء البحث عن الأولاد قريباً."
+   },
+   {
+    "en": "return",
+    "ar": "يعود",
+    "em": "🔙",
+    "ex": "The boys haven’t returned from their hike yet.",
+    "exAr": "لم يعد الأولاد من رحلتهم بعد."
+   },
+   {
+    "en": "soon",
+    "ar": "قريباً",
+    "em": "⏰",
+    "ex": "It will be sunset soon.",
+    "exAr": "سيحلّ الغروب قريباً."
+   }
+  ],
+  "reading": {
+   "title": "The boys’ hike",
+   "paras": [
+    {
+     "en": "The boys haven’t returned from their hike yet. It is late and it will be sunset soon. It is getting dark. Mr Carter is waiting with some parents. They don’t know where the boys are.",
+     "ar": "لم يعد الأولاد من رحلتهم بعد. الوقت متأخّر وسيحلّ الغروب قريباً. الجوّ يصبح مظلماً. السيّد كارتر ينتظر مع بعض الأهالي. لا يعرفون أين الأولاد."
+    },
+    {
+     "en": "Mr Carter has tried to phone them but there is no answer. The parents plan to start looking for the boys soon. Just then the boys run in smiling and laughing. They are very tired and dirty but also very happy.",
+     "ar": "حاول السيّد كارتر الاتّصال بهم لكن لا إجابة. يخطّط الأهالي لبدء البحث عن الأولاد قريباً. وفي تلك اللحظة يدخل الأولاد راكضين مبتسمين وضاحكين. هم متعبون جدّاً ومتّسخون لكنّهم سعداء جدّاً."
+    },
+    {
+     "en": "Omar tells their story: “It was an excellent hike. We walked many kilometres in the morning then we rested in the shade for lunch. After lunch we hiked up into the mountains. We were soon hot and tired but we carried on.",
+     "ar": "يروي عمر قصّتهم: «كانت رحلة ممتازة. مشينا كيلومترات كثيرة في الصباح ثمّ استرحنا في الظلّ لتناول الغداء. بعد الغداء صعدنا إلى الجبال. سرعان ما أصابنا الحرّ والتعب لكنّنا واصلنا."
+    },
+    {
+     "en": "Then we found a great place to swim. We all learnt to dive. It was fantastic! It was cool in the water so we stayed a long time. That’s why we are late. Now we’re all friends so we plan to see each other to go on a hike together again.”",
+     "ar": "ثمّ وجدنا مكاناً رائعاً للسباحة. تعلّمنا جميعاً الغوص. كان رائعاً! كان الماء بارداً فبقينا وقتاً طويلاً. لهذا تأخّرنا. الآن نحن جميعاً أصدقاء ونخطّط لنرى بعضنا ونذهب في رحلة معاً مرّة أخرى.»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the boys do after lunch?",
+     "o": [
+      "They went home.",
+      "They hiked up into the mountains.",
+      "They played football."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why are the boys late?",
+     "o": [
+      "They stayed a long time at the swimming place.",
+      "They lost the road.",
+      "They slept in the shade."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do the boys want to do soon?",
+     "o": [
+      "Stay at home",
+      "Phone Mr Carter",
+      "Go on a hike together again"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who is waiting with some parents?",
+     "o": [
+      "Omar",
+      "The group leader",
+      "Mr Carter"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where did the boys have lunch?",
+     "o": [
+      "In the shade",
+      "On the bus",
+      "At school"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "The boys learnt to dive."
+    },
+    {
+     "tf": false,
+     "q": "It will soon be sunrise at the start of the story."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Instructions and advice",
+    "titleAr": "التعليمات والنصائح",
+    "explain": "نعطي <b>التعليمات</b> بفعل الأمر <b>Put on a hat.</b> وننفيها بـ <b>Don’t + verb</b>. ونعطي <b>النصيحة</b> بـ <b>should + verb</b>: <b>You should take water.</b>",
+    "form": "Verb … / Don’t + verb … / You should + verb",
+    "examples": [
+     {
+      "en": "**Put on** a hat.",
+      "ar": "ارتدِ قبّعة."
+     },
+     {
+      "en": "**Don’t be** late!",
+      "ar": "لا تتأخّر!"
+     },
+     {
+      "en": "You **should take** water with you.",
+      "ar": "يجب أن تأخذ معك ماءً."
+     },
+     {
+      "en": "You **should return** before sunset.",
+      "ar": "يجب أن تعود قبل الغروب."
+     }
+    ],
+    "questions": [
+     {
+      "q": "You ___ take water and something to eat.",
+      "o": [
+       "must be",
+       "should",
+       "is"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ be late!",
+      "o": [
+       "Not",
+       "Don’t",
+       "Doesn’t"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Read the instructions ___. (first)",
+      "a": [
+       "first"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "You",
+       "should",
+       "take",
+       "a",
+       "mobile",
+       "phone."
+      ]
+     },
+     {
+      "q": "Which sentence gives advice?",
+      "o": [
+       "Put on a hat.",
+       "Don’t hurt your feet.",
+       "You should wear boots for the hike."
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "-self / -selves and each other",
+    "titleAr": "-self و-selves وeach other",
+    "explain": "نستعمل <b>myself, yourself, himself, herself, itself</b> للمفرد و<b>ourselves, yourselves, themselves</b> للجمع حين يفعل الشخص الشيء <b>بنفسه</b>. ونستعمل <b>each other</b> حين يفعل الاثنان شيئاً <b>لبعضهما</b>.",
+    "form": "hurt himself  |  help each other",
+    "examples": [
+     {
+      "en": "He cut **himself**.",
+      "ar": "جرح نفسه."
+     },
+     {
+      "en": "We are helping **ourselves**.",
+      "ar": "نحن نساعد أنفسنا."
+     },
+     {
+      "en": "They are teaching **themselves**.",
+      "ar": "إنّهم يعلّمون أنفسهم."
+     },
+     {
+      "en": "We talked to **each other** on the phone.",
+      "ar": "تحدّثنا إلى بعضنا بعضاً في الهاتف."
+     }
+    ],
+    "questions": [
+     {
+      "q": "She taught ___ to dance.",
+      "o": [
+       "herself",
+       "each other",
+       "themselves"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We talked to ___ on the phone.",
+      "o": [
+       "ourselves",
+       "each other",
+       "himself"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Enjoy ___! (yourselves)",
+      "a": [
+       "yourselves"
+      ]
+     },
+     {
+      "q": "The dog hurt ___.",
+      "o": [
+       "itself",
+       "himself",
+       "themselves"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tell the group leader if someone hurts ___.",
+      "o": [
+       "yourself",
+       "ourselves",
+       "himself"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "shade",
+      "ظلّ"
+     ],
+     [
+      "dark",
+      "مظلم"
+     ],
+     [
+      "return",
+      "يعود"
+     ],
+     [
+      "excellent",
+      "ممتاز"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة strange؟",
+    "o": [
+     "ممتاز",
+     "قريباً",
+     "غريب"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The boys are very tired and dirty but happy.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "The boys had lunch at home.",
+    "why": "استراحوا في الظلّ لتناول الغداء.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Put on’ means ___.",
+    "o": [
+     "يرتدي",
+     "يعود",
+     "يستمرّ"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "We should sit in the ___. It’s too hot. (shade)",
+    "a": [
+     "shade"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Remember ___ take your book!",
+    "o": [
+     "at",
+     "to",
+     "of"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "You",
+     "should",
+     "return",
+     "before",
+     "sunset."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "They ___ to see each other again.",
+    "o": [
+     "planning to",
+     "plan",
+     "are plan"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "We talked to each ___ on the phone. (other)",
+    "a": [
+     "other"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence is about advice?",
+    "o": [
+     "Take your boots.",
+     "Don’t be late!",
+     "You should take a mobile phone."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "He",
+     "cut",
+     "himself."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "The boys haven’t ___ from their hike yet. (return)",
+    "a": [
+     "returned"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "Choose the correct word: ‘We looked at ___ in the photo.’",
+    "o": [
+     "ourselves",
+     "us",
+     "yourself"
+    ],
+    "a": 0,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "We use ‘himself’ for a group of people.",
+    "why": "للجمع نستعمل themselves.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "7-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We give {t|instructions} with the verb and {t|advice} with should.",
+    "useAr": "نعطي {t|التعليمات} بفعل الأمر و{t|النصيحة} بـ should.",
+    "signals": [
+     "should",
+     "don’t",
+     "first"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{v|Verb} … .  |  {s|You} {t|should} {v|verb}",
+    "examples": [
+     {
+      "en": "{v|Put on} a hat.",
+      "ar": "ارتدِ قبّعة."
+     },
+     {
+      "en": "You {t|should} {v|take} water.",
+      "ar": "يجب أن تأخذ ماءً."
+     }
+    ],
+    "tip": "فعل الأمر بلا فاعل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{n|Don’t} + {v|verb}",
+    "examples": [
+     {
+      "en": "{n|Don’t} {v|be} late!",
+      "ar": "لا تتأخّر!"
+     }
+    ],
+    "tip": "النهي بـ Don’t."
+   }
+  ],
+  "7-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|-self / -selves} when the action goes back to the doer.",
+    "useAr": "نستعمل {t|-self / -selves} حين يعود الفعل على الفاعل.",
+    "signals": [
+     "hurt",
+     "help",
+     "teach"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {v|verb} + {t|himself / herself / themselves}",
+    "examples": [
+     {
+      "en": "He cut {t|himself}.",
+      "ar": "جرح نفسه."
+     },
+     {
+      "en": "We are helping {t|ourselves}.",
+      "ar": "نحن نساعد أنفسنا."
+     }
+    ],
+    "tip": "I → myself · you → yourself · we → ourselves."
+   },
+   {
+    "k": "note",
+    "label": "each other",
+    "labelAr": "each other",
+    "body": "نستعمل each other حين يفعل اثنان شيئاً لبعضهما.",
+    "examples": [
+     {
+      "en": "We plan to see {t|each other}.",
+      "ar": "نخطّط لنرى بعضنا بعضاً."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 7,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "It’s too hot. We should sit in the ___.",
+      "o": [
+       "group",
+       "shade",
+       "part"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "What are the ___ between English and Arabic? (difference)",
+      "a": [
+       "differences"
+      ]
+     },
+     {
+      "q": "The teacher asks us to work in ___.",
+      "o": [
+       "groups",
+       "shades",
+       "parts"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "I’m thirsty. I need a ___. (drink)",
+      "a": [
+       "drink"
+      ]
+     },
+     {
+      "q": "‘Sunset’ means the time when the sun ___.",
+      "o": [
+       "comes up",
+       "stays",
+       "goes down"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Read the ___ first. (instruction)",
+      "a": [
+       "instructions"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "If you look in the mirror you will see ___.",
+      "o": [
+       "herself",
+       "themselves",
+       "yourself"
+      ],
+      "a": 2
+     },
+     {
+      "q": "We talked to ___ yesterday.",
+      "o": [
+       "each other",
+       "himself",
+       "myself"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Who gave ___ that bag?",
+      "o": [
+       "yourself",
+       "you",
+       "yourselves"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "It’s cold. You should ___ on a jacket. (put)",
+      "a": [
+       "put"
+      ]
+     },
+     {
+      "q": "When the sun goes down, this means ___.",
+      "o": [
+       "sunrise",
+       "sunset",
+       "sunshine"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Don’t",
+       "forget",
+       "your",
+       "hat."
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Mr Carter try to do?",
+      "o": [
+       "Start looking for the boys",
+       "Go home",
+       "Phone the boys"
+      ],
+      "a": 2
+     },
+     {
+      "tf": true,
+      "q": "The boys found a great place to swim."
+     },
+     {
+      "type": "type",
+      "q": "They stayed a long time because it was ___ in the water. (cool)",
+      "a": [
+       "cool"
+      ]
+     },
+     {
+      "q": "How do the boys come back?",
+      "o": [
+       "Smiling and laughing",
+       "Crying",
+       "Angry"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "الرحلة",
+  "titleEn": "The hike",
+  "intro": "في هذه الوحدة تقرأ قصّة رحلة مشي طويلة تأخّر فيها الأولاد، وتتعلّم كلمات مثل shade وreturn وexcellent، وتعطي التعليمات والنصائح بـ should، وتستعمل himself وthemselves وeach other.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «shade» mean?",
+    "qAr": "ما معنى shade؟",
+    "a": "**Shade** is a cool place out of the sun.",
+    "aAr": "الظلّ مكان بارد بعيد عن الشمس.",
+    "ex": [
+     [
+      "We rested in the shade.",
+      "استرحنا في الظلّ."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do «instructions» tell us?",
+    "qAr": "ماذا تخبرنا instructions؟",
+    "a": "They tell us **what to do**.",
+    "aAr": "تخبرنا ماذا نفعل.",
+    "ex": [
+     [
+      "Read the instructions first.",
+      "اقرأ التعليمات أوّلاً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «carry on» mean?",
+    "qAr": "ما معنى carry on؟",
+    "a": "To **carry on** is to continue.",
+    "aAr": "أن تواصل أي أن تستمرّ.",
+    "ex": [
+     [
+      "We were tired but we carried on.",
+      "كنّا متعبين لكنّنا واصلنا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give advice?",
+    "qAr": "كيف نعطي نصيحة؟",
+    "a": "Use **should + verb**.",
+    "aAr": "نستعمل should + فعل.",
+    "ex": [
+     [
+      "You should take water.",
+      "يجب أن تأخذ ماءً."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we give a negative instruction?",
+    "qAr": "كيف نعطي تعليمة منفيّة؟",
+    "a": "Use **Don’t + verb**.",
+    "aAr": "نستعمل Don’t + فعل.",
+    "ex": [
+     [
+      "Don’t be late!",
+      "لا تتأخّر!"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «each other»?",
+    "qAr": "متى نستعمل each other؟",
+    "a": "When two people do something to **one another**.",
+    "aAr": "حين يفعل شخصان شيئاً لبعضهما.",
+    "ex": [
+     [
+      "We talked to each other.",
+      "تحدّثنا إلى بعضنا."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why are the boys late?",
+    "qAr": "لماذا تأخّر الأولاد؟",
+    "a": "They stayed a long time in the **water**.",
+    "aAr": "بقوا وقتاً طويلاً في الماء.",
+    "ex": [
+     [
+      "It was cool in the water.",
+      "كان الماء بارداً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What do the boys plan to do soon?",
+    "qAr": "ماذا يخطّط الأولاد أن يفعلوا قريباً؟",
+    "a": "To go on a **hike together** again.",
+    "aAr": "أن يذهبوا في رحلة معاً مرّة أخرى.",
+    "ex": [
+     [
+      "We plan to see each other.",
+      "نخطّط لنرى بعضنا."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can you ask a friend for advice in a message?",
+    "qAr": "كيف تطلب نصيحة من صديق في رسالة؟",
+    "a": "Ask **Where should I go? What should I wear?**",
+    "aAr": "اسأل Where should I go? What should I wear?",
+    "ex": [
+     [
+      "What should I wear?",
+      "ماذا يجب أن أرتدي؟"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you say to give advice about a hike?",
+    "qAr": "ماذا تقول لتنصح عن رحلة؟",
+    "a": "Say **You should …**",
+    "aAr": "قل You should …",
+    "ex": [
+     [
+      "You should take water.",
+      "يجب أن تأخذ ماءً."
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,862 @@
+{
+ "n": 5,
+ "title": "هدف!",
+ "titleEn": "Goal!",
+ "lesson": {
+  "id": "5-1",
+  "title": "Goal!",
+  "titleAr": "هدف!",
+  "vocab": [
+   {
+    "en": "already",
+    "ar": "من قبل / بالفعل",
+    "em": "✅",
+    "ex": "He has already scored three goals.",
+    "exAr": "لقد سجّل ثلاثة أهداف بالفعل."
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "em": "🥅",
+    "ex": "What a great goal!",
+    "exAr": "يا له من هدف رائع!"
+   },
+   {
+    "en": "just",
+    "ar": "للتوّ",
+    "em": "⏱️",
+    "ex": "The match has just finished.",
+    "exAr": "لقد انتهت المباراة للتوّ."
+   },
+   {
+    "en": "match",
+    "ar": "مباراة",
+    "em": "⚽",
+    "ex": "Is it a good match?",
+    "exAr": "هل هي مباراة جيّدة؟"
+   },
+   {
+    "en": "score",
+    "ar": "يسجّل / نتيجة",
+    "em": "🔢",
+    "ex": "The score is 3 : 1.",
+    "exAr": "النتيجة ٣ : ١."
+   },
+   {
+    "en": "team",
+    "ar": "فريق",
+    "em": "👥",
+    "ex": "The Egyptian team are winning.",
+    "exAr": "الفريق المصري يفوز."
+   },
+   {
+    "en": "win",
+    "ar": "يفوز",
+    "em": "🏆",
+    "ex": "My team are going to win!",
+    "exAr": "فريقي سيفوز!"
+   },
+   {
+    "en": "yet",
+    "ar": "بعد",
+    "em": "❓",
+    "ex": "They haven’t scored yet.",
+    "exAr": "لم يسجّلوا بعد."
+   },
+   {
+    "en": "player",
+    "ar": "لاعب",
+    "em": "🏃",
+    "ex": "Number seven is my favourite player.",
+    "exAr": "الرقم سبعة هو لاعبي المفضّل."
+   },
+   {
+    "en": "favourite",
+    "ar": "مفضّل",
+    "em": "❤️",
+    "ex": "Football is my favourite sport.",
+    "exAr": "كرة القدم رياضتي المفضّلة."
+   },
+   {
+    "en": "finish",
+    "ar": "ينهي",
+    "em": "🏁",
+    "ex": "We have just finished this book.",
+    "exAr": "لقد أنهينا هذا الكتاب للتوّ."
+   },
+   {
+    "en": "fall over",
+    "ar": "يقع / يسقط",
+    "em": "🤕",
+    "ex": "Oh! He’s fallen over!",
+    "exAr": "أوه! لقد وقع!"
+   }
+  ],
+  "reading": {
+   "title": "A football match",
+   "paras": [
+    {
+     "en": "Kamal: What are you watching? Basem: Football. The second half has just started. It’s really good! Kamal: Really good? I don’t think so! Football’s boring. Lots of people and a ball … Basem: It’s two teams and a ball. You know that.",
+     "ar": "كمال: ماذا تشاهد؟ باسم: كرة القدم. الشوط الثاني بدأ للتوّ. إنّها جيّدة حقّاً! كمال: جيّدة حقّاً؟ لا أظنّ ذلك! كرة القدم مملّة. ناس كثيرون وكرة … باسم: هما فريقان وكرة. أنت تعرف ذلك."
+    },
+    {
+     "en": "Kamal: Sorry, two teams. Is it a good match? Basem: Yes, sit here and watch. The Egyptian team are winning. They have already scored three goals. They’re the team with red shirts. Kamal: Who’s the other team? The team in white. Have they scored? Basem: It’s the Jordanian team. No, they haven’t scored yet. But number seven is great. He’s my favourite player.",
+     "ar": "كمال: آسف، فريقان. هل هي مباراة جيّدة؟ باسم: نعم، اجلس هنا وشاهد. الفريق المصري يفوز. لقد سجّلوا ثلاثة أهداف بالفعل. هم الفريق ذو القمصان الحمراء. كمال: من الفريق الآخر؟ الفريق بالأبيض. هل سجّلوا؟ باسم: إنّه الفريق الأردني. لا، لم يسجّلوا بعد. لكنّ الرقم سبعة رائع. إنّه لاعبي المفضّل."
+    },
+    {
+     "en": "Kamal: Oh! He’s fallen over! Kamal: GOAL!! Wow! What a great goal! Basem: A really good goal! The Jordanian team have scored but they haven’t won. The match has just finished.",
+     "ar": "كمال: أوه! لقد وقع! كمال: هدف!! رائع! يا له من هدف رائع! باسم: هدف جيّد حقّاً! لقد سجّل الفريق الأردني لكنّه لم يفز. المباراة انتهت للتوّ."
+    },
+    {
+     "en": "Kamal: Never mind. Are there any other matches today? Basem: Yes, the Russian team are playing the United States team at eight o’clock. But you don’t like football! Kamal: I’ve changed my mind.",
+     "ar": "كمال: لا يهمّ. هل هناك مباريات أخرى اليوم؟ باسم: نعم، الفريق الروسي يلعب ضدّ فريق الولايات المتّحدة في الساعة الثامنة. لكنّك لا تحبّ كرة القدم! كمال: لقد غيّرتُ رأيي."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Kamal think about football at first?",
+     "o": [
+      "It’s great.",
+      "It’s boring.",
+      "It’s too hard."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who is winning at first?",
+     "o": [
+      "The Egyptian team",
+      "The Jordanian team",
+      "The Russian team"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many goals has the Egyptian team scored?",
+     "o": [
+      "One",
+      "Seven",
+      "Three"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What colour are the Egyptian team’s shirts?",
+     "o": [
+      "White",
+      "Green",
+      "Red"
+     ],
+     "a": 2
+    },
+    {
+     "q": "When do the Russian team play the United States team?",
+     "o": [
+      "At eight o’clock",
+      "At seven o’clock",
+      "Tomorrow"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "The Jordanian team have scored but they haven’t won."
+    },
+    {
+     "tf": false,
+     "q": "Kamal doesn’t change his mind about football."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Present perfect",
+    "titleAr": "المضارع التامّ",
+    "explain": "نكوّن المضارع التامّ بـ <b>have / has + past participle</b> للحديث عن فعل <b>مضى</b> وله <b>أثر في الحاضر</b>. نضيف <b>-ed</b> للمنتظم (start → started) ونحفظ تصريف الشاذّ (fall → fallen, win → won).",
+    "form": "Subject + have / has + past participle",
+    "examples": [
+     {
+      "en": "They **have** just **finished** the match.",
+      "ar": "لقد أنهوا المباراة للتوّ."
+     },
+     {
+      "en": "He **has** already **scored** three goals.",
+      "ar": "لقد سجّل ثلاثة أهداف بالفعل."
+     },
+     {
+      "en": "The Brazilian team **have won** five times.",
+      "ar": "فاز الفريق البرازيلي خمس مرّات."
+     },
+     {
+      "en": "He’s **fallen** over!",
+      "ar": "لقد وقع!"
+     }
+    ],
+    "questions": [
+     {
+      "q": "The past participle of ‘win’ is ___.",
+      "o": [
+       "winned",
+       "won",
+       "wins"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The past participle of ‘fall’ is ___.",
+      "o": [
+       "fell",
+       "fallen",
+       "falled"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "My favourite team has ___ a lot of matches this year. (win)",
+      "a": [
+       "won"
+      ]
+     },
+     {
+      "q": "We ___ just finished this book.",
+      "o": [
+       "has",
+       "are",
+       "have"
+      ],
+      "a": 2
+     },
+     {
+      "q": "She ___ changed her mind.",
+      "o": [
+       "has",
+       "have",
+       "is"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "title": "just, already and yet",
+    "titleAr": "just وalready وyet",
+    "explain": "<b>just</b> = للتوّ و<b>already</b> = بالفعل (في الإثبات) و<b>yet</b> = بعد (في النفي والسؤال، وتأتي في آخر الجملة).",
+    "form": "have / has + just / already + past participle  |  haven’t … yet",
+    "examples": [
+     {
+      "en": "They have **just** finished the match.",
+      "ar": "لقد أنهوا المباراة للتوّ."
+     },
+     {
+      "en": "He has **already** scored three goals.",
+      "ar": "لقد سجّل ثلاثة أهداف بالفعل."
+     },
+     {
+      "en": "They haven’t scored **yet**.",
+      "ar": "لم يسجّلوا بعد."
+     },
+     {
+      "en": "I have **already** visited Jerusalem.",
+      "ar": "لقد زرتُ القدس من قبل."
+     }
+    ],
+    "questions": [
+     {
+      "q": "The match has ___ started. (a short time ago)",
+      "o": [
+       "yet",
+       "just",
+       "ever"
+      ],
+      "a": 1
+     },
+     {
+      "q": "They haven’t arrived ___.",
+      "o": [
+       "yet",
+       "already",
+       "just"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "He has ___ scored three goals. (already)",
+      "a": [
+       "already"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "have",
+       "just",
+       "finished",
+       "this",
+       "book."
+      ]
+     },
+     {
+      "tf": true,
+      "q": "We usually put ‘yet’ at the end of the sentence."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "goal",
+      "هدف"
+     ],
+     [
+      "team",
+      "فريق"
+     ],
+     [
+      "player",
+      "لاعب"
+     ],
+     [
+      "match",
+      "مباراة"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة favourite؟",
+    "o": [
+     "هدف",
+     "مباراة",
+     "مفضّل"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The second half of the match has just started.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "The Jordanian team haven’t scored at all by the end.",
+    "why": "سجّل الفريق الأردني هدفاً.",
+    "lv": "easy"
+   },
+   {
+    "q": "Number seven is Basem’s ___ player.",
+    "o": [
+     "already",
+     "yet",
+     "favourite"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "They haven’t scored ___. (yet)",
+    "a": [
+     "yet"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The past participle of ‘score’ is ___.",
+    "o": [
+     "scored",
+     "scores",
+     "scoring"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "The",
+     "match",
+     "has",
+     "just",
+     "finished."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "He has ___ scored three goals.",
+    "o": [
+     "yet",
+     "already",
+     "finish"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "I’ve ___ my mind. (change)",
+    "a": [
+     "changed"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about the red team is right?",
+    "o": [
+     "The red team has scoring three goals.",
+     "The red team have scored three goals.",
+     "The red team scored have three goals."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Have",
+     "they",
+     "scored",
+     "yet?"
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Football is a ___ sport for many people. (favourite)",
+    "a": [
+     "favourite"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "‘Oh! He’s fallen over!’ means ___.",
+    "o": [
+     "He is winning.",
+     "He is going to play.",
+     "He is on the ground now."
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "We say ‘I have saw a match’.",
+    "why": "الصحيح: I have seen a match.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "5-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use the {t|present perfect} for a past action with an effect on the present.",
+    "useAr": "نستعمل {t|المضارع التامّ} لفعل مضى وله أثر في الحاضر.",
+    "signals": [
+     "just",
+     "already",
+     "yet"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|have / has} + {v|past participle}",
+    "examples": [
+     {
+      "en": "They {t|have} {v|finished} the match.",
+      "ar": "لقد أنهوا المباراة."
+     },
+     {
+      "en": "He {t|has} {v|fallen} over.",
+      "ar": "لقد وقع."
+     }
+    ],
+    "tip": "المنتظم + ed، والشاذّ نحفظه."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {t|haven’t / hasn’t} + {v|past participle}",
+    "examples": [
+     {
+      "en": "They {n|haven’t} {v|scored} yet.",
+      "ar": "لم يسجّلوا بعد."
+     }
+    ],
+    "tip": "النفي بـ haven’t / hasn’t."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Have / Has} + {s|subject} + {v|past participle}?",
+    "examples": [
+     {
+      "en": "{t|Have} they {v|scored}?",
+      "ar": "هل سجّلوا؟"
+     }
+    ],
+    "tip": "Yes, they have. / No, they haven’t."
+   },
+   {
+    "k": "note",
+    "label": "Past participles",
+    "labelAr": "تصريفات مهمّة",
+    "body": "start → started · score → scored · fall → fallen · win → won · see → seen · have → had · do → done.",
+    "examples": [
+     {
+      "en": "He has won.",
+      "ar": "لقد فاز."
+     },
+     {
+      "en": "She has seen it.",
+      "ar": "لقد رأته."
+     }
+    ]
+   }
+  ],
+  "5-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|just}, {t|already} and {t|yet} with the present perfect.",
+    "useAr": "نستعمل {t|just} و{t|already} و{t|yet} مع المضارع التامّ.",
+    "signals": [
+     "just",
+     "already",
+     "yet"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|have / has} + {t|just / already} + {v|past participle}",
+    "examples": [
+     {
+      "en": "They have {t|just} {v|finished}.",
+      "ar": "لقد انتهوا للتوّ."
+     },
+     {
+      "en": "He has {t|already} {v|scored}.",
+      "ar": "لقد سجّل بالفعل."
+     }
+    ],
+    "tip": "just وalready قبل التصريف الثالث."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|haven’t / hasn’t} + {v|past participle} + {t|yet}",
+    "examples": [
+     {
+      "en": "They haven’t {v|scored} {t|yet}.",
+      "ar": "لم يسجّلوا بعد."
+     }
+    ],
+    "tip": "yet في آخر الجملة."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 5,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "The ___ was 1:0 at the end.",
+      "o": [
+       "score",
+       "yet",
+       "fall"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "The red ___ haven’t scored yet. (team)",
+      "a": [
+       "team"
+      ]
+     },
+     {
+      "q": "My team are going to ___!",
+      "o": [
+       "fall",
+       "win",
+       "just"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "When does the ___ start? (match)",
+      "a": [
+       "match"
+      ]
+     },
+     {
+      "q": "Look! The white team have just scored a ___!",
+      "o": [
+       "goal",
+       "player",
+       "yet"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Every ___ wants to score. (player)",
+      "a": [
+       "player"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "Omar ___ cleaned his dad’s car yet.",
+      "o": [
+       "haven’t",
+       "isn’t",
+       "hasn’t"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mum has just ___ the soup.",
+      "o": [
+       "cook",
+       "cooking",
+       "cooked"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "I’ve never ___ a palm tree. (climb)",
+      "a": [
+       "climbed"
+      ]
+     },
+     {
+      "q": "Dad has ___ a new house near the sea.",
+      "o": [
+       "bought",
+       "buy",
+       "buying"
+      ],
+      "a": 0
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "We",
+       "have",
+       "just",
+       "started",
+       "the",
+       "English",
+       "lesson."
+      ]
+     },
+     {
+      "type": "type",
+      "q": "The team ___ scored any goal yet. (hasn’t)",
+      "a": [
+       "hasn’t"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What does Basem say about the Jordanian team?",
+      "o": [
+       "They have won.",
+       "They haven’t scored yet at first.",
+       "They are not playing."
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "The Russian team are playing the United States team at eight o’clock."
+     },
+     {
+      "type": "type",
+      "q": "Kamal says: ‘I’ve changed my ___.’ (mind)",
+      "a": [
+       "mind"
+      ]
+     },
+     {
+      "q": "Who is Basem’s favourite player?",
+      "o": [
+       "Number eight",
+       "Number seven",
+       "Number ten"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "هدف!",
+  "titleEn": "Goal!",
+  "intro": "في هذه الوحدة تتابع مباراة كرة قدم بين فريقين، وتتعلّم كلمات مثل goal وscore وwin، وتستعمل المضارع التامّ مع just وalready وyet.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What does «score» mean?",
+    "qAr": "ما معنى score؟",
+    "a": "To **score** is to put the ball in the goal.",
+    "aAr": "أن تسجّل أي أن تضع الكرة في الهدف.",
+    "ex": [
+     [
+      "He scores a goal.",
+      "هو يسجّل هدفاً."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What is a «match»?",
+    "qAr": "ما هي الـ match؟",
+    "a": "A **match** is a game between two teams.",
+    "aAr": "المباراة لعبة بين فريقين.",
+    "ex": [
+     [
+      "It is a good match.",
+      "إنّها مباراة جيّدة."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «win» mean?",
+    "qAr": "ما معنى win؟",
+    "a": "To **win** is to be the best in a game.",
+    "aAr": "أن تفوز أي أن تكون الأفضل في اللعبة.",
+    "ex": [
+     [
+      "My team are going to win.",
+      "فريقي سيفوز."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "How do we form the present perfect?",
+    "qAr": "كيف نكوّن المضارع التامّ؟",
+    "a": "**have / has + past participle**.",
+    "aAr": "have / has + التصريف الثالث.",
+    "ex": [
+     [
+      "They have finished.",
+      "لقد انتهوا."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is the past participle of «win» and «fall»?",
+    "qAr": "ما التصريف الثالث لـ win وfall؟",
+    "a": "They are **won** and **fallen**.",
+    "aAr": "هما won وfallen.",
+    "ex": [
+     [
+      "He has fallen over.",
+      "لقد وقع."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «yet»?",
+    "qAr": "متى نستعمل yet؟",
+    "a": "In negatives and questions, at the **end** of the sentence.",
+    "aAr": "في النفي والسؤال في آخر الجملة.",
+    "ex": [
+     [
+      "They haven’t scored yet.",
+      "لم يسجّلوا بعد."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who is winning at first?",
+    "qAr": "من يفوز في البداية؟",
+    "a": "The **Egyptian** team.",
+    "aAr": "الفريق المصري.",
+    "ex": [
+     [
+      "They have scored three goals.",
+      "سجّلوا ثلاثة أهداف."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "What does Kamal say at the end?",
+    "qAr": "ماذا يقول كمال في النهاية؟",
+    "a": "I’ve **changed my mind**.",
+    "aAr": "لقد غيّرتُ رأيي.",
+    "ex": [
+     [
+      "I’ve changed my mind.",
+      "لقد غيّرتُ رأيي."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can we write a short sports report?",
+    "qAr": "كيف نكتب خبراً رياضياً قصيراً؟",
+    "a": "Write two or three short sentences about what you can see.",
+    "aAr": "نكتب جملتين أو ثلاثاً قصيرة عمّا نراه.",
+    "ex": [
+     [
+      "Number 7 passes to Number 8.",
+      "الرقم ٧ يمرّر الكرة إلى الرقم ٨."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "What can you shout when a player scores?",
+    "qAr": "ماذا تصيح حين يسجّل لاعب؟",
+    "a": "Say **Goal!**",
+    "aAr": "قل Goal!",
+    "ex": [
+     [
+      "Wow! What a great goal!",
+      "رائع! يا له من هدف رائع!"
+     ]
+    ]
+   }
+  ]
+ }
+}

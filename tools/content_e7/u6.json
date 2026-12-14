@@ -1,0 +1,883 @@
+{
+ "n": 6,
+ "title": "معرض الحِرَف",
+ "titleEn": "The craft show",
+ "lesson": {
+  "id": "6-1",
+  "title": "The craft show",
+  "titleAr": "معرض الحِرَف",
+  "vocab": [
+   {
+    "en": "crafts",
+    "ar": "حِرَف يدويّة",
+    "em": "🧶",
+    "ex": "I like making traditional crafts.",
+    "exAr": "أحبّ صنع الحِرَف التقليدية."
+   },
+   {
+    "en": "cut up",
+    "ar": "يقطّع",
+    "em": "✂️",
+    "ex": "Noor has already cut up the cardboard box.",
+    "exAr": "لقد قطّعت نور صندوق الكرتون بالفعل."
+   },
+   {
+    "en": "excited",
+    "ar": "متحمّس",
+    "em": "🤩",
+    "ex": "We’re going to Cairo tomorrow! I’m so excited!",
+    "exAr": "سنذهب إلى القاهرة غداً! أنا متحمّس جدّاً!"
+   },
+   {
+    "en": "put away",
+    "ar": "يرتّب في مكانه",
+    "em": "🗄️",
+    "ex": "Could you put away the plates, please?",
+    "exAr": "هل تضع الصحون في مكانها من فضلك؟"
+   },
+   {
+    "en": "sweep up",
+    "ar": "يكنس",
+    "em": "🧹",
+    "ex": "I’m going to sweep up the dirt now.",
+    "exAr": "سأكنس الأوساخ الآن."
+   },
+   {
+    "en": "throw away",
+    "ar": "يرمي",
+    "em": "🗑️",
+    "ex": "Mum! Please, no, don’t throw away my T-shirt!",
+    "exAr": "أمّي! من فضلك لا ترمي قميصي!"
+   },
+   {
+    "en": "tidy up",
+    "ar": "يرتّب",
+    "em": "🧺",
+    "ex": "I think I need to tidy up my bedroom.",
+    "exAr": "أظنّ أنّي بحاجة إلى ترتيب غرفتي."
+   },
+   {
+    "en": "traditional",
+    "ar": "تقليدي",
+    "em": "🏺",
+    "ex": "The class have made traditional crafts.",
+    "exAr": "صنع الصفّ حِرَفاً تقليدية."
+   },
+   {
+    "en": "amazing",
+    "ar": "مذهل",
+    "em": "🌟",
+    "ex": "The traditional craft show was amazing!",
+    "exAr": "كان معرض الحِرَف التقليدية مذهلاً!"
+   },
+   {
+    "en": "ceramic",
+    "ar": "خزفي / سيراميك",
+    "em": "🍶",
+    "ex": "Jerusalem is famous for making ceramic things.",
+    "exAr": "القدس مشهورة بصنع الأدوات الخزفية."
+   },
+   {
+    "en": "clay",
+    "ar": "طين",
+    "em": "🟤",
+    "ex": "She made some amazing bowls from clay.",
+    "exAr": "صنعت أوعية مذهلة من الطين."
+   },
+   {
+    "en": "fascinating",
+    "ar": "آسر / رائع",
+    "em": "😍",
+    "ex": "The bowls were fascinating to look at.",
+    "exAr": "كانت الأوعية آسرة للنظر."
+   },
+   {
+    "en": "loads of",
+    "ar": "كثير من",
+    "em": "📦",
+    "ex": "We also had loads of fun doing it!",
+    "exAr": "استمتعنا كثيراً ونحن نصنعها!"
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "em": "📝",
+    "ex": "I wrote a good report about the show.",
+    "exAr": "كتبتُ تقريراً جيّداً عن المعرض."
+   },
+   {
+    "en": "shape",
+    "ar": "شكل",
+    "em": "🔷",
+    "ex": "The bowls had lovely shapes.",
+    "exAr": "كان للأوعية أشكال جميلة."
+   },
+   {
+    "en": "sure",
+    "ar": "متأكّد",
+    "em": "✔️",
+    "ex": "We are sure they all went home very pleased.",
+    "exAr": "نحن متأكّدون أنّهم جميعاً عادوا إلى بيوتهم مسرورين جدّاً."
+   }
+  ],
+  "reading": {
+   "title": "The Class 7A Traditional Crafts show",
+   "paras": [
+    {
+     "en": "The Class 7A Traditional Crafts show. A report by Noor and Ghada. The traditional craft show has just finished. It was amazing!",
+     "ar": "معرض الحِرَف التقليدية للصفّ ٧أ. تقرير من نور وغادة. لقد انتهى معرض الحِرَف التقليدية للتوّ. كان مذهلاً!"
+    },
+    {
+     "en": "All of the pupils in 7A worked hard over the last few weeks and we all made something. We also had loads of fun doing it! We got everything ready last night. We made a sign and tidied up.",
+     "ar": "عمل كلّ تلاميذ ٧أ بجدّ خلال الأسابيع القليلة الماضية وصنعنا جميعاً شيئاً. واستمتعنا كثيراً ونحن نصنعه! جهّزنا كلّ شيء ليلة أمس. صنعنا لافتة ورتّبنا المكان."
+    },
+    {
+     "en": "Many parents came to the school today to see the crafts. We are sure they all went home very pleased with what they saw.",
+     "ar": "جاء كثير من الأهالي إلى المدرسة اليوم ليروا الحِرَف. نحن متأكّدون أنّهم جميعاً عادوا إلى بيوتهم مسرورين جدّاً بما رأوا."
+    },
+    {
+     "en": "We all think that Amani made the best ceramics. She made some amazing bowls from clay. They had lovely shapes and she painted loads of little flowers on the bowls. She used beautiful colours. They were fascinating to look at and all the parents wanted to buy one.",
+     "ar": "نظنّ جميعاً أنّ أماني صنعت أجمل الخزفيّات. صنعت أوعية مذهلة من الطين. كانت لها أشكال جميلة ورسمت عليها أزهاراً صغيرة كثيرة. استعملت ألواناً جميلة. كانت آسرة للنظر وأراد كلّ الأهالي أن يشتروا واحدة."
+    },
+    {
+     "en": "We all think Amani is going to be a great artist. She has been to Jerusalem to look at the ceramics they make there. One of the artists is going to teach her more.",
+     "ar": "نظنّ جميعاً أنّ أماني ستكون فنّانة عظيمة. لقد زارت القدس لتنظر إلى الخزفيّات التي يصنعونها هناك. وسيعلّمها أحد الفنّانين المزيد."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who wrote the report?",
+     "o": [
+      "Amani and Noor",
+      "Noor and Ghada",
+      "The parents"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Did the craft show go well?",
+     "o": [
+      "Yes, it was amazing.",
+      "No, nobody came.",
+      "No, it was cancelled."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who made the best ceramics?",
+     "o": [
+      "Noor",
+      "Ghada",
+      "Amani"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What did Amani make her bowls from?",
+     "o": [
+      "Wood",
+      "Paper",
+      "Clay"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where has Amani been?",
+     "o": [
+      "To Jerusalem",
+      "To Cairo",
+      "To London"
+     ],
+     "a": 0
+    },
+    {
+     "tf": true,
+     "q": "Many parents came to see the crafts."
+    },
+    {
+     "tf": false,
+     "q": "The pupils in 7B worked hard on the show."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "Phrasal verbs: tidy up, cut up, throw away",
+    "titleAr": "الأفعال المركّبة",
+    "explain": "<b>tidy up</b> و<b>cut up</b> و<b>throw away</b> و<b>put away</b> و<b>sweep up</b> أفعال مركّبة (فعل + حرف). نستعملها مع المضارع التامّ: <b>has already cut up</b>.",
+    "form": "verb + particle  (cut up, throw away)",
+    "examples": [
+     {
+      "en": "Noor has already **cut up** the cardboard box.",
+      "ar": "لقد قطّعت نور صندوق الكرتون بالفعل."
+     },
+     {
+      "en": "Noor has just **thrown away** Ghada’s bag.",
+      "ar": "لقد رمت نور حقيبة غادة للتوّ."
+     },
+     {
+      "en": "I’ve already **thrown away** the things from that table.",
+      "ar": "لقد رميتُ الأشياء التي على تلك الطاولة بالفعل."
+     },
+     {
+      "en": "Has he **tidied up** the kitchen yet?",
+      "ar": "هل رتّب المطبخ بعد؟"
+     }
+    ],
+    "questions": [
+     {
+      "q": "She has already ___ the cake.",
+      "o": [
+       "cuts up",
+       "cut up",
+       "cutting up"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We have just ___ the classroom.",
+      "o": [
+       "tidy up",
+       "tidied up",
+       "tidying up"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I have ___ away the plates already. (put)",
+      "a": [
+       "put"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Noor",
+       "has",
+       "just",
+       "thrown",
+       "away",
+       "the",
+       "bag."
+      ]
+     },
+     {
+      "q": "The past participle of ‘throw away’ is ___.",
+      "o": [
+       "threw away",
+       "throwed away",
+       "thrown away"
+      ],
+      "a": 2
+     }
+    ]
+   },
+   {
+    "title": "Questions with yet and been",
+    "titleAr": "الأسئلة مع yet وbeen",
+    "explain": "نسأل <b>Have you …… yet?</b> لنعرف هل حدث الفعل. و<b>been to</b> تعني «زار وعاد» مثل <b>Noor hasn’t been to Jerusalem yet</b>.",
+    "form": "Have / Has + subject + past participle + yet?",
+    "examples": [
+     {
+      "en": "**Have** you finished **yet**?",
+      "ar": "هل انتهيتَ بعد؟"
+     },
+     {
+      "en": "**Has** he tidied up the kitchen **yet**?",
+      "ar": "هل رتّب المطبخ بعد؟"
+     },
+     {
+      "en": "Noor **hasn’t been** to Jerusalem **yet**.",
+      "ar": "لم تزر نور القدس بعد."
+     },
+     {
+      "en": "I **haven’t seen** them **yet**.",
+      "ar": "لم أرَهم بعد."
+     }
+    ],
+    "questions": [
+     {
+      "q": "___ you washed the car yet?",
+      "o": [
+       "Have",
+       "Has",
+       "Are"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Noor ___ been to Jerusalem yet.",
+      "o": [
+       "haven’t",
+       "hasn’t",
+       "isn’t"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Have you read my new book ___? (yet)",
+      "a": [
+       "yet"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Have",
+       "you",
+       "washed",
+       "the",
+       "car",
+       "yet?"
+      ]
+     },
+     {
+      "tf": true,
+      "q": "‘Have you finished yet?’ is a question about the present perfect."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "clay",
+      "طين"
+     ],
+     [
+      "shape",
+      "شكل"
+     ],
+     [
+      "report",
+      "تقرير"
+     ],
+     [
+      "crafts",
+      "حِرَف"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة amazing؟",
+    "o": [
+     "مذهل",
+     "متأكّد",
+     "تقليدي"
+    ],
+    "a": 0,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "Amani made some bowls from clay.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "Noor made the best ceramics.",
+    "why": "أماني هي التي صنعت أجمل الخزفيّات.",
+    "lv": "easy"
+   },
+   {
+    "q": "‘Tidy up’ means ___.",
+    "o": [
+     "يرمي",
+     "يكتب",
+     "يرتّب"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "The craft show has ___ finished. (just)",
+    "a": [
+     "just"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "They had lovely ___.",
+    "o": [
+     "reports",
+     "clay",
+     "shapes"
+    ],
+    "a": 2,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "We",
+     "got",
+     "everything",
+     "ready",
+     "last",
+     "night."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "I’m ___ they all went home pleased.",
+    "o": [
+     "sure",
+     "excited",
+     "away"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "Have you ___ up the kitchen yet? (tidy)",
+    "a": [
+     "tidied"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence about Noor is right?",
+    "o": [
+     "Noor hasn’t be to Jerusalem yet.",
+     "Noor hasn’t been to Jerusalem yet.",
+     "Noor haven’t been Jerusalem yet."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "She",
+     "has",
+     "already",
+     "cut",
+     "up",
+     "the",
+     "cake."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "Jerusalem is famous for making ___ things. (ceramic)",
+    "a": [
+     "ceramic"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "‘Loads of fun’ means ___.",
+    "o": [
+     "no fun",
+     "a lot of fun",
+     "a little fun"
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "Amani is going to teach an artist.",
+    "why": "سيعلّمها أحد الفنّانين.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "6-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|phrasal verbs} like {v|tidy up} and {v|throw away} in everyday English.",
+    "useAr": "نستعمل {t|الأفعال المركّبة} مثل {v|tidy up} و{v|throw away} في الكلام اليومي.",
+    "signals": [
+     "already",
+     "just",
+     "yet"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Subject} + {t|has / have} + {v|participle} + {t|particle}",
+    "examples": [
+     {
+      "en": "Noor has {t|already} {v|cut up} the box.",
+      "ar": "قطّعت نور الصندوق بالفعل."
+     },
+     {
+      "en": "I’ve {t|just} {v|tidied up}.",
+      "ar": "لقد رتّبتُ للتوّ."
+     }
+    ],
+    "tip": "الحرف up/away يبقى مع الفعل."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|hasn’t / haven’t} + {v|participle} + {t|yet}",
+    "examples": [
+     {
+      "en": "I {n|haven’t} {v|swept up} {t|yet}.",
+      "ar": "لم أكنس بعد."
+     }
+    ],
+    "tip": "yet في النهاية."
+   },
+   {
+    "k": "q",
+    "label": "Question",
+    "labelAr": "السؤال",
+    "formula": "{t|Have / Has} + {s|subject} + {v|participle} + {t|yet}?",
+    "examples": [
+     {
+      "en": "{t|Has} he {v|tidied up} the kitchen {t|yet}?",
+      "ar": "هل رتّب المطبخ بعد؟"
+     }
+    ],
+    "tip": "Yes, he has. / No, he hasn’t."
+   }
+  ],
+  "6-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We ask {t|Have you … yet?} to find out if something has happened.",
+    "useAr": "نسأل {t|Have you … yet?} لنعرف هل حدث شيء.",
+    "signals": [
+     "yet",
+     "been to"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{t|Have / Has} + {s|subject} + {v|participle} + {t|yet}?",
+    "examples": [
+     {
+      "en": "{t|Have} you {v|finished} {t|yet}?",
+      "ar": "هل انتهيتَ بعد؟"
+     }
+    ],
+    "tip": "سؤال عمّا مضى."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|hasn’t} + {v|been} + {t|yet}",
+    "examples": [
+     {
+      "en": "Noor {n|hasn’t} {v|been} to Jerusalem {t|yet}.",
+      "ar": "لم تزر نور القدس بعد."
+     }
+    ],
+    "tip": "been to = زار وعاد."
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 6,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "My mother is an ___ woman.",
+      "o": [
+       "away",
+       "clay",
+       "amazing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ramallah is a ___ city.",
+      "o": [
+       "fascinating",
+       "ceramic",
+       "tidy"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "We can see the moon in different ___. (shape)",
+      "a": [
+       "shapes"
+      ]
+     },
+     {
+      "q": "My father bought ___ sweets for the party.",
+      "o": [
+       "a sure",
+       "loads of",
+       "yet"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "Some bottles are made from ___. (clay)",
+      "a": [
+       "clay"
+      ]
+     },
+     {
+      "q": "I wrote a good ___ about the show.",
+      "o": [
+       "report",
+       "clay",
+       "shape"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "I have already ___ my homework.",
+      "o": [
+       "finish",
+       "finishing",
+       "finished"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Soha has ___ cut the cake up.",
+      "o": [
+       "ever",
+       "once",
+       "already"
+      ],
+      "a": 2
+     },
+     {
+      "type": "type",
+      "q": "Has the child ___ to school yet? (be)",
+      "a": [
+       "been"
+      ]
+     },
+     {
+      "q": "She’s already ___ a beautiful house.",
+      "o": [
+       "seen",
+       "saw",
+       "see"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Have you ___ the kitchen yet? (sweep)",
+      "a": [
+       "swept"
+      ]
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "Have",
+       "you",
+       "put",
+       "away",
+       "the",
+       "plates",
+       "yet?"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What did the pupils do last night?",
+      "o": [
+       "They went to Jerusalem.",
+       "They got everything ready.",
+       "They sold the bowls."
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "All the parents wanted to buy a bowl."
+     },
+     {
+      "type": "type",
+      "q": "Amani painted loads of little ___ on the bowls. (flowers)",
+      "a": [
+       "flowers"
+      ]
+     },
+     {
+      "q": "Who is going to teach Amani more?",
+      "o": [
+       "Noor",
+       "One of the artists",
+       "Her mother"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "معرض الحِرَف",
+  "titleEn": "The craft show",
+  "intro": "في هذه الوحدة تقرأ تقريراً عن معرض الحِرَف التقليدية في المدرسة، وتتعلّم كلمات مثل clay وshape وamazing، وتستعمل الأفعال المركّبة مثل tidy up وthrow away مع المضارع التامّ وyet وbeen to.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is «clay»?",
+    "qAr": "ما هو الـ clay؟",
+    "a": "**Clay** is a soft earth we use to make bowls and pots.",
+    "aAr": "الطين تراب ليّن نصنع منه الأوعية والجرار.",
+    "ex": [
+     [
+      "She made bowls from clay.",
+      "صنعت أوعية من الطين."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «tidy up» mean?",
+    "qAr": "ما معنى tidy up؟",
+    "a": "To **tidy up** is to put things in order.",
+    "aAr": "أن ترتّب أي أن تضع الأشياء في نظام.",
+    "ex": [
+     [
+      "We made a sign and tidied up.",
+      "صنعنا لافتة ورتّبنا."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «traditional» mean?",
+    "qAr": "ما معنى traditional؟",
+    "a": "**Traditional** means from the past, like our grandparents’ ways.",
+    "aAr": "تقليدي أي من الماضي كطرق أجدادنا.",
+    "ex": [
+     [
+      "It is a traditional craft.",
+      "إنّها حرفة تقليدية."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What do we use to ask if something has happened?",
+    "qAr": "ماذا نستعمل لنسأل هل حدث شيء؟",
+    "a": "**Have / Has + subject + participle + yet?**",
+    "aAr": "Have / Has + الفاعل + التصريف الثالث + yet؟",
+    "ex": [
+     [
+      "Have you finished yet?",
+      "هل انتهيتَ بعد؟"
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What does «been to» mean?",
+    "qAr": "ما معنى been to؟",
+    "a": "It means **went and came back**.",
+    "aAr": "تعني ذهب ثمّ عاد.",
+    "ex": [
+     [
+      "Noor hasn’t been to Jerusalem yet.",
+      "لم تزر نور القدس بعد."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "Where do we put «already»?",
+    "qAr": "أين نضع already؟",
+    "a": "Before the past participle.",
+    "aAr": "قبل التصريف الثالث.",
+    "ex": [
+     [
+      "Noor has already cut up the box.",
+      "لقد قطّعت نور الصندوق بالفعل."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Who made the best ceramics?",
+    "qAr": "من صنعت أجمل الخزفيّات؟",
+    "a": "**Amani**.",
+    "aAr": "أماني.",
+    "ex": [
+     [
+      "She used beautiful colours.",
+      "استعملت ألواناً جميلة."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Why did the parents want to buy a bowl?",
+    "qAr": "لماذا أراد الأهالي شراء وعاء؟",
+    "a": "Because the bowls were **fascinating** to look at.",
+    "aAr": "لأنّ الأوعية كانت آسرة للنظر.",
+    "ex": [
+     [
+      "They were fascinating to look at.",
+      "كانت آسرة للنظر."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "What do we write at the top of a letter?",
+    "qAr": "ماذا نكتب في أعلى الرسالة؟",
+    "a": "The **address** and the **date**.",
+    "aAr": "العنوان والتاريخ.",
+    "ex": [
+     [
+      "40 Hebron Street, Nablus. 16th April 2013",
+      "40 شارع الخليل، نابلس. ١٦ نيسان ٢٠١٣"
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you end a letter to a friend?",
+    "qAr": "كيف تنهي رسالة لصديق؟",
+    "a": "Write **Love,** and your name.",
+    "aAr": "اكتب Love, ثمّ اسمك.",
+    "ex": [
+     [
+      "Give my regards to Uncle Farouk, Love, Hassan",
+      "سلّم لي على العمّ فاروق، مع الحبّ، حسن"
+     ]
+    ]
+   }
+  ]
+ }
+}

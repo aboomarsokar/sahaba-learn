@@ -1,0 +1,836 @@
+{
+ "n": 13,
+ "title": "العالم المتحدّث",
+ "titleEn": "The talking world",
+ "lesson": {
+  "id": "13-1",
+  "title": "The talking world",
+  "titleAr": "العالم المتحدّث",
+  "vocab": [
+   {
+    "en": "communications",
+    "ar": "الاتّصالات",
+    "em": "📡",
+    "ex": "Modern communications allow us to keep in contact.",
+    "exAr": "تتيح لنا الاتّصالات الحديثة أن نبقى على تواصل."
+   },
+   {
+    "en": "contact",
+    "ar": "تواصل / اتّصال",
+    "em": "🤝",
+    "ex": "Palestinian people live all over the world but they keep in contact.",
+    "exAr": "يعيش الفلسطينيون في أنحاء العالم لكنّهم يبقون على تواصل."
+   },
+   {
+    "en": "revolution",
+    "ar": "ثورة / تحوّل كبير",
+    "em": "🔄",
+    "ex": "The mobile phone allowed a second revolution in communications.",
+    "exAr": "أتاح الهاتف المحمول تحوّلاً ثانياً في الاتّصالات."
+   },
+   {
+    "en": "network",
+    "ar": "شبكة",
+    "em": "🕸️",
+    "ex": "Millions of people are now on the world’s telephone network.",
+    "exAr": "ملايين الناس الآن على شبكة الهاتف العالمية."
+   },
+   {
+    "en": "satellite",
+    "ar": "قمر اصطناعي",
+    "em": "🛰️",
+    "ex": "Satellite phones use satellites in outer space.",
+    "exAr": "تستعمل الهواتف الفضائية أقماراً اصطناعية في الفضاء."
+   },
+   {
+    "en": "outer space",
+    "ar": "الفضاء الخارجي",
+    "em": "🚀",
+    "ex": "Satellites in outer space help the phones work anywhere.",
+    "exAr": "تساعد الأقمار الاصطناعية في الفضاء الهواتف على العمل في أيّ مكان."
+   },
+   {
+    "en": "video call",
+    "ar": "مكالمة فيديو",
+    "em": "📹",
+    "ex": "I must make a video call to my father.",
+    "exAr": "يجب أن أُجري مكالمة فيديو مع أبي."
+   },
+   {
+    "en": "camera",
+    "ar": "كاميرا",
+    "em": "📷",
+    "ex": "We only need to put a small camera on a computer.",
+    "exAr": "نحتاج فقط إلى وضع كاميرا صغيرة على الحاسوب."
+   },
+   {
+    "en": "microphone",
+    "ar": "ميكروفون",
+    "em": "🎤",
+    "ex": "We need a camera and a microphone for a video call.",
+    "exAr": "نحتاج كاميرا وميكروفوناً لمكالمة الفيديو."
+   },
+   {
+    "en": "receive",
+    "ar": "يستلم",
+    "em": "📥",
+    "ex": "It took weeks to send a letter and then weeks to receive an answer.",
+    "exAr": "استغرق إرسال الرسالة أسابيع ثمّ أسابيع لاستلام الردّ."
+   },
+   {
+    "en": "email",
+    "ar": "بريد إلكتروني",
+    "em": "📧",
+    "ex": "With a modern mobile phone they can send or receive emails.",
+    "exAr": "بالهاتف المحمول الحديث يمكنهم إرسال الرسائل الإلكترونية أو استلامها."
+   },
+   {
+    "en": "several",
+    "ar": "عدّة",
+    "em": "🔢",
+    "ex": "It took several weeks to receive an answer.",
+    "exAr": "استغرق استلام الردّ عدّة أسابيع."
+   }
+  ],
+  "reading": {
+   "title": "Keeping in contact",
+   "paras": [
+    {
+     "en": "Palestinian people live all over the world. However, modern communications allow us to keep in contact. A hundred and fifty years ago, there were no phones and no email. It took weeks to send a letter to another country. And then it took several weeks to receive an answer. The telephone changed that.",
+     "ar": "يعيش الفلسطينيون في أنحاء العالم. لكنّ الاتّصالات الحديثة تتيح لنا أن نبقى على تواصل. قبل مئة وخمسين سنة لم تكن هناك هواتف ولا بريد إلكتروني. كان إرسال رسالة إلى بلد آخر يستغرق أسابيع. ثمّ يستغرق استلام الردّ عدّة أسابيع. ثمّ غيّر الهاتف ذلك."
+    },
+    {
+     "en": "The mobile phone allowed a second revolution in communications. Millions of people are now on the world’s telephone network. With a modern mobile phone they can talk, send text messages, send or receive emails or use the Internet.",
+     "ar": "أتاح الهاتف المحمول تحوّلاً ثانياً في الاتّصالات. ملايين الناس الآن على شبكة الهاتف العالمية. وبالهاتف المحمول الحديث يستطيعون التحدّث وإرسال الرسائل النصّية وإرسال الرسائل الإلكترونية أو استلامها أو استعمال الإنترنت."
+    },
+    {
+     "en": "However, the mobile phone network does not work at the top of mountains or out at sea. Sometimes it won’t work outside of towns and cities. Satellite phones use satellites in outer space so they will work anywhere. Video calls bring people’s faces into our home. These use the Internet so all we need to do is put a small camera and a microphone on a computer.",
+     "ar": "لكنّ شبكة الهاتف المحمول لا تعمل على قمم الجبال ولا في عرض البحر. وأحياناً لا تعمل خارج البلدات والمدن. تستعمل الهواتف الفضائية أقماراً اصطناعية في الفضاء فتعمل في أيّ مكان. وتُدخل مكالمات الفيديو وجوه الناس إلى بيوتنا. وهي تستعمل الإنترنت فكلّ ما نحتاجه هو وضع كاميرا صغيرة وميكروفون على حاسوب."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long did it take to send a letter to another country 150 years ago?",
+     "o": [
+      "Minutes",
+      "Weeks",
+      "Seconds"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What changed this?",
+     "o": [
+      "The telephone",
+      "The radio",
+      "The camera"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does the mobile phone network not work?",
+     "o": [
+      "In cities",
+      "At school",
+      "At the top of mountains or out at sea"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why will satellite phones work anywhere?",
+     "o": [
+      "They use the Internet.",
+      "They are very big.",
+      "They use satellites in outer space."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do we need for a video call?",
+     "o": [
+      "A small camera and a microphone",
+      "Only a pen",
+      "A postcard"
+     ],
+     "a": 0
+    },
+    {
+     "tf": false,
+     "q": "The first revolution in communications was the mobile phone."
+    },
+    {
+     "tf": false,
+     "q": "Mobile phones will work anywhere."
+    }
+   ]
+  },
+  "rules": [
+   {
+    "title": "have to / must",
+    "titleAr": "have to وmust",
+    "explain": "<b>have to</b> و<b>must</b> لهما المعنى نفسه: ما هو <b>واجب أو مهمّ جدّاً</b>. و<b>don’t / doesn’t have to</b> عكسهما: <b>ليس ضرورياً</b>.",
+    "form": "I / You / We / They have to  |  He / She / It has to",
+    "examples": [
+     {
+      "en": "I **must** make a video call to my father.",
+      "ar": "يجب أن أُجري مكالمة فيديو مع أبي."
+     },
+     {
+      "en": "He **has to** go to school.",
+      "ar": "عليه أن يذهب إلى المدرسة."
+     },
+     {
+      "en": "I **have to** do my homework.",
+      "ar": "عليّ أن أحلّ واجبي."
+     },
+     {
+      "en": "He **doesn’t have to** go home yet.",
+      "ar": "ليس عليه أن يذهب إلى البيت بعد."
+     }
+    ],
+    "questions": [
+     {
+      "q": "He ___ go to school.",
+      "o": [
+       "have to",
+       "has to",
+       "haves to"
+      ],
+      "a": 1
+     },
+     {
+      "q": "You ___ run. You’re going to be late.",
+      "o": [
+       "don’t have to",
+       "have to",
+       "doesn’t have to"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "We ___ make the video call now. We can do it tomorrow. (don’t have to)",
+      "a": [
+       "don’t have to"
+      ]
+     },
+     {
+      "q": "Nawal ___ phone her father. He wants to speak to her.",
+      "o": [
+       "have to",
+       "don’t have to",
+       "has to"
+      ],
+      "a": 2
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "I",
+       "have",
+       "to",
+       "do",
+       "my",
+       "homework."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "because, although and so",
+    "titleAr": "because وalthough وso",
+    "explain": "<b>because</b> (لأنّ) تعطي السبب. <b>so</b> (لذلك) تعطي النتيجة. <b>although</b> (رغم أنّ) تربط فكرتين متعاكستين.",
+    "form": "reason: because | result: so | contrast: although",
+    "examples": [
+     {
+      "en": "I didn’t visit you **because** I was ill.",
+      "ar": "لم أزرك لأنّي كنت مريضاً."
+     },
+     {
+      "en": "I want a new laptop **so** I have to save my money.",
+      "ar": "أريد حاسوباً محمولاً جديداً لذلك عليّ أن أوفّر مالي."
+     },
+     {
+      "en": "**Although** my computer is working, I can’t receive emails.",
+      "ar": "رغم أنّ حاسوبي يعمل لا أستطيع استلام الرسائل."
+     }
+    ],
+    "questions": [
+     {
+      "q": "I didn’t visit you yesterday ___ I was ill.",
+      "o": [
+       "because",
+       "although",
+       "so"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I can’t receive emails ___ my computer is working.",
+      "o": [
+       "because",
+       "although",
+       "so"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "I want to buy a laptop ___ I have to save money. (so)",
+      "a": [
+       "so"
+      ]
+     },
+     {
+      "q": "I was tired ___ I went to bed early.",
+      "o": [
+       "so",
+       "although",
+       "but also"
+      ],
+      "a": 0
+     },
+     {
+      "tf": true,
+      "q": "We use ‘because’ to give a reason."
+     }
+    ]
+   }
+  ],
+  "mastery": [
+   {
+    "type": "match",
+    "q": "صِل كلّ كلمة بمعناها",
+    "pairs": [
+     [
+      "network",
+      "شبكة"
+     ],
+     [
+      "satellite",
+      "قمر اصطناعي"
+     ],
+     [
+      "camera",
+      "كاميرا"
+     ],
+     [
+      "receive",
+      "يستلم"
+     ]
+    ],
+    "lv": "easy"
+   },
+   {
+    "q": "ما معنى كلمة revolution؟",
+    "o": [
+     "شبكة",
+     "ميكروفون",
+     "ثورة / تحوّل كبير"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "tf": true,
+    "q": "The telephone changed how people communicate.",
+    "lv": "easy"
+   },
+   {
+    "tf": false,
+    "q": "A hundred and fifty years ago there were phones and email.",
+    "why": "لم تكن هناك هواتف ولا بريد إلكتروني.",
+    "lv": "easy"
+   },
+   {
+    "q": "A video call needs a camera and a ___.",
+    "o": [
+     "satellite",
+     "revolution",
+     "microphone"
+    ],
+    "a": 2,
+    "lv": "easy"
+   },
+   {
+    "type": "type",
+    "q": "He ___ to go to school. (has)",
+    "a": [
+     "has"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "The mobile network does not work at the top of ___.",
+    "o": [
+     "mountains",
+     "phones",
+     "video calls"
+    ],
+    "a": 0,
+    "lv": "medium"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Satellite",
+     "phones",
+     "will",
+     "work",
+     "anywhere."
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "You ___ run. You are not late.",
+    "o": [
+     "have to",
+     "don’t have to",
+     "must"
+    ],
+    "a": 1,
+    "lv": "medium"
+   },
+   {
+    "type": "type",
+    "q": "It took ___ weeks to receive an answer. (several)",
+    "a": [
+     "several"
+    ],
+    "lv": "medium"
+   },
+   {
+    "q": "Which sentence means ‘it is not necessary’?",
+    "o": [
+     "He must go home.",
+     "He doesn’t have to go home.",
+     "He has to go home."
+    ],
+    "a": 1,
+    "lv": "hard"
+   },
+   {
+    "type": "order",
+    "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+    "words": [
+     "Video",
+     "calls",
+     "bring",
+     "people’s",
+     "faces",
+     "into",
+     "our",
+     "home."
+    ],
+    "lv": "hard"
+   },
+   {
+    "type": "type",
+    "q": "I was ill, ___ I didn’t visit you. (so)",
+    "a": [
+     "so"
+    ],
+    "lv": "hard"
+   },
+   {
+    "q": "‘Keep in contact’ means ___.",
+    "o": [
+     "يرسل رسالة",
+     "يشتري هاتفاً",
+     "يبقى على تواصل"
+    ],
+    "a": 2,
+    "lv": "hard"
+   },
+   {
+    "tf": false,
+    "q": "‘Must’ and ‘have to’ have opposite meanings.",
+    "why": "لهما المعنى نفسه تقريباً.",
+    "lv": "hard"
+   }
+  ]
+ },
+ "rulecards": {
+  "13-1#0": [
+   {
+    "k": "intro",
+    "useEn": "We use {t|have to} or {t|must} for rules and important things.",
+    "useAr": "نستعمل {t|have to} أو {t|must} للقواعد والأمور المهمّة.",
+    "signals": [
+     "must",
+     "have to",
+     "has to"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|I / You / We / They} + {t|have to} + {v|verb}",
+    "examples": [
+     {
+      "en": "I {t|have to} {v|do} my homework.",
+      "ar": "عليّ أن أحلّ واجبي."
+     }
+    ],
+    "tip": "المفرد الغائب: has to."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Subject} + {n|don’t / doesn’t have to} + {v|verb}",
+    "examples": [
+     {
+      "en": "He {n|doesn’t have to} {v|go} home yet.",
+      "ar": "ليس عليه الذهاب إلى البيت بعد."
+     }
+    ],
+    "tip": "عكس have to: ليس ضرورياً."
+   }
+  ],
+  "13-1#1": [
+   {
+    "k": "intro",
+    "useEn": "We join ideas with {t|because}, {t|so} and {t|although}.",
+    "useAr": "نربط الأفكار بـ {t|because} و{t|so} و{t|although}.",
+    "signals": [
+     "because",
+     "so",
+     "although"
+    ]
+   },
+   {
+    "k": "pos",
+    "label": "Positive",
+    "labelAr": "المثبت",
+    "formula": "{s|Result} + {t|because} + {s|reason}",
+    "examples": [
+     {
+      "en": "I didn’t visit you {t|because} I was ill.",
+      "ar": "لم أزرك لأنّي كنت مريضاً."
+     }
+    ],
+    "tip": "because قبل السبب."
+   },
+   {
+    "k": "neg",
+    "label": "Negative",
+    "labelAr": "النفي",
+    "formula": "{s|Reason}, {t|so} + {s|result}",
+    "examples": [
+     {
+      "en": "I want a laptop, {t|so} I save my money.",
+      "ar": "أريد حاسوباً لذلك أوفّر مالي."
+     }
+    ],
+    "tip": "so قبل النتيجة."
+   },
+   {
+    "k": "note",
+    "label": "although",
+    "labelAr": "although",
+    "body": "تربط although فكرتين متعاكستين.",
+    "examples": [
+     {
+      "en": "{t|Although} it works, I can’t see the email.",
+      "ar": "رغم أنّه يعمل لا أرى الرسالة."
+     }
+    ]
+   }
+  ]
+ },
+ "worksheet": {
+  "readingFrom": 13,
+  "sections": [
+   {
+    "k": "vocab",
+    "questions": [
+     {
+      "q": "Satellite phones use ___ in outer space.",
+      "o": [
+       "satellites",
+       "cameras",
+       "emails"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "With a mobile phone we can send or receive ___. (email)",
+      "a": [
+       "emails"
+      ]
+     },
+     {
+      "q": "Millions of people are on the world’s telephone ___.",
+      "o": [
+       "revolution",
+       "network",
+       "microphone"
+      ],
+      "a": 1
+     },
+     {
+      "type": "type",
+      "q": "A video call needs a camera and a ___. (microphone)",
+      "a": [
+       "microphone"
+      ]
+     },
+     {
+      "q": "Palestinian people live all over the world but keep in ___.",
+      "o": [
+       "contact",
+       "space",
+       "several"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "Video calls use the ___. (Internet)",
+      "a": [
+       "Internet"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grammar",
+    "questions": [
+     {
+      "q": "She stayed at home ___ she was tired.",
+      "o": [
+       "although",
+       "so",
+       "because"
+      ],
+      "a": 2
+     },
+     {
+      "q": "I can’t hear you ___ the phone is on.",
+      "o": [
+       "because",
+       "so",
+       "although"
+      ],
+      "a": 2
+     },
+     {
+      "q": "I want to get a new laptop ___ I have to save my money.",
+      "o": [
+       "so",
+       "although",
+       "because of"
+      ],
+      "a": 0
+     },
+     {
+      "type": "type",
+      "q": "She ___ phone her teacher. He wants to speak to her. (has to)",
+      "a": [
+       "has to"
+      ]
+     },
+     {
+      "q": "It’s late. We ___ go now.",
+      "o": [
+       "don’t have to",
+       "have to",
+       "has to"
+      ],
+      "a": 1
+     },
+     {
+      "type": "order",
+      "q": "رتّب الكلمات لتكوّن جملة صحيحة",
+      "words": [
+       "We",
+       "have",
+       "to",
+       "make",
+       "the",
+       "video",
+       "call",
+       "now."
+      ]
+     }
+    ]
+   },
+   {
+    "k": "reading",
+    "questions": [
+     {
+      "q": "What did the telephone change?",
+      "o": [
+       "The weather",
+       "The weeks it took to receive an answer",
+       "The school hours"
+      ],
+      "a": 1
+     },
+     {
+      "tf": true,
+      "q": "Satellite phones work at sea."
+     },
+     {
+      "type": "type",
+      "q": "Video calls bring people’s ___ into our home. (faces)",
+      "a": [
+       "faces"
+      ]
+     },
+     {
+      "q": "Which phones use satellites?",
+      "o": [
+       "Old phones",
+       "School phones",
+       "Satellite phones"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "title": "العالم المتحدّث",
+  "titleEn": "The talking world",
+  "intro": "في هذه الوحدة تقرأ كيف تغيّرت وسائل الاتّصال من الرسائل البطيئة إلى الهاتف والهاتف المحمول ومكالمات الفيديو، وتتعلّم كلمات مثل network وsatellite وcamera، وتستعمل have to وmust وbecause وalthough وso.",
+  "qa": [
+   {
+    "t": "vocab",
+    "q": "What is a «satellite»?",
+    "qAr": "ما هو الـ satellite؟",
+    "a": "A **satellite** goes round the Earth in outer space.",
+    "aAr": "قمر اصطناعي يدور حول الأرض في الفضاء.",
+    "ex": [
+     [
+      "Satellite phones use satellites.",
+      "الهواتف الفضائية تستعمل أقماراً اصطناعية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What does «receive» mean?",
+    "qAr": "ما معنى receive؟",
+    "a": "To **receive** is to get something.",
+    "aAr": "أن تستلم أي أن تحصل على شيء.",
+    "ex": [
+     [
+      "We receive emails.",
+      "نستلم رسائل إلكترونية."
+     ]
+    ]
+   },
+   {
+    "t": "vocab",
+    "q": "What do we need for a video call?",
+    "qAr": "ماذا نحتاج لمكالمة فيديو؟",
+    "a": "A **camera** and a **microphone**.",
+    "aAr": "كاميرا وميكروفون.",
+    "ex": [
+     [
+      "We put them on a computer.",
+      "نضعهما على حاسوب."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What do «must» and «have to» mean?",
+    "qAr": "ماذا تعنيان must وhave to؟",
+    "a": "They talk about a **rule** or something very important.",
+    "aAr": "تتحدّثان عن قاعدة أو أمر مهمّ جدّاً.",
+    "ex": [
+     [
+      "I must make a video call.",
+      "يجب أن أُجري مكالمة فيديو."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "What is the opposite of «have to»?",
+    "qAr": "ما عكس have to؟",
+    "a": "**don’t / doesn’t have to**.",
+    "aAr": "don’t / doesn’t have to.",
+    "ex": [
+     [
+      "He doesn’t have to go home yet.",
+      "ليس عليه الذهاب بعد."
+     ]
+    ]
+   },
+   {
+    "t": "grammar",
+    "q": "When do we use «because»?",
+    "qAr": "متى نستعمل because؟",
+    "a": "To give a **reason**.",
+    "aAr": "لنعطي السبب.",
+    "ex": [
+     [
+      "I didn’t come because I was ill.",
+      "لم آتِ لأنّي كنت مريضاً."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "How long did it take to get an answer 150 years ago?",
+    "qAr": "كم استغرق استلام الردّ قبل ١٥٠ سنة؟",
+    "a": "Several **weeks**.",
+    "aAr": "عدّة أسابيع.",
+    "ex": [
+     [
+      "It took weeks to send a letter.",
+      "استغرق إرسال الرسالة أسابيع."
+     ]
+    ]
+   },
+   {
+    "t": "reading",
+    "q": "Where will satellite phones work?",
+    "qAr": "أين تعمل الهواتف الفضائية؟",
+    "a": "**Anywhere**.",
+    "aAr": "في أيّ مكان.",
+    "ex": [
+     [
+      "They use satellites in outer space.",
+      "تستعمل أقماراً اصطناعية في الفضاء."
+     ]
+    ]
+   },
+   {
+    "t": "writing",
+    "q": "How can we write a rule for school?",
+    "qAr": "كيف نكتب قاعدة للمدرسة؟",
+    "a": "Use **You have to …**",
+    "aAr": "نستعمل You have to …",
+    "ex": [
+     [
+      "You have to wear your uniform.",
+      "يجب أن ترتدي زيّك المدرسي."
+     ]
+    ]
+   },
+   {
+    "t": "speaking",
+    "q": "How can you ask someone for a video call?",
+    "qAr": "كيف تطلب مكالمة فيديو؟",
+    "a": "Say **Can we make a video call?**",
+    "aAr": "قل Can we make a video call?",
+    "ex": [
+     [
+      "Can we make a video call?",
+      "هل نُجري مكالمة فيديو؟"
+     ]
+    ]
+   }
+  ]
+ }
+}
