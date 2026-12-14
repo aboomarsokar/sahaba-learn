@@ -1,6 +1,6 @@
 /* عامل خدمة التربية الإسلامية (التاسع): يعمل التطبيق بعد أول زيارة حتى بلا إنترنت. يحذف ذاكرته وحدها (isl9-). */
 const P = "isl9-";
-const V = P + "v23";
+const V = P + "v24";
 const own = (q, o) => caches.open(V).then(c => c.match(q, o));   /* ذاكرة هذا التطبيق وحدها: caches.match يبحث في ذواكر كل المواد فيعيد نسخاً قديمة من shared/ */
 const CORE = ["../../shared/challenges_config.js", "../../shared/ch_adapter_isl.js", "../../shared/challenges.js", "./hub_games.js", "../../shared/games.js", "../../shared/games_hub.js", "./glossary.js", "../../shared/glossary.js", "./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./images/durra.webp", "../../shared/mistakes_isl.js",
   "./data/curriculum.js", "./data/u1.js", "./data/u2.js", "./data/u3.js", "./data/u4.js", "./data/u5.js", "./data/u6.js", "./data/u7.js", "./data/u8.js", "./data/u9.js", "./data/u10.js", "./data/u11.js", "./data/u12.js"];
